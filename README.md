@@ -18,7 +18,7 @@ Classifies individual heartbeats from single-lead ECG signals as **Normal (N)**,
 
 - **Scale-invariant v3.1 engine**: beats are median-centered and normalized by the recording median peak-to-peak amplitude (`rec_scale`), so Volts (`0.001×`), millivolts (`1×`), and microvolts (`1000×`) produce identical predictions
 - **Full pipeline from the raw signal**: zero-phase filtering, Pan-Tompkins R-peak detection, beat segmentation, 84-feature extraction (`src/features_v3.py`), and pure `float64` gradient-boosted tree inference
-- **Zero-leakage inter-patient evaluation**: all model selection, ablations, and decision-weight tuning were frozen strictly inside 5-fold patient-grouped CV on `DS1` before evaluating `DS2` once, plus zero-retraining external validation on PhysioNet `SVDB`
+- **Leakage-aware inter-patient evaluation**: all model selection, ablations, and decision-weight tuning were frozen strictly inside 5-fold patient-grouped CV on `DS1` before evaluating `DS2` once, plus zero-retraining external validation on PhysioNet `SVDB`. Note on the conventional split: `DS2` has 22 records from 22 subjects, but only 21 are unseen in `DS1`, because records `201` and `202` belong to one person; the `DS2` scores below include record `202`
 - **Single source of truth (`export/ecg_model_v3.json`)**: `163 KB` compact JSON model (`7.8×` smaller than `v2.1`'s `1.275 MB` Random Forest), run directly in Python, Streamlit, and Dart without runtime `scikit-learn` or `scipy` dependencies
 - **Cross-language parity**: Python (`src/portable.py`) and Dart (`mobile/lib/ecg`) are verified against golden vectors (`export/test_vectors.json`) within `1e-10` on all 84 features and `1e-6` on probabilities/scores
 - **Honest reporting of failures** (see Limitations and [docs/v3_experiment_report.md](docs/v3_experiment_report.md))
@@ -29,7 +29,7 @@ Classifies individual heartbeats from single-lead ECG signals as **Normal (N)**,
 
 - Annotations are grouped into the standard AAMI classes (`N, S, V, F, Q`).
 - The four paced records (`102, 104, 107, 217`) are excluded, following AAMI recommendations.
-- Patient-wise split from de Chazal et al. (2004): 22 records for training (`DS1`, 50,969 beats), 22 different records for testing (`DS2`, 49,661 beats).
+- Patient-wise split from de Chazal et al. (2004): 22 records for training (`DS1`, 50,969 beats), 22 different records for testing (`DS2`, 49,661 beats). `DS2` covers 22 subjects, of whom 21 are unseen in `DS1` (records `201`/`202` are the same person).
 - The `Q` class has only 15 beats after excluding paced records, so it is dropped.
 - External generalization check: first 15 records (`800–812, 820–821`, 33,180 beats, `128 Hz → 360 Hz`) of PhysioNet `SVDB` with zero retraining.
 
@@ -48,7 +48,7 @@ The data is not stored in this repo; notebook 01 (or `scripts/train_v3.py`) down
 
 ## Results
 
-### MIT-BIH `DS2` (22 unseen test patients, end to end from the raw signal)
+### MIT-BIH `DS2` (22 test records, 21 patients unseen in training, end to end from the raw signal)
 
 R-peak detection finds `99.71%` of annotated beats (`49,566 / 49,712`, positive predictivity `99.76%`). Median offset to the expert annotation is `0` samples (5th/95th percentile: `-1 / +1`).
 
