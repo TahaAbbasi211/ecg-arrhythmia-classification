@@ -41,8 +41,9 @@ def decode_uploaded(data):
     raise ValueError("that file is not UTF-8 or Latin-1 text")
 
 
-def _fields(line):
-    return [part.strip() for part in re.split(r"[,;\t]", line) if part.strip()]
+def _fields(line, separator=None):
+    parts = re.split(r"[,;\t]", line) if separator is None else line.split(separator)
+    return [part.strip() for part in parts]
 
 
 def _as_number(token):
@@ -79,13 +80,14 @@ def read_signal_frame(text):
     if not lines:
         raise ValueError("that file has no data rows (only blank lines or comments)")
 
-    header_names = _fields(lines[0])
-    has_header = any(_as_number(token) is None for token in header_names)
+    sep = _delimiter(lines)
+    header_names = _fields(lines[0], sep)
+    has_header = any(token != "" and _as_number(token) is None for token in header_names)
 
     try:
         frame = pd.read_csv(
             io.StringIO("\n".join(lines)),
-            sep=_delimiter(lines) or ",",
+            sep=sep or ",",
             engine="python",
             header=None,
             on_bad_lines="skip",

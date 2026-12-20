@@ -7,7 +7,6 @@ library;
 
 import 'dart:convert';
 import 'dart:isolate';
-import 'dart:math' as math;
 
 import '../ecg/stats.dart';
 
@@ -126,7 +125,7 @@ ParsedSignal parseSignalText(String text) {
 
   final separator = _delimiter(lines);
   final header = _split(lines.first, separator);
-  final hasHeader = header.any((field) => _toDouble(field) == null);
+  final hasHeader = header.any((field) => field.isNotEmpty && _toDouble(field) == null);
   final names = hasHeader ? header : const <String>[];
 
   final rows = <List<String>>[];
@@ -249,18 +248,4 @@ double? parseSamplingRate(String text) {
     }
   }
   return double.tryParse(buffer.toString());
-}
-
-/// Small helper used by the UI to describe a signal.
-double signalDurationSeconds(List<double> values, double fs) =>
-    fs <= 0 ? 0 : values.length / fs;
-
-/// Root-mean-square, used only for a quick sanity readout.
-double rms(List<double> values) {
-  if (values.isEmpty) return 0;
-  var sum = 0.0;
-  for (final v in values) {
-    sum += v * v;
-  }
-  return math.sqrt(sum / values.length);
 }

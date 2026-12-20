@@ -7,6 +7,13 @@ import '../data/analysis_worker.dart';
 import '../l10n/strings.dart';
 import 'theme.dart';
 
+bool _isSortedAscending(List<int> values) {
+  for (var i = 1; i < values.length; i++) {
+    if (values[i] < values[i - 1]) return false;
+  }
+  return true;
+}
+
 /// Lowest and highest sample that fall into one pixel column.
 class ColumnEnvelope {
   ColumnEnvelope(this.min, this.max);
@@ -278,11 +285,13 @@ class EcgTracePainter extends CustomPainter {
     // Beat markers + selected halo
     final markerPaint = Paint()..strokeWidth = 1.4;
     final dotPaint = Paint()..style = PaintingStyle.fill;
-    final sortedPeaks = List<int>.generate(payload.peaks.length, (i) => i)
-      ..sort((a, b) => payload.peaks[a].compareTo(payload.peaks[b]));
+    final sortedPeaks = _isSortedAscending(payload.peaks)
+        ? null
+        : (List<int>.generate(payload.peaks.length, (i) => i)
+          ..sort((a, b) => payload.peaks[a].compareTo(payload.peaks[b])));
 
-    for (var rank = 0; rank < sortedPeaks.length; rank++) {
-      final orig = sortedPeaks[rank];
+    for (var rank = 0; rank < payload.peaks.length; rank++) {
+      final orig = sortedPeaks == null ? rank : sortedPeaks[rank];
       final peak = payload.peaks[orig];
       if (peak < 0 || peak >= signal.length) continue;
       final x = peak * pxPerSample - offset;
@@ -291,7 +300,7 @@ class EcgTracePainter extends CustomPainter {
       final cls = payload.pred[orig];
       final color = palette?.colorForClass(cls) ?? colorForClass(cls);
       final y = yFor(signal[peak]);
-      final isSelected = selectedBeatIndex == rank || selectedBeatIndex == orig;
+      final isSelected = selectedBeatIndex == rank;
       final isAbnormal = cls == 1 || cls == 2;
 
       if (isSelected) {
@@ -417,13 +426,16 @@ class _EcgPlotState extends State<EcgPlot> {
     final tappedSample = (details.localPosition.dx + offset) / pxPerSample;
     final maxDistSamples = 28.0 / pxPerSample;
 
-    final order = List<int>.generate(widget.payload.peaks.length, (i) => i)
-      ..sort((a, b) => widget.payload.peaks[a].compareTo(widget.payload.peaks[b]));
+    final peaks = widget.payload.peaks;
+    final order = _isSortedAscending(peaks)
+        ? null
+        : (List<int>.generate(peaks.length, (i) => i)
+          ..sort((a, b) => peaks[a].compareTo(peaks[b])));
 
     var bestRank = -1;
     var bestDist = double.infinity;
-    for (var rank = 0; rank < order.length; rank++) {
-      final sample = widget.payload.peaks[order[rank]];
+    for (var rank = 0; rank < peaks.length; rank++) {
+      final sample = peaks[order == null ? rank : order[rank]];
       final dist = (sample - tappedSample).abs();
       if (dist < bestDist) {
         bestDist = dist;

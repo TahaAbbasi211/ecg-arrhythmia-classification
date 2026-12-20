@@ -125,8 +125,10 @@ class _HomeScreenState extends State<HomeScreen> {
       _importedValues = null;
       _importedName = null;
       _error = null;
-      // Bundled MIT-BIH records are strictly 360 Hz.
+      // Bundled MIT-BIH records are strictly 360 Hz, in mV, non-inverted.
       _rateController.text = _demoRate;
+      _unit = SignalUnit.millivolt;
+      _invert = false;
     });
   }
 
@@ -520,9 +522,11 @@ class _HomeScreenState extends State<HomeScreen> {
                           ),
                           validator: _validateRate,
                           enabled: !_busy,
+                          onChanged: (_) => setState(() {}),
                         ),
                         const SizedBox(height: 12),
                         DropdownButtonFormField<SignalUnit>(
+                          key: ValueKey<SignalUnit>(_unit),
                           initialValue: _unit,
                           isExpanded: true,
                           decoration: InputDecoration(

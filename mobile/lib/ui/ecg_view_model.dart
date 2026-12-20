@@ -215,6 +215,24 @@ class EcgViewModel {
     final order = List<int>.generate(count, (i) => i)
       ..sort((a, b) => payload.peaks[a].compareTo(payload.peaks[b]));
 
+    List<int>? detPeaks;
+    Map<int, int>? detIndexBySample;
+    if (payload.detectedPeaks.length >= 2) {
+      var sorted = true;
+      for (var i = 1; i < payload.detectedPeaks.length; i++) {
+        if (payload.detectedPeaks[i] < payload.detectedPeaks[i - 1]) {
+          sorted = false;
+          break;
+        }
+      }
+      detPeaks = sorted
+          ? payload.detectedPeaks
+          : (List<int>.of(payload.detectedPeaks)..sort());
+      detIndexBySample = <int, int>{
+        for (var i = 0; i < detPeaks.length; i++) detPeaks[i]: i,
+      };
+    }
+
     final rrSamples = <double>[
       for (var i = 1; i < order.length; i++)
         (payload.peaks[order[i]] - payload.peaks[order[i - 1]]).toDouble(),
@@ -235,12 +253,17 @@ class EcgViewModel {
       final orig = order[rank];
       final peak = payload.peaks[orig];
       final cls = payload.pred[orig];
-      final prevMs = rank > 0
-          ? (peak - payload.peaks[order[rank - 1]]) * 1000.0 / fs
-          : null;
-      final nextMs = rank + 1 < order.length
-          ? (payload.peaks[order[rank + 1]] - peak) * 1000.0 / fs
-          : null;
+      final detIdx = detIndexBySample?[peak];
+      final prevMs = (detIdx != null && detIdx > 0)
+          ? (peak - detPeaks![detIdx - 1]) * 1000.0 / fs
+          : (rank > 0
+              ? (peak - payload.peaks[order[rank - 1]]) * 1000.0 / fs
+              : null);
+      final nextMs = (detIdx != null && detIdx + 1 < detPeaks!.length)
+          ? (detPeaks[detIdx + 1] - peak) * 1000.0 / fs
+          : (rank + 1 < order.length
+              ? (payload.peaks[order[rank + 1]] - peak) * 1000.0 / fs
+              : null);
       final ratio = (prevMs != null && medRrMs != null && medRrMs > 0)
           ? prevMs / medRrMs
           : null;

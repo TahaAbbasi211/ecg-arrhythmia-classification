@@ -105,6 +105,8 @@ void main() {
     expect(find.text('آزمایشگاه و اطلاعات مدل'), findsOneWidget);
     expect(find.text('V4.0.0'), findsOneWidget);
     expect(find.textContaining('پایگاه داده آریتمی MIT-BIH'), findsOneWidget);
+    expect(find.textContaining('۱۵ رکورد'), findsWidgets);
+    expect(find.textContaining('۷۸'), findsNothing);
     expect(find.text('0.972'), findsOneWidget);
     expect(find.text('0.952'), findsOneWidget);
     expect(find.text('0.179'), findsOneWidget);

@@ -159,3 +159,22 @@ def test_three_column_sample_time_ecg_drops_both_non_signal_columns():
     assert candidates == ["MLII_mV"]
     assert frame[candidates[0]].tolist() == [0.12, 0.45, -0.20]
     assert time_column == "sample, time_s"
+
+
+def test_pandas_default_index_column_with_empty_header_does_not_shift_names():
+    csv = ",MLII_mV\n0,0.12\n1,0.45\n2,-0.20\n"
+    frame = read_signal_frame(csv)
+    assert list(frame.columns) == ["column 1", "MLII_mV"]
+    candidates, time_column = describe_columns(frame)
+    assert candidates == ["MLII_mV"]
+    assert time_column == "column 1"
+    assert frame["MLII_mV"].tolist() == [0.12, 0.45, -0.20]
+
+
+def test_headerless_csv_with_trailing_comma_keeps_first_row():
+    csv = "0.0,1.5,\n0.1,-0.5,\n0.2,0.8,\n"
+    frame = read_signal_frame(csv)
+    candidates, time_column = describe_columns(frame)
+    assert time_column == "column 1"
+    assert candidates == ["column 2"]
+    assert frame["column 2"].tolist() == [1.5, -0.5, 0.8]

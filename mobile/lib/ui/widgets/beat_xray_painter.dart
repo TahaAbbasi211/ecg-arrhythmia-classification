@@ -54,7 +54,7 @@ class BeatXRayView extends StatelessWidget {
               children: [
                 IconButton(
                   visualDensity: VisualDensity.compact,
-                  tooltip: s.prevAbnormal,
+                  tooltip: s.prevBeat,
                   icon: const Icon(Icons.chevron_left),
                   onPressed: idx > 0
                       ? () {
@@ -118,7 +118,7 @@ class BeatXRayView extends StatelessWidget {
                 ),
                 IconButton(
                   visualDensity: VisualDensity.compact,
-                  tooltip: s.nextAbnormal,
+                  tooltip: s.nextBeat,
                   icon: const Icon(Icons.chevron_right),
                   onPressed: idx < viewModel.beats.length - 1
                       ? () {

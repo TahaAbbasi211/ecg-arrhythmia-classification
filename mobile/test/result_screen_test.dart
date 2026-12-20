@@ -207,6 +207,8 @@ void main() {
     await tester.pumpAndSettle();
 
     expect(find.text('200-Sample Morphology X-Ray'), findsOneWidget);
+    expect(find.byTooltip('Previous beat'), findsOneWidget);
+    expect(find.byTooltip('Next beat'), findsOneWidget);
     expect(find.text('Median template (ghost)'), findsOneWidget);
     expect(find.text('score = 0.80'), findsOneWidget);
     expect(find.textContaining('relative, uncalibrated ranking score'), findsOneWidget);

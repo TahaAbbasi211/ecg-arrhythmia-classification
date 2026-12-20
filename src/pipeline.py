@@ -3,7 +3,6 @@ import os
 from math import gcd
 
 import numpy as np
-from scipy.signal import butter, filtfilt, resample_poly
 
 from src import portable
 from src.features import build_features
@@ -11,6 +10,7 @@ from src.features_v3 import extract_recording_features_v3
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DEFAULT_MODEL = os.path.join("export", "ecg_model_v3.json")
+DEFAULT_CONFIG = os.path.join("export", "ecg_config.json")
 
 TARGET_FS = 360          # sampling rate the model was trained on
 PRE, POST = 90, 110      # samples before / after each R-peak
@@ -31,6 +31,26 @@ AAMI_MAP = {
 }
 
 
+def _resolve_path(path):
+    """Resolve a path relative to the repo root when it is not found in CWD."""
+    if not os.path.isabs(path) and not os.path.exists(path):
+        candidate = os.path.join(ROOT, path)
+        if os.path.exists(candidate):
+            return candidate
+    return path
+
+
+def _load_sos(path=None):
+    """Load precomputed SOS filter sections from `export/ecg_config.json` without scipy."""
+    resolved = _resolve_path(DEFAULT_CONFIG if path is None else path)
+    with open(resolved, encoding="utf-8") as handle:
+        cfg = json.load(handle)
+    return (
+        np.asarray(cfg["sos_main"], dtype=float),
+        np.asarray(cfg["sos_det"], dtype=float),
+    )
+
+
 def load_model(path=None):
     """Load the v3.1 JSON model bundle or a legacy joblib bundle.
 
@@ -38,12 +58,7 @@ def load_model(path=None):
     inference has no runtime dependency on scikit-learn or joblib. Legacy
     `.joblib` paths (such as `models/ecg_rf_small.joblib`) are still supported.
     """
-    if path is None:
-        path = DEFAULT_MODEL
-    if not os.path.isabs(path) and not os.path.exists(path):
-        candidate = os.path.join(ROOT, path)
-        if os.path.exists(candidate):
-            path = candidate
+    path = _resolve_path(DEFAULT_MODEL if path is None else path)
     if str(path).lower().endswith(".json"):
         with open(path, encoding="utf-8") as handle:
             payload = json.load(handle)
@@ -65,12 +80,16 @@ def load_model(path=None):
 
 
 def bandpass(sig, fs, low=0.5, high=40, order=3):
+    from scipy.signal import butter, filtfilt
+
     b, a = butter(order, [low, high], btype="band", fs=fs)
     return filtfilt(b, a, sig)
 
 
 def to_360hz(sig, fs):
     """Polyphase resampling with scipy (the non-portable reference path only)."""
+    from scipy.signal import resample_poly
+
     rate = portable.check_sample_rate(fs)
     if abs(rate - TARGET_FS) < 1e-6:
         return sig
@@ -179,7 +198,7 @@ def analyze_portable(sig, fs, bundle):
     """
     global _SOS
     if _SOS is None:
-        _SOS = portable.make_sos()
+        _SOS = _load_sos()
     sos_main, sos_det = _SOS
 
     rate = portable.check_sample_rate(fs)

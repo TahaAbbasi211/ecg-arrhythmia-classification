@@ -2,6 +2,7 @@ import 'dart:io';
 
 import 'package:ecg_beat_classifier/data/analysis_worker.dart';
 import 'package:ecg_beat_classifier/data/signal_parser.dart';
+import 'package:ecg_beat_classifier/ui/ecg_view_model.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 /// End-to-end check of the isolate path the app actually uses.
@@ -31,6 +32,13 @@ void main() {
     expect(payload.signal.length, raw.length);
     expect(payload.proba.length, payload.beatCount);
     expect(payload.scores.length, payload.beatCount);
+
+    final vm = EcgViewModel.fromPayload(payload, sourceFs: 360);
+    expect(vm.beatCount, 81);
+    expect(vm.tachogramPoints.length, 81);
+    expect(vm.poincarePoints.length, 81);
+    expect(vm.beats.first.prevRrMs, isNotNull);
+    expect(vm.beats.last.nextRrMs, isNotNull);
   });
 
   test('isolate path reports no beats for a flat signal', () async {

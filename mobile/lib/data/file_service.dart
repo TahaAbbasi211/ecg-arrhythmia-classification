@@ -44,6 +44,24 @@ String decodeSignalBytes(Uint8List bytes) {
   }
 }
 
+/// Read [stream] up to [maxBytes], throwing [SignalFileException] as soon as the limit is exceeded.
+Future<Uint8List> readFileBytesCapped(
+  Stream<Uint8List> stream,
+  int maxBytes,
+) async {
+  final limitMb = maxBytes ~/ (1024 * 1024);
+  final builder = BytesBuilder(copy: false);
+  await for (final chunk in stream) {
+    if (builder.length + chunk.length > maxBytes) {
+      throw SignalFileException(
+        'That file is larger than $limitMb MB. Split it into shorter records.',
+      );
+    }
+    builder.add(chunk);
+  }
+  return builder.takeBytes();
+}
+
 /// Open the system file picker and read the chosen file as text.
 ///
 /// Returns null when the user cancels.
@@ -53,13 +71,17 @@ Future<PickedSignal?> pickSignalFile() async {
     allowedExtensions: ['csv', 'txt'],
   );
   if (file == null) return null;
-  final bytes = await file.readAsBytes();
   final limitMb = maxSignalFileBytes ~/ (1024 * 1024);
-  if (bytes.length > maxSignalFileBytes) {
+  final knownLength = file.lengthSync();
+  if (knownLength != null && knownLength > maxSignalFileBytes) {
     throw SignalFileException(
       'That file is larger than $limitMb MB. Split it into shorter records.',
     );
   }
+  final bytes = await readFileBytesCapped(
+    file.readAsByteStream(),
+    maxSignalFileBytes,
+  );
   // Decoding runs in an isolate: a big file must not freeze the first frame.
   final text = await Isolate.run(() => decodeSignalBytes(bytes));
   return PickedSignal(name: file.name, text: text);

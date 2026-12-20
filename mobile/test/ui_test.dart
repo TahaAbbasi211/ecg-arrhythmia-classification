@@ -1,7 +1,10 @@
 import 'dart:math' as math;
+import 'dart:typed_data';
 
 import 'package:ecg_beat_classifier/data/analysis_worker.dart';
+import 'package:ecg_beat_classifier/data/file_service.dart';
 import 'package:ecg_beat_classifier/data/signal_parser.dart';
+import 'package:ecg_beat_classifier/data/signal_units.dart';
 import 'package:ecg_beat_classifier/ecg/constants.dart' as ecg_constants;
 import 'package:ecg_beat_classifier/l10n/strings.dart';
 import 'package:ecg_beat_classifier/ui/about_screen.dart';
@@ -120,6 +123,45 @@ void main() {
     expect(parsed.values, [0.12, 0.45, -0.20]);
   });
 
+  test('parser handles pandas empty index header without shifting column names', () {
+    const csv = ',MLII_mV\n0,0.12\n1,0.45\n2,-0.20\n';
+    final parsed = parseSignalText(csv);
+    expect(parsed.columnName, 'MLII_mV');
+    expect(parsed.values, [0.12, 0.45, -0.20]);
+  });
+
+  test('parser keeps first row on headerless CSV with trailing comma', () {
+    const csv = '0.0,1.5,\n0.1,-0.5,\n0.2,0.8,\n';
+    final parsed = parseSignalText(csv);
+    expect(parsed.values, [1.5, -0.5, 0.8]);
+  });
+
+  test('readFileBytesCapped succeeds within limit and throws immediately when exceeded',
+      () async {
+    final ok = await readFileBytesCapped(
+      Stream<Uint8List>.fromIterable([
+        Uint8List.fromList([1, 2, 3]),
+        Uint8List.fromList([4, 5]),
+      ]),
+      5,
+    );
+    expect(ok, [1, 2, 3, 4, 5]);
+
+    var yieldedThirdChunk = false;
+    Stream<Uint8List> oversizedStream() async* {
+      yield Uint8List.fromList([1, 2, 3]);
+      yield Uint8List.fromList([4, 5, 6]);
+      yieldedThirdChunk = true;
+      yield Uint8List.fromList([7]);
+    }
+
+    await expectLater(
+      readFileBytesCapped(oversizedStream(), 5),
+      throwsA(isA<SignalFileException>()),
+    );
+    expect(yieldedThirdChunk, isFalse);
+  });
+
   test('Persian and Arabic digits parse as a sampling rate', () {
     expect(parseSamplingRate('۳۶۰'), 360);
     expect(parseSamplingRate('٣٦٠'), 360);
@@ -138,6 +180,27 @@ void main() {
     expect(vm.poincarePoints.length, 3);
     expect(EcgViewModel.formatTimestamp(59.99), '1:00.0');
     expect(EcgViewModel.formatTimestamp(59.99), isNot('0:60.0'));
+  });
+
+  test('EcgViewModel uses detectedPeaks for boundary beat prev/next R-R and Poincare pairs', () {
+    final base = _longPayload();
+    final withDetected = AnalysisPayload(
+      signal: base.signal,
+      peaks: base.peaks,
+      detectedPeaks: const [30, 180, 720, 1260, 5400, 21400, 21520],
+      pred: base.pred,
+      proba: base.proba,
+      sampleRate: base.sampleRate,
+      medianRr: base.medianRr,
+      heartRate: base.heartRate,
+      p1: base.p1,
+      p99: base.p99,
+    );
+    final vm = EcgViewModel.fromPayload(withDetected);
+    expect(vm.beats.first.prevRrMs, closeTo(150 * 1000.0 / 360.0, 1e-9));
+    expect(vm.beats.last.nextRrMs, closeTo(120 * 1000.0 / 360.0, 1e-9));
+    expect(vm.tachogramPoints.length, 5);
+    expect(vm.poincarePoints.length, 5);
   });
 
   testWidgets('home screen renders oscilloscope, demo deck, calibration, and analyze button',
@@ -173,6 +236,34 @@ void main() {
 
     expect(find.widgetWithText(TextFormField, '360'), findsOneWidget);
     expect(find.widgetWithText(TextFormField, '500'), findsNothing);
+  });
+
+  testWidgets('calibration header updates live and demo selection resets unit and polarity',
+      (tester) async {
+    _tall(tester);
+    await tester.pumpWidget(_wrap(const HomeScreen()));
+    await tester.pumpAndSettle();
+
+    await tester.enterText(find.byType(TextFormField), '500');
+    await tester.pumpAndSettle();
+    expect(find.text('500 Hz · mV'), findsOneWidget);
+
+    await tester.tap(find.byType(DropdownButtonFormField<SignalUnit>));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Microvolts (/1000)').last);
+    await tester.pumpAndSettle();
+    expect(find.text('500 Hz · µV'), findsOneWidget);
+
+    await tester.tap(find.byType(SwitchListTile));
+    await tester.pumpAndSettle();
+    expect(tester.widget<SwitchListTile>(find.byType(SwitchListTile)).value, isTrue);
+
+    await tester.tap(find.text('Record 200'));
+    await tester.pumpAndSettle();
+
+    expect(find.widgetWithText(TextFormField, '360'), findsOneWidget);
+    expect(find.text('360 Hz · mV'), findsOneWidget);
+    expect(tester.widget<SwitchListTile>(find.byType(SwitchListTile)).value, isFalse);
   });
 
   testWidgets('analyze without a selection shows a friendly message',
@@ -387,6 +478,9 @@ void main() {
     expect(find.textContaining('MIT-BIH Arrhythmia Database'), findsOneWidget);
     expect(find.textContaining('DS1 training'), findsOneWidget);
     expect(find.textContaining('DS2 testing'), findsOneWidget);
+    expect(find.textContaining('15 records'), findsOneWidget);
+    expect(find.textContaining('15 SVDB records'), findsOneWidget);
+    expect(find.textContaining('78'), findsNothing);
     expect(find.text('0.972'), findsOneWidget);
     expect(find.text('0.952'), findsOneWidget);
     expect(find.text('0.179'), findsOneWidget);
