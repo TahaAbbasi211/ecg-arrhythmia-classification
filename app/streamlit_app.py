@@ -238,14 +238,14 @@ with right:
 
 with st.expander("About this model"):
     st.markdown(
-        "- **v3.1.0 HistGradientBoosting** (`max_iter=100`, 65 early-stopped boosting iterations × 3 classes, 84 scale-invariant "
-        "local-rhythm, recording-template, and P/QRS/T features; compact 163 KB JSON) trained "
+        "- **v3.2 DSP + frozen v3.1.0 HistGradientBoosting** (`max_iter=100`, 65 early-stopped boosting iterations × 3 classes, 84 scale-invariant "
+        "local-rhythm, recording-template, and P/QRS/T features + amplitude-drop resilient Pan–Tompkins; compact 163 KB JSON) trained "
         "on the MIT-BIH Arrhythmia Database (22 `DS1` training patients).\n"
-        "- **MIT-BIH `DS2` (22 unseen patients, end-to-end):** **N 0.972**, **V 0.952**, "
-        "**S 0.179** (across 21 patients excluding record `232`: **0.407**), "
-        "**Macro F1 0.701**, **Accuracy 94.7%**.\n"
-        "- **External validation on PhysioNet `SVDB` (15 records, 128 Hz → 360 Hz, zero retraining):** "
-        "**Macro F1 0.827**, **S 0.762**, **V 0.737**, **Accuracy 96.4%**.\n"
+        "- **MIT-BIH `DS2` (22 unseen patients, end-to-end 1-to-1 EC57):** **N 0.972**, **V 0.952**, "
+        "**S 0.202** (across 21 patients excluding record `232`: **0.382**), "
+        "**Macro F1 0.708**, **Accuracy 94.8%**.\n"
+        "- **External validation on PhysioNet `SVDB` (all 78 records, 128 Hz → 360 Hz, zero retraining, end-to-end):** "
+        "**Macro F1 0.720**, **S 0.411**, **V 0.793**, **Accuracy 91.5%**.\n"
         "- **Sustained atrial rhythm limitation:** Recordings dominated by continuous ectopic "
         "atrial beats (such as MIT-BIH record `232`, where 77.7% of beats are `S`) shift the "
         "recording-median beat template and local rhythm baseline toward the abnormal rhythm itself, "

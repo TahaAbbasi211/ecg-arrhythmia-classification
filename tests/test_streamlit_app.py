@@ -36,9 +36,11 @@ def test_sample_record_analyzes_without_exceptions():
     assert "score" in df.columns
     assert "probability" not in df.columns
     assert any("uncalibrated" in str(c.value).lower() for c in app.caption)
-    # About expander reflects v3.1 metrics and record 232 limitation.
+    # About expander reflects v3.2 EC57 DS2 + 78-record SVDB metrics and record 232 limitation.
     about_md = "\n".join(str(m.value) for m in app.markdown)
-    assert "0.701" in about_md
+    assert "0.708" in about_md
+    assert "0.720" in about_md
+    assert "78 records" in about_md
     assert "SVDB" in about_md
     assert "232" in about_md
     assert not app.error

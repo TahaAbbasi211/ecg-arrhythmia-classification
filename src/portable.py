@@ -169,12 +169,21 @@ def to_360hz(x, fs, target=TARGET_FS, aa_cutoff=AA_CUTOFF, aa_order=AA_ORDER):
 
 
 def detect_rpeaks(xf, sos_det, fs=FS):
-    """Pan-Tompkins style R-peak detector. xf = signal already band-passed 0.5-40 Hz."""
+    """Pan-Tompkins style R-peak detector with spki_ref-floored amplitude-drop recovery.
+
+    `xf` is the signal already band-passed 0.5-40 Hz. `det` is normalized by
+    its peak magnitude before squaring/integration so raw 24-bit ADC signals
+    never lose precision in cumulative sums.
+    """
     xf = np.asarray(xf, dtype=float)
     n = len(xf)
     if n < 5:
         return np.array([], dtype=int)
     det = filtfilt(sos_det, xf)
+    scale = float(np.max(np.abs(det)))
+    if not math.isfinite(scale) or scale <= 0.0:
+        return np.array([], dtype=int)
+    det = det / scale
 
     # 5-point derivative, squaring, centered moving-window integration (about 150 ms)
     d = np.zeros(n)
@@ -206,42 +215,106 @@ def detect_rpeaks(xf, sos_det, fs=FS):
     npki = float(np.median(mwi[:init_end])) if init_end > 0 else 0.0
     if npki > spki:
         npki = 0.5 * spki
+    spki_ref = spki
 
     accepted = []     # [position, height]
     rejected = []     # [position, height]
     rj = 0            # forward pointer into `rejected`, keeps search-back O(N) overall
+    silence_thresh = int(2.5 * fs)
+    decay_step = int(0.5 * fs)
+    last_decay_pos = 0
+    did_decay = False
+
+    def _rescue_single(lo_pos, hi_pos, min_peak_thr, rj_ptr):
+        while rj_ptr < len(rejected) and rejected[rj_ptr][0] < lo_pos:
+            rj_ptr += 1
+        best = None
+        j = rj_ptr
+        while j < len(rejected) and rejected[j][0] <= hi_pos:
+            if rejected[j][1] > min_peak_thr and (best is None or rejected[j][1] > best[1]):
+                best = rejected[j]
+            j += 1
+        return ([best] if best is not None else []), rj_ptr
+
+    def _rescue_gap(lo_pos, hi_pos, min_peak_thr, rj_ptr):
+        while rj_ptr < len(rejected) and rejected[rj_ptr][0] < lo_pos:
+            rj_ptr += 1
+        pool = []
+        j = rj_ptr
+        while j < len(rejected) and rejected[j][0] <= hi_pos:
+            if rejected[j][1] > min_peak_thr:
+                pool.append(rejected[j])
+            j += 1
+        if not pool:
+            return [], rj_ptr
+
+        pool.sort(key=lambda item: (-item[1], item[0]))
+        rescued = []
+        for pos_r, h_r in pool:
+            if any(abs(pos_r - rp) < refr for rp, _ in rescued):
+                continue
+            rescued.append([pos_r, h_r])
+        rescued.sort(key=lambda item: item[0])
+        return rescued, rj_ptr
+
     for ci in cand:
+        # Controlled spki decay after prolonged silence (>2.5 s) floored at 0.08 * spki_ref
+        # so mid-recording amplitude drops recover while asystolic pauses stay quiet.
+        if accepted and ci - last_decay_pos > silence_thresh:
+            while ci - last_decay_pos > silence_thresh:
+                spki = max(0.5 * spki, 2.0 * npki, 0.08 * spki_ref)
+                last_decay_pos += decay_step
+                did_decay = True
+
         h = mwi[ci]
         thr = npki + 0.25 * (spki - npki)
         if h > thr:
             if accepted and ci - accepted[-1][0] < refr:
                 if h > accepted[-1][1]:            # keep the larger one inside the refractory period
                     accepted[-1] = [ci, h]
+                    last_decay_pos = ci
                 continue
             # search-back: a long gap means we probably missed a beat.
             # `lo_pos` and `hi_pos` only ever move forward, so a single pointer
             # walks the rejected list once instead of rescanning it per beat.
             if len(accepted) > 8:
-                rr = np.mean(np.diff([a[0] for a in accepted[-9:]]))
-                if ci - accepted[-1][0] > 1.66 * rr:
+                rr = float(np.mean(np.diff([a[0] for a in accepted[-9:]])))
+                gap = ci - accepted[-1][0]
+                if gap > 1.66 * rr:
                     lo_pos = accepted[-1][0] + refr
                     hi_pos = ci - refr
-                    while rj < len(rejected) and rejected[rj][0] < lo_pos:
-                        rj += 1
-                    best = None
-                    j = rj
-                    while j < len(rejected) and rejected[j][0] <= hi_pos:
-                        if rejected[j][1] > 0.5 * thr and (best is None or rejected[j][1] > best[1]):
-                            best = rejected[j]
-                        j += 1
-                    if best is not None:
-                        accepted.append(best)
+                    if gap <= 2.2 * rr and not did_decay:
+                        rescued, rj = _rescue_single(lo_pos, hi_pos, 0.5 * thr, rj)
+                    else:
+                        min_thr = max(0.5 * thr, 0.015 * spki_ref)
+                        rescued, rj = _rescue_gap(lo_pos, hi_pos, min_thr, rj)
+                    accepted.extend(rescued)
             accepted.append([ci, h])
+            last_decay_pos = ci
             # Cap the jump: one noisy peak may not quadruple the signal estimate.
             spki = 0.125 * (min(h, 4.0 * spki) if spki > 0 else h) + 0.875 * spki
+            if not did_decay:
+                spki_ref = 0.02 * (min(h, 4.0 * spki_ref) if spki_ref > 0 else h) + 0.98 * spki_ref
+            did_decay = False
         else:
             rejected.append([ci, h])
             npki = 0.125 * h + 0.875 * npki
+
+    # Final tail check if the end of recording had an amplitude drop with no recovery beat.
+    if len(accepted) > 8 and n - accepted[-1][0] > silence_thresh:
+        tail_pos = accepted[-1][0]
+        spki_tail = spki
+        while n - max(last_decay_pos, tail_pos) > silence_thresh:
+            spki_tail = max(0.5 * spki_tail, 2.0 * npki, 0.08 * spki_ref)
+            last_decay_pos += decay_step
+        thr_tail = npki + 0.25 * (spki_tail - npki)
+        rescued, _ = _rescue_gap(
+            tail_pos + refr,
+            n - refr,
+            max(0.5 * thr_tail, 0.015 * spki_ref),
+            rj,
+        )
+        accepted.extend(rescued)
 
     # refine: position of the largest deflection of the filtered signal near each detection
     w = int(0.08 * fs)

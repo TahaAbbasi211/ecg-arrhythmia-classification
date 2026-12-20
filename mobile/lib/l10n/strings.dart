@@ -252,8 +252,8 @@ class AppStrings {
   String get pipelineTitle => isFa ? 'معماری ۳ مرحله‌ای پردازش' : '3-Stage On-Device Pipeline';
   String get stage1Title => '360 Hz DSP';
   String get stage1Sub => isFa
-      ? 'فیلتر ضداشباه + باترورث ۰.۵–۴۰ هرتز + Pan–Tompkins'
-      : '150 Hz AA + 0.5–40 Hz Butterworth + Pan–Tompkins';
+      ? 'فیلتر ضداشباه + باترورث ۰.۵–۴۰ هرتز + Pan–Tompkins مقاوم v3.2'
+      : '150 Hz AA + 0.5–40 Hz Butterworth + v3.2 Pan–Tompkins';
   String get stage2Title => isFa ? '۸۴ ویژگی' : '84 Features';
   String get stage2Sub => isFa
       ? 'شکل‌شناسی مقیاس‌ناوردا + همبستگی با الگوی میانه'
@@ -268,13 +268,14 @@ class AppStrings {
       ? 'پایگاه داده آریتمی MIT-BIH (PhysioNet): شامل ۴۸ رکورد نیم‌ساعته دو لید با فرکانس ۳۶۰ هرتز همراه با برچسب‌گذاری متخصصان (فقط لید MLII).'
       : 'MIT-BIH Arrhythmia Database (PhysioNet): 48 half-hour two-lead recordings at 360 Hz with expert beat annotations (lead MLII only).';
   String get dataDesc2 => isFa
-      ? 'تفکیک بین‌بیماری (Inter-patient): ۲۲ بیمار در DS1 برای آموزش و ۲۲ بیمار کاملاً مجزا در DS2 برای آزمون، به‌همراه ارزیابی بین‌پایگاهی روی ۱۵ رکورد اول SVDB بدون بازآموزی.'
-      : 'Inter-patient de Chazal split: 22 patients for DS1 training and 22 completely unseen patients for DS2 testing, plus zero-retraining transfer on the first 15 SVDB records.';
+      ? 'تفکیک بین‌بیماری (Inter-patient): ۲۲ بیمار در DS1 برای آموزش و ۲۲ بیمار کاملاً مجزا در DS2 برای آزمون، به‌همراه ارزیابی بین‌پایگاهی روی هر ۷۸ رکورد SVDB بدون بازآموزی.'
+      : 'Inter-patient de Chazal split: 22 patients for DS1 training and 22 completely unseen patients for DS2 testing, plus zero-retraining transfer across all 78 SVDB records.';
 
   String get testResultsTitle => isFa ? 'بنچمارک‌های تأییدشده' : 'Verified Benchmarks';
   String get ds2Subtitle => isFa ? 'MIT-BIH DS2 · ۲۲ بیمار دیده‌نشده' : 'MIT-BIH DS2 · 22 unseen patients';
-  String get svdbSubtitle =>
-      isFa ? 'SVDB · ۱۵ رکورد اول بدون بازآموزی' : 'SVDB Transfer · 15 records (zero retraining)';
+  String get svdbSubtitle => isFa
+      ? 'SVDB · هر ۷۸ رکورد (End-to-End بدون بازآموزی)'
+      : 'SVDB Transfer · 78 records (end-to-end)';
 
   String get labelNF1 => isFa ? 'امتیاز F1 ضربان N' : 'N F1';
   String get labelVF1 => isFa ? 'امتیاز F1 ضربان V' : 'V F1';
@@ -284,8 +285,8 @@ class AppStrings {
 
   String get limitationsTitle => isFa ? 'محدودیت‌های بالینی و فنی' : 'Clinical & Technical Limits';
   String get limitationS => isFa
-      ? 'ضربان‌های S ضعیف‌ترند (F1 کل ۰.۱۷۹ و روی ۲۱ بیمار بدون رکورد ۲۳۲ برابر ۰.۴۰۷): از نظر شکل موج بسیار شبیه ضربان‌های نرمال بوده و عمدتاً در زمان‌بندی و موج P تفاوت دارند.'
-      : 'S beats are weak overall (F1 0.179 across DS2; 0.407 excluding outlier record 232): they resemble normal QRS beats and differ mostly in subtle timing and P-wave morphology.';
+      ? 'ضربان‌های S ضعیف‌ترند (F1 کل ۰.۲۰۲ و روی ۲۱ بیمار بدون رکورد ۲۳۲ برابر ۰.۳۸۲): از نظر شکل موج بسیار شبیه ضربان‌های نرمال بوده و عمدتاً در زمان‌بندی و موج P تفاوت دارند.'
+      : 'S beats are weak overall (F1 0.202 across DS2; 0.382 excluding outlier record 232): they resemble normal QRS beats and differ mostly in subtle timing and P-wave morphology.';
   String get limitationSustainedAtrial => isFa
       ? 'در ریتم‌های دهلیزی مداوم که اکثر ضربان‌های نوار غیرطبیعی‌اند (مانند رکورد ۲۳۲)، الگوی میانه بیمار و ریتم محلی با خود ریتم غیرطبیعی تنظیم می‌شوند و حساسیت S کاهش می‌یابد.'
       : 'In sustained ectopic atrial rhythms where most beats in the strip are abnormal (such as MIT-BIH record 232), the recording-median template and local rhythm adapt to the abnormal rhythm, reducing S recall.';

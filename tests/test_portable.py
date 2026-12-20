@@ -103,6 +103,23 @@ def test_a_50mv_spike_does_not_hide_the_beats(record_200, bundle):
     assert len(out["peaks"]) >= 75
 
 
+def test_mid_recording_0_2x_amplitude_drop_rescues_all_second_half_beats(root, record_200, bundle):
+    cfg = _load(root, "ecg_config.json")
+    sos_main = np.asarray(cfg["sos_main"], dtype=float)
+    sos_det = np.asarray(cfg["sos_det"], dtype=float)
+    mid = len(record_200) // 2
+    dropped = record_200.copy()
+    dropped[mid:] *= 0.2
+
+    clean_peaks = portable.detect_rpeaks(portable.filtfilt(sos_main, record_200), sos_det)
+    drop_peaks = portable.detect_rpeaks(portable.filtfilt(sos_main, dropped), sos_det)
+    assert int((clean_peaks >= mid).sum()) == 43
+    assert int((drop_peaks >= mid).sum()) == 43
+
+    out = pipeline.analyze_portable(dropped, 360, bundle)
+    assert len(out["peaks"]) >= 80
+
+
 # --- v3.1 HGB & scores ------------------------------------------------------
 
 
@@ -254,6 +271,15 @@ def test_end_to_end_scale_invariance_volts_mv_uv(vectors, bundle):
         assert list(out["pred"]) == ref_pred
         assert np.allclose(out["proba"], ref_proba, atol=1e-6, rtol=0)
         assert np.allclose(out["scores"], ref_scores, atol=1e-6, rtol=0)
+
+
+def test_raw_24bit_adc_scale_invariance(record_200, bundle):
+    ref = pipeline.analyze_portable(record_200, 360, bundle)
+    adc = pipeline.analyze_portable(record_200 * 1e7, 360, bundle)
+    assert np.array_equal(adc["peaks"], ref["peaks"])
+    assert np.array_equal(adc["pred"], ref["pred"])
+    assert np.allclose(adc["proba"], ref["proba"], atol=1e-6, rtol=0)
+    assert np.allclose(adc["scores"], ref["scores"], atol=1e-6, rtol=0)
 
 
 def test_500hz_record_200_preserves_all_81_beats_and_predictions(root, bundle):

@@ -2,6 +2,7 @@ import 'dart:convert';
 import 'dart:io';
 import 'dart:math' as math;
 
+import 'package:ecg_beat_classifier/data/signal_parser.dart';
 import 'package:ecg_beat_classifier/ecg/analyze.dart';
 import 'package:ecg_beat_classifier/ecg/constants.dart';
 import 'package:ecg_beat_classifier/ecg/features_v3.dart';
@@ -309,6 +310,51 @@ void main() {
             reason: 'scale $factor beat $b class $cIdx score',
           );
         }
+      }
+    }
+  });
+
+  test('detectRPeaks rescues all 43 second-half beats after a 0.2x amplitude drop',
+      () {
+    final raw = parseSignalText(
+      File('assets/samples/record_200.csv').readAsStringSync(),
+    ).values;
+    final mid = raw.length ~/ 2;
+    final dropped = [
+      for (var i = 0; i < raw.length; i++) i >= mid ? raw[i] * 0.2 : raw[i],
+    ];
+
+    final cleanPeaks = detectRPeaks(filtFilt(config.sosMain, raw), config.sosDet);
+    final dropPeaks =
+        detectRPeaks(filtFilt(config.sosMain, dropped), config.sosDet);
+    expect(cleanPeaks.where((p) => p >= mid).length, 43);
+    expect(dropPeaks.where((p) => p >= mid).length, 43);
+
+    final res = EcgAnalyzer(config: config, model: model).analyze(dropped, 360);
+    expect(res.beatCount, greaterThanOrEqualTo(80));
+    expect(
+      res.scores.every((row) => row.every((v) => v.isFinite)),
+      isTrue,
+    );
+  });
+
+  test('end-to-end scale invariance holds up to 1e7x raw 24-bit ADC counts',
+      () {
+    final raw = parseSignalText(
+      File('assets/samples/record_200.csv').readAsStringSync(),
+    ).values;
+    final analyzer = EcgAnalyzer(config: config, model: model);
+    final ref = analyzer.analyze(raw, 360);
+    final adc = analyzer.analyze([for (final v in raw) v * 1e7], 360);
+
+    expect(adc.peaks, ref.peaks);
+    expect(adc.pred, ref.pred);
+    for (var b = 0; b < ref.proba.length; b++) {
+      for (var cIdx = 0; cIdx < 4; cIdx++) {
+        expect((adc.proba[b][cIdx] - ref.proba[b][cIdx]).abs(),
+            lessThanOrEqualTo(1e-6));
+        expect((adc.scores[b][cIdx] - ref.scores[b][cIdx]).abs(),
+            lessThanOrEqualTo(1e-6));
       }
     }
   });

@@ -201,7 +201,7 @@ class AboutScreen extends StatelessWidget {
           ],
         ),
 
-        // Verified Benchmarks: MIT-BIH DS2 + SVDB
+        // Verified Benchmarks: MIT-BIH DS2 + SVDB (78 records)
         _Section(
           title: s.testResultsTitle,
           subtitle: s.ds2Subtitle,
@@ -209,20 +209,20 @@ class AboutScreen extends StatelessWidget {
             _MetricBarRow(label: s.labelNF1, value: 0.972, color: pal.normalN),
             _MetricBarRow(label: s.labelVF1, value: 0.952, color: pal.ventricV),
             _MetricBarRow(
-              label: '${s.labelSF1} (0.407 excl. 232)',
-              valueText: '0.179',
-              value: 0.179,
+              label: '${s.labelSF1} (0.382 excl. 232)',
+              valueText: '0.202',
+              value: 0.202,
               color: pal.supraS,
             ),
             _MetricBarRow(
               label: s.labelMacroF1,
-              value: 0.701,
+              value: 0.708,
               color: pal.cyan,
             ),
             _MetricBarRow(
               label: s.labelAccuracy,
-              valueText: '94.7%',
-              value: 0.947,
+              valueText: '94.8%',
+              value: 0.948,
               color: pal.textPrimary,
             ),
           ],
@@ -232,18 +232,18 @@ class AboutScreen extends StatelessWidget {
           children: [
             _MetricBarRow(
               label: s.labelMacroF1,
-              value: 0.827,
+              value: 0.720,
               color: pal.cyan,
             ),
             _MetricBarRow(
               label: s.labelAccuracy,
-              valueText: '96.4%',
-              value: 0.964,
+              valueText: '91.5%',
+              value: 0.915,
               color: pal.normalN,
             ),
             const SizedBox(height: 4),
             Text(
-              'N F1 = 0.983 · S F1 = 0.762 · V F1 = 0.737',
+              'N F1 = 0.957 · S F1 = 0.411 · V F1 = 0.793',
               style: tabularStyle(
                 theme.textTheme.labelMedium,
                 color: pal.textMuted,

@@ -21,14 +21,14 @@ Offline Flutter app that classifies heartbeats of a single-lead ECG as **N** (no
 - **Live ECG Cockpit & Fullscreen Monitor:** Clinical millimeter paper grid (`40 ms` / `200 ms` / `1 s`), live phosphor sweep playback (`0.5×` / `1×` / `2×`) synchronized with beat selection, `Prev/Next S/V` stepping, and distraction-free fullscreen route.
 - **200-Sample Beat X-Ray Morphology Microscope:** Displays `-250 ms` to `+305 ms` beat waveform overlaid with the patient recording's median-template ghost (`P`/`QRS`/`T` bands), R-R timing cards, and normalized decision `score` + raw `p` breakdown.
 - **Interactive R-R Rhythm Analytics:** Beat-to-beat **R-R Tachogram** and **Poincaré HRV scatter plot** (`RR[n]` vs `RR[n+1]`) with tap-to-jump navigation to any beat.
-- **R8 Shrinking & Expanded Verification:** Enables `isMinifyEnabled` + `isShrinkResources` (`proguard-rules.pro`), passes `flutter analyze` with zero issues and **65 Flutter tests**, all powered by the **frozen `v3.1` offline engine** (`163 KB` HGB, 84 scale-invariant features, IEEE-754 `float64` parity).
+- **R8 Shrinking & Expanded Verification:** Enables `isMinifyEnabled` + `isShrinkResources` (`proguard-rules.pro`), passes `flutter analyze` with zero issues and a comprehensive Flutter test suite, all powered by the **`v3.2` offline engine** (frozen `163 KB` `v3.1` HGB, 84 scale-invariant features, IEEE-754 `float64` parity, and `v3.2` amplitude-drop resilient Pan–Tompkins).
+- **Updated About metrics & limitations:** Displays `DS2` end-to-end 1-to-1 EC57 F1s (`N 0.972`, `V 0.952`, `S 0.202`, `Macro F1 0.708`, `Accuracy 94.8%`) and full **78-record `SVDB`** end-to-end metrics (`Macro F1 0.720`, `Accuracy 91.5%`, `S 0.411`, `V 0.793`) alongside the sustained ectopic atrial rhythm limitation in both English and Persian.
 
 **Foundation from V3.1.0 (`3.1.0+4` — frozen scientific engine):**
 - **Scale-invariant `v3.1` engine:** Upgraded from the `1.275 MB` 50-tree Random Forest (`ecg_forest.json`, removed from assets) and 57 features to a **`163 KB` `HistGradientBoosting` model (`ecg_model_v3.json`)** over **84 scale-invariant features** (`features_v3.dart`), reducing asset size by **>1.1 MB**.
 - **True `float64` HGB inference (`hgb_model.dart`):** Unrounded `float64` split thresholds with an `isFinite` guard across all 84 features (no `Float32List` rounding), matching `scikit-learn` within `2.25e-6` (`0` label flips across `9,933` `DS2` beats).
-- **Scale invariance across Volts, mV, and µV:** Beats are median-centered and normalized by `rec_scale`, so `0.001×`, `1×`, and `1000×` recordings yield identical beat predictions (unit selection remains useful for an accurate `mV` vertical axis on the plot).
+- **Scale invariance across Volts, mV, µV, and 24-bit ADC counts:** Beats are median-centered and normalized by `rec_scale`, and `detectRPeaks` normalizes bandpass peaks before squaring/integration — so `0.001×`, `1×`, `1000×`, and `1e7×` recordings yield identical beat predictions, while `spki_ref`-floored adaptive decay rescues `100%` (`43/43`) of beats after a `0.2×` mid-recording amplitude drop.
 - **Normalized `score` display:** Abnormal (`S`/`V`) beat rows display `score` = `(proba * decision_weights) / sum(proba * decision_weights)` (uncalibrated relative model score) instead of inflated raw unweighted probabilities.
-- **Updated About metrics & limitations:** Displays `DS2` end-to-end F1s (`N 0.972`, `V 0.952`, `S 0.179`, `Macro F1 0.701`) and explicitly explains the sustained ectopic atrial rhythm limitation (e.g., MIT-BIH record `232`) in both English and Persian.
 
 Everything runs on the device: filtering, Pan-Tompkins R-peak detection, 84 v3 features, and the 65-iteration (3-class) gradient-boosted tree ensemble are pure Dart. There is no network code, no analytics and no ML plugin, and the release manifest has no `INTERNET` permission.
 
@@ -97,7 +97,8 @@ recordings:
 | `extractRecordingFeaturesV3` (84 features) vs `features` | max abs diff < 1e-10 |
 | `HgbModel.predictProba` & `effectiveScores` | abs diff ≤ 1e-6 |
 | `analyze(raw, 360)` vs `used_peaks`, `pred`, `proba`, `scores` | exact / exact / 1e-6 |
-| Scale invariance (`0.001×`, `1×`, `1000×` on `record_200_100s`) | exact peaks/pred, proba/scores ≤ 1e-6 |
+| Scale invariance (`0.001×`, `1×`, `1000×` on `record_200_100s` & `1e7×` ADC) | exact peaks/pred, proba/scores ≤ 1e-6 |
+| `0.2×` mid-recording drop recovery (`record_200.csv`) | `43 / 43` second-half beats rescued |
 
 The test file reads the vectors from the repo, so `export/test_vectors.json` is
 deliberately **not** bundled into the app.
@@ -151,11 +152,11 @@ The Dart code mirrors `src/portable.py` and `src/features_v3.py` line for line:
 ## Data and results
 
 MIT-BIH Arrhythmia Database, lead MLII only. Inter-patient split: 22 training (`DS1`)
-and 22 unseen test patients (`DS2`), plus zero-retraining external validation on 15 `SVDB` records.
+and 22 unseen test patients (`DS2`), plus zero-retraining external validation on all **78 `SVDB` records**.
 
 | Benchmark | N F1 | V F1 | S F1 | Macro F1 `(N, S, V)` | Accuracy |
 |---|---|---|---|---|---|
-| MIT-BIH `DS2` (end-to-end, 22 patients) | **0.972** | **0.952** | **0.179** *(0.407 excl. `232`)* | **0.701** | **94.7%** |
-| PhysioNet `SVDB` (15 records, 128→360 Hz) | **0.983** | **0.737** | **0.762** | **0.827** | **96.4%** |
+| MIT-BIH `DS2` (end-to-end, 22 patients) | **0.972** | **0.952** | **0.202** *(0.382 excl. `232`)* | **0.708** | **94.8%** |
+| PhysioNet `SVDB` (end-to-end, all 78 records, 128→360 Hz) | **0.957** | **0.793** | **0.411** | **0.720** | **91.5%** |
 
 Limitations: S beats are weak in sustained ectopic atrial rhythms (`record 232`, 75.2% of `DS2` `S` beats), fusion (`F`) beats are not predicted, `score` is uncalibrated, single lead only, not clinically validated.

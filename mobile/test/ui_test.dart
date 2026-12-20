@@ -478,16 +478,16 @@ void main() {
     expect(find.textContaining('MIT-BIH Arrhythmia Database'), findsOneWidget);
     expect(find.textContaining('DS1 training'), findsOneWidget);
     expect(find.textContaining('DS2 testing'), findsOneWidget);
-    expect(find.textContaining('15 records'), findsOneWidget);
-    expect(find.textContaining('15 SVDB records'), findsOneWidget);
-    expect(find.textContaining('78'), findsNothing);
+    expect(find.textContaining('78 records'), findsOneWidget);
+    expect(find.textContaining('78 SVDB records'), findsOneWidget);
+    expect(find.textContaining('15 records'), findsNothing);
     expect(find.text('0.972'), findsOneWidget);
     expect(find.text('0.952'), findsOneWidget);
-    expect(find.text('0.179'), findsOneWidget);
-    expect(find.text('0.701'), findsOneWidget);
-    expect(find.text('94.7%'), findsOneWidget);
-    expect(find.text('0.827'), findsOneWidget);
-    expect(find.text('96.4%'), findsOneWidget);
+    expect(find.text('0.202'), findsOneWidget);
+    expect(find.text('0.708'), findsOneWidget);
+    expect(find.text('94.8%'), findsOneWidget);
+    expect(find.text('0.720'), findsOneWidget);
+    expect(find.text('91.5%'), findsOneWidget);
     expect(find.textContaining('S beats are weak'), findsOneWidget);
     expect(find.textContaining('sustained ectopic atrial'), findsOneWidget);
     expect(find.textContaining('Fusion (F) beats carry weight 0'),
