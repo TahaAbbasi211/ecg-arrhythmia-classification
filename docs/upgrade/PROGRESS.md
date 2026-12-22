@@ -41,3 +41,9 @@
 | 16 | PARTIALLY VERIFIED | Clean locked test and rebuild completed. No release signing, external CI or upload. |
 
 See the [verification record](VALIDATION_REPORT.md) for commands and outcomes and the [handoff](FINAL_UPGRADE_REPORT.md) for remaining gates. Automatic review blocked recursive cleanup of ignored .venv-locked, .venv-verify and runs/edge-libs directories. They remain local.
+
+## S follow-up
+
+VERIFIED locally. [Experiments and reproduction](../research/s_specialist.md) cover ten configurations, nine averages, two grouped partitions, nested limits, leave-one-out and duration checks. All V labels stayed fixed. REJECTED AFTER EXPERIMENT for deployment. Full substitution failed B, and both bounded candidates failed on INCART. Original mobile and web assets remain unchanged.
+
+The optional INCART download recovered from a truncated response after extending retry handling. The plotting code uses a noninteractive Figure to avoid an observed Tk teardown failure during Streamlit tests. After fixes, 108 Python tests passed with PyTorch. The locked environment passed 107 and skipped the optional PyTorch test. Ruff checks passed. No Flutter or production model changes.

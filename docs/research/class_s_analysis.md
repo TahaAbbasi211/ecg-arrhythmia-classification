@@ -4,3 +4,5 @@ Four-fold DS1 predictions with fixed weights yielded 473 S→N, 97 S→V, 711 fa
 ![Median score examples](results/s-errors.svg)
 
 [Development errors](results/errors.json) include annotation subtypes, recording matrices, example reference indices and quartiles for weighted S score, relative previous RR, P-region correlation and QRS correlation, in that order. In the [historical-model rerun](results/A.json), record 232 alone supplied 1,381 of 1,825 matched S references, including 1,332 predicted N. Sustained rhythms may shift both local timing and the recording template. The record was retained and was never used to choose new features.
+
+The [N/S follow-up](s_specialist.md) uses actual detector windows, checks all V decisions and tests both complete and bounded replacement of the N/S decision.

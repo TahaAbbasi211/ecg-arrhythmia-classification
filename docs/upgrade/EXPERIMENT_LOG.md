@@ -15,3 +15,7 @@ The [audit](BASELINE_AUDIT.md) records the first environment. Research ran with 
 | scripts.stream | [Replay](../research/results/stream.json) | No sensor validation. |
 
 Model rebuild manifests describe working checkouts. The earlier run preceded the commit of its training wrapper. The second commit identifies the implemented wrapper with uncommitted documentation and sample auditing. Historical notebooks and reports retain original output. New reports supersede any older language about unseen DS2 subjects, nested estimates or EC57 compliance.
+
+## N/S specialist follow-up
+
+[Experiment report](../research/s_specialist.md) and [paired results](../research/results/s-paired.json). Development improvements failed to generalize consistently. One setting improved SVDB while reducing strict MIT-BIH S F1. The bounded variants reduced both S and N F1 in the independent INCART comparison. Retain the original HGB for production.

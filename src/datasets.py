@@ -3,6 +3,7 @@
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 import hashlib
+from http.client import IncompleteRead
 import json
 import time
 from urllib.request import urlopen
@@ -38,7 +39,7 @@ def acquire(db, offline=False):
         url = f"https://physionet.org/files/{db}/{cfg['version']}/{file}"
         for attempt in range(5):
             try:
-                with urlopen(url, timeout=40) as response:
+                with urlopen(url, timeout=90) as response:
                     raw = response.read()
                 if hashlib.sha256(raw).hexdigest() != digest:
                     raise OSError("Invalid download " + url)
@@ -46,7 +47,7 @@ def acquire(db, offline=False):
                 tmp.write_bytes(raw)
                 tmp.replace(dest)
                 return
-            except OSError:
+            except (OSError, IncompleteRead):
                 if attempt == 4:
                     raise
                 time.sleep(2**attempt)

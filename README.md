@@ -30,7 +30,7 @@ Screenshots show [Android 4.0.0](https://github.com/TahaAbbasi211/ecg-arrhythmia
 | [Strict DS2](docs/research/results/B.json) |47,442|94.59%|0.188|0.704|0.693|
 | [All 78 SVDB records](docs/research/results/D.json) |184,118|91.54%|0.411|0.720|0.679|
 
-Strict DS2 removes record 202 because 201 appears in training. For the 21 unseen subjects, the patient bootstrap interval for matched macro F1 is 0.655–0.830. S recall is only 0.128. The [full score](docs/research/evaluation_protocol.md) includes missed references and extra classified detections. See [class S failures](docs/research/class_s_analysis.md) and [external validation](docs/research/external_validation.md).
+Strict DS2 removes record 202 because 201 appears in training. For the 21 unseen subjects, the patient bootstrap interval for matched macro F1 is 0.655–0.830. S recall is only 0.128. The [full score](docs/research/evaluation_protocol.md) includes missed references and extra classified detections. See [class S failures](docs/research/class_s_analysis.md), [patient-grouped S specialist experiments](docs/research/s_specialist.md) and [external validation](docs/research/external_validation.md).
 
 ## From signal to score
 
