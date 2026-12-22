@@ -33,7 +33,7 @@ Classifies individual heartbeats from single-lead ECG signals as **Normal (N)**,
 - The `Q` class has only 15 beats after excluding paced records, so it is dropped.
 - External generalization check: **all 78 records** (`800–894`, `184,118` matched end-to-end beats, `128 Hz → 360 Hz`) of PhysioNet `SVDB` with zero retraining.
 
-The data is not stored in this repo; notebook 01 (or `scripts/train_v3.py`) downloads MIT-BIH from PhysioNet.
+The data is not stored in this repo; run `python -m scripts.download_data --dataset mitdb` before training.
 
 ## Method (`v3.2` DSP + frozen `v3.1.0` HGB)
 

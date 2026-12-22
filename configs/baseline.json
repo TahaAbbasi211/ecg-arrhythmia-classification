@@ -1,0 +1,39 @@
+{
+  "seed": 42,
+  "model": {
+    "max_iter": 100,
+    "max_leaf_nodes": 15,
+    "learning_rate": 0.08,
+    "min_samples_leaf": 30,
+    "l2_regularization": 1,
+    "early_stopping": false
+  },
+  "schema": 3,
+  "features": 84,
+  "weights": [
+    1,
+    0.25,
+    0.5,
+    0
+  ],
+  "fs": 360,
+  "window": [
+    90,
+    110
+  ],
+  "passband": [
+    0.5,
+    40
+  ],
+  "decimals": 6,
+  "tolerance": 36,
+  "bootstrap": 2000,
+  "benchmark": [
+    10,
+    30,
+    60,
+    300,
+    1800
+  ],
+  "folds": 4
+}

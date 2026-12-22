@@ -1,6 +1,6 @@
-"""Phase 1 v3.0 research, feature ablation, leak-free model selection, and benchmarks.
+"""Phase 1 v3.0 research, feature ablation, historical OOF selection, and benchmarks.
 
-Strict anti-leakage protocol:
+Historical protocol (201/202 overlap, non-nested OOF reuse):
 1. Lock the de Chazal inter-patient split (DS1: 22 train patients, DS2: 22 test
    patients, excluding paced records 102, 104, 107, 217 and dropping class Q).
 2. Perform ALL decisions (feature ablation, handling class F, model family,
@@ -31,7 +31,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 if ROOT not in sys.path:
     sys.path.insert(0, ROOT)
 
-import joblib  # noqa: E402
+from src.pipeline import load_model  # noqa: E402
 import numpy as np  # noqa: E402
 from scipy.signal import butter, filtfilt as scipy_filtfilt, sosfilt as scipy_sosfilt  # noqa: E402
 from sklearn.ensemble import (  # noqa: E402
@@ -1342,7 +1342,7 @@ def main():
         F_v3_ds1 = features_v3.build_features_v3(X_ds1, rr_ds1, g_ds1)
         F_v3_ds2 = features_v3.build_features_v3(X_ds2, rr_ds2, g_ds2)
 
-        v21_bundle = joblib.load(os.path.join(ROOT, "models", "ecg_rf_small.joblib"))
+        v21_bundle = load_model(os.path.join(ROOT, "models", "ecg_rf_small.joblib"))
         pred_v21 = (
             predict_proba_4class(v21_bundle["model"], F_v21_ds2)
             * np.asarray(v21_bundle["decision_weights"], dtype=float)
@@ -1701,7 +1701,7 @@ def main():
     # Phase B: ONE-SHOT evaluation on locked DS2
     # -----------------------------------------------------------------------
     print("\n=== ONE-SHOT FINAL EVALUATION ON LOCKED DS2 ===")
-    v21_bundle = joblib.load(os.path.join(ROOT, "models", "ecg_rf_small.joblib"))
+    v21_bundle = load_model(os.path.join(ROOT, "models", "ecg_rf_small.joblib"))
     v21_weights = np.asarray(v21_bundle["decision_weights"], dtype=float)
 
     F_v21_ds2 = features_v2.build_features(X_ds2, rr_ds2, g_ds2)
