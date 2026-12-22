@@ -1,0 +1,452 @@
+{
+  "logistic": {
+    "cm": [
+      [
+        38546,
+        5497,
+        1781,
+        0
+      ],
+      [
+        483,
+        370,
+        90,
+        0
+      ],
+      [
+        246,
+        397,
+        3145,
+        0
+      ],
+      [
+        241,
+        17,
+        156,
+        0
+      ]
+    ],
+    "events": 50969,
+    "accuracy": 0.8252270988247759,
+    "macro_precision": 0.5474809260630799,
+    "macro_recall": 0.6879310517569756,
+    "macro_f1": 0.5692655175392063,
+    "balanced_accuracy": 0.6879310517569756,
+    "weighted_f1": 0.8662319699563814,
+    "mcc": 0.44942603925655755,
+    "kappa": 0.40380031307427056,
+    "classes": {
+      "N": {
+        "support": 45824,
+        "precision": 0.9754529810709586,
+        "recall": 0.8411749301675978,
+        "specificity": 0.8114674441205053,
+        "f1": 0.9033513006796344,
+        "fp_per_hour": null,
+        "fn_per_hour": null
+      },
+      "S": {
+        "support": 943,
+        "precision": 0.05890781722655628,
+        "recall": 0.39236479321314954,
+        "specificity": 0.881841442449926,
+        "f1": 0.10243632336655592,
+        "fp_per_hour": null,
+        "fn_per_hour": null
+      },
+      "V": {
+        "support": 3788,
+        "precision": 0.6080819798917246,
+        "recall": 0.8302534318901795,
+        "specificity": 0.9570377906360611,
+        "f1": 0.7020089285714286,
+        "fp_per_hour": null,
+        "fn_per_hour": null
+      },
+      "F": {
+        "support": 414,
+        "precision": null,
+        "recall": 0.0,
+        "specificity": 1.0,
+        "f1": 0.0,
+        "fp_per_hour": null,
+        "fn_per_hour": null
+      }
+    }
+  },
+  "expanded": {
+    "cm": [
+      [
+        44446,
+        529,
+        849,
+        0
+      ],
+      [
+        477,
+        370,
+        96,
+        0
+      ],
+      [
+        171,
+        127,
+        3490,
+        0
+      ],
+      [
+        214,
+        1,
+        199,
+        0
+      ]
+    ],
+    "events": 50969,
+    "accuracy": 0.9477525554748965,
+    "macro_precision": 0.6981254490817829,
+    "macro_recall": 0.7612079108081006,
+    "macro_f1": 0.7266121831058182,
+    "balanced_accuracy": 0.7612079108081006,
+    "weighted_f1": 0.9455023071756695,
+    "mcc": 0.7316441560421842,
+    "kappa": 0.7302241883078177,
+    "classes": {
+      "N": {
+        "support": 45824,
+        "precision": 0.9809746623112916,
+        "recall": 0.9699284217877095,
+        "specificity": 0.8324586977648202,
+        "f1": 0.975420269499188,
+        "fp_per_hour": null,
+        "fn_per_hour": null
+      },
+      "S": {
+        "support": 943,
+        "precision": 0.3602726387536514,
+        "recall": 0.39236479321314954,
+        "specificity": 0.9868668292487907,
+        "f1": 0.3756345177664975,
+        "fp_per_hour": null,
+        "fn_per_hour": null
+      },
+      "V": {
+        "support": 3788,
+        "precision": 0.7531290461804057,
+        "recall": 0.9213305174234424,
+        "specificity": 0.9757529513999279,
+        "f1": 0.8287817620517691,
+        "fp_per_hour": null,
+        "fn_per_hour": null
+      },
+      "F": {
+        "support": 414,
+        "precision": null,
+        "recall": 0.0,
+        "specificity": 1.0,
+        "f1": 0.0,
+        "fp_per_hour": null,
+        "fn_per_hour": null
+      }
+    }
+  },
+  "without_template_pt": {
+    "cm": [
+      [
+        42519,
+        255,
+        3050,
+        0
+      ],
+      [
+        419,
+        293,
+        231,
+        0
+      ],
+      [
+        359,
+        116,
+        3313,
+        0
+      ],
+      [
+        227,
+        0,
+        187,
+        0
+      ]
+    ],
+    "events": 50969,
+    "accuracy": 0.9049618395495301,
+    "macro_precision": 0.6355817862974856,
+    "macro_recall": 0.7043969110493218,
+    "macro_f1": 0.6477813649264897,
+    "balanced_accuracy": 0.7043969110493218,
+    "weighted_f1": 0.909027011637823,
+    "mcc": 0.5863604270096561,
+    "kappa": 0.572168986102085,
+    "classes": {
+      "N": {
+        "support": 45824,
+        "precision": 0.9769092914254205,
+        "recall": 0.9278762220670391,
+        "specificity": 0.8046647230320699,
+        "f1": 0.951761651072212,
+        "fp_per_hour": null,
+        "fn_per_hour": null
+      },
+      "S": {
+        "support": 943,
+        "precision": 0.44126506024096385,
+        "recall": 0.3107104984093319,
+        "specificity": 0.9925838563946747,
+        "f1": 0.3646546359676416,
+        "fp_per_hour": null,
+        "fn_per_hour": null
+      },
+      "V": {
+        "support": 3788,
+        "precision": 0.48857100722607283,
+        "recall": 0.8746040126715945,
+        "specificity": 0.9264958351878935,
+        "f1": 0.6269278077396159,
+        "fp_per_hour": null,
+        "fn_per_hour": null
+      },
+      "F": {
+        "support": 414,
+        "precision": null,
+        "recall": 0.0,
+        "specificity": 1.0,
+        "f1": 0.0,
+        "fp_per_hour": null,
+        "fn_per_hour": null
+      }
+    }
+  },
+  "S_0.1": {
+    "cm": [
+      [
+        44814,
+        425,
+        585,
+        0
+      ],
+      [
+        518,
+        328,
+        97,
+        0
+      ],
+      [
+        199,
+        79,
+        3510,
+        0
+      ],
+      [
+        213,
+        0,
+        201,
+        0
+      ]
+    ],
+    "events": 50969,
+    "accuracy": 0.9545409955070729,
+    "macro_precision": 0.7242995468781676,
+    "macro_recall": 0.7507985278233544,
+    "macro_f1": 0.7354922775638748,
+    "balanced_accuracy": 0.7507985278233544,
+    "weighted_f1": 0.9506188690100443,
+    "mcc": 0.7565604519549839,
+    "kappa": 0.7561229644405417,
+    "classes": {
+      "N": {
+        "support": 45824,
+        "precision": 0.9796694648478489,
+        "recall": 0.9779591480446927,
+        "specificity": 0.8192419825072886,
+        "f1": 0.9788135593220338,
+        "fp_per_hour": null,
+        "fn_per_hour": null
+      },
+      "S": {
+        "support": 943,
+        "precision": 0.3942307692307692,
+        "recall": 0.34782608695652173,
+        "specificity": 0.9899252388757845,
+        "f1": 0.3695774647887324,
+        "fp_per_hour": null,
+        "fn_per_hour": null
+      },
+      "V": {
+        "support": 3788,
+        "precision": 0.7989984065558844,
+        "recall": 0.926610348468849,
+        "specificity": 0.9812848392361332,
+        "f1": 0.858085808580858,
+        "fp_per_hour": null,
+        "fn_per_hour": null
+      },
+      "F": {
+        "support": 414,
+        "precision": null,
+        "recall": 0.0,
+        "specificity": 1.0,
+        "f1": 0.0,
+        "fp_per_hour": null,
+        "fn_per_hour": null
+      }
+    }
+  },
+  "S_0.25": {
+    "cm": [
+      [
+        44665,
+        593,
+        566,
+        0
+      ],
+      [
+        473,
+        373,
+        97,
+        0
+      ],
+      [
+        193,
+        118,
+        3477,
+        0
+      ],
+      [
+        213,
+        0,
+        201,
+        0
+      ]
+    ],
+    "events": 50969,
+    "accuracy": 0.9518530871706331,
+    "macro_precision": 0.7085878141329386,
+    "macro_recall": 0.7627174444779694,
+    "macro_f1": 0.7337273156811436,
+    "balanced_accuracy": 0.7627174444779694,
+    "weighted_f1": 0.9493887950669196,
+    "mcc": 0.7470844254231935,
+    "kappa": 0.7464798262810751,
+    "classes": {
+      "N": {
+        "support": 45824,
+        "precision": 0.9806999824345688,
+        "recall": 0.9747075768156425,
+        "specificity": 0.8291545189504373,
+        "f1": 0.977694597670957,
+        "fp_per_hour": null,
+        "fn_per_hour": null
+      },
+      "S": {
+        "support": 943,
+        "precision": 0.3440959409594096,
+        "recall": 0.3955461293743372,
+        "specificity": 0.9857873905569104,
+        "f1": 0.3680315737543167,
+        "fp_per_hour": null,
+        "fn_per_hour": null
+      },
+      "V": {
+        "support": 3788,
+        "precision": 0.8009675190048376,
+        "recall": 0.9178986272439282,
+        "specificity": 0.9816875437146309,
+        "f1": 0.8554557756181572,
+        "fp_per_hour": null,
+        "fn_per_hour": null
+      },
+      "F": {
+        "support": 414,
+        "precision": null,
+        "recall": 0.0,
+        "specificity": 1.0,
+        "f1": 0.0,
+        "fp_per_hour": null,
+        "fn_per_hour": null
+      }
+    }
+  },
+  "S_1.0": {
+    "cm": [
+      [
+        44377,
+        917,
+        530,
+        0
+      ],
+      [
+        417,
+        429,
+        97,
+        0
+      ],
+      [
+        186,
+        173,
+        3429,
+        0
+      ],
+      [
+        213,
+        1,
+        200,
+        0
+      ]
+    ],
+    "events": 50969,
+    "accuracy": 0.9463595518844788,
+    "macro_precision": 0.6899556795729948,
+    "macro_recall": 0.7761935881331062,
+    "macro_f1": 0.7253510305837998,
+    "balanced_accuracy": 0.7761935881331062,
+    "weighted_f1": 0.9465097550809858,
+    "mcc": 0.7281901087024671,
+    "kappa": 0.726422786440284,
+    "classes": {
+      "N": {
+        "support": 45824,
+        "precision": 0.9819441063881574,
+        "recall": 0.9684226606145251,
+        "specificity": 0.841399416909621,
+        "f1": 0.9751365129591175,
+        "fp_per_hour": null,
+        "fn_per_hour": null
+      },
+      "S": {
+        "support": 943,
+        "precision": 0.2822368421052632,
+        "recall": 0.45493107104984093,
+        "specificity": 0.9781913405029384,
+        "f1": 0.34835566382460414,
+        "fp_per_hour": null,
+        "fn_per_hour": null
+      },
+      "V": {
+        "support": 3788,
+        "precision": 0.8056860902255639,
+        "recall": 0.9052270327349525,
+        "specificity": 0.9824717576990738,
+        "f1": 0.8525609149676777,
+        "fp_per_hour": null,
+        "fn_per_hour": null
+      },
+      "F": {
+        "support": 414,
+        "precision": null,
+        "recall": 0.0,
+        "specificity": 1.0,
+        "f1": 0.0,
+        "fp_per_hour": null,
+        "fn_per_hour": null
+      }
+    }
+  }
+}

@@ -181,7 +181,7 @@ def to_360hz(x, fs, target=TARGET_FS, aa_cutoff=AA_CUTOFF, aa_order=AA_ORDER):
     return resample_linear(x, fs, target)
 
 
-def detect_rpeaks(xf, sos_det, fs=FS):
+def detect_rpeaks(xf, sos_det, fs=FS, *, filter_fn=filtfilt):
     """Pan-Tompkins style R-peak detector with spki_ref-floored amplitude-drop recovery.
 
     `xf` is the signal already band-passed 0.5-40 Hz. `det` is normalized by
@@ -192,7 +192,7 @@ def detect_rpeaks(xf, sos_det, fs=FS):
     n = len(xf)
     if n < 5:
         return np.array([], dtype=int)
-    det = filtfilt(sos_det, xf)
+    det = filter_fn(sos_det, xf)
     scale = float(np.max(np.abs(det)))
     if not math.isfinite(scale) or scale <= 0.0:
         return np.array([], dtype=int)

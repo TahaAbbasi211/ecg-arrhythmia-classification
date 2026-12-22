@@ -1,0 +1,487 @@
+{
+  "gain": {
+    "0.1": 5.96981348840304e-05,
+    "0.5": 0.5000000000001796,
+    "1.0": 0.9876477654687271,
+    "10.0": 0.999948622608044,
+    "40.0": 0.5000000000000007,
+    "50.0": 0.18019568309424452,
+    "60.0": 0.05668067706838804,
+    "100.0": 0.000759337089002162
+  },
+  "max_pole": 0.9957001348749458,
+  "100": {
+    "drop": {
+      "reference": 73,
+      "classified": 74,
+      "matched": 73,
+      "changes": 1
+    },
+    "rolling_rms": {
+      "reference": 73,
+      "classified": 72,
+      "matched": 72,
+      "changes": 0
+    },
+    "invert": {
+      "reference": 73,
+      "classified": 73,
+      "matched": 73,
+      "changes": 0
+    },
+    "drift": {
+      "reference": 73,
+      "classified": 73,
+      "matched": 73,
+      "changes": 0
+    },
+    "clip": {
+      "reference": 73,
+      "classified": 73,
+      "matched": 73,
+      "changes": 4
+    },
+    "wander": {
+      "reference": 73,
+      "classified": 73,
+      "matched": 73,
+      "changes": 0
+    },
+    "mains": {
+      "reference": 73,
+      "classified": 73,
+      "matched": 73,
+      "changes": 0
+    },
+    "128": {
+      "reference": 73,
+      "classified": 73,
+      "matched": 73,
+      "changes": 0
+    },
+    "180": {
+      "reference": 73,
+      "classified": 73,
+      "matched": 73,
+      "changes": 0
+    },
+    "200": {
+      "reference": 73,
+      "classified": 73,
+      "matched": 73,
+      "changes": 0
+    },
+    "250": {
+      "reference": 73,
+      "classified": 73,
+      "matched": 73,
+      "changes": 0
+    },
+    "256": {
+      "reference": 73,
+      "classified": 73,
+      "matched": 73,
+      "changes": 0
+    },
+    "360": {
+      "reference": 73,
+      "classified": 73,
+      "matched": 73,
+      "changes": 0
+    },
+    "500": {
+      "reference": 73,
+      "classified": 73,
+      "matched": 73,
+      "changes": 0
+    },
+    "1000": {
+      "reference": 73,
+      "classified": 73,
+      "matched": 73,
+      "changes": 0
+    },
+    "scale_0.001": {
+      "reference": 73,
+      "classified": 73,
+      "matched": 73,
+      "changes": 0
+    },
+    "scale_0.01": {
+      "reference": 73,
+      "classified": 73,
+      "matched": 73,
+      "changes": 0
+    },
+    "scale_0.1": {
+      "reference": 73,
+      "classified": 73,
+      "matched": 73,
+      "changes": 0
+    },
+    "scale_1": {
+      "reference": 73,
+      "classified": 73,
+      "matched": 73,
+      "changes": 0
+    },
+    "scale_10": {
+      "reference": 73,
+      "classified": 73,
+      "matched": 73,
+      "changes": 0
+    },
+    "scale_100": {
+      "reference": 73,
+      "classified": 73,
+      "matched": 73,
+      "changes": 0
+    },
+    "scale_1000": {
+      "reference": 73,
+      "classified": 73,
+      "matched": 73,
+      "changes": 0
+    },
+    "scale_10000000.0": {
+      "reference": 73,
+      "classified": 73,
+      "matched": 73,
+      "changes": 0
+    },
+    "clip_10": {
+      "reference": 12,
+      "classified": 11,
+      "matched": 11,
+      "changes": 0
+    },
+    "clip_15": {
+      "reference": 18,
+      "classified": 17,
+      "matched": 17,
+      "changes": 0
+    },
+    "clip_30": {
+      "reference": 37,
+      "classified": 36,
+      "matched": 36,
+      "changes": 0
+    }
+  },
+  "200": {
+    "drop": {
+      "reference": 81,
+      "classified": 81,
+      "matched": 81,
+      "changes": 0
+    },
+    "rolling_rms": {
+      "reference": 81,
+      "classified": 80,
+      "matched": 80,
+      "changes": 0
+    },
+    "invert": {
+      "reference": 81,
+      "classified": 81,
+      "matched": 81,
+      "changes": 2
+    },
+    "drift": {
+      "reference": 81,
+      "classified": 81,
+      "matched": 81,
+      "changes": 0
+    },
+    "clip": {
+      "reference": 81,
+      "classified": 79,
+      "matched": 78,
+      "changes": 0
+    },
+    "wander": {
+      "reference": 81,
+      "classified": 81,
+      "matched": 81,
+      "changes": 0
+    },
+    "mains": {
+      "reference": 81,
+      "classified": 81,
+      "matched": 81,
+      "changes": 1
+    },
+    "128": {
+      "reference": 81,
+      "classified": 80,
+      "matched": 80,
+      "changes": 0
+    },
+    "180": {
+      "reference": 81,
+      "classified": 80,
+      "matched": 80,
+      "changes": 0
+    },
+    "200": {
+      "reference": 81,
+      "classified": 80,
+      "matched": 80,
+      "changes": 0
+    },
+    "250": {
+      "reference": 81,
+      "classified": 81,
+      "matched": 81,
+      "changes": 0
+    },
+    "256": {
+      "reference": 81,
+      "classified": 81,
+      "matched": 81,
+      "changes": 0
+    },
+    "360": {
+      "reference": 81,
+      "classified": 81,
+      "matched": 81,
+      "changes": 0
+    },
+    "500": {
+      "reference": 81,
+      "classified": 81,
+      "matched": 81,
+      "changes": 0
+    },
+    "1000": {
+      "reference": 81,
+      "classified": 81,
+      "matched": 81,
+      "changes": 0
+    },
+    "scale_0.001": {
+      "reference": 81,
+      "classified": 81,
+      "matched": 81,
+      "changes": 0
+    },
+    "scale_0.01": {
+      "reference": 81,
+      "classified": 81,
+      "matched": 81,
+      "changes": 0
+    },
+    "scale_0.1": {
+      "reference": 81,
+      "classified": 81,
+      "matched": 81,
+      "changes": 0
+    },
+    "scale_1": {
+      "reference": 81,
+      "classified": 81,
+      "matched": 81,
+      "changes": 0
+    },
+    "scale_10": {
+      "reference": 81,
+      "classified": 81,
+      "matched": 81,
+      "changes": 0
+    },
+    "scale_100": {
+      "reference": 81,
+      "classified": 81,
+      "matched": 81,
+      "changes": 0
+    },
+    "scale_1000": {
+      "reference": 81,
+      "classified": 81,
+      "matched": 81,
+      "changes": 0
+    },
+    "scale_10000000.0": {
+      "reference": 81,
+      "classified": 81,
+      "matched": 81,
+      "changes": 0
+    },
+    "clip_10": {
+      "reference": 13,
+      "classified": 12,
+      "matched": 12,
+      "changes": 0
+    },
+    "clip_15": {
+      "reference": 20,
+      "classified": 19,
+      "matched": 19,
+      "changes": 0
+    },
+    "clip_30": {
+      "reference": 39,
+      "classified": 38,
+      "matched": 38,
+      "changes": 0
+    }
+  },
+  "233": {
+    "drop": {
+      "reference": 101,
+      "classified": 101,
+      "matched": 101,
+      "changes": 2
+    },
+    "rolling_rms": {
+      "reference": 101,
+      "classified": 100,
+      "matched": 100,
+      "changes": 0
+    },
+    "invert": {
+      "reference": 101,
+      "classified": 101,
+      "matched": 101,
+      "changes": 9
+    },
+    "drift": {
+      "reference": 101,
+      "classified": 101,
+      "matched": 101,
+      "changes": 0
+    },
+    "clip": {
+      "reference": 101,
+      "classified": 101,
+      "matched": 101,
+      "changes": 3
+    },
+    "wander": {
+      "reference": 101,
+      "classified": 101,
+      "matched": 101,
+      "changes": 0
+    },
+    "mains": {
+      "reference": 101,
+      "classified": 101,
+      "matched": 101,
+      "changes": 0
+    },
+    "128": {
+      "reference": 101,
+      "classified": 102,
+      "matched": 101,
+      "changes": 0
+    },
+    "180": {
+      "reference": 101,
+      "classified": 101,
+      "matched": 101,
+      "changes": 0
+    },
+    "200": {
+      "reference": 101,
+      "classified": 101,
+      "matched": 101,
+      "changes": 0
+    },
+    "250": {
+      "reference": 101,
+      "classified": 101,
+      "matched": 101,
+      "changes": 0
+    },
+    "256": {
+      "reference": 101,
+      "classified": 101,
+      "matched": 101,
+      "changes": 0
+    },
+    "360": {
+      "reference": 101,
+      "classified": 101,
+      "matched": 101,
+      "changes": 0
+    },
+    "500": {
+      "reference": 101,
+      "classified": 101,
+      "matched": 101,
+      "changes": 0
+    },
+    "1000": {
+      "reference": 101,
+      "classified": 101,
+      "matched": 101,
+      "changes": 0
+    },
+    "scale_0.001": {
+      "reference": 101,
+      "classified": 101,
+      "matched": 101,
+      "changes": 0
+    },
+    "scale_0.01": {
+      "reference": 101,
+      "classified": 101,
+      "matched": 101,
+      "changes": 0
+    },
+    "scale_0.1": {
+      "reference": 101,
+      "classified": 101,
+      "matched": 101,
+      "changes": 0
+    },
+    "scale_1": {
+      "reference": 101,
+      "classified": 101,
+      "matched": 101,
+      "changes": 0
+    },
+    "scale_10": {
+      "reference": 101,
+      "classified": 101,
+      "matched": 101,
+      "changes": 0
+    },
+    "scale_100": {
+      "reference": 101,
+      "classified": 101,
+      "matched": 101,
+      "changes": 0
+    },
+    "scale_1000": {
+      "reference": 101,
+      "classified": 101,
+      "matched": 101,
+      "changes": 0
+    },
+    "scale_10000000.0": {
+      "reference": 101,
+      "classified": 101,
+      "matched": 101,
+      "changes": 0
+    },
+    "clip_10": {
+      "reference": 16,
+      "classified": 15,
+      "matched": 15,
+      "changes": 0
+    },
+    "clip_15": {
+      "reference": 25,
+      "classified": 24,
+      "matched": 24,
+      "changes": 0
+    },
+    "clip_30": {
+      "reference": 51,
+      "classified": 50,
+      "matched": 50,
+      "changes": 0
+    }
+  }
+}

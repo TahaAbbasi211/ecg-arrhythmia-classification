@@ -1,0 +1,174 @@
+{
+  "cnn.onnx": {
+    "bytes": 28606,
+    "seconds": [
+      0.3044326999997793,
+      0.29043200000023717,
+      0.29053539999995337
+    ],
+    "load": 0.13628940000035072,
+    "delta": 3.337860107421875e-06,
+    "changed": 0,
+    "metrics": {
+      "cm": [
+        [
+          11579,
+          673,
+          50,
+          0
+        ],
+        [
+          67,
+          73,
+          1,
+          0
+        ],
+        [
+          116,
+          104,
+          663,
+          0
+        ],
+        [
+          3,
+          0,
+          7,
+          0
+        ]
+      ],
+      "events": 13336,
+      "accuracy": 0.9234403119376124,
+      "macro_precision": 0.663209640054884,
+      "macro_recall": 0.7366029806738329,
+      "macro_f1": 0.6454132217309284,
+      "balanced_accuracy": 0.7366029806738329,
+      "weighted_f1": 0.9439182045882352,
+      "mcc": 0.5981537568969982,
+      "kappa": 0.5792237383585893,
+      "classes": {
+        "N": {
+          "support": 12302,
+          "precision": 0.984190395240119,
+          "recall": 0.9412290684441554,
+          "specificity": 0.8201160541586073,
+          "f1": 0.9622304400216064,
+          "fp_per_hour": null,
+          "fn_per_hour": null
+        },
+        "S": {
+          "support": 141,
+          "precision": 0.08588235294117647,
+          "recall": 0.5177304964539007,
+          "specificity": 0.9411140583554377,
+          "f1": 0.14732593340060546,
+          "fp_per_hour": null,
+          "fn_per_hour": null
+        },
+        "V": {
+          "support": 883,
+          "precision": 0.9195561719833565,
+          "recall": 0.7508493771234428,
+          "specificity": 0.9953424877539548,
+          "f1": 0.8266832917705735,
+          "fp_per_hour": null,
+          "fn_per_hour": null
+        },
+        "F": {
+          "support": 10,
+          "precision": null,
+          "recall": 0.0,
+          "specificity": 1.0,
+          "f1": 0.0,
+          "fp_per_hour": null,
+          "fn_per_hour": null
+        }
+      }
+    }
+  },
+  "cnn-int8.onnx": {
+    "bytes": 30909,
+    "seconds": [
+      0.31076020000000426,
+      0.3004780999999639,
+      0.3184605000001284
+    ],
+    "load": 0.05721640000001571,
+    "delta": 0.031169414520263672,
+    "changed": 23,
+    "metrics": {
+      "cm": [
+        [
+          11571,
+          681,
+          50,
+          0
+        ],
+        [
+          67,
+          73,
+          1,
+          0
+        ],
+        [
+          116,
+          105,
+          662,
+          0
+        ],
+        [
+          3,
+          0,
+          7,
+          0
+        ]
+      ],
+      "events": 13336,
+      "accuracy": 0.9227654469106179,
+      "macro_precision": 0.662868873313935,
+      "macro_recall": 0.7360087128087128,
+      "macro_f1": 0.6446122354597349,
+      "balanced_accuracy": 0.7360087128087128,
+      "weighted_f1": 0.9435374022429823,
+      "mcc": 0.5960936662459096,
+      "kappa": 0.5767967018186884,
+      "classes": {
+        "N": {
+          "support": 12302,
+          "precision": 0.984179637662669,
+          "recall": 0.940578767680052,
+          "specificity": 0.8201160541586073,
+          "f1": 0.9618853651440209,
+          "fp_per_hour": null,
+          "fn_per_hour": null
+        },
+        "S": {
+          "support": 141,
+          "precision": 0.08498253783469151,
+          "recall": 0.5177304964539007,
+          "specificity": 0.9404319818112922,
+          "f1": 0.146,
+          "fp_per_hour": null,
+          "fn_per_hour": null
+        },
+        "V": {
+          "support": 883,
+          "precision": 0.9194444444444444,
+          "recall": 0.7497168742921857,
+          "specificity": 0.9953424877539548,
+          "f1": 0.825951341235184,
+          "fp_per_hour": null,
+          "fn_per_hour": null
+        },
+        "F": {
+          "support": 10,
+          "precision": null,
+          "recall": 0.0,
+          "specificity": 1.0,
+          "f1": 0.0,
+          "fp_per_hour": null,
+          "fn_per_hour": null
+        }
+      }
+    }
+  }
+}

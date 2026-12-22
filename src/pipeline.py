@@ -7,6 +7,7 @@ from math import gcd
 import numpy as np
 
 from src import portable
+from src.quality import assess
 from src.features import build_features
 from src.features_v3 import FEATURE_NAMES, extract_recording_features_v3
 
@@ -242,6 +243,7 @@ def _classify(sig_f, peaks, bundle):
     return {
         "signal": sig_f,
         "peaks": np.array(used, dtype=int),
+        "features": F,
         "pred": pred,
         "proba": proba,
         "scores": scores,
@@ -282,8 +284,15 @@ def analyze_portable(sig, fs, bundle):
     sos_main, sos_det = _SOS
 
     rate = portable.check_sample_rate(fs)
+    if np.size(sig) * TARGET_FS / rate > 10_000_000:
+        raise portable.SignalError(
+            "Recording too long after resampling. Check sampling rate or split the recording."
+        )
+    quality = assess(sig, rate)
     sig = portable.sanitize_signal(sig, rate)
+    if quality["category"] == "unusable":
+        return {**_empty(np.array([])), "quality": quality, "detected_peaks": np.array([], int)}
     sig = portable.to_360hz(sig, rate)
     sig_f = portable.filtfilt(sos_main, sig)
     peaks = portable.detect_rpeaks(sig_f, sos_det)
-    return _classify(sig_f, peaks, bundle)
+    return {**_classify(sig_f, peaks, bundle), "quality": quality, "detected_peaks": peaks}
