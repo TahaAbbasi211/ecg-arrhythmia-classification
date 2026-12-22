@@ -1,0 +1,2 @@
+# Decisions before testing
+Keep existing production model, weights, feature order, DSP and no calibration frozen. No holdout-driven changes. Rank development candidates by pooled N/S/V macro F1, examine S recall, precision, F1, N/V degradation and patient spread. Require repeatable grouped improvement, bounded cost, deployment parity and external review before promotion. Reject release promotion on a single split. Keep clinical use out of scope.
