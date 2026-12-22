@@ -1,0 +1,21 @@
+{
+  "id": "hgb-3.1",
+  "family": "HGB",
+  "version": "3.1",
+  "engine": "3.2",
+  "schema": 3,
+  "classes": [
+    "N",
+    "S",
+    "V"
+  ],
+  "input": "single lead, resampled to 360 Hz",
+  "output": "uncalibrated weighted score",
+  "calibration": null,
+  "training": "mitdb 1.0.0 DS1",
+  "report": "docs/research/patient_independent_results.md",
+  "status": "offline research",
+  "sha256": "179f7214a4d2bf62247c54fb5e2fd5d28db306aa75ac673fe83f28bcda00d6ed",
+  "bytes": 163323,
+  "config_sha256": "6839dd18e7b79e88fc1028912504da104bb19a642b9e817a4b9177d64e4f27d8"
+}

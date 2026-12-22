@@ -3,6 +3,7 @@
 Only the filter coefficients (SOS) are generated with scipy; every function here uses
 plain numpy / python so that each step can be re-implemented 1:1 on a phone.
 """
+
 import math
 
 import numpy as np
@@ -12,13 +13,13 @@ from src.features_v3 import FEATURE_NAMES, extract_recording_features_v3
 FS = 360
 
 # --- input hygiene -----------------------------------------------------------
-MIN_SAMPLES = 5              # anything shorter than this cannot hold a heartbeat
-MAX_BAD_FRACTION = 0.05      # reject a file with more than 5% NaN / Inf samples
-MAX_BAD_GAP_SECONDS = 0.5    # ... or with one corrupt run longer than this
-FS_EPS = 1e-6                # |fs - 360| < FS_EPS means "already at the target rate"
+MIN_SAMPLES = 5  # anything shorter than this cannot hold a heartbeat
+MAX_BAD_FRACTION = 0.05  # reject a file with more than 5% NaN / Inf samples
+MAX_BAD_GAP_SECONDS = 0.5  # ... or with one corrupt run longer than this
+FS_EPS = 1e-6  # |fs - 360| < FS_EPS means "already at the target rate"
 TARGET_FS = FS
-AA_CUTOFF = 150.0            # anti-aliasing low-pass corner, Hz
-AA_ORDER = 3                 # Butterworth order of that pre-filter
+AA_CUTOFF = 150.0  # anti-aliasing low-pass corner, Hz
+AA_ORDER = 3  # Butterworth order of that pre-filter
 
 
 class SignalError(ValueError):
@@ -39,8 +40,9 @@ def check_sample_rate(fs):
 def make_sos():
     """Generate the two band-pass filters (scipy is only used here, not at runtime)."""
     from scipy.signal import butter
-    sos_main = butter(3, [0.5, 40], btype="band", fs=FS, output="sos")   # signal for the model
-    sos_det = butter(2, [5, 15], btype="band", fs=FS, output="sos")      # signal for R-peak detection
+
+    sos_main = butter(3, [0.5, 40], btype="band", fs=FS, output="sos")  # signal for the model
+    sos_det = butter(2, [5, 15], btype="band", fs=FS, output="sos")  # signal for R-peak detection
     return sos_main, sos_det
 
 
@@ -68,11 +70,11 @@ def filtfilt(sos, x, padlen=720):
         return np.array([], dtype=float)
     n = min(padlen, len(x) - 1)
     left = 2 * x[0] - x[n:0:-1]
-    right = 2 * x[-1] - x[-2:-(n + 2):-1]
+    right = 2 * x[-1] - x[-2 : -(n + 2) : -1]
     y = np.concatenate([left, x, right])
     y = sosfilt(sos, y)
     y = sosfilt(sos, y[::-1])[::-1]
-    return y[n:len(y) - n]
+    return y[n : len(y) - n]
 
 
 def butterworth_lowpass_sos(fs, cutoff=AA_CUTOFF, order=AA_ORDER):
@@ -102,20 +104,26 @@ def butterworth_lowpass_sos(fs, cutoff=AA_CUTOFF, order=AA_ORDER):
         q = 1.0 / (2.0 * math.sin(math.pi * (2 * i + 1) / (2.0 * order)))
         alpha = sin_w / (2.0 * q)
         a0 = 1.0 + alpha
-        sections.append([
-            (1.0 - cos_w) / 2.0 / a0,
-            (1.0 - cos_w) / a0,
-            (1.0 - cos_w) / 2.0 / a0,
-            1.0,
-            -2.0 * cos_w / a0,
-            (1.0 - alpha) / a0,
-        ])
+        sections.append(
+            [
+                (1.0 - cos_w) / 2.0 / a0,
+                (1.0 - cos_w) / a0,
+                (1.0 - cos_w) / 2.0 / a0,
+                1.0,
+                -2.0 * cos_w / a0,
+                (1.0 - alpha) / a0,
+            ]
+        )
     return np.array(sections, dtype=float)
 
 
-def sanitize_signal(x, fs, min_length=MIN_SAMPLES,
-                    max_bad_fraction=MAX_BAD_FRACTION,
-                    max_bad_gap_seconds=MAX_BAD_GAP_SECONDS):
+def sanitize_signal(
+    x,
+    fs,
+    min_length=MIN_SAMPLES,
+    max_bad_fraction=MAX_BAD_FRACTION,
+    max_bad_gap_seconds=MAX_BAD_GAP_SECONDS,
+):
     """Validate a raw signal and linearly interpolate scattered NaN / Inf samples.
 
     Raises SignalError (never returns a broken array) when the signal is empty or
@@ -126,7 +134,8 @@ def sanitize_signal(x, fs, min_length=MIN_SAMPLES,
     arr = np.asarray(x, dtype=float).ravel()
     if arr.size < min_length:
         raise SignalError(
-            "signal is too short (%d samples, at least %d needed)" % (arr.size, min_length))
+            "signal is too short (%d samples, at least %d needed)" % (arr.size, min_length)
+        )
 
     bad = ~np.isfinite(arr)
     n_bad = int(bad.sum())
@@ -134,8 +143,10 @@ def sanitize_signal(x, fs, min_length=MIN_SAMPLES,
         return arr
 
     if n_bad > max_bad_fraction * arr.size:
-        raise SignalError("%d of %d samples are NaN or infinite (%.1f%%), at most %.0f%% is allowed"
-                          % (n_bad, arr.size, 100.0 * n_bad / arr.size, 100.0 * max_bad_fraction))
+        raise SignalError(
+            "%d of %d samples are NaN or infinite (%.1f%%), at most %.0f%% is allowed"
+            % (n_bad, arr.size, 100.0 * n_bad / arr.size, 100.0 * max_bad_fraction)
+        )
 
     longest = run = 0
     for flag in bad:
@@ -143,8 +154,10 @@ def sanitize_signal(x, fs, min_length=MIN_SAMPLES,
         if run > longest:
             longest = run
     if longest / fs > max_bad_gap_seconds:
-        raise SignalError("a gap of %d corrupt samples (%.2f s) cannot be interpolated, "
-                          "at most %.1f s is allowed" % (longest, longest / fs, max_bad_gap_seconds))
+        raise SignalError(
+            "a gap of %d corrupt samples (%.2f s) cannot be interpolated, "
+            "at most %.1f s is allowed" % (longest, longest / fs, max_bad_gap_seconds)
+        )
 
     good = np.flatnonzero(~bad)
     arr = arr.copy()
@@ -187,7 +200,7 @@ def detect_rpeaks(xf, sos_det, fs=FS):
 
     # 5-point derivative, squaring, centered moving-window integration (about 150 ms)
     d = np.zeros(n)
-    d[2:n - 2] = (2 * det[4:] + det[3:n - 1] - det[1:n - 3] - 2 * det[:n - 4]) * fs / 8
+    d[2 : n - 2] = (2 * det[4:] + det[3 : n - 1] - det[1 : n - 3] - 2 * det[: n - 4]) * fs / 8
     sq = d * d
     half = int(0.15 * fs) // 2
     c = np.concatenate([[0.0], np.cumsum(sq)])
@@ -208,8 +221,7 @@ def detect_rpeaks(xf, sos_det, fs=FS):
     # a median too (robust to individual candidates).
     init_end = min(n, 8 * fs)
     block = 2 * fs
-    block_max = [float(np.max(mwi[i:min(i + block, init_end)]))
-                 for i in range(0, init_end, block)]
+    block_max = [float(np.max(mwi[i : min(i + block, init_end)])) for i in range(0, init_end, block)]
     block_max = [v for v in block_max if v > 0]
     spki = float(np.median(block_max)) if block_max else 0.0
     npki = float(np.median(mwi[:init_end])) if init_end > 0 else 0.0
@@ -217,9 +229,9 @@ def detect_rpeaks(xf, sos_det, fs=FS):
         npki = 0.5 * spki
     spki_ref = spki
 
-    accepted = []     # [position, height]
-    rejected = []     # [position, height]
-    rj = 0            # forward pointer into `rejected`, keeps search-back O(N) overall
+    accepted = []  # [position, height]
+    rejected = []  # [position, height]
+    rj = 0  # forward pointer into `rejected`, keeps search-back O(N) overall
     silence_thresh = int(2.5 * fs)
     decay_step = int(0.5 * fs)
     last_decay_pos = 0
@@ -270,7 +282,7 @@ def detect_rpeaks(xf, sos_det, fs=FS):
         thr = npki + 0.25 * (spki - npki)
         if h > thr:
             if accepted and ci - accepted[-1][0] < refr:
-                if h > accepted[-1][1]:            # keep the larger one inside the refractory period
+                if h > accepted[-1][1]:  # keep the larger one inside the refractory period
                     accepted[-1] = [ci, h]
                     last_decay_pos = ci
                 continue
@@ -333,11 +345,12 @@ def detect_rpeaks(xf, sos_det, fs=FS):
         out.append(p)
     return np.array(out, dtype=int)
 
+
 # ---------------------------------------------------------------------------
 # Beat features, Random Forest evaluation and the full reference pipeline
 # ---------------------------------------------------------------------------
-PRE, POST = 90, 110      # samples before / after each R-peak
-R = 90                   # position of the R-peak inside a beat window
+PRE, POST = 90, 110  # samples before / after each R-peak
+R = 90  # position of the R-peak inside a beat window
 
 
 def resample_linear(x, fs, target=FS):
@@ -364,28 +377,28 @@ def beat_features(beat, prev_rr, next_rr, med_rr):
     trough = x.min()
     p2p = peak - trough
     amp_r = x[R]
-    t_peak = int(np.argmax(x)) - R        # first index on ties
+    t_peak = int(np.argmax(x)) - R  # first index on ties
     t_trough = int(np.argmin(x)) - R
 
     thr = 0.3 * np.abs(x).max()
-    width = int(np.sum(np.abs(x[R - 40:R + 40]) > thr))
+    width = int(np.sum(np.abs(x[R - 40 : R + 40]) > thr))
 
     energy = float(np.sum(x * x))
     area = float(np.sum(np.abs(x)))
 
     dev = x - x.mean()
-    m2 = float(np.mean(dev ** 2))
-    m3 = float(np.mean(dev ** 3))
-    m4 = float(np.mean(dev ** 4))
-    sd = m2 ** 0.5
+    m2 = float(np.mean(dev**2))
+    m3 = float(np.mean(dev**3))
+    m4 = float(np.mean(dev**4))
+    sd = m2**0.5
     if m2 > 1e-12:
-        sk = m3 / m2 ** 1.5
-        ku = m4 / m2 ** 2 - 3.0
+        sk = m3 / m2**1.5
+        ku = m4 / m2**2 - 3.0
     else:
         sk = 0.0
         ku = 0.0
 
-    shape = x[::5] / (p2p + 1e-8)         # 40 values
+    shape = x[::5] / (p2p + 1e-8)  # 40 values
 
     rr_part = [prev_rr, next_rr, prev_rr / next_rr, prev_rr / med_rr, next_rr / med_rr]
     morph = [amp_r, peak, trough, p2p, t_peak, t_trough, width, energy, area, sd, sk, ku]
@@ -401,14 +414,15 @@ def export_forest(model, decimals=6):
         value = t.value[:, 0, :]
         proba = value / value.sum(axis=1, keepdims=True)
         leaf = t.children_left == -1
-        trees.append({
-            "feature": [-1 if lf else int(f) for f, lf in zip(t.feature, leaf)],
-            "threshold": [0.0 if lf else float(th) for th, lf in zip(t.threshold, leaf)],
-            "left": [int(v) for v in t.children_left],
-            "right": [int(v) for v in t.children_right],
-            "value": [np.round(p, decimals).tolist() if lf else None
-                      for p, lf in zip(proba, leaf)],
-        })
+        trees.append(
+            {
+                "feature": [-1 if lf else int(f) for f, lf in zip(t.feature, leaf)],
+                "threshold": [0.0 if lf else float(th) for th, lf in zip(t.threshold, leaf)],
+                "left": [int(v) for v in t.children_left],
+                "right": [int(v) for v in t.children_right],
+                "value": [np.round(p, decimals).tolist() if lf else None for p, lf in zip(proba, leaf)],
+            }
+        )
     return {"n_classes": 4, "trees": trees}
 
 
@@ -419,8 +433,10 @@ def forest_predict_proba(forest, x):
     if not np.all(np.isfinite(xr)):
         # NaN would compare False against every threshold and silently follow the
         # right branch of the tree, so refuse the input instead of guessing.
-        raise ValueError("beat features must be finite: NaN or Inf would silently "
-                         "turn into a right-branch decision in every tree")
+        raise ValueError(
+            "beat features must be finite: NaN or Inf would silently "
+            "turn into a right-branch decision in every tree"
+        )
     xr = xr.tolist()
     total = [0.0, 0.0, 0.0, 0.0]
     for t in forest["trees"]:
@@ -453,15 +469,21 @@ def export_hgb(model, weights, feature_names=None, decimals=6):
         for pred in it_trees:
             nd = pred.nodes
             is_leaf = [int(v) for v in nd["is_leaf"]]
-            cls_trees.append({
-                "feature": [-1 if lf else int(f) for f, lf in zip(nd["feature_idx"], is_leaf)],
-                # Keep full float64 thresholds so boosting split boundaries never drift.
-                "threshold": [0.0 if lf else float(th) for th, lf in zip(nd["num_threshold"], is_leaf)],
-                "left": [-1 if lf else int(l) for l, lf in zip(nd["left"], is_leaf)],
-                "right": [-1 if lf else int(r) for r, lf in zip(nd["right"], is_leaf)],
-                "value": [round(float(val), decimals) if lf else 0.0
-                          for val, lf in zip(nd["value"], is_leaf)],
-            })
+            cls_trees.append(
+                {
+                    "feature": [-1 if lf else int(f) for f, lf in zip(nd["feature_idx"], is_leaf)],
+                    # Keep full float64 thresholds so boosting split boundaries never drift.
+                    "threshold": [
+                        0.0 if lf else float(th) for th, lf in zip(nd["num_threshold"], is_leaf)
+                    ],
+                    "left": [-1 if lf else int(child) for child, lf in zip(nd["left"], is_leaf)],
+                    "right": [-1 if lf else int(r) for r, lf in zip(nd["right"], is_leaf)],
+                    "value": [
+                        round(float(val), decimals) if lf else 0.0
+                        for val, lf in zip(nd["value"], is_leaf)
+                    ],
+                }
+            )
         iters.append(cls_trees)
     return {
         "schema_version": 3,
@@ -544,7 +566,7 @@ def analyze_reference(sig, fs, cfg, model):
         p = int(peaks[k])
         if p - pre < 0 or p + post > len(sig_f):
             continue
-        beats.append(sig_f[p - pre:p + post])
+        beats.append(sig_f[p - pre : p + post])
         rr.append((int(peaks[k] - peaks[k - 1]), int(peaks[k + 1] - peaks[k])))
         used.append(p)
 
@@ -564,8 +586,7 @@ def analyze_reference(sig, fs, cfg, model):
     else:
         med = float(np.median([r[0] for r in rr]))
         proba = np.asarray(
-            [forest_predict_proba(model, beat_features(b, r[0], r[1], med))
-             for b, r in zip(beats, rr)],
+            [forest_predict_proba(model, beat_features(b, r[0], r[1], med)) for b, r in zip(beats, rr)],
             dtype=np.float64,
         )
     scores = effective_scores(proba, w)

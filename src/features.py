@@ -13,12 +13,15 @@ def rr_features(rr, g):
         m = g == rec
         med_rr[m] = np.median(prev_rr[m])
 
-    return np.column_stack([
-        prev_rr, next_rr,
-        prev_rr / next_rr,
-        prev_rr / med_rr,
-        next_rr / med_rr,
-    ])
+    return np.column_stack(
+        [
+            prev_rr,
+            next_rr,
+            prev_rr / next_rr,
+            prev_rr / med_rr,
+            next_rr / med_rr,
+        ]
+    )
 
 
 def morph_features(X):
@@ -32,28 +35,29 @@ def morph_features(X):
     t_trough = X.argmin(axis=1) - R
 
     thr = 0.3 * np.abs(X).max(axis=1, keepdims=True)
-    width = (np.abs(X[:, R - 40:R + 40]) > thr).sum(axis=1)
+    width = (np.abs(X[:, R - 40 : R + 40]) > thr).sum(axis=1)
 
-    energy = (X ** 2).sum(axis=1)
+    energy = (X**2).sum(axis=1)
     area = np.abs(X).sum(axis=1)
 
     # Population (biased) moments, computed here instead of scipy.stats so a flat
     # beat gives 0/0 where scipy returns NaN.  `src/portable.py` returns 0 there,
     # and the two implementations must agree feature for feature.
     dev = X - X.mean(axis=1, keepdims=True)
-    m2 = (dev ** 2).mean(axis=1)
-    m3 = (dev ** 3).mean(axis=1)
-    m4 = (dev ** 4).mean(axis=1)
+    m2 = (dev**2).mean(axis=1)
+    m3 = (dev**3).mean(axis=1)
+    m4 = (dev**4).mean(axis=1)
     sd = np.sqrt(m2)
     flat = m2 <= 1e-12
     safe = np.where(flat, 1.0, m2)
-    sk = np.where(flat, 0.0, m3 / safe ** 1.5)
-    ku = np.where(flat, 0.0, m4 / safe ** 2 - 3.0)
+    sk = np.where(flat, 0.0, m3 / safe**1.5)
+    ku = np.where(flat, 0.0, m4 / safe**2 - 3.0)
 
     shape = X[:, ::5] / (p2p[:, None] + 1e-8)
 
-    return np.column_stack([amp_r, peak, trough, p2p, t_peak, t_trough,
-                            width, energy, area, sd, sk, ku, shape])
+    return np.column_stack(
+        [amp_r, peak, trough, p2p, t_peak, t_trough, width, energy, area, sd, sk, ku, shape]
+    )
 
 
 def build_features(X, rr, g):

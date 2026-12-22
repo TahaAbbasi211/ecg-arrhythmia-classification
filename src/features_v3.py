@@ -12,7 +12,7 @@ FS = 360
 PRE = 90
 POST = 110
 BEAT_LEN = PRE + POST  # 200 samples
-R = PRE                # R-peak index inside a 200-sample beat window
+R = PRE  # R-peak index inside a 200-sample beat window
 EPS = 1e-8
 LOCAL_RR_HALF_WIN = 15
 
@@ -20,9 +20,9 @@ LOCAL_RR_HALF_WIN = 15
 # - P-wave / PR interval: ~222 ms to ~56 ms before the R-peak
 # - QRS complex: +/-83 ms around the R-peak
 # - T-wave / ST segment: ~69 ms to ~278 ms after the R-peak
-P_START, P_END = R - 80, R - 20      # [10 : 70]
+P_START, P_END = R - 80, R - 20  # [10 : 70]
 QRS_START, QRS_END = R - 30, R + 30  # [60 : 120]
-T_START, T_END = R + 25, R + 100     # [115 : 190]
+T_START, T_END = R + 25, R + 100  # [115 : 190]
 
 RHYTHM_NAMES = (
     "prev_rr_s",
@@ -208,7 +208,7 @@ def _morph_features(x_rec):
     t_trough = x_rec.argmin(axis=1) - R
 
     thr = 0.3 * np.abs(x_rec).max(axis=1, keepdims=True)
-    width = (np.abs(x_rec[:, R - 40:R + 40]) > thr).sum(axis=1)
+    width = (np.abs(x_rec[:, R - 40 : R + 40]) > thr).sum(axis=1)
 
     energy = (x_rec * x_rec).sum(axis=1)
     area = np.abs(x_rec).sum(axis=1)
@@ -220,15 +220,28 @@ def _morph_features(x_rec):
     sd = np.sqrt(m2)
     flat = m2 <= 1e-12
     safe_m2 = np.where(flat, 1.0, m2)
-    sk = np.where(flat, 0.0, m3 / (safe_m2 ** 1.5))
+    sk = np.where(flat, 0.0, m3 / (safe_m2**1.5))
     ku = np.where(flat, 0.0, m4 / (safe_m2 * safe_m2) - 3.0)
 
     shape = x_rec[:, ::5] / (p2p[:, None] + EPS)
 
-    return np.column_stack([
-        amp_r, peak, trough, p2p, t_peak, t_trough,
-        width, energy, area, sd, sk, ku, shape,
-    ])
+    return np.column_stack(
+        [
+            amp_r,
+            peak,
+            trough,
+            p2p,
+            t_peak,
+            t_trough,
+            width,
+            energy,
+            area,
+            sd,
+            sk,
+            ku,
+            shape,
+        ]
+    )
 
 
 def _segment_corr_and_rms(seg, tpl_seg):
@@ -271,10 +284,19 @@ def _template_and_pt_features(x_rec, template):
     corr_t, rms_t = _segment_corr_and_rms(seg_t, tpl_t)
     corr_full, rms_full = _segment_corr_and_rms(x_rec, template)
 
-    tpl_out = np.column_stack([
-        corr_p, rms_p, corr_qrs, rms_qrs, corr_t, rms_t, corr_full, rms_full,
-        corr_qrs - corr_p,
-    ])
+    tpl_out = np.column_stack(
+        [
+            corr_p,
+            rms_p,
+            corr_qrs,
+            rms_qrs,
+            corr_t,
+            rms_t,
+            corr_full,
+            rms_full,
+            corr_qrs - corr_p,
+        ]
+    )
 
     e_p = (seg_p * seg_p).sum(axis=1)
     e_qrs = (seg_qrs * seg_qrs).sum(axis=1)
@@ -285,17 +307,19 @@ def _template_and_pt_features(x_rec, template):
     p_peak_pos = (P_START + seg_p.argmax(axis=1) - R).astype(np.float64)
     t_max = seg_t.max(axis=1)
 
-    pt_out = np.column_stack([
-        e_p / (e_qrs + EPS),
-        e_t / (e_qrs + EPS),
-        p_max,
-        p_min,
-        p_peak_pos,
-        p_max - float(np.max(tpl_p)),
-        p_min - float(np.min(tpl_p)),
-        t_max,
-        t_max - float(np.max(tpl_t)),
-    ])
+    pt_out = np.column_stack(
+        [
+            e_p / (e_qrs + EPS),
+            e_t / (e_qrs + EPS),
+            p_max,
+            p_min,
+            p_peak_pos,
+            p_max - float(np.max(tpl_p)),
+            p_min - float(np.min(tpl_p)),
+            t_max,
+            t_max - float(np.max(tpl_t)),
+        ]
+    )
     return tpl_out, pt_out
 
 

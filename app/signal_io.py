@@ -180,8 +180,7 @@ def describe_columns(frame):
         raise ValueError("that file only holds a time axis, no ECG values")
 
     monotonic = [
-        column for column in remaining
-        if _looks_like_time_values(frame[column].to_numpy(dtype=float))
+        column for column in remaining if _looks_like_time_values(frame[column].to_numpy(dtype=float))
     ]
     non_monotonic = [column for column in remaining if column not in set(monotonic)]
     if non_monotonic:

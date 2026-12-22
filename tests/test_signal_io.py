@@ -21,13 +21,13 @@ from app.signal_io import (
 
 def test_a_header_named_t_is_a_time_axis_but_voltage_is_not():
     # A single 't' would also match 'voltage' or 'rate' with substring rules.
-    assert looks_like_time('t', np.array([0.0, 0.02, 0.05]))
-    assert not looks_like_time('voltage', np.array([0.0, 0.02, 0.05]))
-    assert not looks_like_time('rate', np.array([0.0, 0.02, 0.05]))
-    frame = read_signal_frame('voltage,value\n0.9,1\n0.1,2\n0.05,3\n')
+    assert looks_like_time("t", np.array([0.0, 0.02, 0.05]))
+    assert not looks_like_time("voltage", np.array([0.0, 0.02, 0.05]))
+    assert not looks_like_time("rate", np.array([0.0, 0.02, 0.05]))
+    frame = read_signal_frame("voltage,value\n0.9,1\n0.1,2\n0.05,3\n")
     candidates, time_name = describe_columns(frame)
-    assert time_name == 'value'
-    assert candidates == ['voltage']
+    assert time_name == "value"
+    assert candidates == ["voltage"]
 
 
 def test_decode_uploaded_handles_bom_and_latin1():

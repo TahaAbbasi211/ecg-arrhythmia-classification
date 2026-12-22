@@ -9,6 +9,7 @@ Usage:
     python scripts/evaluate_ds2.py --scipy            # scipy + wfdb XQRS reference
     python scripts/evaluate_ds2.py --json out.json    # also write machine-readable results
 """
+
 import argparse
 import json
 import os
@@ -31,8 +32,30 @@ from sklearn.metrics import (  # noqa: E402
 from src.pipeline import AAMI_MAP, CLASSES, analyze, analyze_portable, load_model  # noqa: E402
 
 DATA_DIR = os.path.join(ROOT, "data", "mitdb")
-DS2 = [100, 103, 105, 111, 113, 117, 121, 123, 200, 202, 210,
-       212, 213, 214, 219, 221, 222, 228, 231, 232, 233, 234]
+DS2 = [
+    100,
+    103,
+    105,
+    111,
+    113,
+    117,
+    121,
+    123,
+    200,
+    202,
+    210,
+    212,
+    213,
+    214,
+    219,
+    221,
+    222,
+    228,
+    231,
+    232,
+    233,
+    234,
+]
 
 
 def match_peaks_1to1(a_samples, det_peaks, tolerance=36):
@@ -67,7 +90,8 @@ def match_peaks_1to1(a_samples, det_peaks, tolerance=36):
 def summarize_classification(y_true, y_pred):
     """Compute per-class metrics, NSV macro F1, accuracy, EC57 VEB/SVEB stats, and 4x4 CM."""
     precision, recall, f1, support = precision_recall_fscore_support(
-        y_true, y_pred, labels=[0, 1, 2, 3], zero_division=0)
+        y_true, y_pred, labels=[0, 1, 2, 3], zero_division=0
+    )
     macro = float(f1_score(y_true, y_pred, labels=[0, 1, 2], average="macro", zero_division=0))
     acc = float(np.mean(np.asarray(y_true) == np.asarray(y_pred))) if y_true else 0.0
     cm = confusion_matrix(y_true, y_pred, labels=[0, 1, 2, 3]).tolist()
@@ -164,36 +188,63 @@ def evaluate(fn, bundle, records=DS2, tolerance=36):
 
 def report(result, name):
     print("=" * 24, name)
-    print("annotated:", result["annotated"], "| detected:", result["detected"],
-          "| matched (1:1):", result["matched"])
-    print("detector sensitivity:", round(result["sensitivity"], 4),
-          "| positive predictivity:", round(result["positive_predictivity"], 4))
+    print(
+        "annotated:",
+        result["annotated"],
+        "| detected:",
+        result["detected"],
+        "| matched (1:1):",
+        result["matched"],
+    )
+    print(
+        "detector sensitivity:",
+        round(result["sensitivity"], 4),
+        "| positive predictivity:",
+        round(result["positive_predictivity"], 4),
+    )
     print("offset percentiles 5/50/95:", result["offset_percentiles_5_50_95"])
-    print(classification_report(result["y_true"], result["y_pred"], labels=[0, 1, 2, 3],
-                                target_names=CLASSES, digits=3, zero_division=0))
+    print(
+        classification_report(
+            result["y_true"],
+            result["y_pred"],
+            labels=[0, 1, 2, 3],
+            target_names=CLASSES,
+            digits=3,
+            zero_division=0,
+        )
+    )
     print("confusion matrix (rows=true N,S,V,F | cols=pred N,S,V,F):")
     for lbl, row in zip(CLASSES, result["confusion_matrix"]):
         print(f"  {lbl}: {row}")
     ec = result["aami_ec57"]
-    print(f"AAMI EC57: VEB Sens={ec['VEB_sensitivity']:.3f} P+={ec['VEB_ppv']:.3f} | "
-          f"SVEB Sens={ec['SVEB_sensitivity']:.3f} P+={ec['SVEB_ppv']:.3f}")
-    print("macro F1 (N,S,V):", round(result["macro_f1"], 3),
-          "| accuracy:", round(result["accuracy"], 4))
+    print(
+        f"AAMI EC57: VEB Sens={ec['VEB_sensitivity']:.3f} P+={ec['VEB_ppv']:.3f} | "
+        f"SVEB Sens={ec['SVEB_sensitivity']:.3f} P+={ec['SVEB_ppv']:.3f}"
+    )
+    print("macro F1 (N,S,V):", round(result["macro_f1"], 3), "| accuracy:", round(result["accuracy"], 4))
     ex = result["excl_rec_232"]
-    print(f"excl. record 232 ({ex['beats']} beats): "
-          f"S F1={ex['per_class']['S']['f1']:.3f} "
-          f"(P={ex['per_class']['S']['precision']:.3f}, R={ex['per_class']['S']['recall']:.3f}) | "
-          f"Macro F1={ex['macro_f1']:.3f} | Acc={ex['accuracy']:.4f}")
+    print(
+        f"excl. record 232 ({ex['beats']} beats): "
+        f"S F1={ex['per_class']['S']['f1']:.3f} "
+        f"(P={ex['per_class']['S']['precision']:.3f}, R={ex['per_class']['S']['recall']:.3f}) | "
+        f"Macro F1={ex['macro_f1']:.3f} | Acc={ex['accuracy']:.4f}"
+    )
     slowest = sorted(result["per_record"].items(), key=lambda kv: -kv[1]["seconds"])[:3]
     print("slowest records:", [(r, v["seconds"]) for r, v in slowest])
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("--scipy", action="store_true",
-                    help="evaluate the scipy + wfdb XQRS reference instead of the portable pipeline")
-    ap.add_argument("--model", default=None,
-                    help="path to model JSON or joblib bundle (defaults to export/ecg_model_v3.json)")
+    ap.add_argument(
+        "--scipy",
+        action="store_true",
+        help="evaluate the scipy + wfdb XQRS reference instead of the portable pipeline",
+    )
+    ap.add_argument(
+        "--model",
+        default=None,
+        help="path to model JSON or joblib bundle (defaults to export/ecg_model_v3.json)",
+    )
     ap.add_argument("--json", help="write the results to this JSON file")
     ap.add_argument("--records", nargs="*", type=int, default=DS2)
     args = ap.parse_args()

@@ -52,14 +52,14 @@ def test_scattered_nan_and_inf_are_interpolated():
 
 def test_more_than_five_percent_bad_is_rejected():
     x = np.zeros(1000)
-    x[:60] = np.nan   # 6% of the file
+    x[:60] = np.nan  # 6% of the file
     with pytest.raises(portable.SignalError, match="at most"):
         portable.sanitize_signal(x, 360)
 
 
 def test_a_long_gap_is_rejected_even_when_the_total_is_small():
     x = np.zeros(36000)
-    x[1000:1300] = np.nan   # 0.83 s, under 1% of the file
+    x[1000:1300] = np.nan  # 0.83 s, under 1% of the file
     with pytest.raises(portable.SignalError, match="gap"):
         portable.sanitize_signal(x, 360)
 
@@ -234,9 +234,11 @@ def test_golden_vectors_match_the_reference_pipeline(root, vectors):
         assert list(portable.detect_rpeaks(filtered, sos_det)) == detected, name
 
         pos = {int(p): k for k, p in enumerate(detected)}
-        beats = [filtered[p - portable.PRE:p + portable.POST] for p in case["used_peaks"]]
-        rr = [[detected[pos[p]] - detected[pos[p] - 1], detected[pos[p] + 1] - detected[pos[p]]]
-              for p in case["used_peaks"]]
+        beats = [filtered[p - portable.PRE : p + portable.POST] for p in case["used_peaks"]]
+        rr = [
+            [detected[pos[p]] - detected[pos[p] - 1], detected[pos[p] + 1] - detected[pos[p]]]
+            for p in case["used_peaks"]
+        ]
         feats_all = features_v3.extract_recording_features_v3(beats, rr, fs=360)
         for idx_pos, beat_idx in enumerate(case["feature_indices"]):
             expected_f = np.asarray(case["features"][idx_pos], dtype=np.float64)

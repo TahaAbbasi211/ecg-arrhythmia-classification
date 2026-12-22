@@ -50,7 +50,6 @@ def get_model():
     return load_model(MODEL_PATH)
 
 
-@st.cache_data(show_spinner=False)
 def run_analysis(sig, fs):
     return analyze_portable(sig, fs, get_model())
 
@@ -101,12 +100,14 @@ if source == "Sample record":
     signal_column = st.sidebar.selectbox("ECG column", candidates)
     raw_values = frame[signal_column].to_numpy(dtype=float)
 else:
-    fs = int(st.sidebar.number_input("Sampling rate (Hz)", min_value=10,
-                                     max_value=2000, value=360, step=1))
+    fs = int(
+        st.sidebar.number_input("Sampling rate (Hz)", min_value=10, max_value=2000, value=360, step=1)
+    )
     st.sidebar.selectbox("Input unit", list(UNIT_FACTORS), key="sig_unit")
     invert = st.sidebar.checkbox("Invert polarity", value=False)
-    up = st.sidebar.file_uploader("CSV with one column of ECG samples, or (time, ecg)",
-                                  type=["csv", "txt"])
+    up = st.sidebar.file_uploader(
+        "CSV with one column of ECG samples, or (time, ecg)", type=["csv", "txt"]
+    )
     if up is None:
         st.info("Upload a CSV file to start.")
         st.stop()
@@ -120,8 +121,7 @@ else:
 
     signal_column = st.sidebar.selectbox("ECG column", candidates)
     if time_column is not None:
-        column_note = "Using the ECG column %s (time column %s ignored)." % (
-            signal_column, time_column)
+        column_note = "Using the ECG column %s (time column %s ignored)." % (signal_column, time_column)
     else:
         column_note = "Using the ECG column %s." % signal_column
     raw_values = frame[signal_column].to_numpy(dtype=float)
@@ -163,8 +163,7 @@ if amplitude < LOW_AMPLITUDE and unit != UNIT_VOLTS:
         "The filtered signal spans only %.3f units. Model classification is now "
         "scale-invariant, so beat predictions remain unchanged, but the file may "
         "be in volts rather than millivolts (a normal ECG spans about 1 mV); "
-        "selecting the right unit ensures an accurate mV vertical axis on the plot."
-        % amplitude
+        "selecting the right unit ensures an accurate mV vertical axis on the plot." % amplitude
     )
     st.button("Treat the input as volts (x1000)", on_click=_set_unit, args=(UNIT_VOLTS,))
 elif amplitude > HIGH_AMPLITUDE and unit != UNIT_MICROVOLTS:
@@ -172,11 +171,9 @@ elif amplitude > HIGH_AMPLITUDE and unit != UNIT_MICROVOLTS:
         "The filtered signal spans %.0f units. Model classification is now "
         "scale-invariant, so beat predictions remain unchanged, but the file may "
         "be in microvolts or raw ADC counts rather than millivolts; selecting the "
-        "right unit ensures an accurate mV vertical axis on the plot."
-        % amplitude
+        "right unit ensures an accurate mV vertical axis on the plot." % amplitude
     )
-    st.button("Treat the input as microvolts (x0.001)",
-              on_click=_set_unit, args=(UNIT_MICROVOLTS,))
+    st.button("Treat the input as microvolts (x0.001)", on_click=_set_unit, args=(UNIT_MICROVOLTS,))
 
 if len(peaks) == 0:
     st.warning("No heartbeats could be detected in this signal.")
@@ -211,12 +208,17 @@ ax.plot(t, sig_f[i0:i1], lw=1, color="#333")
 in_win = (peaks >= i0) & (peaks < i1)
 for c in ["N", "S", "V"]:
     sel = in_win & (labels == c)
-    ax.scatter(peaks[sel] / fs_, sig_f[peaks[sel]], s=40, color=COLORS[c],
-               label="%s - %s" % (c, NAMES[c]), zorder=3)
+    ax.scatter(
+        peaks[sel] / fs_,
+        sig_f[peaks[sel]],
+        s=40,
+        color=COLORS[c],
+        label="%s - %s" % (c, NAMES[c]),
+        zorder=3,
+    )
 ax.set_xlabel("Time (s)")
 ax.set_ylabel("Amplitude (mV)")
-ax.legend(loc="lower center", bbox_to_anchor=(0.5, 1.02), ncol=3,
-          fontsize=8, frameon=False)
+ax.legend(loc="lower center", bbox_to_anchor=(0.5, 1.02), ncol=3, fontsize=8, frameon=False)
 st.pyplot(fig)
 plt.close(fig)
 
@@ -229,11 +231,13 @@ with left:
 with right:
     st.subheader("Detected S and V beats")
     st.caption("`score`: relative model score, uncalibrated.")
-    beats = pd.DataFrame({
-        "time (s)": np.round(peaks / fs_, 2),
-        "class": labels,
-        "score": np.round(scores[np.arange(len(pred)), pred], 2),
-    })
+    beats = pd.DataFrame(
+        {
+            "time (s)": np.round(peaks / fs_, 2),
+            "class": labels,
+            "score": np.round(scores[np.arange(len(pred)), pred], 2),
+        }
+    )
     st.dataframe(beats[beats["class"] != "N"], height=250, **_stretch_width_kwargs())
 
 with st.expander("About this model"):

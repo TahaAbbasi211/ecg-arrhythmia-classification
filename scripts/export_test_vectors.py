@@ -47,7 +47,7 @@ def build_cases(bundle, cfg, model):
     for rec, start_s, dur_s in CASES:
         record = wfdb.rdrecord(os.path.join(DATA_DIR, str(rec)))
         sig = record.p_signal[:, record.sig_name.index("MLII")]
-        seg = np.round(sig[start_s * 360:(start_s + dur_s) * 360], 4)
+        seg = np.round(sig[start_s * 360 : (start_s + dur_s) * 360], 4)
 
         a = analyze_portable(seg, 360, bundle)
         b = portable.analyze_reference(seg, 360, cfg, model)
@@ -65,12 +65,12 @@ def build_cases(bundle, cfg, model):
         beats, rr = [], []
         for p in b["peaks"]:
             k = pos[int(p)]
-            beats.append(sig_f[int(p) - 90:int(p) + 110])
+            beats.append(sig_f[int(p) - 90 : int(p) + 110])
             rr.append([int(all_peaks[k] - all_peaks[k - 1]), int(all_peaks[k + 1] - all_peaks[k])])
         feats_all = features_v3.extract_recording_features_v3(beats, rr, fs=360)
 
         sig_f_rounded = np.round(sig_f, 12)
-        beats_rounded = [sig_f_rounded[int(p) - 90:int(p) + 110] for p in b["peaks"]]
+        beats_rounded = [sig_f_rounded[int(p) - 90 : int(p) + 110] for p in b["peaks"]]
         feats_rounded = features_v3.extract_recording_features_v3(beats_rounded, rr, fs=360)
         if np.max(np.abs(feats_all - feats_rounded)) >= 1e-10:
             raise SystemExit("record %s: filtered signal rounding drifted features >= 1e-10" % rec)
@@ -89,9 +89,17 @@ def build_cases(bundle, cfg, model):
             "feature_proba": [np.round(b["proba"][idx], 10).tolist() for idx in feat_indices],
             "feature_scores": [np.round(b["scores"][idx], 10).tolist() for idx in feat_indices],
         }
-        print(rec, "| samples:", len(seg), "| beats:", len(b["peaks"]),
-              "| key_feats:", len(feat_indices),
-              "| classes N/S/V/F:", np.bincount(b["pred"], minlength=4).tolist())
+        print(
+            rec,
+            "| samples:",
+            len(seg),
+            "| beats:",
+            len(b["peaks"]),
+            "| key_feats:",
+            len(feat_indices),
+            "| classes N/S/V/F:",
+            np.bincount(b["pred"], minlength=4).tolist(),
+        )
 
     # Build scale-invariance verification case (Volts 0.001x, mV 1x, uV 1000x) on record_200_100s.
     base = cases["record_200_100s"]
@@ -105,7 +113,7 @@ def build_cases(bundle, cfg, model):
         bts, rrs = [], []
         for p in res_dict["peaks"]:
             k = pk_pos[int(p)]
-            bts.append(sf[int(p) - 90:int(p) + 110])
+            bts.append(sf[int(p) - 90 : int(p) + 110])
             rrs.append([int(pk_all[k] - pk_all[k - 1]), int(pk_all[k + 1] - pk_all[k])])
         return features_v3.extract_recording_features_v3(bts, rrs, fs=360)
 
@@ -114,15 +122,20 @@ def build_cases(bundle, cfg, model):
     max_proba_diffs = {}
     for scale_label, factor in [("0.001", 0.001), ("1.0", 1.0), ("1000.0", 1000.0)]:
         res_s = portable.analyze_reference(seg_1x * factor, 360, cfg, model)
-        if not (np.array_equal(res_s["peaks"], ref_1x["peaks"]) and np.array_equal(res_s["pred"], ref_1x["pred"])):
+        if not (
+            np.array_equal(res_s["peaks"], ref_1x["peaks"])
+            and np.array_equal(res_s["pred"], ref_1x["pred"])
+        ):
             raise SystemExit("scale %s broke peak/pred invariance" % scale_label)
         feats_s = _extract_feats(res_s)
         f_diff = float(np.max(np.abs(feats_s - feats_1x)))
         p_diff = float(np.max(np.abs(res_s["proba"] - ref_1x["proba"])))
         s_diff = float(np.max(np.abs(res_s["scores"] - ref_1x["scores"])))
         if f_diff >= 1e-9 or p_diff >= 1e-6 or s_diff >= 1e-6:
-            raise SystemExit("scale %s exceeded invariance tolerances: f=%.2e p=%.2e s=%.2e"
-                             % (scale_label, f_diff, p_diff, s_diff))
+            raise SystemExit(
+                "scale %s exceeded invariance tolerances: f=%.2e p=%.2e s=%.2e"
+                % (scale_label, f_diff, p_diff, s_diff)
+            )
         max_feat_diffs[scale_label] = f_diff
         max_proba_diffs[scale_label] = p_diff
 
@@ -141,8 +154,9 @@ def build_cases(bundle, cfg, model):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("--check", action="store_true",
-                    help="only verify that the vectors on disk still match")
+    ap.add_argument(
+        "--check", action="store_true", help="only verify that the vectors on disk still match"
+    )
     args = ap.parse_args()
 
     bundle = load_model()

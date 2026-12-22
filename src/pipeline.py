@@ -1,3 +1,5 @@
+import hashlib
+from pathlib import Path
 import json
 import os
 from math import gcd
@@ -6,14 +8,14 @@ import numpy as np
 
 from src import portable
 from src.features import build_features
-from src.features_v3 import extract_recording_features_v3
+from src.features_v3 import FEATURE_NAMES, extract_recording_features_v3
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DEFAULT_MODEL = os.path.join("export", "ecg_model_v3.json")
 DEFAULT_CONFIG = os.path.join("export", "ecg_config.json")
 
-TARGET_FS = 360          # sampling rate the model was trained on
-PRE, POST = 90, 110      # samples before / after each R-peak
+TARGET_FS = 360  # sampling rate the model was trained on
+PRE, POST = 90, 110  # samples before / after each R-peak
 CLASSES = ["N", "S", "V", "F"]
 
 # F (fusion) beats are not predicted: 372 of 414 DS1 training F beats come from a
@@ -23,11 +25,21 @@ CLASSES = ["N", "S", "V", "F"]
 DECISION_WEIGHTS = np.array([1.0, 0.25, 0.5, 0.0])
 
 AAMI_MAP = {
-    "N": "N", "L": "N", "R": "N", "e": "N", "j": "N",
-    "A": "S", "a": "S", "J": "S", "S": "S",
-    "V": "V", "E": "V",
+    "N": "N",
+    "L": "N",
+    "R": "N",
+    "e": "N",
+    "j": "N",
+    "A": "S",
+    "a": "S",
+    "J": "S",
+    "S": "S",
+    "V": "V",
+    "E": "V",
     "F": "F",
-    "/": "Q", "f": "Q", "Q": "Q",
+    "/": "Q",
+    "f": "Q",
+    "Q": "Q",
 }
 
 
@@ -51,6 +63,44 @@ def _load_sos(path=None):
     )
 
 
+def validate_model(model):
+    required = dict(
+        kind="hgb",
+        schema_version=3,
+        feature_names=list(FEATURE_NAMES),
+        feature_count=len(FEATURE_NAMES),
+        classes=[0, 1, 2],
+        n_classes=4,
+        decision_weights=DECISION_WEIGHTS.tolist(),
+    )
+    for key, value in required.items():
+        if model.get(key) != value:
+            raise ValueError(f"Incompatible v3 {key}")
+    if (
+        len(model.get("baseline", [])) != 3
+        or not np.isfinite(model["baseline"]).all()
+        or not model.get("iterations")
+    ):
+        raise ValueError("Invalid HGB baseline or iterations")
+    for trees in model["iterations"]:
+        if len(trees) != 3:
+            raise ValueError("Expected three trees per iteration")
+        for t in trees:
+            n = len(t["left"])
+            if (
+                not n
+                or any(len(t[k]) != n for k in ("right", "feature", "threshold", "value"))
+                or not np.isfinite([t["threshold"], t["value"]]).all()
+            ):
+                raise ValueError("Invalid tree arrays")
+            for i, (lft, rgt, f) in enumerate(zip(t["left"], t["right"], t["feature"])):
+                if not all(type(j) is int for j in (lft, rgt, f)) or (
+                    (lft, rgt, f) != (-1, -1, -1)
+                    and not (i < lft < n and i < rgt < n and 0 <= f < len(FEATURE_NAMES))
+                ):
+                    raise ValueError("Invalid tree node")
+
+
 def load_model(path=None):
     """Load the v3.1 JSON model bundle or a legacy joblib bundle.
 
@@ -62,6 +112,7 @@ def load_model(path=None):
     if str(path).lower().endswith(".json"):
         with open(path, encoding="utf-8") as handle:
             payload = json.load(handle)
+        validate_model(payload)
         return {
             "kind": payload.get("kind", "hgb"),
             "schema_version": payload.get("schema_version", 3),
@@ -74,9 +125,36 @@ def load_model(path=None):
             "classes": list(payload.get("classes", [0, 1, 2])),
             "path": path,
         }
-    import joblib
+    # Preserve the old call signature without executing a pickle.
+    trusted = Path(ROOT) / "models/ecg_rf_small.joblib"
+    if Path(path).resolve() != trusted or hashlib.sha256(trusted.read_bytes()).hexdigest() != LEGACY_SHA:
+        raise ValueError("Only the original project legacy asset is supported")
+    return {
+        "model": LegacyForest(),
+        "decision_weights": np.array([1.0, 2.0, 1.0, 0.0]),
+        "classes": CLASSES,
+    }
 
-    return joblib.load(path)
+
+LEGACY_SHA = "38c15f041ad83fc2fff3d7170206797b338958181316ecacae60523399eb204c"
+
+
+class LegacyForest:
+    n_features_in_ = 57
+    classes_ = np.arange(4)
+
+    def __init__(self):
+        raw = (Path(ROOT) / "export/ecg_forest.json").read_bytes()
+        if (
+            hashlib.sha256(raw).hexdigest()
+            != "c9109bb35fbf77cf83576b41b7aae3acdb81c5aab6b3dfde5b6a2944c113d28d"
+        ):
+            raise ValueError("Legacy forest checksum mismatch")
+        self.forest = json.loads(raw)
+        self.n_estimators = len(self.forest["trees"])
+
+    def predict_proba(self, rows):
+        return np.array([portable.forest_predict_proba(self.forest, row) for row in rows])
 
 
 def bandpass(sig, fs, low=0.5, high=40, order=3):
@@ -120,7 +198,7 @@ def _classify(sig_f, peaks, bundle):
         p = int(peaks[k])
         if p - PRE < 0 or p + POST > len(sig_f):
             continue
-        X.append(sig_f[p - PRE:p + POST])
+        X.append(sig_f[p - PRE : p + POST])
         rr.append([int(peaks[k] - peaks[k - 1]), int(peaks[k + 1] - peaks[k])])
         used.append(p)
 
@@ -136,7 +214,9 @@ def _classify(sig_f, peaks, bundle):
         proba = np.asarray([portable.hgb_predict_proba(model_obj, row) for row in F], dtype=np.float64)
     elif isinstance(model_obj, dict) and "trees" in model_obj:
         F = build_features(X, rr, np.zeros(len(X), dtype=int))
-        proba = np.asarray([portable.forest_predict_proba(model_obj, row) for row in F], dtype=np.float64)
+        proba = np.asarray(
+            [portable.forest_predict_proba(model_obj, row) for row in F], dtype=np.float64
+        )
     else:
         n_in = getattr(model_obj, "n_features_in_", 57)
         if n_in == 84:

@@ -1,0 +1,23 @@
+[project]
+name = "biovanta-ecg"
+version = "4.1.0.dev0"
+requires-python = ">=3.11,<3.14"
+dependencies = ["numpy>=1.26,<3"]
+
+[dependency-groups]
+web = ["streamlit>=1.45", "pandas>=2.1", "matplotlib>=3.8"]
+train = ["wfdb>=4.3.1", "scikit-learn>=1.6,<2", "scipy>=1.11", "threadpoolctl>=3"]
+dev = ["pytest>=8", "ruff>=0.14", {include-group="web"}, {include-group="train"}]
+deep = ["torch>=2.6"]
+explain = ["matplotlib>=3.8"]
+legacy = ["scikit-learn==1.6.1","numpy==2.2.6","joblib==1.5.2","scipy==1.15.3"]
+
+[tool.uv]
+package = false
+conflicts = [[{group="legacy"},{group="dev"}], [{group="legacy"},{group="train"}]]
+
+[tool.ruff]
+line-length = 105
+extend-exclude = ["notebooks"]
+[tool.ruff.lint]
+select = ["E4","E7","E9","F"]

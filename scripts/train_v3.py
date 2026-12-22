@@ -42,7 +42,6 @@ from sklearn.ensemble import (  # noqa: E402
 )
 from sklearn.metrics import (  # noqa: E402
     accuracy_score,
-    classification_report,
     f1_score,
     precision_recall_fscore_support,
 )
@@ -58,18 +57,72 @@ from src import features_v3, portable  # noqa: E402
 
 DATA_DIR = os.path.join(ROOT, "data", "mitdb")
 PACED_RECORDS = (102, 104, 107, 217)
-DS1 = [101, 106, 108, 109, 112, 114, 115, 116, 118, 119, 122, 124,
-       201, 203, 205, 207, 208, 209, 215, 220, 223, 230]
-DS2 = [100, 103, 105, 111, 113, 117, 121, 123, 200, 202, 210, 212,
-       213, 214, 219, 221, 222, 228, 231, 232, 233, 234]
+DS1 = [
+    101,
+    106,
+    108,
+    109,
+    112,
+    114,
+    115,
+    116,
+    118,
+    119,
+    122,
+    124,
+    201,
+    203,
+    205,
+    207,
+    208,
+    209,
+    215,
+    220,
+    223,
+    230,
+]
+DS2 = [
+    100,
+    103,
+    105,
+    111,
+    113,
+    117,
+    121,
+    123,
+    200,
+    202,
+    210,
+    212,
+    213,
+    214,
+    219,
+    221,
+    222,
+    228,
+    231,
+    232,
+    233,
+    234,
+]
 
 CLASSES = ["N", "S", "V", "F"]
 AAMI_ALL = {
-    "N": "N", "L": "N", "R": "N", "e": "N", "j": "N",
-    "A": "S", "a": "S", "J": "S", "S": "S",
-    "V": "V", "E": "V",
+    "N": "N",
+    "L": "N",
+    "R": "N",
+    "e": "N",
+    "j": "N",
+    "A": "S",
+    "a": "S",
+    "J": "S",
+    "S": "S",
+    "V": "V",
+    "E": "V",
     "F": "F",
-    "/": "Q", "f": "Q", "Q": "Q",
+    "/": "Q",
+    "f": "Q",
+    "Q": "Q",
 }
 FS = 360
 PRE, POST = 90, 110
@@ -89,11 +142,11 @@ def fast_filtfilt_sos(sos, x, padlen=720):
         return np.array([], dtype=float)
     n = min(padlen, len(arr) - 1)
     left = 2.0 * arr[0] - arr[n:0:-1]
-    right = 2.0 * arr[-1] - arr[-2:-(n + 2):-1]
+    right = 2.0 * arr[-1] - arr[-2 : -(n + 2) : -1]
     y = np.concatenate([left, arr, right])
     y = scipy_sosfilt(sos, y)
     y = scipy_sosfilt(sos, y[::-1])[::-1]
-    return y[n:len(y) - n]
+    return y[n : len(y) - n]
 
 
 def load_mitdb_split(records):
@@ -116,7 +169,7 @@ def load_mitdb_split(records):
                 continue
             if labels[k] == "Q":
                 continue
-            X_rec.append(sig[p - PRE:p + POST])
+            X_rec.append(sig[p - PRE : p + POST])
             y_rec.append(CLASSES.index(labels[k]))
             rr_rec.append([int(samples[k] - samples[k - 1]), int(samples[k + 1] - samples[k])])
             s_rec.append(p)
@@ -163,6 +216,7 @@ def verify_split_integrity(X_train, y_train, rr_train, g_train, X_test, y_test, 
 # Feature matrix helpers
 # ---------------------------------------------------------------------------
 
+
 def build_ablation_matrices(X, rr, g):
     """Construct ablation feature matrices for a single data split (no cross-split leakage)."""
     F_v21 = features_v2.build_features(X, rr, g)
@@ -192,6 +246,7 @@ def make_clip_groups(g, samples, clip_seconds):
 # ---------------------------------------------------------------------------
 # Metrics & OOF decision weight tuning
 # ---------------------------------------------------------------------------
+
 
 def compute_metrics(y_true, y_pred):
     """Compute per-class precision/recall/F1, NSV macro F1, 4-class macro F1, and accuracy."""
@@ -309,11 +364,18 @@ def evaluate_oof_folds(oof, y, g, folds):
 # Candidate model builders + fold-safe training + portable JSON export/inference
 # ---------------------------------------------------------------------------
 
+
 class ScaledMLP:
     """Wrapper binding a fold-local StandardScaler, optional minority oversampling, and MLP."""
 
-    def __init__(self, hidden_layer_sizes=(64, 32), alpha=1e-2, max_iter=50,
-                 oversample_ratio=0.0, random_state=SEED):
+    def __init__(
+        self,
+        hidden_layer_sizes=(64, 32),
+        alpha=1e-2,
+        max_iter=50,
+        oversample_ratio=0.0,
+        random_state=SEED,
+    ):
         self.hidden_layer_sizes = hidden_layer_sizes
         self.alpha = alpha
         self.max_iter = max_iter
@@ -419,14 +481,17 @@ def export_model_json(model, kind, weights, decimals=6):
             val = t.value[:, 0, :]
             proba = val / val.sum(axis=1, keepdims=True)
             leaf = t.children_left == -1
-            trees.append({
-                "feature": [-1 if lf else int(f) for f, lf in zip(t.feature, leaf)],
-                "threshold": [0.0 if lf else float(th) for th, lf in zip(t.threshold, leaf)],
-                "left": [int(v) for v in t.children_left],
-                "right": [int(v) for v in t.children_right],
-                "value": [np.round(p, decimals).tolist() if lf else None
-                          for p, lf in zip(proba, leaf)],
-            })
+            trees.append(
+                {
+                    "feature": [-1 if lf else int(f) for f, lf in zip(t.feature, leaf)],
+                    "threshold": [0.0 if lf else float(th) for th, lf in zip(t.threshold, leaf)],
+                    "left": [int(v) for v in t.children_left],
+                    "right": [int(v) for v in t.children_right],
+                    "value": [
+                        np.round(p, decimals).tolist() if lf else None for p, lf in zip(proba, leaf)
+                    ],
+                }
+            )
         base["trees"] = trees
         return base
 
@@ -438,14 +503,20 @@ def export_model_json(model, kind, weights, decimals=6):
             for pred in it_trees:
                 nd = pred.nodes
                 is_leaf = [int(v) for v in nd["is_leaf"]]
-                cls_trees.append({
-                    "feature": [-1 if lf else int(f) for f, lf in zip(nd["feature_idx"], is_leaf)],
-                    "threshold": [0.0 if lf else float(th) for th, lf in zip(nd["num_threshold"], is_leaf)],
-                    "left": [-1 if lf else int(l) for l, lf in zip(nd["left"], is_leaf)],
-                    "right": [-1 if lf else int(r) for r, lf in zip(nd["right"], is_leaf)],
-                    "value": [round(float(val), decimals) if lf else 0.0
-                              for val, lf in zip(nd["value"], is_leaf)],
-                })
+                cls_trees.append(
+                    {
+                        "feature": [-1 if lf else int(f) for f, lf in zip(nd["feature_idx"], is_leaf)],
+                        "threshold": [
+                            0.0 if lf else float(th) for th, lf in zip(nd["num_threshold"], is_leaf)
+                        ],
+                        "left": [-1 if lf else int(child) for child, lf in zip(nd["left"], is_leaf)],
+                        "right": [-1 if lf else int(r) for r, lf in zip(nd["right"], is_leaf)],
+                        "value": [
+                            round(float(val), decimals) if lf else 0.0
+                            for val, lf in zip(nd["value"], is_leaf)
+                        ],
+                    }
+                )
             iters.append(cls_trees)
         base["iterations"] = iters
         return base
@@ -460,14 +531,18 @@ def export_model_json(model, kind, weights, decimals=6):
             for tree in stage:
                 t = tree.tree_
                 leaf = t.children_left == -1
-                cls_trees.append({
-                    "feature": [-1 if lf else int(f) for f, lf in zip(t.feature, leaf)],
-                    "threshold": [0.0 if lf else float(th) for th, lf in zip(t.threshold, leaf)],
-                    "left": [int(v) for v in t.children_left],
-                    "right": [int(v) for v in t.children_right],
-                    "value": [round(float(v[0, 0]), decimals) if lf else 0.0
-                              for v, lf in zip(t.value, leaf)],
-                })
+                cls_trees.append(
+                    {
+                        "feature": [-1 if lf else int(f) for f, lf in zip(t.feature, leaf)],
+                        "threshold": [0.0 if lf else float(th) for th, lf in zip(t.threshold, leaf)],
+                        "left": [int(v) for v in t.children_left],
+                        "right": [int(v) for v in t.children_right],
+                        "value": [
+                            round(float(v[0, 0]), decimals) if lf else 0.0
+                            for v, lf in zip(t.value, leaf)
+                        ],
+                    }
+                )
             stages.append(cls_trees)
         base["stages"] = stages
         return base
@@ -561,6 +636,7 @@ def json_predict_proba(payload, x):
 # Candidate suite
 # ---------------------------------------------------------------------------
 
+
 def get_candidate_specs():
     return [
         {
@@ -582,91 +658,161 @@ def get_candidate_specs():
             "features": "v3",
             "kind": "rf",
             "balanced": True,
-            "params": {"n_estimators": 80, "min_samples_leaf": 5, "max_depth": 16, "n_jobs": -1, "random_state": SEED},
+            "params": {
+                "n_estimators": 80,
+                "min_samples_leaf": 5,
+                "max_depth": 16,
+                "n_jobs": -1,
+                "random_state": SEED,
+            },
         },
         {
             "name": "v3_rf_100_l10_d16",
             "features": "v3",
             "kind": "rf",
             "balanced": True,
-            "params": {"n_estimators": 100, "min_samples_leaf": 10, "max_depth": 16, "n_jobs": -1, "random_state": SEED},
+            "params": {
+                "n_estimators": 100,
+                "min_samples_leaf": 10,
+                "max_depth": 16,
+                "n_jobs": -1,
+                "random_state": SEED,
+            },
         },
         {
             "name": "v3_et_60_l5_d16",
             "features": "v3",
             "kind": "et",
             "balanced": True,
-            "params": {"n_estimators": 60, "min_samples_leaf": 5, "max_depth": 16, "n_jobs": -1, "random_state": SEED},
+            "params": {
+                "n_estimators": 60,
+                "min_samples_leaf": 5,
+                "max_depth": 16,
+                "n_jobs": -1,
+                "random_state": SEED,
+            },
         },
         {
             "name": "v3_et_100_l5_d18",
             "features": "v3",
             "kind": "et",
             "balanced": True,
-            "params": {"n_estimators": 100, "min_samples_leaf": 5, "max_depth": 18, "n_jobs": -1, "random_state": SEED},
+            "params": {
+                "n_estimators": 100,
+                "min_samples_leaf": 5,
+                "max_depth": 18,
+                "n_jobs": -1,
+                "random_state": SEED,
+            },
         },
         {
             "name": "v3_et_100_l10_d16",
             "features": "v3",
             "kind": "et",
             "balanced": True,
-            "params": {"n_estimators": 100, "min_samples_leaf": 10, "max_depth": 16, "n_jobs": -1, "random_state": SEED},
+            "params": {
+                "n_estimators": 100,
+                "min_samples_leaf": 10,
+                "max_depth": 16,
+                "n_jobs": -1,
+                "random_state": SEED,
+            },
         },
         {
             "name": "v3_hgb_100_l15_bal",
             "features": "v3",
             "kind": "hgb",
             "balanced": True,
-            "params": {"max_iter": 100, "max_leaf_nodes": 15, "learning_rate": 0.08,
-                       "min_samples_leaf": 30, "l2_regularization": 1.0, "random_state": SEED},
+            "params": {
+                "max_iter": 100,
+                "max_leaf_nodes": 15,
+                "learning_rate": 0.08,
+                "min_samples_leaf": 30,
+                "l2_regularization": 1.0,
+                "random_state": SEED,
+            },
         },
         {
             "name": "v3_hgb_150_l15_bal",
             "features": "v3",
             "kind": "hgb",
             "balanced": True,
-            "params": {"max_iter": 150, "max_leaf_nodes": 15, "learning_rate": 0.05,
-                       "min_samples_leaf": 40, "l2_regularization": 2.0, "random_state": SEED},
+            "params": {
+                "max_iter": 150,
+                "max_leaf_nodes": 15,
+                "learning_rate": 0.05,
+                "min_samples_leaf": 40,
+                "l2_regularization": 2.0,
+                "random_state": SEED,
+            },
         },
         {
             "name": "v3_hgb_150_l31_bal",
             "features": "v3",
             "kind": "hgb",
             "balanced": True,
-            "params": {"max_iter": 150, "max_leaf_nodes": 31, "learning_rate": 0.05,
-                       "min_samples_leaf": 50, "l2_regularization": 5.0, "random_state": SEED},
+            "params": {
+                "max_iter": 150,
+                "max_leaf_nodes": 31,
+                "learning_rate": 0.05,
+                "min_samples_leaf": 50,
+                "l2_regularization": 5.0,
+                "random_state": SEED,
+            },
         },
         {
             "name": "v3_hgb_120_l15_unw",
             "features": "v3",
             "kind": "hgb",
             "balanced": False,
-            "params": {"max_iter": 120, "max_leaf_nodes": 15, "learning_rate": 0.06,
-                       "min_samples_leaf": 30, "l2_regularization": 2.0, "random_state": SEED},
+            "params": {
+                "max_iter": 120,
+                "max_leaf_nodes": 15,
+                "learning_rate": 0.06,
+                "min_samples_leaf": 30,
+                "l2_regularization": 2.0,
+                "random_state": SEED,
+            },
         },
         {
             "name": "v3_gb_30_d3_bal",
             "features": "v3",
             "kind": "gb",
             "balanced": True,
-            "params": {"n_estimators": 30, "max_depth": 3, "learning_rate": 0.1,
-                       "subsample": 0.5, "max_features": "sqrt", "random_state": SEED},
+            "params": {
+                "n_estimators": 30,
+                "max_depth": 3,
+                "learning_rate": 0.1,
+                "subsample": 0.5,
+                "max_features": "sqrt",
+                "random_state": SEED,
+            },
         },
         {
             "name": "v3_mlp_64_32_unw",
             "features": "v3",
             "kind": "mlp",
             "balanced": False,
-            "params": {"hidden_layer_sizes": (64, 32), "alpha": 1e-2, "max_iter": 50,
-                       "oversample_ratio": 0.0, "random_state": SEED},
+            "params": {
+                "hidden_layer_sizes": (64, 32),
+                "alpha": 1e-2,
+                "max_iter": 50,
+                "oversample_ratio": 0.0,
+                "random_state": SEED,
+            },
         },
         {
             "name": "v3_mlp_64_32_ovs",
             "features": "v3",
             "kind": "mlp",
             "balanced": False,
-            "params": {"hidden_layer_sizes": (64, 32), "alpha": 1e-2, "max_iter": 50,
-                       "oversample_ratio": 0.15, "random_state": SEED},
+            "params": {
+                "hidden_layer_sizes": (64, 32),
+                "alpha": 1e-2,
+                "max_iter": 50,
+                "oversample_ratio": 0.15,
+                "random_state": SEED,
+            },
         },
     ]
 
@@ -674,6 +820,7 @@ def get_candidate_specs():
 # ---------------------------------------------------------------------------
 # End-to-end signal evaluation & Pan-Tompkins 0.2x prototype
 # ---------------------------------------------------------------------------
+
 
 def detect_rpeaks_v3_proto(xf, sos_det, fs=FS, use_fast_filter=False):
     """Prototype Pan-Tompkins detector with spki_ref-floored decay and conditional multi-beat rescue."""
@@ -684,7 +831,7 @@ def detect_rpeaks_v3_proto(xf, sos_det, fs=FS, use_fast_filter=False):
     det = fast_filtfilt_sos(sos_det, xf) if use_fast_filter else portable.filtfilt(sos_det, xf)
 
     d = np.zeros(n)
-    d[2:n - 2] = (2 * det[4:] + det[3:n - 1] - det[1:n - 3] - 2 * det[:n - 4]) * fs / 8
+    d[2 : n - 2] = (2 * det[4:] + det[3 : n - 1] - det[1 : n - 3] - 2 * det[: n - 4]) * fs / 8
     sq = d * d
     half = int(0.15 * fs) // 2
     c = np.concatenate([[0.0], np.cumsum(sq)])
@@ -698,7 +845,7 @@ def detect_rpeaks_v3_proto(xf, sos_det, fs=FS, use_fast_filter=False):
     refr = int(0.2 * fs)
     init_end = min(n, 8 * fs)
     block = 2 * fs
-    block_max = [float(np.max(mwi[i:min(i + block, init_end)])) for i in range(0, init_end, block)]
+    block_max = [float(np.max(mwi[i : min(i + block, init_end)])) for i in range(0, init_end, block)]
     block_max = [v for v in block_max if v > 0]
     spki = float(np.median(block_max)) if block_max else 0.0
     npki = float(np.median(mwi[:init_end])) if init_end > 0 else 0.0
@@ -812,8 +959,17 @@ def detect_rpeaks_v3_proto(xf, sos_det, fs=FS, use_fast_filter=False):
     return np.array(out, dtype=int)
 
 
-def evaluate_end_to_end(records, model, weights, feature_mode, sos_main, sos_det,
-                        detector_fn=None, tolerance=36, use_fast_filter=False):
+def evaluate_end_to_end(
+    records,
+    model,
+    weights,
+    feature_mode,
+    sos_main,
+    sos_det,
+    detector_fn=None,
+    tolerance=36,
+    use_fast_filter=False,
+):
     """Run raw-signal pipeline on `records` and match detected peaks to MIT-BIH atr."""
     y_true, y_pred, offsets = [], [], []
     n_ann = n_det = n_tp = 0
@@ -843,7 +999,7 @@ def evaluate_end_to_end(records, model, weights, feature_mode, sos_main, sos_det
             p = int(peaks[k])
             if p - PRE < 0 or p + POST > len(sig_f):
                 continue
-            beats.append(sig_f[p - PRE:p + POST])
+            beats.append(sig_f[p - PRE : p + POST])
             rr.append([int(peaks[k] - peaks[k - 1]), int(peaks[k + 1] - peaks[k])])
             used.append(p)
 
@@ -876,15 +1032,17 @@ def evaluate_end_to_end(records, model, weights, feature_mode, sos_main, sos_det
                     y_pred.append(int(c))
 
     metrics = compute_metrics(np.asarray(y_true), np.asarray(y_pred))
-    metrics.update({
-        "annotated": int(n_ann),
-        "detected": int(n_det),
-        "matched": int(n_tp),
-        "sensitivity": float(n_tp / n_ann),
-        "positive_predictivity": float(n_tp / n_det) if n_det else 0.0,
-        "offset_percentiles_5_50_95": [float(v) for v in np.percentile(offsets, [5, 50, 95])],
-        "total_seconds": round(total_sec, 2),
-    })
+    metrics.update(
+        {
+            "annotated": int(n_ann),
+            "detected": int(n_det),
+            "matched": int(n_tp),
+            "sensitivity": float(n_tp / n_ann),
+            "positive_predictivity": float(n_tp / n_det) if n_det else 0.0,
+            "offset_percentiles_5_50_95": [float(v) for v in np.percentile(offsets, [5, 50, 95])],
+            "total_seconds": round(total_sec, 2),
+        }
+    )
     return metrics
 
 
@@ -897,7 +1055,7 @@ def _detect_rpeaks_fast(xf, sos_det, fs=FS):
     det = fast_filtfilt_sos(sos_det, xf)
 
     d = np.zeros(n)
-    d[2:n - 2] = (2 * det[4:] + det[3:n - 1] - det[1:n - 3] - 2 * det[:n - 4]) * fs / 8
+    d[2 : n - 2] = (2 * det[4:] + det[3 : n - 1] - det[1 : n - 3] - 2 * det[: n - 4]) * fs / 8
     sq = d * d
     half = int(0.15 * fs) // 2
     c = np.concatenate([[0.0], np.cumsum(sq)])
@@ -910,7 +1068,7 @@ def _detect_rpeaks_fast(xf, sos_det, fs=FS):
     refr = int(0.2 * fs)
     init_end = min(n, 8 * fs)
     block = 2 * fs
-    block_max = [float(np.max(mwi[i:min(i + block, init_end)])) for i in range(0, init_end, block)]
+    block_max = [float(np.max(mwi[i : min(i + block, init_end)])) for i in range(0, init_end, block)]
     block_max = [v for v in block_max if v > 0]
     spki = float(np.median(block_max)) if block_max else 0.0
     npki = float(np.median(mwi[:init_end])) if init_end > 0 else 0.0
@@ -948,8 +1106,10 @@ def _detect_rpeaks_fast(xf, sos_det, fs=FS):
             npki = 0.125 * h + 0.875 * npki
 
     w = int(0.08 * fs)
-    peaks = [max(0, pos - w) + int(np.argmax(np.abs(xf[max(0, pos - w):min(n, pos + w + 1)])))
-             for pos, _ in accepted]
+    peaks = [
+        max(0, pos - w) + int(np.argmax(np.abs(xf[max(0, pos - w) : min(n, pos + w + 1)])))
+        for pos, _ in accepted
+    ]
     out = []
     for p in sorted(peaks):
         if out and p - out[-1] < refr:
@@ -1000,7 +1160,9 @@ def evaluate_svdb_external(v21_bundle, v3_model, v3_weights, sos_main, limit=15)
             headers={"User-Agent": "ecg-v3-research/1.0"},
         )
         with urllib.request.urlopen(req, timeout=8) as resp:
-            rec_names = [line.strip() for line in resp.read().decode("utf-8").splitlines() if line.strip()]
+            rec_names = [
+                line.strip() for line in resp.read().decode("utf-8").splitlines() if line.strip()
+            ]
     except Exception as exc:
         socket.setdefaulttimeout(old_timeout)
         return {"status": "skipped", "reason": f"PhysioNet SVDB unreachable ({exc})"}
@@ -1012,7 +1174,9 @@ def evaluate_svdb_external(v21_bundle, v3_model, v3_weights, sos_main, limit=15)
     try:
         missing = [r for r in subset if not os.path.exists(os.path.join(svdb_dir, f"{r}.hea"))]
         if missing:
-            wfdb.dl_database("svdb", dl_dir=svdb_dir, records=missing, keep_subdirs=False, overwrite=False)
+            wfdb.dl_database(
+                "svdb", dl_dir=svdb_dir, records=missing, keep_subdirs=False, overwrite=False
+            )
     except Exception as exc:
         socket.setdefaulttimeout(old_timeout)
         return {"status": "skipped", "reason": f"SVDB download failed ({exc})"}
@@ -1042,7 +1206,7 @@ def evaluate_svdb_external(v21_bundle, v3_model, v3_weights, sos_main, limit=15)
                 continue
             if labels[k] == "Q":
                 continue
-            Xr.append(sig_f[p - PRE:p + POST])
+            Xr.append(sig_f[p - PRE : p + POST])
             yr.append(CLASSES.index(labels[k]))
             rrr.append([int(samples[k] - samples[k - 1]), int(samples[k + 1] - samples[k])])
 
@@ -1099,9 +1263,13 @@ def run_detector_prototype_benchmark(sig_200, sos_main, sos_det):
     half2_drop_v3 = int((pk_drop_v3 >= mid).sum())
 
     det_ds1_v21 = benchmark_detector_only(DS1, _detect_rpeaks_fast, sos_main, sos_det)
-    det_ds1_v3 = benchmark_detector_only(DS1, lambda xf, sd: detect_rpeaks_v3_proto(xf, sd, use_fast_filter=True), sos_main, sos_det)
+    det_ds1_v3 = benchmark_detector_only(
+        DS1, lambda xf, sd: detect_rpeaks_v3_proto(xf, sd, use_fast_filter=True), sos_main, sos_det
+    )
     det_ds2_v21 = benchmark_detector_only(DS2, _detect_rpeaks_fast, sos_main, sos_det)
-    det_ds2_v3 = benchmark_detector_only(DS2, lambda xf, sd: detect_rpeaks_v3_proto(xf, sd, use_fast_filter=True), sos_main, sos_det)
+    det_ds2_v3 = benchmark_detector_only(
+        DS2, lambda xf, sd: detect_rpeaks_v3_proto(xf, sd, use_fast_filter=True), sos_main, sos_det
+    )
 
     detector_proto = {
         "record_200_0.2x_second_half": {
@@ -1114,11 +1282,17 @@ def run_detector_prototype_benchmark(sig_200, sos_main, sos_det):
         "DS1": {"v2.1": det_ds1_v21, "v3_proto": det_ds1_v3},
         "DS2": {"v2.1": det_ds2_v21, "v3_proto": det_ds2_v3},
     }
-    print(f"  record_200 2nd-half 0.2x: clean={half2_clean} | v2.1={half2_drop_v21} | v3_proto={half2_drop_v3}")
-    print(f"  DS1 detector: v2.1 Sens={det_ds1_v21['sensitivity']:.4f} PPV={det_ds1_v21['positive_predictivity']:.4f} | "
-          f"v3_proto Sens={det_ds1_v3['sensitivity']:.4f} PPV={det_ds1_v3['positive_predictivity']:.4f}")
-    print(f"  DS2 detector: v2.1 Sens={det_ds2_v21['sensitivity']:.4f} PPV={det_ds2_v21['positive_predictivity']:.4f} | "
-          f"v3_proto Sens={det_ds2_v3['sensitivity']:.4f} PPV={det_ds2_v3['positive_predictivity']:.4f}")
+    print(
+        f"  record_200 2nd-half 0.2x: clean={half2_clean} | v2.1={half2_drop_v21} | v3_proto={half2_drop_v3}"
+    )
+    print(
+        f"  DS1 detector: v2.1 Sens={det_ds1_v21['sensitivity']:.4f} PPV={det_ds1_v21['positive_predictivity']:.4f} | "
+        f"v3_proto Sens={det_ds1_v3['sensitivity']:.4f} PPV={det_ds1_v3['positive_predictivity']:.4f}"
+    )
+    print(
+        f"  DS2 detector: v2.1 Sens={det_ds2_v21['sensitivity']:.4f} PPV={det_ds2_v21['positive_predictivity']:.4f} | "
+        f"v3_proto Sens={det_ds2_v3['sensitivity']:.4f} PPV={det_ds2_v3['positive_predictivity']:.4f}"
+    )
     return detector_proto
 
 
@@ -1141,8 +1315,11 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--skip-svdb", action="store_true", help="skip PhysioNet SVDB network probe")
     ap.add_argument("--svdb-limit", type=int, default=20, help="max SVDB records to evaluate")
-    ap.add_argument("--detector-only", action="store_true",
-                    help="only re-run detector 0.2x prototype + DS2 rec 232 diagnostic and update json-out")
+    ap.add_argument(
+        "--detector-only",
+        action="store_true",
+        help="only re-run detector 0.2x prototype + DS2 rec 232 diagnostic and update json-out",
+    )
     ap.add_argument("--json-out", default=os.path.join(ROOT, "docs", "v3_experiment_results.json"))
     args = ap.parse_args()
 
@@ -1166,8 +1343,10 @@ def main():
         F_v3_ds2 = features_v3.build_features_v3(X_ds2, rr_ds2, g_ds2)
 
         v21_bundle = joblib.load(os.path.join(ROOT, "models", "ecg_rf_small.joblib"))
-        pred_v21 = (predict_proba_4class(v21_bundle["model"], F_v21_ds2)
-                    * np.asarray(v21_bundle["decision_weights"], dtype=float)).argmax(1)
+        pred_v21 = (
+            predict_proba_4class(v21_bundle["model"], F_v21_ds2)
+            * np.asarray(v21_bundle["decision_weights"], dtype=float)
+        ).argmax(1)
 
         winner_name = summary["winner"]["name"]
         winner_weights = np.asarray(summary["winner"]["weights"], dtype=float)
@@ -1181,18 +1360,25 @@ def main():
 
         with open(args.json_out, "w", encoding="utf-8") as handle:
             json.dump(summary, handle, indent=1)
-        print(f"\nUpdated {args.json_out} ({os.path.getsize(args.json_out)} bytes) in {time.perf_counter()-t_start:.2f}s")
+        print(
+            f"\nUpdated {args.json_out} ({os.path.getsize(args.json_out)} bytes) in {time.perf_counter() - t_start:.2f}s"
+        )
         return
 
     print("=== Loading MIT-BIH DS1 (train) and DS2 (locked test) ===")
     X_ds1, y_ds1, rr_ds1, g_ds1, s_ds1 = load_mitdb_split(DS1)
     X_ds2, y_ds2, rr_ds2, g_ds2, s_ds2 = load_mitdb_split(DS2)
     verify_split_integrity(X_ds1, y_ds1, rr_ds1, g_ds1, X_ds2, y_ds2, rr_ds2, g_ds2)
-    print(f"DS1: {X_ds1.shape} counts={ {CLASSES[c]: int((y_ds1==c).sum()) for c in range(4)} }")
-    print(f"DS2: {X_ds2.shape} counts={ {CLASSES[c]: int((y_ds2==c).sum()) for c in range(4)} } (LOCKED)")
+    print(f"DS1: {X_ds1.shape} counts={ {CLASSES[c]: int((y_ds1 == c).sum()) for c in range(4)} }")
+    print(
+        f"DS2: {X_ds2.shape} counts={ {CLASSES[c]: int((y_ds2 == c).sum()) for c in range(4)} } (LOCKED)"
+    )
 
     # Check fast_filtfilt_sos parity against portable.filtfilt on record_200.csv.
-    assert np.max(np.abs(portable.filtfilt(sos_main, sig_200) - fast_filtfilt_sos(sos_main, sig_200))) < 1e-12
+    assert (
+        np.max(np.abs(portable.filtfilt(sos_main, sig_200) - fast_filtfilt_sos(sos_main, sig_200)))
+        < 1e-12
+    )
     assert np.array_equal(
         portable.detect_rpeaks(portable.filtfilt(sos_main, sig_200), sos_det),
         _detect_rpeaks_fast(fast_filtfilt_sos(sos_main, sig_200), sos_det),
@@ -1236,13 +1422,31 @@ def main():
     print("\n=== Class F Check on DS1 OOF ===")
     f_patient_208 = int((y_ds1[g_ds1 == 208] == 3).sum())
     f_total_ds1 = int((y_ds1 == 3).sum())
-    print(f"DS1 class F beats: {f_total_ds1} total, {f_patient_208} ({100*f_patient_208/f_total_ds1:.1f}%) in patient 208 alone.")
+    print(
+        f"DS1 class F beats: {f_total_ds1} total, {f_patient_208} ({100 * f_patient_208 / f_total_ds1:.1f}%) in patient 208 alone."
+    )
     f_check_results = {}
-    rf50_spec = {"name": "v2.1_baseline_rf", "features": "v2.1", "kind": "rf", "balanced": True,
-                 "params": {"n_estimators": 50, "min_samples_leaf": 5, "n_jobs": -1, "random_state": SEED}}
-    hgb120_spec = {"name": "v3_hgb120_l15_bal", "features": "v3", "kind": "hgb", "balanced": True,
-                   "params": {"max_iter": 120, "max_leaf_nodes": 15, "learning_rate": 0.06,
-                              "min_samples_leaf": 30, "l2_regularization": 2.0, "random_state": SEED}}
+    rf50_spec = {
+        "name": "v2.1_baseline_rf",
+        "features": "v2.1",
+        "kind": "rf",
+        "balanced": True,
+        "params": {"n_estimators": 50, "min_samples_leaf": 5, "n_jobs": -1, "random_state": SEED},
+    }
+    hgb120_spec = {
+        "name": "v3_hgb120_l15_bal",
+        "features": "v3",
+        "kind": "hgb",
+        "balanced": True,
+        "params": {
+            "max_iter": 120,
+            "max_leaf_nodes": 15,
+            "learning_rate": 0.06,
+            "min_samples_leaf": 30,
+            "l2_regularization": 2.0,
+            "random_state": SEED,
+        },
+    }
     for label, cache_key, spec_f, feat_mat, keep_m in [
         ("v2.1_rf50", ("v2.1_baseline_57", "rf50"), rf50_spec, F_v21_ds1, True),
         ("v3_hgb120_l15", ("v3_full_84", "hgb120_bal"), hgb120_spec, F_v3_ds1, False),
@@ -1272,7 +1476,9 @@ def main():
     for model_label, (short_key, m_spec) in ablation_specs.items():
         ablation_results[model_label] = {}
         for feat_name, F_mat in ablation_ds1.items():
-            keep_m = (feat_name == "v2.1_baseline_57" and short_key == "rf50") or (feat_name == "v3_full_84" and short_key == "rf50")
+            keep_m = (feat_name == "v2.1_baseline_57" and short_key == "rf50") or (
+                feat_name == "v3_full_84" and short_key == "rf50"
+            )
             _, _, res = run_cv_cached((feat_name, short_key), m_spec, F_mat, keep_models=keep_m)
             ablation_results[model_label][feat_name] = res
             m_oof = res["oof_metrics"]
@@ -1363,7 +1569,9 @@ def main():
         spec3 = dict(spec_by_name[base_entry["name"]])
         spec3["name"] = base_entry["name"] + "_3cls"
         spec3["drop_f"] = True
-        oof3, fold_models3, res3 = run_cv_cached(("v3_full_84", spec3["name"]), spec3, F_v3_ds1, keep_models=True)
+        oof3, fold_models3, res3 = run_cv_cached(
+            ("v3_full_84", spec3["name"]), spec3, F_v3_ds1, keep_models=True
+        )
         fold_models_by_name[spec3["name"]] = fold_models3
         w3 = np.asarray(res3["weights"], dtype=float)
         full_m3 = fit_candidate(spec3, F_v3_ds1, y_ds1)
@@ -1410,7 +1618,13 @@ def main():
     F_v3_15 = features_v3.build_features_v3(X_ds1, rr_ds1, g_ds1_15)
 
     eligible_v3 = sorted(
-        [c for c in candidate_results if c["features"] == "v3" and c["json_mb"] <= 3.0 and c["oof_metrics"]["per_class"]["N"]["f1"] >= 0.94],
+        [
+            c
+            for c in candidate_results
+            if c["features"] == "v3"
+            and c["json_mb"] <= 3.0
+            and c["oof_metrics"]["per_class"]["N"]["f1"] >= 0.94
+        ],
         key=lambda r: r["oof_metrics"]["macro_f1_nsv"],
         reverse=True,
     )
@@ -1442,13 +1656,15 @@ def main():
         }
         print(
             f"  {name:24s} | 30m={m30['macro_f1_nsv']:.3f} (S={m30['per_class']['S']['f1']:.3f}) | "
-            f"60s={m60['macro_f1_nsv']:.3f} (S={m60['per_class']['S']['f1']:.3f}, Δ={m60['macro_f1_nsv']-m30['macro_f1_nsv']:+.3f}) | "
-            f"15s={m15['macro_f1_nsv']:.3f} (S={m15['per_class']['S']['f1']:.3f}, Δ={m15['macro_f1_nsv']-m30['macro_f1_nsv']:+.3f})"
+            f"60s={m60['macro_f1_nsv']:.3f} (S={m60['per_class']['S']['f1']:.3f}, Δ={m60['macro_f1_nsv'] - m30['macro_f1_nsv']:+.3f}) | "
+            f"15s={m15['macro_f1_nsv']:.3f} (S={m15['per_class']['S']['f1']:.3f}, Δ={m15['macro_f1_nsv'] - m30['macro_f1_nsv']:+.3f})"
         )
 
     # 5) Freeze single winner strictly from DS1 CV
     if not eligible_v3:
-        raise RuntimeError("GATE_FAILED: no v3 candidate satisfied JSON <= 3.0 MB and N F1 >= 0.94 on DS1 CV")
+        raise RuntimeError(
+            "GATE_FAILED: no v3 candidate satisfied JSON <= 3.0 MB and N F1 >= 0.94 on DS1 CV"
+        )
 
     winner_meta = eligible_v3[0]
     winner_name = winner_meta["name"]
@@ -1466,10 +1682,14 @@ def main():
     )
 
     print(f"\n=== FROZEN WINNER SELECTED ON DS1 CV: {winner_name} ===")
-    print(f"  DS1 OOF Macro F1 (N,S,V): {winner_meta['oof_metrics']['macro_f1_nsv']:.3f} "
-          f"(vs v2.1 {baseline_meta['oof_metrics']['macro_f1_nsv']:.3f})")
+    print(
+        f"  DS1 OOF Macro F1 (N,S,V): {winner_meta['oof_metrics']['macro_f1_nsv']:.3f} "
+        f"(vs v2.1 {baseline_meta['oof_metrics']['macro_f1_nsv']:.3f})"
+    )
     print(f"  Frozen DS1 OOF weights:   {winner_meta['weights']}")
-    print(f"  Compact JSON size:        {winner_meta['json_mb']:.3f} MB ({winner_meta['json_bytes']} bytes)")
+    print(
+        f"  Compact JSON size:        {winner_meta['json_mb']:.3f} MB ({winner_meta['json_bytes']} bytes)"
+    )
 
     # Fit winning v3 model ONCE on all 22 DS1 patients.
     winner_spec = spec_by_name[winner_name]
@@ -1509,8 +1729,12 @@ def main():
         )
 
     print("\n--- End-to-End DS2 from Raw Signal (Pan-Tompkins portable) ---")
-    m_v21_e2e = evaluate_end_to_end(DS2, v21_bundle["model"], v21_weights, "v2.1", sos_main, sos_det, use_fast_filter=True)
-    m_v3_e2e = evaluate_end_to_end(DS2, winner_model, winner_weights, "v3", sos_main, sos_det, use_fast_filter=True)
+    m_v21_e2e = evaluate_end_to_end(
+        DS2, v21_bundle["model"], v21_weights, "v2.1", sos_main, sos_det, use_fast_filter=True
+    )
+    m_v3_e2e = evaluate_end_to_end(
+        DS2, winner_model, winner_weights, "v3", sos_main, sos_det, use_fast_filter=True
+    )
     for label, m in [("v2.1 end-to-end", m_v21_e2e), (f"v3 end-to-end ({winner_name})", m_v3_e2e)]:
         pc = m["per_class"]
         print(
@@ -1539,7 +1763,7 @@ def main():
             p = int(peaks[k])
             if p - PRE < 0 or p + POST > len(sig_f):
                 continue
-            beats.append(sig_f[p - PRE:p + POST])
+            beats.append(sig_f[p - PRE : p + POST])
             rr.append([int(peaks[k] - peaks[k - 1]), int(peaks[k + 1] - peaks[k])])
         beats_arr = np.asarray(beats, dtype=float)
         rr_arr = np.asarray(rr, dtype=float)
@@ -1581,7 +1805,9 @@ def main():
     print("  v2.1 counts across scales:", scale_results["v2.1"])
     print("  v3   counts across scales:", scale_results["v3"])
     print(f"  v3 max feature diff: 0.001x={max_feat_diff_v:.2e}, 1000x={max_feat_diff_uv:.2e}")
-    print(f"  v3 max proba diff:   0.001x={max_prob_diff_v:.2e}, 1000x={max_prob_diff_uv:.2e}, labels_match={labels_match_v and labels_match_uv}")
+    print(
+        f"  v3 max proba diff:   0.001x={max_prob_diff_v:.2e}, 1000x={max_prob_diff_uv:.2e}, labels_match={labels_match_v and labels_match_uv}"
+    )
 
     detector_proto = run_detector_prototype_benchmark(sig_200, sos_main, sos_det)
 
@@ -1592,16 +1818,23 @@ def main():
         svdb_res = {"status": "skipped", "reason": "skipped via --skip-svdb"}
     else:
         print("\n=== Optional External Validation on PhysioNet SVDB ===")
-        svdb_res = evaluate_svdb_external(v21_bundle, winner_model, winner_weights, sos_main, limit=args.svdb_limit)
-        print("  SVDB:", svdb_res if svdb_res["status"] != "completed" else {
-            "records": svdb_res["records"],
-            "beats": svdb_res["beats"],
-            "counts": svdb_res["class_counts"],
-            "v2.1_macro_nsv": round(svdb_res["v2.1"]["macro_f1_nsv"], 3),
-            "v2.1_s_f1": round(svdb_res["v2.1"]["per_class"]["S"]["f1"], 3),
-            "v3_macro_nsv": round(svdb_res["v3"]["macro_f1_nsv"], 3),
-            "v3_s_f1": round(svdb_res["v3"]["per_class"]["S"]["f1"], 3),
-        })
+        svdb_res = evaluate_svdb_external(
+            v21_bundle, winner_model, winner_weights, sos_main, limit=args.svdb_limit
+        )
+        print(
+            "  SVDB:",
+            svdb_res
+            if svdb_res["status"] != "completed"
+            else {
+                "records": svdb_res["records"],
+                "beats": svdb_res["beats"],
+                "counts": svdb_res["class_counts"],
+                "v2.1_macro_nsv": round(svdb_res["v2.1"]["macro_f1_nsv"], 3),
+                "v2.1_s_f1": round(svdb_res["v2.1"]["per_class"]["S"]["f1"], 3),
+                "v3_macro_nsv": round(svdb_res["v3"]["macro_f1_nsv"], 3),
+                "v3_s_f1": round(svdb_res["v3"]["per_class"]["S"]["f1"], 3),
+            },
+        )
 
     # Save lightweight JSON summary
     summary = {
@@ -1640,7 +1873,9 @@ def main():
 
     with open(args.json_out, "w", encoding="utf-8") as handle:
         json.dump(summary, handle, indent=1)
-    print(f"\nWrote {args.json_out} ({os.path.getsize(args.json_out)} bytes) in {summary['total_runtime_seconds']}s")
+    print(
+        f"\nWrote {args.json_out} ({os.path.getsize(args.json_out)} bytes) in {summary['total_runtime_seconds']}s"
+    )
 
 
 if __name__ == "__main__":

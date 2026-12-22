@@ -12,36 +12,38 @@ from src import pipeline
 
 
 def test_the_pipeline_module_imports_and_loads_without_wfdb_or_sklearn(root):
-    code = "\n".join([
-        "import sys",
-        "for mod in ('wfdb', 'sklearn', 'joblib'): sys.modules[mod] = None",
-        "import src.pipeline as p",
-        "b = p.load_model()",
-        "assert b['kind'] == 'hgb' and b['feature_count'] == 84",
-        "print('ok')",
-    ])
-    result = subprocess.run([sys.executable, "-c", code], cwd=root,
-                            capture_output=True, text=True)
+    code = "\n".join(
+        [
+            "import sys",
+            "for mod in ('wfdb', 'sklearn', 'joblib'): sys.modules[mod] = None",
+            "import src.pipeline as p",
+            "b = p.load_model()",
+            "assert b['kind'] == 'hgb' and b['feature_count'] == 84",
+            "print('ok')",
+        ]
+    )
+    result = subprocess.run([sys.executable, "-c", code], cwd=root, capture_output=True, text=True)
     assert result.returncode == 0, result.stderr
     assert result.stdout.strip() == "ok"
 
 
 def test_analyze_portable_runs_without_scipy_sklearn_joblib_or_wfdb(root):
-    code = "\n".join([
-        "import os, sys",
-        "for mod in ('wfdb', 'scipy', 'sklearn', 'joblib'): sys.modules[mod] = None",
-        "from app.signal_io import read_signal_frame",
-        "import src.pipeline as p",
-        "b = p.load_model()",
-        "with open(os.path.join('app', 'samples', 'record_200.csv'), encoding='utf-8-sig') as fh:",
-        "    sig = read_signal_frame(fh.read())['MLII_mV'].to_numpy(dtype=float)",
-        "out = p.analyze_portable(sig, 360, b)",
-        "assert len(out['peaks']) == 81",
-        "assert [int((out['pred'] == c).sum()) for c in range(3)] == [37, 0, 44]",
-        "print('ok')",
-    ])
-    result = subprocess.run([sys.executable, "-c", code], cwd=root,
-                            capture_output=True, text=True)
+    code = "\n".join(
+        [
+            "import os, sys",
+            "for mod in ('wfdb', 'scipy', 'sklearn', 'joblib'): sys.modules[mod] = None",
+            "from app.signal_io import read_signal_frame",
+            "import src.pipeline as p",
+            "b = p.load_model()",
+            "with open(os.path.join('app', 'samples', 'record_200.csv'), encoding='utf-8-sig') as fh:",
+            "    sig = read_signal_frame(fh.read())['MLII_mV'].to_numpy(dtype=float)",
+            "out = p.analyze_portable(sig, 360, b)",
+            "assert len(out['peaks']) == 81",
+            "assert [int((out['pred'] == c).sum()) for c in range(3)] == [37, 0, 44]",
+            "print('ok')",
+        ]
+    )
+    result = subprocess.run([sys.executable, "-c", code], cwd=root, capture_output=True, text=True)
     assert result.returncode == 0, result.stderr
     assert result.stdout.strip() == "ok"
 

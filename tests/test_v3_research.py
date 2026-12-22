@@ -23,7 +23,7 @@ def _extract_beats_from_raw(raw, cfg):
         p = int(peaks[k])
         if p - portable.PRE < 0 or p + portable.POST > len(sig_f):
             continue
-        beats.append(sig_f[p - portable.PRE:p + portable.POST])
+        beats.append(sig_f[p - portable.PRE : p + portable.POST])
         rr.append([int(peaks[k] - peaks[k - 1]), int(peaks[k + 1] - peaks[k])])
     return np.asarray(beats, dtype=float), np.asarray(rr, dtype=float)
 

@@ -8,8 +8,9 @@ import pytest
 import streamlit as st
 from streamlit.testing.v1 import AppTest
 
-APP = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
-                   "app", "streamlit_app.py")
+APP = os.path.join(
+    os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "app", "streamlit_app.py"
+)
 
 
 def _app():
@@ -28,8 +29,7 @@ def test_sample_record_analyzes_without_exceptions():
     assert int(metrics["Supraventricular (S)"]) == 5
     assert int(metrics["Ventricular (V)"]) == 0
     # The plot controls rendered, including the start-time slider the 60 s sample needs.
-    assert [s.label for s in app.slider][:2] == ["Window length (seconds)",
-                                                "Start time (seconds)"]
+    assert [s.label for s in app.slider][:2] == ["Window length (seconds)", "Start time (seconds)"]
     # Abnormal-beat table reports normalized relative score instead of raw probability.
     assert len(app.dataframe) == 1
     df = app.dataframe[0].value
@@ -63,7 +63,8 @@ def _load_stretch_width_kwargs():
     with open(APP, encoding="utf-8") as handle:
         tree = ast.parse(handle.read(), filename=APP)
     fn_node = next(
-        node for node in tree.body
+        node
+        for node in tree.body
         if isinstance(node, ast.FunctionDef) and node.name == "_stretch_width_kwargs"
     )
     namespace = {"re": re, "st": st}
@@ -71,19 +72,22 @@ def _load_stretch_width_kwargs():
     return namespace["_stretch_width_kwargs"]
 
 
-@pytest.mark.parametrize("version,expected", [
-    ("1.35.0", {"use_container_width": True}),
-    ("1.45.1", {"use_container_width": True}),
-    ("1.48.9", {"use_container_width": True}),
-    ("1.48.1rc1", {"use_container_width": True}),
-    ("1.45.1.dev0", {"use_container_width": True}),
-    ("1.49.0", {"width": "stretch"}),
-    ("1.49.0rc1", {"width": "stretch"}),
-    ("1.49.0.dev20250101", {"width": "stretch"}),
-    ("1.67.0", {"width": "stretch"}),
-    ("2.0.0", {"width": "stretch"}),
-    ("unknown", {"use_container_width": True}),
-])
+@pytest.mark.parametrize(
+    "version,expected",
+    [
+        ("1.35.0", {"use_container_width": True}),
+        ("1.45.1", {"use_container_width": True}),
+        ("1.48.9", {"use_container_width": True}),
+        ("1.48.1rc1", {"use_container_width": True}),
+        ("1.45.1.dev0", {"use_container_width": True}),
+        ("1.49.0", {"width": "stretch"}),
+        ("1.49.0rc1", {"width": "stretch"}),
+        ("1.49.0.dev20250101", {"width": "stretch"}),
+        ("1.67.0", {"width": "stretch"}),
+        ("2.0.0", {"width": "stretch"}),
+        ("unknown", {"use_container_width": True}),
+    ],
+)
 def test_stretch_width_kwargs_handles_streamlit_versions(monkeypatch, version, expected):
     fn = _load_stretch_width_kwargs()
     assert fn(version) == expected

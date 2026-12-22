@@ -1,15 +1,7 @@
-# Development extras: tests, notebooks, model training/export, and the scipy/wfdb reference pipeline.
-# The Streamlit app and the Android app never import wfdb, scipy, scikit-learn, or joblib at runtime.
 -r requirements.txt
-
 scipy>=1.11
-scikit-learn>=1.4,<2
-joblib>=1.3
-wfdb==4.3.1
-pytest==9.2.0
-pytest-cov==7.1.0
-
-# Notebook kernel (the notebooks were run with Jupyter 7).
-ipykernel==7.3.0
-jupyter_client==8.10.0
-jupyter_core==5.9.1
+scikit-learn>=1.6,<2
+wfdb>=4.3.1
+threadpoolctl>=3
+pytest>=8
+ruff>=0.14

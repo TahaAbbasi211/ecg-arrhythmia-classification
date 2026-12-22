@@ -11,6 +11,7 @@ Usage:
     D:\\ANACONDA\\python.exe scripts/evaluate_svdb.py --json docs/v3.2_benchmark_results.json
     D:\\ANACONDA\\python.exe scripts/evaluate_svdb.py --skip-download --limit 15
 """
+
 import argparse
 import json
 import os
@@ -37,8 +38,23 @@ from src import features_v3, portable  # noqa: E402
 from src.pipeline import AAMI_MAP, CLASSES, analyze_portable, load_model  # noqa: E402
 
 SVDB_DIR = os.path.join(ROOT, "data", "svdb")
-SVDB_FIRST15 = {"800", "801", "802", "803", "804", "805", "806", "807",
-                "808", "809", "810", "811", "812", "820", "821"}
+SVDB_FIRST15 = {
+    "800",
+    "801",
+    "802",
+    "803",
+    "804",
+    "805",
+    "806",
+    "807",
+    "808",
+    "809",
+    "810",
+    "811",
+    "812",
+    "820",
+    "821",
+}
 FS = 360
 PRE, POST = 90, 110
 
@@ -50,11 +66,11 @@ def fast_filtfilt_sos(sos, x, padlen=720):
         return np.array([], dtype=float)
     n = min(padlen, len(arr) - 1)
     left = 2.0 * arr[0] - arr[n:0:-1]
-    right = 2.0 * arr[-1] - arr[-2:-(n + 2):-1]
+    right = 2.0 * arr[-1] - arr[-2 : -(n + 2) : -1]
     y = np.concatenate([left, arr, right])
     y = scipy_sosfilt(sos, y)
     y = scipy_sosfilt(sos, y[::-1])[::-1]
-    return y[n:len(y) - n]
+    return y[n : len(y) - n]
 
 
 def fetch_svdb_record_list():
@@ -83,23 +99,31 @@ def ensure_svdb_downloaded(records, skip_download=False):
     """Download missing SVDB records into data/svdb with bounded per-batch retries."""
     os.makedirs(SVDB_DIR, exist_ok=True)
     missing = [
-        r for r in records
-        if not (os.path.exists(os.path.join(SVDB_DIR, f"{r}.hea"))
-                and os.path.exists(os.path.join(SVDB_DIR, f"{r}.dat"))
-                and os.path.exists(os.path.join(SVDB_DIR, f"{r}.atr")))
+        r
+        for r in records
+        if not (
+            os.path.exists(os.path.join(SVDB_DIR, f"{r}.hea"))
+            and os.path.exists(os.path.join(SVDB_DIR, f"{r}.dat"))
+            and os.path.exists(os.path.join(SVDB_DIR, f"{r}.atr"))
+        )
     ]
     if not missing:
         return
     if skip_download:
-        raise RuntimeError(f"{len(missing)} SVDB records missing locally and --skip-download set: {missing[:5]}")
+        raise RuntimeError(
+            f"{len(missing)} SVDB records missing locally and --skip-download set: {missing[:5]}"
+        )
 
     print(f"Downloading {len(missing)} missing SVDB records into {SVDB_DIR}...")
     for attempt in range(1, 4):
         still_missing = [
-            r for r in missing
-            if not (os.path.exists(os.path.join(SVDB_DIR, f"{r}.hea"))
-                    and os.path.exists(os.path.join(SVDB_DIR, f"{r}.dat"))
-                    and os.path.exists(os.path.join(SVDB_DIR, f"{r}.atr")))
+            r
+            for r in missing
+            if not (
+                os.path.exists(os.path.join(SVDB_DIR, f"{r}.hea"))
+                and os.path.exists(os.path.join(SVDB_DIR, f"{r}.dat"))
+                and os.path.exists(os.path.join(SVDB_DIR, f"{r}.atr"))
+            )
         ]
         if not still_missing:
             return
@@ -153,7 +177,7 @@ def evaluate_svdb(records, bundle):
             p = int(a_samples[k])
             if p - PRE < 0 or p + POST > len(sig_f) or a_labels[k] == "Q":
                 continue
-            x_al.append(sig_f[p - PRE:p + POST])
+            x_al.append(sig_f[p - PRE : p + POST])
             y_al.append(CLASSES.index(a_labels[k]))
             rr_al.append([int(a_samples[k] - a_samples[k - 1]), int(a_samples[k + 1] - a_samples[k])])
 
@@ -172,7 +196,7 @@ def evaluate_svdb(records, bundle):
             p = int(det_peaks[k])
             if p - PRE < 0 or p + POST > len(sig_f):
                 continue
-            x_e2e.append(sig_f[p - PRE:p + POST])
+            x_e2e.append(sig_f[p - PRE : p + POST])
             rr_e2e.append([int(det_peaks[k] - det_peaks[k - 1]), int(det_peaks[k + 1] - det_peaks[k])])
             used_e2e.append(p)
 
@@ -180,7 +204,9 @@ def evaluate_svdb(records, bundle):
         n_det_total += len(used_e2e)
         if x_e2e:
             f_e2e = features_v3.extract_recording_features_v3(x_e2e, rr_e2e, fs=FS)
-            p_e2e = np.asarray([portable.hgb_predict_proba(model, row) for row in f_e2e], dtype=np.float64)
+            p_e2e = np.asarray(
+                [portable.hgb_predict_proba(model, row) for row in f_e2e], dtype=np.float64
+            )
             pred_e2e = (p_e2e * weights).argmax(1)
 
             matches = match_peaks_1to1(a_samples, used_e2e, tolerance=36)
@@ -219,7 +245,9 @@ def evaluate_svdb(records, bundle):
             "sensitivity": n_tp_total / n_ann_total if n_ann_total else 0.0,
             "positive_predictivity": n_tp_total / n_det_total if n_det_total else 0.0,
             "offset_percentiles_5_50_95": (
-                [float(v) for v in np.percentile(e2e_offsets, [5, 50, 95])] if e2e_offsets else [0.0, 0.0, 0.0]
+                [float(v) for v in np.percentile(e2e_offsets, [5, 50, 95])]
+                if e2e_offsets
+                else [0.0, 0.0, 0.0]
             ),
         },
         "annotation_aligned_all": al_summary,
@@ -277,8 +305,12 @@ def _print_summary(label, m):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("--skip-download", action="store_true", help="only use SVDB records already in data/svdb")
-    ap.add_argument("--limit", type=int, default=0, help="optional limit on number of SVDB records (0 = all)")
+    ap.add_argument(
+        "--skip-download", action="store_true", help="only use SVDB records already in data/svdb"
+    )
+    ap.add_argument(
+        "--limit", type=int, default=0, help="optional limit on number of SVDB records (0 = all)"
+    )
     ap.add_argument("--skip-ds2", action="store_true", help="skip MIT-BIH DS2 evaluation")
     ap.add_argument("--json", help="write consolidated benchmark JSON to this path")
     args = ap.parse_args()
@@ -288,7 +320,7 @@ def main():
 
     records = fetch_svdb_record_list()
     if args.limit > 0:
-        records = records[:args.limit]
+        records = records[: args.limit]
     ensure_svdb_downloaded(records, skip_download=args.skip_download)
 
     print(f"\n=== Evaluating SVDB ({len(records)} records, 128 Hz -> 360 Hz, zero retraining) ===")
