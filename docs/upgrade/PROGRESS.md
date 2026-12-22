@@ -1,7 +1,7 @@
 # BioVanta upgrade
 
 0 IN PROGRESS — clean main 2facb76a1a9c8a032b2ff8e765f3f9077df3bc1a. 1–16 NOT STARTED.
- 
+
 0 VERIFIED. 1 IN PROGRESS.
 
 1 PARTIALLY VERIFIED — 81 original and 2 new tests pass, Ruff clean, asset gate passed. Isolated legacy and clean sync running. 2 IN PROGRESS.
@@ -17,3 +17,27 @@
 11 PARTIALLY VERIFIED — 79 widget and parity tests, cancellation revision in test, debug APK dependency downloads running. 12 VERIFIED Streamlit AppTest. 13 PARTIALLY VERIFIED simulator, physical sensors unverified. 14 IN PROGRESS including clean locked environment and extended fixtures. 15 IN PROGRESS.
 
 11 PARTIALLY VERIFIED — Flutter analyze clean, 80 tests, corrected Android PdfDocument cleanup, debug ARM64 build succeeded with bundled checksums verified. 12 VERIFIED health 200 and AppTest. 14 VERIFIED 93 tests with torch, clean uv 92 plus 1 optional skip and legacy parity. 15 IN PROGRESS reports. 16 IN PROGRESS locked training check.
+
+## Final local checkpoint
+
+| Phase | Status | Outcome |
+|---|---|---|
+| 0 | VERIFIED | Base commit, tests, production hashes and desktop measurements recorded. |
+| 1 | VERIFIED | Locked install and isolated legacy parity passed locally. Remote CI is unverified. |
+| 2 | VERIFIED | 141 records checked. Training with scikit-learn 1.9.1 and 1.10.0 produced identical candidate JSON. |
+| 3 | VERIFIED | Conventional, patient-independent, grouped and external protocols executed. |
+| 4 | VERIFIED | Measured grouped alternatives and S errors. No replacement selected. |
+| 5 | VERIFIED | Paired stress experiments completed. Rolling RMS lost peaks. |
+| 6 | PARTIALLY VERIFIED | Quality heuristics tested across runtimes. Severe noise can pass. |
+| 7 | VERIFIED | Tree path contributions checked numerically in both runtimes. |
+| 8 | VERIFIED | Held-out calibration and rejection studied. No calibration deployed. |
+| 9 | PARTIALLY VERIFIED | Short CPU experiments on one development fold. Generalization unverified. |
+| 10 | PARTIALLY VERIFIED | ONNX and desktop results available. Mobile resource measurements pending. |
+| 11 | PARTIALLY VERIFIED | Flutter analysis, tests and ARM64 debug build passed. Physical PDF and device checks pending. |
+| 12 | VERIFIED | Local AppTest and HTTP health passed. |
+| 13 | PARTIALLY VERIFIED | Buffered playback measured. Causal streaming and BLE unverified. |
+| 14 | PARTIALLY VERIFIED | Python, Dart, cross-language fixtures and data benchmarks run. Device validation outstanding. |
+| 15 | VERIFIED | English documentation, research records and release notes prepared. Local links checked. |
+| 16 | PARTIALLY VERIFIED | Clean locked test and rebuild completed. No release signing, external CI or upload. |
+
+See the [verification record](VALIDATION_REPORT.md) for commands and outcomes and the [handoff](FINAL_UPGRADE_REPORT.md) for remaining gates. Automatic review blocked recursive cleanup of ignored .venv-locked, .venv-verify and runs/edge-libs directories. They remain local.

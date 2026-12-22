@@ -1,0 +1,2 @@
+# BioVanta ECG
+How much does a heartbeat classifier’s score change when missed beats count? In my offline ECG research project, matched macro F1 on 21 unseen MIT-BIH patients was 0.704. Including missed references and extra classified events reduced it to 0.693. The project connects signal processing, patient-grouped validation, PyTorch experiments and an English/Persian Flutter explorer. The remaining challenge is detecting supraventricular ectopy reliably. Research use only.

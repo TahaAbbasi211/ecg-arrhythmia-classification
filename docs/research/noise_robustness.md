@@ -1,0 +1,6 @@
+# Noise and acquisition quality
+[All 12 noisy ECGs](results/noise.json) were compared with source records 118 and 119. Both belong to development. This stress test includes clean portions of each file. At −6 dB, detector PPV fell to 0.643 and 0.593 and matched macro F1 to 0.542 and 0.514. Clean matched macro F1 was 0.952 and 1.000. Undefined classes are omitted from the within-record macro as documented in the [protocol](evaluation_protocol.md).
+
+The [initial heuristic](results/quality-initial.json) returned 100 on every recording. [Revision](results/quality.json) assesses two-second blocks before resampling. Flags include flat blocks, over 15% samples at the extrema, mean absolute second difference above 5% of range adjusted by √(360/fs), and span of ten block means above 55% of range. Penalize flagged fractions by 2, 0.5, 0.65 and 1.4 and missing fraction by 5, subtract from one, clamp and round to percent. Reject over 5% missing, gaps over 0.5 s, nearly complete flatline, extreme numerical input and insufficient length.
+
+These exploratory thresholds were informed by DS1 and NSTDB. Scores of 73 and 72 at −6 dB still fall in the acceptable band, despite major error rates. Quality is a file-integrity aid. Use no score as evidence of clinical reliability. Rhythm irregularity is never directly penalized.

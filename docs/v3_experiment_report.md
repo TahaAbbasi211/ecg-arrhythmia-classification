@@ -1,3 +1,5 @@
+> Historical report. The conventional DS2 split includes one subject from training. Legacy OOF fold-out estimates are not fully nested. Matched-beat scores use custom pairing and do not establish EC57 compliance. See the [current protocol](research/evaluation_protocol.md).
+
 # ECG Arrhythmia Classification — Phase 1 v3.0 Experiment Report
 
 **Branch:** `feat/v3-model`  

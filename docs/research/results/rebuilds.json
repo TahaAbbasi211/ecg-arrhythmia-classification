@@ -1,0 +1,164 @@
+[
+  {
+    "id": "hgb-20261222T210504111149",
+    "utc": "2026-12-22T21:05:04.111149+00:00",
+    "config": {
+      "seed": 42,
+      "model": {
+        "max_iter": 100,
+        "max_leaf_nodes": 15,
+        "learning_rate": 0.08,
+        "min_samples_leaf": 30,
+        "l2_regularization": 1,
+        "early_stopping": false
+      },
+      "schema": 3,
+      "features": 84,
+      "weights": [
+        1,
+        0.25,
+        0.5,
+        0
+      ],
+      "fs": 360,
+      "window": [
+        90,
+        110
+      ],
+      "passband": [
+        0.5,
+        40
+      ],
+      "decimals": 6,
+      "tolerance": 36,
+      "bootstrap": 2000,
+      "benchmark": [
+        10,
+        30,
+        60,
+        300,
+        1800
+      ],
+      "folds": 4
+    },
+    "records": [
+      101,
+      106,
+      108,
+      109,
+      112,
+      114,
+      115,
+      116,
+      118,
+      119,
+      122,
+      124,
+      201,
+      203,
+      205,
+      207,
+      208,
+      209,
+      215,
+      220,
+      223,
+      230
+    ],
+    "beats": 50969,
+    "dataset": "1.0.0",
+    "sha256": "dba324d4209c04b55970fbb8c5c7d83afd7729085f19761acd031364eb8d551a",
+    "git": "9418f15947acf838434d549260b73e8826ef3512",
+    "versions": {
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "wfdb": "5.16.0",
+      "scikit-learn": "1.9.1"
+    },
+    "max_export_error": 1.3770480486452463e-06,
+    "compact_sha256": "4a7de88ea7be01c5f0c49187b533a2079f82dfcbc6cd944b01fc9ed9e29ce4e5",
+    "compact_bytes": 249978
+  },
+  {
+    "id": "hgb-20261222T213354413330",
+    "utc": "2026-12-22T21:33:54.413330+00:00",
+    "config": {
+      "seed": 42,
+      "model": {
+        "max_iter": 100,
+        "max_leaf_nodes": 15,
+        "learning_rate": 0.08,
+        "min_samples_leaf": 30,
+        "l2_regularization": 1,
+        "early_stopping": false
+      },
+      "schema": 3,
+      "features": 84,
+      "weights": [
+        1,
+        0.25,
+        0.5,
+        0
+      ],
+      "fs": 360,
+      "window": [
+        90,
+        110
+      ],
+      "passband": [
+        0.5,
+        40
+      ],
+      "decimals": 6,
+      "tolerance": 36,
+      "bootstrap": 2000,
+      "benchmark": [
+        10,
+        30,
+        60,
+        300,
+        1800
+      ],
+      "folds": 4
+    },
+    "records": [
+      101,
+      106,
+      108,
+      109,
+      112,
+      114,
+      115,
+      116,
+      118,
+      119,
+      122,
+      124,
+      201,
+      203,
+      205,
+      207,
+      208,
+      209,
+      215,
+      220,
+      223,
+      230
+    ],
+    "beats": 50969,
+    "dataset": "1.0.0",
+    "sha256": "dba324d4209c04b55970fbb8c5c7d83afd7729085f19761acd031364eb8d551a",
+    "git": "c6db510ec75d24460ae3fcd20bde7f1caa2c59f8",
+    "python": "3.12.10",
+    "dirty": true,
+    "versions": {
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "wfdb": "5.16.0",
+      "scikit-learn": "1.10.0"
+    },
+    "max_export_error": 1.3770480486452463e-06,
+    "compact_sha256": "4a7de88ea7be01c5f0c49187b533a2079f82dfcbc6cd944b01fc9ed9e29ce4e5",
+    "compact_bytes": 249978
+  }
+]

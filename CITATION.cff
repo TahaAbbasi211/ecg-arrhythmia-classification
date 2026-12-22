@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite BioVanta ECG and the original datasets used in your experiments."
+title: "BioVanta ECG"
+type: software
+authors:
+  - family-names: Abbasi
+    given-names: Taha
+repository-code: "https://github.com/TahaAbbasi211/ecg-arrhythmia-classification"
+license: MIT
+keywords:
+  - ECG
+  - biomedical signal processing
+  - offline inference

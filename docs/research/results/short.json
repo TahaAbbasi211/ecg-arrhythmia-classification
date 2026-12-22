@@ -1,0 +1,956 @@
+{
+  "100": {
+    "10": {
+      "annotations": 13,
+      "classified": 11,
+      "matched": {
+        "cm": [
+          [
+            11,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "events": 11,
+        "accuracy": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "macro_f1": 1.0,
+        "balanced_accuracy": 1.0,
+        "weighted_f1": 1.0,
+        "mcc": null,
+        "kappa": null,
+        "classes": {
+          "N": {
+            "support": 11,
+            "precision": 1.0,
+            "recall": 1.0,
+            "specificity": null,
+            "f1": 1.0,
+            "fp_per_hour": null,
+            "fn_per_hour": null
+          },
+          "S": {
+            "support": 0,
+            "precision": null,
+            "recall": null,
+            "specificity": 1.0,
+            "f1": null,
+            "fp_per_hour": null,
+            "fn_per_hour": null
+          },
+          "V": {
+            "support": 0,
+            "precision": null,
+            "recall": null,
+            "specificity": 1.0,
+            "f1": null,
+            "fp_per_hour": null,
+            "fn_per_hour": null
+          },
+          "F": {
+            "support": 0,
+            "precision": null,
+            "recall": null,
+            "specificity": 1.0,
+            "f1": null,
+            "fp_per_hour": null,
+            "fn_per_hour": null
+          }
+        }
+      }
+    },
+    "15": {
+      "annotations": 19,
+      "classified": 17,
+      "matched": {
+        "cm": [
+          [
+            17,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "events": 17,
+        "accuracy": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "macro_f1": 1.0,
+        "balanced_accuracy": 1.0,
+        "weighted_f1": 1.0,
+        "mcc": null,
+        "kappa": null,
+        "classes": {
+          "N": {
+            "support": 17,
+            "precision": 1.0,
+            "recall": 1.0,
+            "specificity": null,
+            "f1": 1.0,
+            "fp_per_hour": null,
+            "fn_per_hour": null
+          },
+          "S": {
+            "support": 0,
+            "precision": null,
+            "recall": null,
+            "specificity": 1.0,
+            "f1": null,
+            "fp_per_hour": null,
+            "fn_per_hour": null
+          },
+          "V": {
+            "support": 0,
+            "precision": null,
+            "recall": null,
+            "specificity": 1.0,
+            "f1": null,
+            "fp_per_hour": null,
+            "fn_per_hour": null
+          },
+          "F": {
+            "support": 0,
+            "precision": null,
+            "recall": null,
+            "specificity": 1.0,
+            "f1": null,
+            "fp_per_hour": null,
+            "fn_per_hour": null
+          }
+        }
+      }
+    },
+    "30": {
+      "annotations": 38,
+      "classified": 36,
+      "matched": {
+        "cm": [
+          [
+            34,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "events": 36,
+        "accuracy": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "macro_f1": 1.0,
+        "balanced_accuracy": 1.0,
+        "weighted_f1": 1.0,
+        "mcc": 1.0,
+        "kappa": 1.0,
+        "classes": {
+          "N": {
+            "support": 34,
+            "precision": 1.0,
+            "recall": 1.0,
+            "specificity": 1.0,
+            "f1": 1.0,
+            "fp_per_hour": null,
+            "fn_per_hour": null
+          },
+          "S": {
+            "support": 2,
+            "precision": 1.0,
+            "recall": 1.0,
+            "specificity": 1.0,
+            "f1": 1.0,
+            "fp_per_hour": null,
+            "fn_per_hour": null
+          },
+          "V": {
+            "support": 0,
+            "precision": null,
+            "recall": null,
+            "specificity": 1.0,
+            "f1": null,
+            "fp_per_hour": null,
+            "fn_per_hour": null
+          },
+          "F": {
+            "support": 0,
+            "precision": null,
+            "recall": null,
+            "specificity": 1.0,
+            "f1": null,
+            "fp_per_hour": null,
+            "fn_per_hour": null
+          }
+        }
+      }
+    },
+    "60": {
+      "annotations": 75,
+      "classified": 73,
+      "matched": {
+        "cm": [
+          [
+            68,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            5,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "events": 73,
+        "accuracy": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "macro_f1": 1.0,
+        "balanced_accuracy": 1.0,
+        "weighted_f1": 1.0,
+        "mcc": 1.0,
+        "kappa": 1.0,
+        "classes": {
+          "N": {
+            "support": 68,
+            "precision": 1.0,
+            "recall": 1.0,
+            "specificity": 1.0,
+            "f1": 1.0,
+            "fp_per_hour": null,
+            "fn_per_hour": null
+          },
+          "S": {
+            "support": 5,
+            "precision": 1.0,
+            "recall": 1.0,
+            "specificity": 1.0,
+            "f1": 1.0,
+            "fp_per_hour": null,
+            "fn_per_hour": null
+          },
+          "V": {
+            "support": 0,
+            "precision": null,
+            "recall": null,
+            "specificity": 1.0,
+            "f1": null,
+            "fp_per_hour": null,
+            "fn_per_hour": null
+          },
+          "F": {
+            "support": 0,
+            "precision": null,
+            "recall": null,
+            "specificity": 1.0,
+            "f1": null,
+            "fp_per_hour": null,
+            "fn_per_hour": null
+          }
+        }
+      }
+    }
+  },
+  "200": {
+    "10": {
+      "annotations": 13,
+      "classified": 12,
+      "matched": {
+        "cm": [
+          [
+            5,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            7,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "events": 12,
+        "accuracy": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "macro_f1": 1.0,
+        "balanced_accuracy": 1.0,
+        "weighted_f1": 1.0,
+        "mcc": 1.0,
+        "kappa": 1.0,
+        "classes": {
+          "N": {
+            "support": 5,
+            "precision": 1.0,
+            "recall": 1.0,
+            "specificity": 1.0,
+            "f1": 1.0,
+            "fp_per_hour": null,
+            "fn_per_hour": null
+          },
+          "S": {
+            "support": 0,
+            "precision": null,
+            "recall": null,
+            "specificity": 1.0,
+            "f1": null,
+            "fp_per_hour": null,
+            "fn_per_hour": null
+          },
+          "V": {
+            "support": 7,
+            "precision": 1.0,
+            "recall": 1.0,
+            "specificity": 1.0,
+            "f1": 1.0,
+            "fp_per_hour": null,
+            "fn_per_hour": null
+          },
+          "F": {
+            "support": 0,
+            "precision": null,
+            "recall": null,
+            "specificity": 1.0,
+            "f1": null,
+            "fp_per_hour": null,
+            "fn_per_hour": null
+          }
+        }
+      }
+    },
+    "15": {
+      "annotations": 21,
+      "classified": 19,
+      "matched": {
+        "cm": [
+          [
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            11,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "events": 19,
+        "accuracy": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "macro_f1": 1.0,
+        "balanced_accuracy": 1.0,
+        "weighted_f1": 1.0,
+        "mcc": 1.0,
+        "kappa": 1.0,
+        "classes": {
+          "N": {
+            "support": 8,
+            "precision": 1.0,
+            "recall": 1.0,
+            "specificity": 1.0,
+            "f1": 1.0,
+            "fp_per_hour": null,
+            "fn_per_hour": null
+          },
+          "S": {
+            "support": 0,
+            "precision": null,
+            "recall": null,
+            "specificity": 1.0,
+            "f1": null,
+            "fp_per_hour": null,
+            "fn_per_hour": null
+          },
+          "V": {
+            "support": 11,
+            "precision": 1.0,
+            "recall": 1.0,
+            "specificity": 1.0,
+            "f1": 1.0,
+            "fp_per_hour": null,
+            "fn_per_hour": null
+          },
+          "F": {
+            "support": 0,
+            "precision": null,
+            "recall": null,
+            "specificity": 1.0,
+            "f1": null,
+            "fp_per_hour": null,
+            "fn_per_hour": null
+          }
+        }
+      }
+    },
+    "30": {
+      "annotations": 40,
+      "classified": 38,
+      "matched": {
+        "cm": [
+          [
+            16,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            22,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "events": 38,
+        "accuracy": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "macro_f1": 1.0,
+        "balanced_accuracy": 1.0,
+        "weighted_f1": 1.0,
+        "mcc": 1.0,
+        "kappa": 1.0,
+        "classes": {
+          "N": {
+            "support": 16,
+            "precision": 1.0,
+            "recall": 1.0,
+            "specificity": 1.0,
+            "f1": 1.0,
+            "fp_per_hour": null,
+            "fn_per_hour": null
+          },
+          "S": {
+            "support": 0,
+            "precision": null,
+            "recall": null,
+            "specificity": 1.0,
+            "f1": null,
+            "fp_per_hour": null,
+            "fn_per_hour": null
+          },
+          "V": {
+            "support": 22,
+            "precision": 1.0,
+            "recall": 1.0,
+            "specificity": 1.0,
+            "f1": 1.0,
+            "fp_per_hour": null,
+            "fn_per_hour": null
+          },
+          "F": {
+            "support": 0,
+            "precision": null,
+            "recall": null,
+            "specificity": 1.0,
+            "f1": null,
+            "fp_per_hour": null,
+            "fn_per_hour": null
+          }
+        }
+      }
+    },
+    "60": {
+      "annotations": 83,
+      "classified": 81,
+      "matched": {
+        "cm": [
+          [
+            37,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            44,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "events": 81,
+        "accuracy": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "macro_f1": 1.0,
+        "balanced_accuracy": 1.0,
+        "weighted_f1": 1.0,
+        "mcc": 1.0,
+        "kappa": 1.0,
+        "classes": {
+          "N": {
+            "support": 37,
+            "precision": 1.0,
+            "recall": 1.0,
+            "specificity": 1.0,
+            "f1": 1.0,
+            "fp_per_hour": null,
+            "fn_per_hour": null
+          },
+          "S": {
+            "support": 0,
+            "precision": null,
+            "recall": null,
+            "specificity": 1.0,
+            "f1": null,
+            "fp_per_hour": null,
+            "fn_per_hour": null
+          },
+          "V": {
+            "support": 44,
+            "precision": 1.0,
+            "recall": 1.0,
+            "specificity": 1.0,
+            "f1": 1.0,
+            "fp_per_hour": null,
+            "fn_per_hour": null
+          },
+          "F": {
+            "support": 0,
+            "precision": null,
+            "recall": null,
+            "specificity": 1.0,
+            "f1": null,
+            "fp_per_hour": null,
+            "fn_per_hour": null
+          }
+        }
+      }
+    }
+  },
+  "233": {
+    "10": {
+      "annotations": 18,
+      "classified": 15,
+      "matched": {
+        "cm": [
+          [
+            12,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "events": 15,
+        "accuracy": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "macro_f1": 1.0,
+        "balanced_accuracy": 1.0,
+        "weighted_f1": 1.0,
+        "mcc": 1.0,
+        "kappa": 1.0,
+        "classes": {
+          "N": {
+            "support": 12,
+            "precision": 1.0,
+            "recall": 1.0,
+            "specificity": 1.0,
+            "f1": 1.0,
+            "fp_per_hour": null,
+            "fn_per_hour": null
+          },
+          "S": {
+            "support": 0,
+            "precision": null,
+            "recall": null,
+            "specificity": 1.0,
+            "f1": null,
+            "fp_per_hour": null,
+            "fn_per_hour": null
+          },
+          "V": {
+            "support": 3,
+            "precision": 1.0,
+            "recall": 1.0,
+            "specificity": 1.0,
+            "f1": 1.0,
+            "fp_per_hour": null,
+            "fn_per_hour": null
+          },
+          "F": {
+            "support": 0,
+            "precision": null,
+            "recall": null,
+            "specificity": 1.0,
+            "f1": null,
+            "fp_per_hour": null,
+            "fn_per_hour": null
+          }
+        }
+      }
+    },
+    "15": {
+      "annotations": 27,
+      "classified": 24,
+      "matched": {
+        "cm": [
+          [
+            17,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            7,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "events": 24,
+        "accuracy": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "macro_f1": 1.0,
+        "balanced_accuracy": 1.0,
+        "weighted_f1": 1.0,
+        "mcc": 1.0,
+        "kappa": 1.0,
+        "classes": {
+          "N": {
+            "support": 17,
+            "precision": 1.0,
+            "recall": 1.0,
+            "specificity": 1.0,
+            "f1": 1.0,
+            "fp_per_hour": null,
+            "fn_per_hour": null
+          },
+          "S": {
+            "support": 0,
+            "precision": null,
+            "recall": null,
+            "specificity": 1.0,
+            "f1": null,
+            "fp_per_hour": null,
+            "fn_per_hour": null
+          },
+          "V": {
+            "support": 7,
+            "precision": 1.0,
+            "recall": 1.0,
+            "specificity": 1.0,
+            "f1": 1.0,
+            "fp_per_hour": null,
+            "fn_per_hour": null
+          },
+          "F": {
+            "support": 0,
+            "precision": null,
+            "recall": null,
+            "specificity": 1.0,
+            "f1": null,
+            "fp_per_hour": null,
+            "fn_per_hour": null
+          }
+        }
+      }
+    },
+    "30": {
+      "annotations": 53,
+      "classified": 50,
+      "matched": {
+        "cm": [
+          [
+            33,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            16,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "events": 50,
+        "accuracy": 0.98,
+        "macro_precision": 0.9852941176470589,
+        "macro_recall": 0.6666666666666666,
+        "macro_f1": 0.6616915422885572,
+        "balanced_accuracy": 0.6666666666666666,
+        "weighted_f1": 0.9701492537313433,
+        "mcc": 0.9567036552580408,
+        "kappa": 0.9554367201426025,
+        "classes": {
+          "N": {
+            "support": 33,
+            "precision": 0.9705882352941176,
+            "recall": 1.0,
+            "specificity": 0.9411764705882353,
+            "f1": 0.9850746268656716,
+            "fp_per_hour": null,
+            "fn_per_hour": null
+          },
+          "S": {
+            "support": 1,
+            "precision": null,
+            "recall": 0.0,
+            "specificity": 1.0,
+            "f1": 0.0,
+            "fp_per_hour": null,
+            "fn_per_hour": null
+          },
+          "V": {
+            "support": 16,
+            "precision": 1.0,
+            "recall": 1.0,
+            "specificity": 1.0,
+            "f1": 1.0,
+            "fp_per_hour": null,
+            "fn_per_hour": null
+          },
+          "F": {
+            "support": 0,
+            "precision": null,
+            "recall": null,
+            "specificity": 1.0,
+            "f1": null,
+            "fp_per_hour": null,
+            "fn_per_hour": null
+          }
+        }
+      }
+    },
+    "60": {
+      "annotations": 104,
+      "classified": 101,
+      "matched": {
+        "cm": [
+          [
+            60,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            39,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        "events": 101,
+        "accuracy": 0.9801980198019802,
+        "macro_precision": 0.9793032786885245,
+        "macro_recall": 0.6666666666666666,
+        "macro_f1": 0.6596924364473272,
+        "balanced_accuracy": 0.6666666666666666,
+        "weighted_f1": 0.9704006073794953,
+        "mcc": 0.9600210842723361,
+        "kappa": 0.9594458943987151,
+        "classes": {
+          "N": {
+            "support": 60,
+            "precision": 0.9836065573770492,
+            "recall": 1.0,
+            "specificity": 0.975609756097561,
+            "f1": 0.9917355371900827,
+            "fp_per_hour": null,
+            "fn_per_hour": null
+          },
+          "S": {
+            "support": 1,
+            "precision": null,
+            "recall": 0.0,
+            "specificity": 1.0,
+            "f1": 0.0,
+            "fp_per_hour": null,
+            "fn_per_hour": null
+          },
+          "V": {
+            "support": 39,
+            "precision": 0.975,
+            "recall": 1.0,
+            "specificity": 0.9838709677419355,
+            "f1": 0.9873417721518988,
+            "fp_per_hour": null,
+            "fn_per_hour": null
+          },
+          "F": {
+            "support": 1,
+            "precision": null,
+            "recall": 0.0,
+            "specificity": 1.0,
+            "f1": 0.0,
+            "fp_per_hour": null,
+            "fn_per_hour": null
+          }
+        }
+      }
+    }
+  }
+}

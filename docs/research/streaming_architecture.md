@@ -1,0 +1,4 @@
+# Recorded and buffered analysis
+Monitor plays a completed analysis. Offline DSP sees the full recording. The [Python simulator](../../src/streaming.py) feeds timestamped packets into a 12 s ring, recomputes offline features every two seconds and withholds the trailing two seconds. Startup can take a full window and the final tail is never flushed. A discontinuity clears filter, template, RR and pending context. Events are committed by original sample time. Timing shifts near consecutive cutoff boundaries could duplicate or drop events.
+
+A separate stateful causal 5–15 Hz filter and level crossing generate provisional candidates and rolling RR. They do not drive the classifier. A rolling template is diagnostic only. Full classification uses forward-backward filtering, median templates and following beats within the buffer. There is no causal classifier.

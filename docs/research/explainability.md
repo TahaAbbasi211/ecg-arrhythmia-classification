@@ -1,0 +1,4 @@
+# Why This Beat?
+For the selected class, set each leaf reference to its exported logit contribution. Assign internal nodes the arithmetic mean of their two child references. For each visited split add the child minus parent reference to the splitting feature. These differences telescope. Adding all effects to the class baseline plus the root references reconstructs the raw class logit. Softmax then produces a raw estimate. Only afterwards do decision multipliers and renormalization produce the displayed score.
+
+[Validation](results/importance.json) sampled every fiftieth DS1 beat (1,020 rows) and checked reconstruction against the scalar JSON engine to 1e-12. Regression fixtures check the top effects in Dart. Equal child weighting is an arbitrary reference distribution. Attributions are approximate, distinct from [SHAP](https://arxiv.org/abs/1705.07874), and cannot establish physiology or causality. Displayed top effects omit smaller terms and the baseline.

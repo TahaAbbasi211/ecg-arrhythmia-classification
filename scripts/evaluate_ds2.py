@@ -88,7 +88,7 @@ def match_peaks_1to1(a_samples, det_peaks, tolerance=36):
 
 
 def summarize_classification(y_true, y_pred):
-    """Compute per-class metrics, NSV macro F1, accuracy, EC57 VEB/SVEB stats, and 4x4 CM."""
+    """Compute per-class metrics, NSV macro F1, accuracy, historical VEB/SVEB stats, and 4x4 CM."""
     precision, recall, f1, support = precision_recall_fscore_support(
         y_true, y_pred, labels=[0, 1, 2, 3], zero_division=0
     )
@@ -218,7 +218,7 @@ def report(result, name):
         print(f"  {lbl}: {row}")
     ec = result["aami_ec57"]
     print(
-        f"AAMI EC57: VEB Sens={ec['VEB_sensitivity']:.3f} P+={ec['VEB_ppv']:.3f} | "
+        f"Custom pairing: VEB Sens={ec['VEB_sensitivity']:.3f} P+={ec['VEB_ppv']:.3f} | "
         f"SVEB Sens={ec['SVEB_sensitivity']:.3f} P+={ec['SVEB_ppv']:.3f}"
     )
     print("macro F1 (N,S,V):", round(result["macro_f1"], 3), "| accuracy:", round(result["accuracy"], 4))

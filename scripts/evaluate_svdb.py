@@ -3,8 +3,8 @@
 Evaluates the frozen v3.1 HGB model and v3.2 Pan-Tompkins detector across:
   1. PhysioNet SVDB (all 78 records, 128 -> 360 Hz, zero retraining):
      - Annotation-aligned (78 records + first-15 subset for comparison with v3.0)
-     - End-to-end from raw signal using v3.2 Pan-Tompkins + strict 1-to-1 EC57 matching
-  2. MIT-BIH DS2 end-to-end (22 unseen patients, strict 1-to-1 EC57 matching + excl. 232)
+     - Matched-beat from raw signal using v3.2 Pan-Tompkins + custom 1-to-1 matching
+  2. MIT-BIH DS2 matched-beat (22 records including 202, custom 1-to-1 matching + excl. 232)
   3. Resilience checks on app/samples/record_200.csv (0.2x mid-recording drop + 1e7x ADC scale)
 
 Usage:
@@ -143,7 +143,7 @@ def ensure_svdb_downloaded(records, skip_download=False):
 
 
 def evaluate_svdb(records, bundle):
-    """Run both annotation-aligned and end-to-end evaluations over SVDB records."""
+    """Run both annotation-aligned and matched-beat evaluations over SVDB records."""
     with open(os.path.join(ROOT, "export", "ecg_config.json"), encoding="utf-8") as fh:
         cfg = json.load(fh)
     sos_main = np.asarray(cfg["sos_main"], dtype=float)
@@ -189,7 +189,7 @@ def evaluate_svdb(records, bundle):
             aligned_pred.extend(pred_al.tolist())
             aligned_recs.extend([rec_id] * len(y_al))
 
-        # 2) End-to-end evaluation from raw signal (v3.2 Pan-Tompkins + strict 1:1 matching)
+        # 2) Matched-beat evaluation from raw signal (v3.2 Pan-Tompkins + strict 1:1 matching)
         det_peaks = portable.detect_rpeaks(sig_f, sos_det, fs=FS)
         x_e2e, rr_e2e, used_e2e = [], [], []
         for k in range(1, len(det_peaks) - 1):
@@ -332,21 +332,21 @@ def main():
         f"offsets={det['offset_percentiles_5_50_95']}"
     )
     _print_summary(f"SVDB aligned ({len(records)} recs)", svdb_res["annotation_aligned_all"])
-    _print_summary(f"SVDB end-to-end ({len(records)} recs)", svdb_res["end_to_end_all"])
+    _print_summary(f"SVDB matched-beat ({len(records)} recs)", svdb_res["end_to_end_all"])
     _print_summary("SVDB aligned (first 15 recs)", svdb_res["annotation_aligned_first15"])
-    _print_summary("SVDB end-to-end (first 15 recs)", svdb_res["end_to_end_first15"])
+    _print_summary("SVDB matched-beat (first 15 recs)", svdb_res["end_to_end_first15"])
 
     ds2_res = None
     if not args.skip_ds2:
-        print("\n=== Evaluating MIT-BIH DS2 (22 unseen patients, 1-to-1 EC57) ===")
+        print("\n=== Evaluating MIT-BIH DS2 (22 records including 202, custom 1-to-1) ===")
         raw_ds2 = evaluate_ds2(analyze_portable, bundle, DS2)
         ds2_res = {k: v for k, v in raw_ds2.items() if k not in ("y_true", "y_pred")}
         print(
             f"  Detector (v3.2): Sens={ds2_res['sensitivity']:.4f} ({ds2_res['matched']}/{ds2_res['annotated']}) "
             f"PPV={ds2_res['positive_predictivity']:.4f} ({ds2_res['matched']}/{ds2_res['detected']})"
         )
-        _print_summary("DS2 end-to-end (all 22)", ds2_res)
-        _print_summary("DS2 end-to-end (excl. 232)", ds2_res["excl_rec_232"])
+        _print_summary("DS2 matched-beat (all 22)", ds2_res)
+        _print_summary("DS2 matched-beat (excl. 232)", ds2_res["excl_rec_232"])
 
     resilience = evaluate_resilience(bundle)
     print("\n=== Resilience Checks (record_200.csv) ===")

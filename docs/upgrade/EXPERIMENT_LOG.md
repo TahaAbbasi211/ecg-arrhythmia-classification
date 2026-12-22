@@ -1,2 +1,17 @@
 # Experiment index
-Baseline timings and counts are in BASELINE_AUDIT.md. Local raw logs stay in ignored data/.
+The [audit](BASELINE_AUDIT.md) records the first environment. Research ran with Python 3.12.10, NumPy 2.5.4, SciPy 1.18.1, scikit-learn 1.9.1, WFDB 5.16.0 and PyTorch 2.15.0+cpu. Data manifests are in configs. Seed 42 and settings are in [baseline.json](../../configs/baseline.json). All reports are retrospective.
+
+| Command module | Evidence | Outcome |
+|---|---|---|
+| scripts.train and scripts.export_model | [Rebuild manifests](../research/results/rebuilds.json) | Same compact SHA across the original and clean locked environments. Fixed 100 rounds produced 249,978 bytes, larger than the deployed artifact. |
+| scripts.evaluate | [A](../research/results/A.json), [B](../research/results/B.json), [D](../research/results/D.json) | Historical matrix reproduced. Record 860 retained. |
+| scripts.grouped | [C](../research/results/C.json) | Fresh inner patients per outer partition. |
+| scripts.classical | [Models](../research/results/classical.json), [errors](../research/results/errors.json) | No replacement. The diagnostic stage initially ran before OOF was ready. It was resumed from saved predictions and model metrics. |
+| scripts.robustness and scripts.sample_audit | [DSP](../research/results/dsp.json), [noise](../research/results/noise.json), [short clips](../research/results/short.json) | Rolling RMS rejected. |
+| scripts.quality | [Initial](../research/results/quality-initial.json), [revised](../research/results/quality.json) | Initial test missed all stress inputs. The first-derivative revision also flagged a smooth sinusoid. Revised scoring uses curvature and baseline drift. |
+| scripts.importance and scripts.calibrate | [Effects](../research/results/importance.json), [calibration](../research/results/calibration.json) | Additivity checked. Temperature scaling rejected. |
+| scripts.deep and scripts.deep_compare | [Comparison](../research/classical_vs_deep_learning.md), [CNN losses](../research/deep_learning_ablation.md) | Three CPU epochs per run, one development fold. |
+| scripts.edge and scripts.benchmark | [ONNX](../research/results/edge.json), [desktop](../research/results/benchmark.json) | FP32 parity on labels, dynamic INT8 rejected. |
+| scripts.stream | [Replay](../research/results/stream.json) | No sensor validation. |
+
+Model rebuild manifests describe working checkouts. The earlier run preceded the commit of its training wrapper. The second commit identifies the implemented wrapper with uncommitted documentation and sample auditing. Historical notebooks and reports retain original output. New reports supersede any older language about unseen DS2 subjects, nested estimates or EC57 compliance.

@@ -1,0 +1,6 @@
+# DSP validation
+The [measured SOS response](results/dsp.json) has maximum pole modulus 0.99570. Forward-backward magnitude is approximately 0.50 at both 0.5 and 40 Hz, 1.00 at 10 Hz, 0.180 at 50 Hz and 0.057 at 60 Hz. Residual line noise remains possible.
+
+Resampling experiments used polyphase synthesis at 128, 180, 200, 250, 256, 360, 500 and 1000 Hz followed by the deployed linear resampler with low-pass filtering above 360 Hz. All matched labels were preserved in three example files. Record 200 lost one match at 128, 180 and 200 Hz. Ten, fifteen and thirty second prefixes also preserved labels on matched peaks. These tests compare to full-sample predictions, not annotation accuracy. No claims outside the sampled rates. See [amplitude](amplitude_invariance.md) and [noise](noise_robustness.md).
+
+The [separate annotation audit](results/short.json) verifies the exact source windows before pairing beats. Sample 233 had one missed S classification and an F predicted V in the full minute. The 30-second prefix had matched accuracy 0.98. The clips were selected for high ectopy counts in notebook 07. Do not extrapolate their scores. Run python -m scripts.sample_audit to reconstruct the [reference labels](results/sample_annotations.json).

@@ -1,0 +1,2 @@
+# Selective classification
+On the same [development test fold](results/calibration.json), a top-two weighted-score margin threshold of 0.40 retained 99.46% of supported beats. Error among accepted beats was 0.596%, compared with 0.765% at full coverage. The gate rejected 10.64% of S but only 0.20% of N. Do not silently drop difficult beats. The Studio display filter uses the winning score, separate from this margin study. No deployed abstention rule or calibrated probability.

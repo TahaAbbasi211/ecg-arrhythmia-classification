@@ -1,0 +1,2 @@
+# Selection outcome
+The [predeclared priorities](../upgrade/DECISION_LOG.md) favor a portable model with consistent patient-level gains. The [classical study](model_comparison.md) and [neural study](classical_vs_deep_learning.md) offer no such evidence. Early stopping is disabled for grouped HGB experiments, so these fitted estimators differ from the 65-round frozen artifact. No candidate was promoted or tuned against DS2, SVDB or the noise test.

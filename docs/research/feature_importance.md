@@ -1,0 +1,2 @@
+# Feature importance
+[Mean absolute raw-logit effects](results/importance.json) rank previous-to-earlier RR ratio highest for N, amplitude standard deviation for S and QRS template correlation for V. For S the next features were prematurity z score and QRS-minus-P correlation. The group totals sum individual magnitudes and therefore favor larger groups. These in-sample summaries describe model behavior. See the [out-of-fold ablation](feature_ablation.md) for predictive value.

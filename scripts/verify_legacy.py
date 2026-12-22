@@ -8,12 +8,18 @@ import numpy as np
 import sklearn
 from src.pipeline import LEGACY_SHA, load_model
 
-if __name__ == "__main__":
-    path = Path("models/ecg_rf_small.joblib")
+
+def original():
+    path = Path(__file__).resolve().parents[1] / "models/ecg_rf_small.joblib"
     raw = path.read_bytes()
     if sklearn.__version__ != "1.6.1" or hashlib.sha256(raw).hexdigest() != LEGACY_SHA:
         raise RuntimeError("Requires the pinned legacy group and original project asset")
-    ref = joblib.load(io.BytesIO(raw))
+    return joblib.load(io.BytesIO(raw))
+
+
+if __name__ == "__main__":
+    path = Path("models/ecg_rf_small.joblib")
+    ref = original()
     migrated = load_model(path)
     x = np.random.default_rng(42).normal(size=(500, 57))
     np.testing.assert_array_equal(ref["decision_weights"], migrated["decision_weights"])

@@ -331,7 +331,7 @@ def tune_weights_with_f(proba, y):
 
 
 def evaluate_oof_folds(oof, y, g, folds):
-    """Tune OOF weights, compute global OOF metrics, 5-fold mean/std, and nested fold-out score."""
+    """Tune OOF weights, compute global OOF metrics, 5-fold mean/std, and historical non-nested fold-out score."""
     w, _ = tune_weights_nsv(oof, y)
     pred_global = (oof * w).argmax(1)
     global_metrics = compute_metrics(y, pred_global)
@@ -342,7 +342,7 @@ def evaluate_oof_folds(oof, y, g, folds):
         m_fold = f1_score(y[va], pred_global[va], labels=[0, 1, 2], average="macro", zero_division=0)
         fold_macros.append(float(m_fold))
 
-        # Nested fold-out weight check (weights tuned only on the other 4 folds).
+        # Historical non-nested fold-out weight check (weights tuned only on the other 4 folds).
         tr_mask = np.ones(len(y), dtype=bool)
         tr_mask[va] = False
         w_nested, _ = tune_weights_nsv(oof[tr_mask], y[tr_mask])
@@ -1553,7 +1553,7 @@ def main():
         print(
             f"  {name:22s} | N={m_oof['per_class']['N']['f1']:.3f} "
             f"S={m_oof['per_class']['S']['f1']:.3f} V={m_oof['per_class']['V']['f1']:.3f} | "
-            f"Macro={m_oof['macro_f1_nsv']:.3f} (nested={res['nested_macro_f1_nsv']:.3f}) | "
+            f"Macro={m_oof['macro_f1_nsv']:.3f} (OOF fold-out={res['nested_macro_f1_nsv']:.3f}) | "
             f"JSON={entry['json_mb']:.3f}MB parity={max_parity_diff:.1e} loop={entry['loop_ms_per_1k']:.1f}ms/1k"
         )
 
@@ -1604,7 +1604,7 @@ def main():
         print(
             f"  {spec3['name']:26s} | N={m_oof3['per_class']['N']['f1']:.3f} "
             f"S={m_oof3['per_class']['S']['f1']:.3f} V={m_oof3['per_class']['V']['f1']:.3f} | "
-            f"Macro={m_oof3['macro_f1_nsv']:.3f} (nested={res3['nested_macro_f1_nsv']:.3f}) | "
+            f"Macro={m_oof3['macro_f1_nsv']:.3f} (OOF fold-out={res3['nested_macro_f1_nsv']:.3f}) | "
             f"JSON={entry3['json_mb']:.3f}MB"
         )
 

@@ -1,0 +1,2 @@
+# BioVanta ECG
+Built a single-lead ECG research workflow from raw waveforms to an offline Flutter app. A 163,323-byte gradient-boosted classifier runs independently in Python and Dart. The evaluation separates peak detection, matched classification and full event accounting across MIT-BIH and all 78 SVDB recordings. The project documents class S failures, noise sensitivity and the limits of transferring models between populations.
