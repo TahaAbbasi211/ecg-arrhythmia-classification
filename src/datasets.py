@@ -10,10 +10,11 @@ import numpy as np
 import wfdb
 
 DATABASES = ("mitdb", "svdb", "nstdb")
+AVAILABLE = (*DATABASES, "incartdb")
 
 
 def spec(db):
-    if db not in DATABASES:
+    if db not in AVAILABLE:
         raise ValueError(db)
     return json.loads(Path(f"configs/{db}.json").read_text())
 

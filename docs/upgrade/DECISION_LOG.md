@@ -21,3 +21,9 @@ See the [experiment log](EXPERIMENT_LOG.md) for quantitative evidence.
 Use a binary N/S specialist on every detected, classifiable beat except predictions of V. Rank by the lower full S F1 across pooled four-fold and five-fold DS1 predictions, breaking ties by mean full S F1 then fewer models. Require improved S F1, nondecreasing S recall and nondecreasing precision, recall and F1 for N and V in matched and full counts. Use identical gates on the 21 held-out patients and on all 78 external records separately. Compare against frozen deployed HGB on B and D. Report regressions and keep deployment unchanged if either fails. B and D were previously studied and cannot stand in for prospective data.
 
 Freeze [the DS1 winner](../../configs/s-specialist.json) and [artifact fingerprint](../research/results/s-freeze.json) before scoring. No model or threshold selection from B or D.
+
+## Bounded second opinion, frozen before INCART evaluation
+
+Reject full N/S substitution. Despite improved SVDB estimates it failed the primary B gate. Do not select or retest alternatives against B or D. Fix the two rhythm forests and assess a restricted HGB decision adjustment using four outer and three fresh inner DS1 folds. Nested selection covers the decision bounds only. Prior DS1 feature and family exploration remains a source of optimism.
+
+The [nested result](../research/results/s-nested.json) sets the final weighted S/(N+S) bounds at 0.05 and 0.95 and the rhythm threshold at 0.50. The V mask stays fixed. Use the original deployed HGB and frozen numeric forests on lead II of every INCART record once. Group all recordings of a patient before resampling. Use the same pooled N/V precision, recall and F1 gates, with S F1 improvement and no S recall loss in matched and full counts. No app promotion from this secondary study.

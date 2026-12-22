@@ -13,6 +13,16 @@ MODELS = ("linear", "boost", "forest", "extra", "rr_extra", "rr_boost", "local_b
 EXTENDED = ("rr_wide", "rr_small", "rr_forest")
 
 
+def _median(x, size):
+    # Explicit symmetric padding avoids oversized reflect windows on very short clips.
+    if len(x) < size:
+        return np.median(
+            np.lib.stride_tricks.sliding_window_view(np.pad(x, size // 2, mode="symmetric"), size),
+            axis=1,
+        )
+    return median_filter(x, size)
+
+
 def context(x):
     """Build timing context from one complete unlabeled recording, in chronological order."""
     x = np.asarray(x, dtype=float)
@@ -21,7 +31,7 @@ def context(x):
     prev, nxt = x[:, 0], x[:, 1]
     if min(prev.min(), nxt.min()) <= 0:
         raise ValueError("RR intervals must be positive")
-    slow = median_filter(prev, 7)
+    slow = _median(prev, 7)
     typical = np.median(slow)
     upper = np.quantile(slow, 0.85)
     pair = np.r_[prev[0], prev[:-1]]
@@ -38,14 +48,14 @@ def context(x):
         prev / slow,
     ]
     for size in (5, 15, 61):
-        center = median_filter(prev, size)
-        dispersion = median_filter(np.abs(prev - center), size)
+        center = _median(prev, size)
+        dispersion = _median(np.abs(prev - center), size)
         features.extend(
             [
                 center / upper,
                 dispersion / center,
                 uniform_filter1d(jump, size),
-                median_filter(jump, size),
+                _median(jump, size),
                 uniform_filter1d((prev < 0.8 * upper).astype(float), size),
                 (prev - center) / np.maximum(dispersion, 0.03 * center),
             ]
@@ -129,7 +139,7 @@ def stability(x):
     r = x[:, 0]
     prior = np.r_[r[0], r[:-1]]
     jump = np.abs(r - prior) / (r + prior)
-    return 1.0 / (1 + 20 * np.maximum(0.0, median_filter(jump, 31) - 0.04))
+    return 1.0 / (1 + 20 * np.maximum(0.0, _median(jump, 31) - 0.04))
 
 
 def grouped_features(x, groups, extractor):
@@ -158,7 +168,7 @@ def forest_score(payload, name, f):
             split = feature[i] >= 0
             if not split.any():
                 break
-            child = np.where(x[rows, feature[i]] <= threshold[i], left[i], right[i])
+            child = np.where(x[rows, np.maximum(feature[i], 0)] <= threshold[i], left[i], right[i])
             i = np.where(split, child, i)
         else:
             raise ValueError("Unexpected tree depth")
@@ -166,7 +176,7 @@ def forest_score(payload, name, f):
     return result / len(roots)
 
 
-def predict(payload, config, x, base):
+def rhythm_score(payload, config, x):
     """Research only. Expects the 84 baseline features from a single recording."""
     z = context(x)
     scores = np.mean(
@@ -174,4 +184,8 @@ def predict(payload, config, x, base):
     )
     if config["stability"]:
         scores *= stability(x)
-    return revise(base, scores, config["threshold"])
+    return scores
+
+
+def predict(payload, config, x, base):
+    return revise(base, rhythm_score(payload, config, x), config["threshold"])

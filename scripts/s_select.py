@@ -36,7 +36,7 @@ def summary(cms):
     for key, cm in cms.items():
         m = metrics(cm)
         result[key] = {
-            label + "_" + k: m["classes"][label][k] or 0.0
+            label + "_" + k: m["classes"][label][k]
             for label in "NSV"
             for k in ("precision", "recall", "f1")
         }

@@ -17,7 +17,9 @@ UNMATCHED = 5
 
 def detected(db, key):
     path = str(Path(spec(db)["path"]) / str(key))
-    record = wfdb.rdrecord(path)
+    record = wfdb.rdrecord(path, channels=[1]) if db == "incartdb" else wfdb.rdrecord(path)
+    if db == "incartdb" and (record.sig_name != ["II"] or record.fs != 257):
+        raise ValueError(f"Unexpected INCART lead or sampling rate in {key}")
     ann = wfdb.rdann(path, "atr")
     lead = record.sig_name.index("MLII") if db == "mitdb" else 0
     signal = portable.to_360hz(portable.sanitize_signal(record.p_signal[:, lead], record.fs), record.fs)
