@@ -22,7 +22,7 @@ class AppStrings {
   String get appTitle =>
       isFa ? 'طبقه‌بندی ضربان قلب ECG' : 'ECG Beat Classifier';
   String get brandName => 'BIOVANTA · ECG';
-  String get appVersion => 'V4.0.0';
+  String get appVersion => 'V4.1.0-dev';
   String get heroStatusPill => isFa
       ? 'آفلاین · ۸۴ ویژگی · 163 KB HGB'
       : 'Offline · 84 Features · 163 KB HGB';
@@ -260,22 +260,22 @@ class AppStrings {
       : 'Scale-invariant morphology + recording template';
   String get stage3Title => '163 KB HGB';
   String get stage3Sub => isFa
-      ? 'مدل تقویت گرادیان آفلاین با دقت ریاضی ۶۴ بیتی'
-      : 'Offline HistGradientBoosting · IEEE-754 float64';
+      ? 'HGB 3.1 · مدل تقویت گرادیان آفلاین با دقت ریاضی ۶۴ بیتی'
+      : 'HGB 3.1 · Offline HistGradientBoosting · IEEE-754 float64';
 
   String get dataSectionTitle => isFa ? 'پایگاه‌های داده و تقسیم‌بندی' : 'Datasets & Evaluation';
   String get dataDesc1 => isFa
       ? 'پایگاه داده آریتمی MIT-BIH (PhysioNet): شامل ۴۸ رکورد نیم‌ساعته دو لید با فرکانس ۳۶۰ هرتز همراه با برچسب‌گذاری متخصصان (فقط لید MLII).'
       : 'MIT-BIH Arrhythmia Database (PhysioNet): 48 half-hour two-lead recordings at 360 Hz with expert beat annotations (lead MLII only).';
   String get dataDesc2 => isFa
-      ? 'تفکیک بین‌بیماری (Inter-patient): ۲۲ بیمار در DS1 برای آموزش و ۲۲ بیمار کاملاً مجزا در DS2 برای آزمون، به‌همراه ارزیابی بین‌پایگاهی روی هر ۷۸ رکورد SVDB بدون بازآموزی.'
-      : 'Inter-patient de Chazal split: 22 patients for DS1 training and 22 completely unseen patients for DS2 testing, plus zero-retraining transfer across all 78 SVDB records.';
+      ? 'تفکیک بین‌بیماری (Inter-patient): ۲۲ بیمار در DS1 برای آموزش و ۲۲ رکورد آزمون DS2 با یک بیمار مشترک (۲۰۱ و ۲۰۲)، به‌همراه ارزیابی بین‌پایگاهی روی هر ۷۸ رکورد SVDB بدون بازآموزی.'
+      : 'Inter-patient de Chazal split: 22 patients for DS1 training and 22 records for DS2 testing (201 and 202 share a patient), plus zero-retraining transfer across all 78 SVDB records.';
 
   String get testResultsTitle => isFa ? 'بنچمارک‌های تأییدشده' : 'Verified Benchmarks';
-  String get ds2Subtitle => isFa ? 'MIT-BIH DS2 · ۲۲ بیمار دیده‌نشده' : 'MIT-BIH DS2 · 22 unseen patients';
+  String get ds2Subtitle => isFa ? 'MIT-BIH DS2 · ۲۲ رکورد · ضربان‌های تطبیق‌یافته' : 'MIT-BIH DS2 · 22 records · matched beats';
   String get svdbSubtitle => isFa
-      ? 'SVDB · هر ۷۸ رکورد (End-to-End بدون بازآموزی)'
-      : 'SVDB Transfer · 78 records (end-to-end)';
+      ? 'SVDB · هر ۷۸ رکورد (ضربان‌های تطبیق‌یافته)'
+      : 'SVDB Transfer · 78 records (matched beats)';
 
   String get labelNF1 => isFa ? 'امتیاز F1 ضربان N' : 'N F1';
   String get labelVF1 => isFa ? 'امتیاز F1 ضربان V' : 'V F1';

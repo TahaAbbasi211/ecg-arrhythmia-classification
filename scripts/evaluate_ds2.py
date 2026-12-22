@@ -1,6 +1,6 @@
-"""End-to-end evaluation of the inference pipeline on the 22 DS2 test patients.
+"""Historical matched-beat evaluation on 22 DS2 records (21 unseen patients).
 
-Uses strict 1-to-1 ANSI/AAMI EC57 greedy nearest matching within 0.1 s (`36` samples),
+Uses custom 1-to-1 greedy nearest matching within 0.1 s (`36` samples),
 prints the 4x4 confusion matrix, AAMI VEB/SVEB Sensitivity & Positive Predictivity,
 and the breakdown with vs without sustained-atrial-rhythm record 232.
 

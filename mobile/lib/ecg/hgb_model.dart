@@ -31,13 +31,17 @@ class HgbTree {
     final right = json['right'] as List<dynamic>;
     final value = json['value'] as List<dynamic>;
     return HgbTree(
-      feature: Int32List.fromList([for (final v in feature) (v as num).toInt()]),
-      threshold: Float64List.fromList(
-        [for (final v in threshold) (v as num).toDouble()],
-      ),
+      feature: Int32List.fromList([
+        for (final v in feature) (v as num).toInt(),
+      ]),
+      threshold: Float64List.fromList([
+        for (final v in threshold) (v as num).toDouble(),
+      ]),
       left: Int32List.fromList([for (final v in left) (v as num).toInt()]),
       right: Int32List.fromList([for (final v in right) (v as num).toInt()]),
-      value: Float64List.fromList([for (final v in value) (v as num).toDouble()]),
+      value: Float64List.fromList([
+        for (final v in value) (v as num).toDouble(),
+      ]),
     );
   }
 }
@@ -97,6 +101,38 @@ class HgbModel {
       baseline: baseline,
       iterations: iterations,
     );
+  }
+
+  // Equal child weighting defines the reference at each split.
+  late final _references = [
+    for (final group in iterations)
+      [for (final tree in group) _nodeMeans(tree)],
+  ];
+
+  static List<double> _nodeMeans(HgbTree tree) {
+    final means = tree.value.toList();
+    for (var i = means.length - 1; i >= 0; i--) {
+      if (tree.left[i] != -1) {
+        means[i] = (means[tree.left[i]] + means[tree.right[i]]) / 2;
+      }
+    }
+    return means;
+  }
+
+  List<double> explain(List<double> x, int c) {
+    final effects = List<double>.filled(featureCount, 0);
+    for (var j = 0; j < iterations.length; j++) {
+      final t = iterations[j][c];
+      final m = _references[j][c];
+      var i = 0;
+      while (t.left[i] != -1) {
+        final f = t.feature[i];
+        final next = x[f] <= t.threshold[i] ? t.left[i] : t.right[i];
+        effects[f] += m[next] - m[i];
+        i = next;
+      }
+    }
+    return effects;
   }
 
   /// Predict 4-class probabilities for one 84-element float64 feature vector.

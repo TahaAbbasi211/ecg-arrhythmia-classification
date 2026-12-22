@@ -102,6 +102,9 @@ String? _modelJson;
 Future<AnalysisPayload> runAnalysis({
   required List<double> raw,
   required double sourceFs,
+  AnalysisTask? task,
+  String unit = "millivolt",
+  bool inverted = false,
 }) async {
   _configJson ??= await rootBundle.loadString('assets/ecg_config.json');
   _modelJson ??= await rootBundle.loadString('assets/ecg_model_v3.json');
@@ -110,5 +113,8 @@ Future<AnalysisPayload> runAnalysis({
     sourceFs: sourceFs,
     configJson: _configJson!,
     modelJson: _modelJson!,
+    task: task,
+    unit: unit,
+    inverted: inverted,
   );
 }

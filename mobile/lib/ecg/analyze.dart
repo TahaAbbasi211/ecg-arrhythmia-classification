@@ -38,14 +38,16 @@ class EcgConfig {
       sosMain: parseSos(json['sos_main'] as List<dynamic>),
       sosDet: parseSos(json['sos_det'] as List<dynamic>),
       weights: [
-        for (final w in (json['decision_weights'] as List<dynamic>? ??
-            ecg_constants.decisionWeights))
+        for (final w
+            in (json['decision_weights'] as List<dynamic>? ??
+                ecg_constants.decisionWeights))
           (w as num).toDouble(),
       ],
       schemaVersion: (json['schema_version'] as num?)?.toInt() ?? 3,
       modelFile: (json['model_file'] as String?) ?? 'ecg_model_v3.json',
       featureCount:
-          (json['feature_count'] as num?)?.toInt() ?? ecg_constants.featureCount,
+          (json['feature_count'] as num?)?.toInt() ??
+          ecg_constants.featureCount,
       sampleRate: (json['fs'] as num?)?.toInt() ?? ecg_constants.fs,
       preSamples: (json['pre'] as num?)?.toInt() ?? ecg_constants.pre,
       postSamples: (json['post'] as num?)?.toInt() ?? ecg_constants.post,
@@ -71,7 +73,11 @@ class EcgAnalyzer {
       target: config.sampleRate,
     );
     final sigF = filtFilt(config.sosMain, sig);
-    final peaks = detectRPeaks(sigF, config.sosDet, sampleRate: config.sampleRate);
+    final peaks = detectRPeaks(
+      sigF,
+      config.sosDet,
+      sampleRate: config.sampleRate,
+    );
 
     final beats = <List<double>>[];
     final rr = <List<int>>[];
@@ -135,6 +141,7 @@ class EcgAnalyzer {
       proba: proba,
       scores: scores,
       sampleRate: config.sampleRate,
+      features: features,
       referenceMedianRr: medRr,
       p1: percentile(sigF, 1),
       p99: percentile(sigF, 99),
@@ -152,6 +159,7 @@ class EcgResult {
     required this.proba,
     required this.scores,
     required this.sampleRate,
+    this.features = const [],
     this.referenceMedianRr,
     this.p1 = 0.0,
     this.p99 = 0.0,
@@ -178,6 +186,7 @@ class EcgResult {
   final int sampleRate;
 
   /// The recording-level median R-R (in samples) over analyzed beats.
+  final List<List<double>> features;
   final double? referenceMedianRr;
 
   /// 1st and 99th percentile of the filtered signal.

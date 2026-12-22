@@ -2,8 +2,7 @@
 
 Trains the exact frozen HistGradientBoostingClassifier configuration on the
 22 DS1 patients (classes N, S, V only) using the 84 scale-invariant v3 features,
-exports the compact float64 JSON single source of truth (`export/ecg_model_v3.json`),
-updates `export/ecg_config.json`, verifies < 1e-5 probability parity and 0 label
+writes historical model and config copies under runs/historical-v3, verifies < 1e-5 probability parity and 0 label
 flips against scikit-learn on >= 5,000 DS2 beats, and benchmarks pure-Python
 loop inference speed (`loop_ms_per_1k`).
 
@@ -30,7 +29,7 @@ if ROOT not in sys.path:
 from src import features_v3, portable  # noqa: E402
 
 DATA_DIR = os.path.join(ROOT, "data", "mitdb")
-EXPORT_DIR = os.path.join(ROOT, "export")
+EXPORT_DIR = os.path.join(ROOT, "runs", "historical-v3")
 MODEL_OUT = os.path.join(EXPORT_DIR, "ecg_model_v3.json")
 CONFIG_PATH = os.path.join(EXPORT_DIR, "ecg_config.json")
 
@@ -154,6 +153,7 @@ def _sha256(path):
 
 
 def main():
+    os.makedirs(EXPORT_DIR, exist_ok=True)
     print("Loading MIT-BIH DS1 and DS2...")
     X_ds1, y_ds1, rr_ds1, g_ds1 = _load_split(DS1)
     X_ds2, y_ds2, rr_ds2, g_ds2 = _load_split(DS2)
@@ -185,7 +185,7 @@ def main():
     with open(MODEL_OUT, "w", encoding="utf-8") as handle:
         json.dump(payload, handle, separators=(",", ":"))
 
-    with open(CONFIG_PATH, encoding="utf-8") as handle:
+    with open(os.path.join(ROOT, "export", "ecg_config.json"), encoding="utf-8") as handle:
         cfg = json.load(handle)
 
     updated_cfg = {

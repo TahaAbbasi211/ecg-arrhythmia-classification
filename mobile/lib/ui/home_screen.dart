@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
 import '../data/file_service.dart';
+import '../data/analysis_worker.dart';
 import '../data/model_bundle.dart';
 import '../data/signal_parser.dart';
 import '../data/signal_units.dart';
@@ -12,6 +13,7 @@ import 'about_screen.dart';
 import 'ecg_view_model.dart';
 import 'result_screen.dart';
 import 'theme.dart';
+import 'research_panel.dart';
 import 'widgets/mini_waveform.dart';
 import 'widgets/oscilloscope_header.dart';
 
@@ -52,10 +54,13 @@ class _HomeScreenState extends State<HomeScreen> {
   bool _calibrationExpanded = true;
 
   bool _busy = false;
+  int _request = 0;
+  AnalysisTask? _task;
   String? _error;
 
   @override
   void dispose() {
+    _task?.cancel();
     _rateController.dispose();
     super.dispose();
   }
@@ -155,12 +160,13 @@ class _HomeScreenState extends State<HomeScreen> {
     }
 
     HapticFeedback.lightImpact();
+    final request = ++_request;
     setState(() => _busy = true);
     try {
       var values = _importedValues;
       if (values == null) {
         values = await loadSampleValues(sample!);
-        if (!mounted) return;
+        if (!mounted || request != _request) return;
       }
       final raw = values;
 
@@ -168,18 +174,30 @@ class _HomeScreenState extends State<HomeScreen> {
       if (seconds < 10) {
         setState(() {
           _busy = false;
-          _error = AppStrings.of(context)
-              .signalTooShort(seconds.toStringAsFixed(1));
+          _error = AppStrings.of(
+            context,
+          ).signalTooShort(seconds.toStringAsFixed(1));
         });
         return;
       }
 
       var payload = await runAnalysis(
+        task: _task = AnalysisTask(),
+        unit: _unit.name,
+        inverted: _invert,
         raw: applySignalUnit(raw, _unit, invert: _invert),
         sourceFs: fs,
       );
-      if (!mounted) return;
+      if (!mounted || request != _request) return;
 
+      if (payload.quality['category'] == 'unusable') {
+        setState(
+          () => _error = isPersian(context)
+              ? 'کیفیت غیرقابل استفاده است. داده‌ها و اتصال را بررسی کنید.'
+              : 'Unusable recording. Check samples and electrode contact.',
+        );
+        return;
+      }
       final amplitude = payload.p99 - payload.p1;
       final suggestion = suggestUnitFor(amplitude);
       if (suggestion != null && suggestion != _unit) {
@@ -200,20 +218,24 @@ class _HomeScreenState extends State<HomeScreen> {
               ),
               FilledButton(
                 onPressed: () => Navigator.of(dialogContext).pop(suggestion),
-                child:
-                    Text(strings.convertToUnit(strings.unitLabel(suggestion))),
+                child: Text(
+                  strings.convertToUnit(strings.unitLabel(suggestion)),
+                ),
               ),
             ],
           ),
         );
-        if (!mounted) return;
+        if (!mounted || request != _request) return;
         if (chosen != null) {
           setState(() => _unit = chosen);
           payload = await runAnalysis(
+            task: _task = AnalysisTask(),
+            unit: _unit.name,
+            inverted: _invert,
             raw: applySignalUnit(raw, chosen, invert: _invert),
             sourceFs: fs,
           );
-          if (!mounted) return;
+          if (!mounted || request != _request) return;
         }
       }
 
@@ -249,13 +271,15 @@ class _HomeScreenState extends State<HomeScreen> {
         );
       }
     } catch (e) {
-      if (!mounted) return;
+      if (!mounted || request != _request) return;
       setState(() {
         _busy = false;
         _error = AppStrings.of(context).analysisFailed(e);
       });
     } finally {
-      if (mounted && _busy) setState(() => _busy = false);
+      if (mounted && _busy && request == _request) {
+        setState(() => _busy = false);
+      }
     }
   }
 
@@ -270,12 +294,7 @@ class _HomeScreenState extends State<HomeScreen> {
     final body = Form(
       key: _formKey,
       child: ListView(
-        padding: EdgeInsets.fromLTRB(
-          16,
-          12,
-          16,
-          widget.embedded ? 112 : 28,
-        ),
+        padding: EdgeInsets.fromLTRB(16, 12, 16, widget.embedded ? 112 : 28),
         children: [
           const OscilloscopeHeader(),
           const SizedBox(height: 14),
@@ -399,7 +418,9 @@ class _HomeScreenState extends State<HomeScreen> {
                 decoration: BoxDecoration(
                   borderRadius: BorderRadius.circular(16),
                   border: Border.all(
-                    color: _importedValues != null ? pal.cyan : pal.borderAccent,
+                    color: _importedValues != null
+                        ? pal.cyan
+                        : pal.borderAccent,
                     width: _importedValues != null ? 1.5 : 1.0,
                   ),
                 ),
@@ -548,7 +569,9 @@ class _HomeScreenState extends State<HomeScreen> {
                           onChanged: _busy
                               ? null
                               : (unit) {
-                                  if (unit != null) setState(() => _unit = unit);
+                                  if (unit != null) {
+                                    setState(() => _unit = unit);
+                                  }
                                 },
                         ),
                         const SizedBox(height: 6),
@@ -575,6 +598,13 @@ class _HomeScreenState extends State<HomeScreen> {
 
           // In-session Recent Analyses strip
           if (widget.recentSessions.isNotEmpty) ...[
+            if (widget.recentSessions.first.payload.quality.isNotEmpty)
+              Text(
+                qualityLabel(
+                  widget.recentSessions.first.payload.quality,
+                  s.isFa,
+                ),
+              ),
             const SizedBox(height: 16),
             Text(
               s.recentAnalyses,
@@ -596,11 +626,7 @@ class _HomeScreenState extends State<HomeScreen> {
                       entry.payload.countOf(1) + entry.payload.countOf(2) > 0;
                   final badgeColor = hasAbnormal ? pal.supraS : pal.normalN;
                   return ActionChip(
-                    avatar: Icon(
-                      Icons.history,
-                      size: 15,
-                      color: badgeColor,
-                    ),
+                    avatar: Icon(Icons.history, size: 15, color: badgeColor),
                     backgroundColor: pal.surface,
                     side: BorderSide(color: pal.border),
                     label: Text(
@@ -631,7 +657,9 @@ class _HomeScreenState extends State<HomeScreen> {
                 decoration: BoxDecoration(
                   color: Theme.of(context).colorScheme.errorContainer,
                   borderRadius: BorderRadius.circular(12),
-                  border: Border.all(color: pal.ventricV.withValues(alpha: 0.45)),
+                  border: Border.all(
+                    color: pal.ventricV.withValues(alpha: 0.45),
+                  ),
                 ),
                 child: Row(
                   crossAxisAlignment: CrossAxisAlignment.start,
@@ -646,8 +674,7 @@ class _HomeScreenState extends State<HomeScreen> {
                       child: Text(
                         _error!,
                         style: TextStyle(
-                          color:
-                              Theme.of(context).colorScheme.onErrorContainer,
+                          color: Theme.of(context).colorScheme.onErrorContainer,
                         ),
                       ),
                     ),
@@ -670,6 +697,15 @@ class _HomeScreenState extends State<HomeScreen> {
             label: Text(_busy ? s.analyzing : s.analyze),
           ),
           if (_busy)
+            TextButton(
+              onPressed: () => setState(() {
+                _task?.cancel();
+                _request++;
+                _busy = false;
+              }),
+              child: Text(s.isFa ? 'لغو پردازش' : 'Cancel analysis'),
+            ),
+          if (_busy)
             Padding(
               padding: const EdgeInsets.only(top: 10),
               child: LinearProgressIndicator(
@@ -686,9 +722,7 @@ class _HomeScreenState extends State<HomeScreen> {
             ),
             child: Text(
               s.disclaimer,
-              style: theme.textTheme.bodySmall?.copyWith(
-                color: pal.textMuted,
-              ),
+              style: theme.textTheme.bodySmall?.copyWith(color: pal.textMuted),
             ),
           ),
         ],

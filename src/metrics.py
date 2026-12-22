@@ -34,7 +34,9 @@ def metrics(cm, hours=None):
             fp_per_hour=ratio(fp, hours),
             fn_per_hour=ratio(fn, hours),
         )
-    macro = {f"macro_{k}": mean(data[l][k] for l in "NSV") for k in ("precision", "recall", "f1")}
+    macro = {
+        f"macro_{k}": mean(data[label][k] for label in "NSV") for k in ("precision", "recall", "f1")
+    }
     t = float(total)
     diff = t * correct - float(r @ c)
     return dict(

@@ -55,7 +55,7 @@ def _resolve_path(path):
 
 def _load_sos(path=None):
     """Load precomputed SOS filter sections from `export/ecg_config.json` without scipy."""
-    resolved = _resolve_path(DEFAULT_CONFIG if path is None else path)
+    resolved = os.path.join(ROOT, DEFAULT_CONFIG) if path is None else _resolve_path(path)
     with open(resolved, encoding="utf-8") as handle:
         cfg = json.load(handle)
     return (
@@ -109,7 +109,7 @@ def load_model(path=None):
     inference has no runtime dependency on scikit-learn or joblib. Legacy
     `.joblib` paths (such as `models/ecg_rf_small.joblib`) are still supported.
     """
-    path = _resolve_path(DEFAULT_MODEL if path is None else path)
+    path = os.path.join(ROOT, DEFAULT_MODEL) if path is None else _resolve_path(path)
     if str(path).lower().endswith(".json"):
         with open(path, encoding="utf-8") as handle:
             payload = json.load(handle)

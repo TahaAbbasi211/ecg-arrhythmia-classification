@@ -1,0 +1,93 @@
+{
+  "clean": {
+    "args": {},
+    "packets": 240,
+    "gaps": 0,
+    "events": 72,
+    "offline": 73,
+    "matched": 72,
+    "changed": 0,
+    "processing_ms": [
+      0.30014999992999947,
+      75.03922500009138,
+      110.90070000000196
+    ],
+    "throughput": 10837.477079515658,
+    "process_peak_bytes": 191750144,
+    "candidate_count": 74,
+    "candidate_matches": 74,
+    "candidate_offset_ms": [
+      -2.7777777777764356,
+      2.777777777777324,
+      5.555555555556424
+    ],
+    "delay_s": [
+      2.206944444444445,
+      3.156944444444445,
+      8.05291666666667
+    ]
+  },
+  "jitter": {
+    "args": {
+      "jitter": 0.04,
+      "size": 45,
+      "speed": 2
+    },
+    "packets": 480,
+    "gaps": 0,
+    "events": 72,
+    "offline": 73,
+    "matched": 72,
+    "changed": 0,
+    "processing_ms": [
+      0.22465000006377522,
+      70.49123499984942,
+      87.64179999980115
+    ],
+    "throughput": 10721.919231501874,
+    "process_peak_bytes": 191750144,
+    "candidate_count": 74,
+    "candidate_matches": 74,
+    "candidate_offset_ms": [
+      -2.7777777777764356,
+      2.777777777777324,
+      5.555555555556424
+    ],
+    "delay_s": [
+      2.206944444444445,
+      3.156944444444445,
+      8.05291666666667
+    ]
+  },
+  "loss": {
+    "args": {
+      "loss": 0.01,
+      "noise": 0.01
+    },
+    "packets": 239,
+    "gaps": 1,
+    "events": 66,
+    "offline": 73,
+    "matched": 66,
+    "changed": 0,
+    "processing_ms": [
+      0.2897999997912848,
+      72.19278000020495,
+      78.65300000003117
+    ],
+    "throughput": 14871.492746053955,
+    "process_peak_bytes": 191750144,
+    "candidate_count": 73,
+    "candidate_matches": 73,
+    "candidate_offset_ms": [
+      -2.777777777774304,
+      2.777777777777324,
+      5.555555555556424
+    ],
+    "delay_s": [
+      2.231944444444445,
+      3.386111111111111,
+      9.831944444444444
+    ]
+  }
+}

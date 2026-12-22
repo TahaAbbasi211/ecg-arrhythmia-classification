@@ -2,6 +2,7 @@ from datetime import datetime, timezone
 from importlib.metadata import version
 import hashlib
 import subprocess
+import platform
 import numpy as np
 from threadpoolctl import threadpool_limits
 from src import portable
@@ -34,6 +35,8 @@ def train():
             dataset=spec("mitdb")["version"],
             sha256=hashlib.sha256((path / "model.json").read_bytes()).hexdigest(),
             git=subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip(),
+            python=platform.python_version(),
+            dirty=bool(subprocess.check_output(["git", "status", "--porcelain"])),
             versions={k: version(k) for k in ["numpy", "scipy", "wfdb", "scikit-learn"]},
             max_export_error=delta,
         ),

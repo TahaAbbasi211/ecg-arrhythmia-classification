@@ -210,7 +210,7 @@ void main() {
     await tester.pumpAndSettle();
 
     expect(find.text('BIOVANTA · ECG'), findsOneWidget);
-    expect(find.text('V4.0.0'), findsOneWidget);
+    expect(find.text('V4.1.0-dev'), findsOneWidget);
     expect(find.text('ECG Beat Classifier'), findsOneWidget);
     expect(find.text('Record 200'), findsOneWidget);
     expect(find.text('Record 233'), findsOneWidget);
@@ -468,13 +468,13 @@ void main() {
     expect(first.max, closeTo(2004, 1));
   });
 
-  testWidgets('about screen states the V4.0.0 metrics, SVDB transfer, and disclaimer',
+  testWidgets('about screen states the V4.1.0-dev metrics, SVDB transfer, and disclaimer',
       (tester) async {
     _tall(tester);
     await tester.pumpWidget(_wrap(const AboutScreen()));
     await tester.pumpAndSettle();
 
-    expect(find.text('V4.0.0'), findsOneWidget);
+    expect(find.text('V4.1.0-dev'), findsOneWidget);
     expect(find.textContaining('MIT-BIH Arrhythmia Database'), findsOneWidget);
     expect(find.textContaining('DS1 training'), findsOneWidget);
     expect(find.textContaining('DS2 testing'), findsOneWidget);

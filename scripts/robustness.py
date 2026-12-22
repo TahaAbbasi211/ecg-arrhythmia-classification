@@ -2,7 +2,7 @@
 
 import numpy as np
 from scipy import signal, ndimage
-from src import pipeline, portable
+from src import pipeline
 from scripts.evaluate import record, summarize, match_peaks_1to1
 from src.research import REPORT, save
 from src.datasets import validate, spec

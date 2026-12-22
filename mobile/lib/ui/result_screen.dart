@@ -10,6 +10,7 @@ import '../l10n/strings.dart';
 import 'ecg_plot.dart';
 import 'ecg_view_model.dart';
 import 'theme.dart';
+import 'research_panel.dart';
 import 'widgets/beat_xray_painter.dart';
 import 'widgets/fullscreen_monitor.dart';
 import 'widgets/rhythm_charts.dart';
@@ -33,10 +34,10 @@ class ResultScreen extends StatefulWidget {
     super.key,
     this.embedded = true,
     this.onGoToMonitor,
-  })  : payload = null,
-        sourceFs = 360.0,
-        sample = null,
-        fileName = null;
+  }) : payload = null,
+       sourceFs = 360.0,
+       sample = null,
+       fileName = null;
 
   final AnalysisPayload? payload;
   final double sourceFs;
@@ -56,6 +57,7 @@ class _ResultScreenState extends State<ResultScreen>
   EcgViewModel? _vm;
   double _windowSeconds = 8.0;
   int _selectedBeatIndex = 0;
+  bool _uncertainOnly = false;
   TimelineFilter _filter = TimelineFilter.abnormal;
   _StudioSubMode _subMode = _StudioSubMode.timeline;
 
@@ -98,15 +100,17 @@ class _ResultScreenState extends State<ResultScreen>
     }
     final vm = EcgViewModel.fromPayload(p, sourceFs: widget.sourceFs);
     _vm = vm;
-    _selectedBeatIndex =
-        vm.abnormalBeats.isNotEmpty ? vm.abnormalBeats.first.index : 0;
+    _selectedBeatIndex = vm.abnormalBeats.isNotEmpty
+        ? vm.abnormalBeats.first.index
+        : 0;
   }
 
   void _onScrollChanged() {
     if (!_scrollController.hasClients) return;
     final maxExt = _scrollController.position.maxScrollExtent;
-    final nextRatio =
-        maxExt > 0 ? (_scrollController.offset / maxExt).clamp(0.0, 1.0) : 0.0;
+    final nextRatio = maxExt > 0
+        ? (_scrollController.offset / maxExt).clamp(0.0, 1.0)
+        : 0.0;
     if ((nextRatio - _scrollRatio).abs() > 0.005) {
       setState(() => _scrollRatio = nextRatio);
     }
@@ -134,10 +138,7 @@ class _ResultScreenState extends State<ResultScreen>
       return;
     }
 
-    final near = vm.nearestBeatIndex(
-      nextSample,
-      maxDistanceSamples: fs * 0.08,
-    );
+    final near = vm.nearestBeatIndex(nextSample, maxDistanceSamples: fs * 0.08);
     setState(() {
       _playheadSample = nextSample;
       if (near != null) _selectedBeatIndex = near;
@@ -170,7 +171,8 @@ class _ResultScreenState extends State<ResultScreen>
     setState(() {
       _playing = !_playing;
       if (_playing) {
-        if (_playheadSample == null || _playheadSample! >= vm.totalSamples - 2) {
+        if (_playheadSample == null ||
+            _playheadSample! >= vm.totalSamples - 2) {
           _playheadSample = 0.0;
         }
         _lastTick = Duration.zero;
@@ -217,8 +219,10 @@ class _ResultScreenState extends State<ResultScreen>
     final fs = vm.payload.sampleRate.toDouble();
     if (fs <= 0) return;
     final pxPerSecond = viewport / window;
-    final target = (sampleIndex / fs * pxPerSecond - viewport / 2)
-        .clamp(0.0, position.maxScrollExtent);
+    final target = (sampleIndex / fs * pxPerSecond - viewport / 2).clamp(
+      0.0,
+      position.maxScrollExtent,
+    );
     _scrollController.animateTo(
       target,
       duration: const Duration(milliseconds: 280),
@@ -256,9 +260,9 @@ class _ResultScreenState extends State<ResultScreen>
     await Clipboard.setData(ClipboardData(text: summary));
     HapticFeedback.lightImpact();
     if (!context.mounted) return;
-    ScaffoldMessenger.of(context).showSnackBar(
-      SnackBar(content: Text(s.summaryCopied)),
-    );
+    ScaffoldMessenger.of(
+      context,
+    ).showSnackBar(SnackBar(content: Text(s.summaryCopied)));
   }
 
   @override
@@ -325,7 +329,10 @@ class _ResultScreenState extends State<ResultScreen>
     final activeBeat = vm.beats.isEmpty
         ? null
         : vm.beats[_selectedBeatIndex.clamp(0, vm.beats.length - 1)];
-    final listBeats = vm.filteredBeats(_filter);
+    final listBeats = vm
+        .filteredBeats(_filter)
+        .where((b) => !_uncertainOnly || b.activeScore < .75)
+        .toList();
 
     final content = CustomScrollView(
       slivers: [
@@ -408,6 +415,12 @@ class _ResultScreenState extends State<ResultScreen>
 
               // Clinical Telemetry HUD (zero overflow down to 320 px)
               _TelemetryHudCard(viewModel: vm),
+              if (vm.payload.quality.isNotEmpty)
+                ResearchPanel(
+                  data: vm.payload,
+                  hz: widget.sourceFs,
+                  jump: (i) => _selectBeatAndJump(i, openXRay: true),
+                ),
               const SizedBox(height: 14),
 
               // Interactive EcgPlot Cockpit
@@ -535,7 +548,9 @@ class _ResultScreenState extends State<ResultScreen>
                           OutlinedButton.icon(
                             style: OutlinedButton.styleFrom(
                               minimumSize: const Size(0, 34),
-                              padding: const EdgeInsets.symmetric(horizontal: 9),
+                              padding: const EdgeInsets.symmetric(
+                                horizontal: 9,
+                              ),
                             ),
                             onPressed: () => _stepAbnormal(-1),
                             icon: const Icon(Icons.skip_previous, size: 15),
@@ -547,7 +562,9 @@ class _ResultScreenState extends State<ResultScreen>
                           OutlinedButton.icon(
                             style: OutlinedButton.styleFrom(
                               minimumSize: const Size(0, 34),
-                              padding: const EdgeInsets.symmetric(horizontal: 9),
+                              padding: const EdgeInsets.symmetric(
+                                horizontal: 9,
+                              ),
                             ),
                             onPressed: () => _stepAbnormal(1),
                             icon: const Icon(Icons.skip_next, size: 15),
@@ -613,13 +630,17 @@ class _ResultScreenState extends State<ResultScreen>
                   spacing: 6,
                   runSpacing: 6,
                   children: [
+                    FilterChip(
+                      selected: _uncertainOnly,
+                      label: Text(s.isFa ? 'امتیاز زیر ۰٫۷۵' : 'Score < 0.75'),
+                      onSelected: (v) => setState(() => _uncertainOnly = v),
+                    ),
                     _FilterPill(
                       label: '${s.filterAbnormal} (${vm.abnormalBeats.length})',
                       selected: _filter == TimelineFilter.abnormal,
                       accent: pal.supraS,
-                      onTap: () => setState(
-                        () => _filter = TimelineFilter.abnormal,
-                      ),
+                      onTap: () =>
+                          setState(() => _filter = TimelineFilter.abnormal),
                     ),
                     _FilterPill(
                       label: '${s.filterAll} (${vm.beatCount})',
@@ -652,13 +673,19 @@ class _ResultScreenState extends State<ResultScreen>
                 ),
                 const SizedBox(height: 8),
                 Text(
-                  listBeats.isEmpty ? s.noArrhythmiaDetected : s.tapToJump,
+                  listBeats.isEmpty
+                      ? (s.isFa
+                            ? "بدون نتیجه در این فیلتر"
+                            : "No beats match this filter")
+                      : s.tapToJump,
                   style: theme.textTheme.bodySmall?.copyWith(
                     color: pal.textMuted,
                   ),
                 ),
                 const SizedBox(height: 8),
-                if (listBeats.isEmpty)
+                if (listBeats.isEmpty &&
+                    !_uncertainOnly &&
+                    _filter == TimelineFilter.abnormal)
                   Container(
                     padding: const EdgeInsets.all(16),
                     decoration: BoxDecoration(
@@ -685,6 +712,9 @@ class _ResultScreenState extends State<ResultScreen>
                     ),
                   ),
               ] else if (_subMode == _StudioSubMode.xray) ...[
+                if (activeBeat != null &&
+                    vm.payload.effects.length > activeBeat.index)
+                  WhyBeat(effects: vm.payload.effects[activeBeat.index]),
                 BeatXRayView(
                   viewModel: vm,
                   selectedBeatIndex: _selectedBeatIndex,
@@ -718,12 +748,7 @@ class _ResultScreenState extends State<ResultScreen>
             ),
           ),
         SliverPadding(
-          padding: EdgeInsets.fromLTRB(
-            16,
-            20,
-            16,
-            widget.embedded ? 112 : 32,
-          ),
+          padding: EdgeInsets.fromLTRB(16, 20, 16, widget.embedded ? 112 : 32),
           sliver: SliverToBoxAdapter(
             child: Container(
               padding: const EdgeInsets.all(12),
@@ -985,10 +1010,7 @@ class _RhythmHealthDonut extends StatelessWidget {
               ),
               Text(
                 label,
-                style: TextStyle(
-                  fontSize: 9,
-                  color: palette.textMuted,
-                ),
+                style: TextStyle(fontSize: 9, color: palette.textMuted),
                 maxLines: 1,
                 overflow: TextOverflow.ellipsis,
               ),
@@ -1106,7 +1128,10 @@ class _ClassMetricBox extends StatelessWidget {
                 Container(
                   width: 7,
                   height: 7,
-                  decoration: BoxDecoration(color: color, shape: BoxShape.circle),
+                  decoration: BoxDecoration(
+                    color: color,
+                    shape: BoxShape.circle,
+                  ),
                 ),
                 const SizedBox(width: 5),
                 Expanded(
@@ -1166,7 +1191,9 @@ class _SubModePill extends StatelessWidget {
           duration: const Duration(milliseconds: 160),
           padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 9),
           decoration: BoxDecoration(
-            color: selected ? pal.cyan.withValues(alpha: 0.16) : Colors.transparent,
+            color: selected
+                ? pal.cyan.withValues(alpha: 0.16)
+                : Colors.transparent,
             borderRadius: BorderRadius.circular(10),
             border: selected
                 ? Border.all(color: pal.cyan.withValues(alpha: 0.45))
@@ -1175,11 +1202,7 @@ class _SubModePill extends StatelessWidget {
           child: Row(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
-              Icon(
-                icon,
-                size: 15,
-                color: selected ? pal.cyan : pal.textMuted,
-              ),
+              Icon(icon, size: 15, color: selected ? pal.cyan : pal.textMuted),
               const SizedBox(width: 4),
               Flexible(
                 child: Text(
@@ -1220,9 +1243,7 @@ class _FilterPill extends StatelessWidget {
       visualDensity: VisualDensity.compact,
       selectedColor: accent.withValues(alpha: 0.18),
       backgroundColor: pal.surface,
-      side: BorderSide(
-        color: selected ? accent : pal.border,
-      ),
+      side: BorderSide(color: selected ? accent : pal.border),
       label: Text(
         label,
         style: tabularStyle(

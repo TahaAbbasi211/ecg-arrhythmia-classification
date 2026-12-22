@@ -96,14 +96,14 @@ void main() {
     );
   });
 
-  testWidgets('About screen renders V4.0.0 metrics and limits in Persian',
+  testWidgets('About screen renders V4.1.0-dev metrics and limits in Persian',
       (tester) async {
     _tall(tester);
     await tester.pumpWidget(_wrapFa(const AboutScreen()));
     await tester.pumpAndSettle();
 
     expect(find.text('آزمایشگاه و اطلاعات مدل'), findsOneWidget);
-    expect(find.text('V4.0.0'), findsOneWidget);
+    expect(find.text('V4.1.0-dev'), findsOneWidget);
     expect(find.textContaining('پایگاه داده آریتمی MIT-BIH'), findsOneWidget);
     expect(find.textContaining('۷۸ رکورد'), findsWidgets);
     expect(find.textContaining('۱۵ رکورد'), findsNothing);
