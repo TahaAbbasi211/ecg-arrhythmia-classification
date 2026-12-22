@@ -1,0 +1,214 @@
+{
+  "torch": "2.15.0+cpu",
+  "epochs": 8,
+  "history": [
+    {
+      "fold": 0,
+      "seed": 42,
+      "train": [
+        "mitdb-101",
+        "mitdb-108",
+        "mitdb-109",
+        "mitdb-112",
+        "mitdb-115",
+        "mitdb-118",
+        "mitdb-119",
+        "mitdb-122",
+        "mitdb-201",
+        "mitdb-203",
+        "mitdb-205",
+        "mitdb-207",
+        "mitdb-208",
+        "mitdb-209",
+        "mitdb-223",
+        "mitdb-230"
+      ],
+      "validation": [
+        "incartdb-1",
+        "incartdb-11",
+        "incartdb-15",
+        "incartdb-16",
+        "incartdb-17",
+        "incartdb-19",
+        "incartdb-22",
+        "incartdb-24",
+        "incartdb-31",
+        "incartdb-8",
+        "mitdb-106",
+        "mitdb-114",
+        "mitdb-116",
+        "mitdb-124",
+        "mitdb-215",
+        "mitdb-220"
+      ],
+      "counts": [
+        33472,
+        772
+      ],
+      "loss": [
+        0.1918021469609812,
+        0.050072434518369846,
+        0.03057119632285321,
+        0.025420629361178726,
+        0.020792541399714537,
+        0.017817892799939727,
+        0.01721466980234254,
+        0.0188718139725097
+      ]
+    },
+    {
+      "fold": 1,
+      "seed": 42,
+      "train": [
+        "mitdb-106",
+        "mitdb-108",
+        "mitdb-109",
+        "mitdb-112",
+        "mitdb-114",
+        "mitdb-115",
+        "mitdb-116",
+        "mitdb-124",
+        "mitdb-203",
+        "mitdb-207",
+        "mitdb-208",
+        "mitdb-209",
+        "mitdb-215",
+        "mitdb-220",
+        "mitdb-223",
+        "mitdb-230"
+      ],
+      "validation": [
+        "incartdb-13",
+        "incartdb-18",
+        "incartdb-20",
+        "incartdb-27",
+        "incartdb-30",
+        "incartdb-32",
+        "incartdb-4",
+        "incartdb-5",
+        "incartdb-6",
+        "mitdb-101",
+        "mitdb-118",
+        "mitdb-119",
+        "mitdb-122",
+        "mitdb-201",
+        "mitdb-205"
+      ],
+      "counts": [
+        33519,
+        712
+      ],
+      "loss": [
+        0.18419442491722293,
+        0.03920157966786064,
+        0.022390824771719053,
+        0.020964548257325077,
+        0.015519340129685588,
+        0.01411550731609168,
+        0.013658867695994559,
+        0.009361703274407773
+      ]
+    },
+    {
+      "fold": 2,
+      "seed": 42,
+      "train": [
+        "mitdb-101",
+        "mitdb-106",
+        "mitdb-108",
+        "mitdb-114",
+        "mitdb-115",
+        "mitdb-116",
+        "mitdb-118",
+        "mitdb-119",
+        "mitdb-122",
+        "mitdb-124",
+        "mitdb-201",
+        "mitdb-203",
+        "mitdb-205",
+        "mitdb-208",
+        "mitdb-209",
+        "mitdb-215",
+        "mitdb-220"
+      ],
+      "validation": [
+        "incartdb-10",
+        "incartdb-12",
+        "incartdb-23",
+        "incartdb-25",
+        "incartdb-28",
+        "incartdb-29",
+        "incartdb-9",
+        "mitdb-109",
+        "mitdb-112",
+        "mitdb-207",
+        "mitdb-223",
+        "mitdb-230"
+      ],
+      "counts": [
+        34894,
+        731
+      ],
+      "loss": [
+        0.19811627420131117,
+        0.0545169253309723,
+        0.034467866469640285,
+        0.025116772871115245,
+        0.02197594556491822,
+        0.018683389045691,
+        0.016639910099911503,
+        0.01607610669452697
+      ]
+    },
+    {
+      "fold": 3,
+      "seed": 42,
+      "train": [
+        "mitdb-101",
+        "mitdb-106",
+        "mitdb-109",
+        "mitdb-112",
+        "mitdb-114",
+        "mitdb-116",
+        "mitdb-118",
+        "mitdb-119",
+        "mitdb-122",
+        "mitdb-124",
+        "mitdb-201",
+        "mitdb-205",
+        "mitdb-207",
+        "mitdb-215",
+        "mitdb-220",
+        "mitdb-223",
+        "mitdb-230"
+      ],
+      "validation": [
+        "incartdb-14",
+        "incartdb-2",
+        "incartdb-21",
+        "incartdb-26",
+        "incartdb-3",
+        "incartdb-7",
+        "mitdb-108",
+        "mitdb-115",
+        "mitdb-203",
+        "mitdb-208",
+        "mitdb-209"
+      ],
+      "counts": [
+        35386,
+        521
+      ],
+      "loss": [
+        0.1726892209262587,
+        0.02741560213326011,
+        0.016152460520970635,
+        0.014725038588949246,
+        0.012244064133483334,
+        0.010551354112067202,
+        0.012653604471779545,
+        0.008555714863177855
+      ]
+    }
+  ]
+}

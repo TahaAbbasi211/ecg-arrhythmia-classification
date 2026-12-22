@@ -31,3 +31,11 @@ The [nested result](../research/results/s-nested.json) sets the final weighted S
 ## Secondary analysis frozen during INCART acquisition
 
 The nested bounds showed small full N precision losses under leave-one-out refits. A [DS1-only screen](../research/results/s-robust.json) selected the best minimum full S F1 across the 65- and 100-round leave-one-out refits and four-fold refits with all constraints enforced. Freeze 0.01, 0.95 and 0.50 as a separate exploratory comparison before any INCART scores are available. The primary frozen comparison remains unchanged. Report both regardless of outcome, with no INCART-based selection. No further B or D comparisons.
+
+## P-region and CNN follow-up before European ST-T scoring
+
+INCART was evaluated previously and now joins DS1 as development data. Use all 54 development subjects, with all recordings from one patient in the same partition. Retire DS2 and SVDB from selection. Hold out the entire European ST-T database for a single comparison. Prepare detector windows and verify file checksums while training, with no EDB annotation decoding or outcome review until freeze.
+
+Use three primary options with RR and pre-QRS waveforms. Compare the two-seed full hybrid, CNN with timing only in the auxiliary branch and their three-network average. Select for the largest minimum full S F1 gain on DS1 and INCART separately, then the average gain. Both sources must pass the original S recall and N/V constraints for matched and full counts. DS1 comparisons use cross-fitted reference models. INCART uses the original MIT-BIH reference. The grid and morphology guard were explored on development data, so selected development metrics are optimistic.
+
+Freeze the [three-network choice](../research/results/p-frozen.json) and [operating points](../research/results/p-selection.json). Also report the two tree controls as exploratory secondary comparisons because of their development gains. Apply exactly the same constraints on EDB. No threshold adjustments, exclusions by outcome or release from one external study. Keep current mobile assets.
