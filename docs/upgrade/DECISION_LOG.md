@@ -15,3 +15,9 @@ Keep existing production model, weights, feature order, DSP and no calibration f
 | Release | Keep 4.1.0-dev+6. Require device verification before considering a release. |
 
 See the [experiment log](EXPERIMENT_LOG.md) for quantitative evidence.
+
+## S follow-up before testing B and D
+
+Use a binary N/S specialist on every detected, classifiable beat except predictions of V. Rank by the lower full S F1 across pooled four-fold and five-fold DS1 predictions, breaking ties by mean full S F1 then fewer models. Require improved S F1, nondecreasing S recall and nondecreasing precision, recall and F1 for N and V in matched and full counts. Use identical gates on the 21 held-out patients and on all 78 external records separately. Compare against frozen deployed HGB on B and D. Report regressions and keep deployment unchanged if either fails. B and D were previously studied and cannot stand in for prospective data.
+
+Freeze [the DS1 winner](../../configs/s-specialist.json) and [artifact fingerprint](../research/results/s-freeze.json) before scoring. No model or threshold selection from B or D.

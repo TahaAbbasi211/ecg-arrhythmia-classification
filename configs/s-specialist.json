@@ -1,0 +1,9 @@
+{
+  "base": "179f7214a4d2bf62247c54fb5e2fd5d28db306aa75ac673fe83f28bcda00d6ed",
+  "models": ["rr_small", "rr_extra"],
+  "threshold": 0.54,
+  "stability": true,
+  "training": "mitdb-1.0.0 DS1",
+  "primary": "B",
+  "external": "D"
+}
