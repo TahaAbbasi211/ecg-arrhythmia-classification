@@ -23,18 +23,23 @@ def detected(db, key):
     ann = wfdb.rdann(path, "atr")
     lead = record.sig_name.index("MLII") if db == "mitdb" else 0
     signal = portable.to_360hz(portable.sanitize_signal(record.p_signal[:, lead], record.fs), record.fs)
+    idx = [i for i, s in enumerate(ann.symbol) if s in pipeline.AAMI_MAP]
+    a = np.rint(ann.sample[idx] * 360.0 / record.fs).astype(int)
+    labels = np.array(["NSVFQ".index(pipeline.AAMI_MAP[ann.symbol[i]]) for i in idx])
+    return extract(signal, a, labels)
+
+
+def extract(signal, a, labels):
+    """Run the detector independently on a single 360 Hz segment."""
     main, det = pipeline._load_sos()
     filtered = fast_filtfilt_sos(main, signal)
-    peaks = np.asarray(portable.detect_rpeaks(filtered, det, filter_fn=fast_filtfilt_sos))
+    peaks = np.asarray(portable.detect_rpeaks(filtered, det, filter_fn=fast_filtfilt_sos), dtype=int)
     centers = peaks[1:-1]
     valid = (centers >= pipeline.PRE) & (centers + pipeline.POST <= len(filtered))
     centers = centers[valid]
     rr = np.column_stack((np.diff(peaks)[:-1], np.diff(peaks)[1:]))[valid]
     beats = filtered[centers[:, None] + np.arange(-pipeline.PRE, pipeline.POST)]
     x = features_v3.extract_recording_features_v3(beats, rr)
-    idx = [i for i, s in enumerate(ann.symbol) if s in pipeline.AAMI_MAP]
-    a = np.rint(ann.sample[idx] * 360.0 / record.fs).astype(int)
-    labels = np.array(["NSVFQ".index(pipeline.AAMI_MAP[ann.symbol[i]]) for i in idx])
     y = np.full(len(centers), UNMATCHED)
     for i, j in match_peaks_1to1(a, centers, CFG["tolerance"]):
         y[i] = labels[j]

@@ -1,9 +1,20 @@
 import numpy as np
 import pytest
 
+from scripts.s_incart import identity
 from scripts.s_select import counts, qualifies, summary
 from scripts.s_validate import paired
-from src.s_specialist import context, design, forest_score, grouped_features, revise, stability
+from src.s_specialist import (
+    GUARD,
+    bounded,
+    context,
+    second_opinion,
+    design,
+    forest_score,
+    grouped_features,
+    revise,
+    stability,
+)
 
 
 def features(intervals):
@@ -87,3 +98,43 @@ def test_paired_resampling_cancels_identical_records():
     for item in paired(cm, cm, draws=100).values():
         np.testing.assert_array_equal(item["interval"], [0.0, 0.0])
         assert item["valid"] == 100
+
+
+def test_locked_bounds_and_no_mutation():
+    pred = np.array([[0, 0.049, 1], [0, 0.05, 0.5], [1, 0.95, 0.49], [1, 0.951, 0], [2, 0.45, 0.9]])
+    original = pred.copy()
+    np.testing.assert_array_equal(bounded(pred, GUARD), [0, 1, 0, 1, 2])
+    np.testing.assert_array_equal(bounded(pred, None), [0, 0, 1, 1, 2])
+    np.testing.assert_array_equal(pred, original)
+    with pytest.raises(ValueError):
+        bounded(pred, (0.6, 0.9, 0.8))
+    with pytest.raises(ValueError):
+        bounded(np.array([[0, 0.1, np.nan]]), GUARD)
+
+
+def test_second_opinion_matches_direct_decision_and_handles_no_beats():
+    payload = {"rr_small": np.array([[-2, -2, -1, -1, 0.7]]), "rr_small_roots": np.array([0])}
+    config = {"models": ["rr_small"], "stability": True}
+    x = features([0.8] * 5)
+    scores = np.array(
+        [[0.99, 0.01, 0, 0], [0.8, 0.2, 0, 0], [0.4, 0.6, 0, 0], [0.1, 0.2, 0.7, 0], [0.96, 0.04, 0, 0]]
+    )
+    np.testing.assert_array_equal(second_opinion(payload, config, x, scores), [0, 1, 1, 2, 0])
+    assert not len(second_opinion(payload, config, [], []))
+    with pytest.raises(ValueError):
+        second_opinion(payload, config, x, scores[:-1])
+
+
+def test_identity_requires_one_header_patient():
+    assert identity(["comment", "Patient 12"]) == "12"
+    for comments in ([], ["patient 1", "patient 2"], ["patient unknown"]):
+        with pytest.raises(ValueError):
+            identity(comments)
+
+
+def test_undefined_metrics_cannot_pass():
+    y = np.array([0, 1, 1])
+    before = summary(counts(y, np.array([0, 0, 1]), np.zeros(4, dtype=int)))
+    after = summary(counts(y, y, np.zeros(4, dtype=int)))
+    assert after["full"]["V_f1"] is None
+    assert not qualifies(before, after)

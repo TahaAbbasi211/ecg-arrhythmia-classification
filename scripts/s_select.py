@@ -45,6 +45,22 @@ def summary(cms):
 
 
 def qualifies(before, after):
+    for mode in ("matched", "full"):
+        for result in (before, after):
+            if any(
+                result[mode][key] is None
+                for key in (
+                    "S_f1",
+                    "S_recall",
+                    "N_f1",
+                    "N_recall",
+                    "N_precision",
+                    "V_f1",
+                    "V_recall",
+                    "V_precision",
+                )
+            ):
+                return False
     return all(
         after[mode]["S_f1"] > before[mode]["S_f1"]
         and after[mode]["S_recall"] >= before[mode]["S_recall"]

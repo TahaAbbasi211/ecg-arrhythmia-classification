@@ -7,6 +7,8 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 
+GUARD = (0.05, 0.95, 0.50)
+ROBUST_GUARD = (0.01, 0.95, 0.50)
 MODELS = ("linear", "boost", "forest", "extra", "rr_extra", "rr_boost", "local_boost")
 
 
@@ -189,3 +191,39 @@ def rhythm_score(payload, config, x):
 
 def predict(payload, config, x, base):
     return revise(base, rhythm_score(payload, config, x), config["threshold"])
+
+
+def bounded(pred, setting):
+    """Original label, original S/(N+S) weighted score and rhythm score."""
+    pred = np.asarray(pred)
+    if pred.ndim != 2 or pred.shape[1] != 3 or not np.isfinite(pred).all():
+        raise ValueError("Expected finite label and score triples")
+    labels, base, rhythm = pred.T
+    if not np.isin(labels, [0, 1, 2]).all() or not ((pred[:, 1:] >= 0) & (pred[:, 1:] <= 1)).all():
+        raise ValueError("Invalid label or score")
+    result = labels.astype(int)
+    if setting is None:
+        return result
+    low, high, threshold = setting
+    if not (0 < low < 0.5 < high < 1 and 0 < threshold < 1):
+        raise ValueError("Invalid operating point")
+    # Keep confident original decisions. Require agreement with a minimum
+    # original S score before promoting any N to S.
+    result[(labels == 0) & (base >= low) & (rhythm >= threshold)] = 1
+    result[(labels == 1) & (base <= high) & (rhythm < threshold)] = 0
+    return result
+
+
+def second_opinion(payload, config, x, weighted, setting=GUARD):
+    """Apply the nested DS1 decision rule to one recording without modifying original scores."""
+    if len(x) != len(weighted):
+        raise ValueError("Mismatched beat and score counts")
+    if len(x) == 0:
+        return np.array([], dtype=int)
+    weighted = np.asarray(weighted)
+    denom = weighted[:, 0] + weighted[:, 1]
+    if np.any(denom <= 0):
+        raise ValueError("Expected positive N/S score mass")
+    conditional = weighted[:, 1] / denom
+    rhythm = rhythm_score(payload, config, x)
+    return bounded(np.column_stack((weighted.argmax(1), conditional, rhythm)), setting)

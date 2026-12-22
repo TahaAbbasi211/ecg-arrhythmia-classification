@@ -7,22 +7,7 @@ from scripts.s_validate import paired
 from scripts.train_v3 import DS1
 from src.metrics import metrics
 from src.research import CFG, REPORT, RUN, save
-
-
-def bounded(pred, setting):
-    """Original label, original S/(N+S) weighted score and rhythm score."""
-    labels, base, rhythm = pred.T
-    result = labels.astype(int)
-    if setting is None:
-        return result
-    low, high, threshold = setting
-    if not (0 < low < 0.5 < high < 1 and 0 < threshold < 1):
-        raise ValueError("Invalid operating point")
-    # Keep confident original decisions. Require agreement with a minimum
-    # original S score before promoting any N to S.
-    result[(labels == 0) & (base >= low) & (rhythm >= threshold)] = 1
-    result[(labels == 1) & (base <= high) & (rhythm < threshold)] = 0
-    return result
+from src.s_specialist import bounded
 
 
 def choose(pred, y, missed):

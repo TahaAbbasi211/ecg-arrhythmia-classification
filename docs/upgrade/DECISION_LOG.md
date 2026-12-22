@@ -27,3 +27,7 @@ Freeze [the DS1 winner](../../configs/s-specialist.json) and [artifact fingerpri
 Reject full N/S substitution. Despite improved SVDB estimates it failed the primary B gate. Do not select or retest alternatives against B or D. Fix the two rhythm forests and assess a restricted HGB decision adjustment using four outer and three fresh inner DS1 folds. Nested selection covers the decision bounds only. Prior DS1 feature and family exploration remains a source of optimism.
 
 The [nested result](../research/results/s-nested.json) sets the final weighted S/(N+S) bounds at 0.05 and 0.95 and the rhythm threshold at 0.50. The V mask stays fixed. Use the original deployed HGB and frozen numeric forests on lead II of every INCART record once. Group all recordings of a patient before resampling. Use the same pooled N/V precision, recall and F1 gates, with S F1 improvement and no S recall loss in matched and full counts. No app promotion from this secondary study.
+
+## Secondary analysis frozen during INCART acquisition
+
+The nested bounds showed small full N precision losses under leave-one-out refits. A [DS1-only screen](../research/results/s-robust.json) selected the best minimum full S F1 across the 65- and 100-round leave-one-out refits and four-fold refits with all constraints enforced. Freeze 0.01, 0.95 and 0.50 as a separate exploratory comparison before any INCART scores are available. The primary frozen comparison remains unchanged. Report both regardless of outcome, with no INCART-based selection. No further B or D comparisons.

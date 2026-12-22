@@ -12,13 +12,13 @@ from threadpoolctl import threadpool_limits
 import wfdb
 
 from scripts.s_data import detected
-from scripts.s_guard import aggregate, bounded
+from scripts.s_guard import aggregate
 from scripts.s_select import counts
 from scripts.s_validate import load_frozen
 from src import batch, pipeline
 from src.datasets import spec
 from src.research import REPORT, save
-from src.s_specialist import rhythm_score
+from src.s_specialist import GUARD, ROBUST_GUARD, second_opinion
 
 
 def identity(comments):
@@ -43,14 +43,21 @@ def check_files(cfg, key, wait):
             raise ValueError(f"Bad checksum for {name}")
 
 
-def evaluate(wait):
+def evaluate(wait, robust=False):
     cfg = spec("incartdb")
     info, payload = load_frozen()
     ref = pipeline.load_model()
     selected = json.loads((REPORT / "s-nested.json").read_text())
     setting = selected["final_setting"]
-    if not selected["passed"] or setting != [0.05, 0.95, 0.50]:
+    if not selected["passed"] or setting != list(GUARD):
         raise ValueError("Unexpected DS1 decision rule")
+    tag = "s-incart"
+    if robust:
+        winner = json.loads((REPORT / "s-robust.json").read_text())["winner"]
+        if not winner or winner["setting"] != list(ROBUST_GUARD):
+            raise ValueError("Unexpected robustness setting")
+        setting = winner["setting"]
+        tag = "s-incart-robust"
     groups = {}
     mapping = {}
     for key in cfg["records"]:
@@ -61,9 +68,7 @@ def evaluate(wait):
         x, y, missed = detected("incartdb", key)
         scores = batch.predict(ref["model"], x) * ref["decision_weights"]
         base = scores.argmax(1)
-        rhythm = rhythm_score(payload, info["config"], x)
-        conditional = scores[:, 1] / (scores[:, 0] + scores[:, 1])
-        new = bounded(np.column_stack((base, conditional, rhythm)), setting)
+        new = second_opinion(payload, info["config"], x, scores, setting)
         np.testing.assert_array_equal(base == 2, new == 2)
         row = groups.setdefault(subject, {})
         for name, pred in (("reference", base), ("candidate", new)):
@@ -75,12 +80,14 @@ def evaluate(wait):
         raise ValueError("Check INCART header mapping")
     report = aggregate(groups)
     report.update(sha256=info["sha256"], setting=setting, record_to_patient=mapping)
-    save(REPORT / "s-incart.json", report)
+    save(REPORT / f"{tag}.json", report)
     print("Gates passed", report["passed"])
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--wait", type=int, default=0, help="Seconds to wait for each missing file")
+    parser.add_argument("--robust", action="store_true", help="Secondary DS1 sensitivity setting")
+    args = parser.parse_args()
     with threadpool_limits(2):
-        evaluate(parser.parse_args().wait)
+        evaluate(args.wait, args.robust)
