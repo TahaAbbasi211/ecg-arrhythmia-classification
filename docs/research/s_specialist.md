@@ -121,3 +121,7 @@ With the frozen numeric archive available locally, compare a single CSV lead in 
 ```sh
 uv run --locked python -m scripts.s_compare app/samples/record_100.csv --column MLII_mV --fs 360 --output runs/comparison.csv
 ```
+
+## Follow-up with additional training patients
+
+The [pre-QRS CNN and RR study](p_hybrid.md) moves INCART into development and reserves the European ST-T Database for an independent test. Its validation estimates apply to a different training population.

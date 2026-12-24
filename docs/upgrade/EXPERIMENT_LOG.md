@@ -19,3 +19,9 @@ Model rebuild manifests describe working checkouts. The earlier run preceded the
 ## N/S specialist follow-up
 
 [Experiment report](../research/s_specialist.md) and [paired results](../research/results/s-paired.json). Development improvements failed to generalize consistently. One setting improved SVDB while reducing strict MIT-BIH S F1. The bounded variants reduced both S and N F1 in the independent INCART comparison. Retain the original HGB for production.
+
+## Pre-QRS morphology and CNN with RR
+
+[Design, ablations and independent test](../research/p_hybrid.md). Compared six neural training configurations across four patient folds and two tree controls. INCART now contributes development patients. Held EDB aside for testing. The [frozen ensemble](../research/results/p-frozen.json) improved pooled S F1 in development and on EDB, with a larger effect on matched beats than on full counts. The [patient audit](../research/results/p-paired.json) shows that the EDB gain came with lower full N precision. Most of the net increase in unmatched detections assigned to N came from e0305. No EDB patients were dropped. No production change.
+
+Both secondary tree models met the pooled checks on EDB. RR alone had the highest full S F1 at 0.0799. RR with shape features had fewer patients with reduced full N F1 (2 of 79 versus 16 of 79). Full S precision stayed below 0.05 for all models. Neither secondary result authorizes a production change.

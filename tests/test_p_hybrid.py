@@ -103,3 +103,62 @@ def test_neural_scores_and_class_mass():
         )
         p = predict(state, w, f[:, :width])
         assert p.shape == (12,) and np.all((0 <= p) & (p <= 1))
+
+
+def test_archived_patient_splits():
+    from scripts.p_report import read
+
+    patients = set(read("oof")["by_patient"])
+    assert len(patients) == 54
+    folds = {}
+    for family in ("cnn_rr", "qrs_rr", "cnn", "hybrid", "ds1_only"):
+        history = read(family)["history"]
+        for seed in [42, 73] if family == "hybrid" else [42]:
+            held = []
+            for run in history:
+                if run["seed"] != seed:
+                    continue
+                valid = set(run["validation"])
+                held.extend(run["validation"])
+                assert folds.setdefault(run["fold"], valid) == valid
+                expected = patients - valid
+                if family == "ds1_only":
+                    expected = {p for p in expected if p.startswith("mitdb-")}
+                assert expected == set(run["train"])
+            assert sorted(held) == sorted(patients)
+    assert set(folds) == set(range(4))
+
+
+def test_audit_catches_extra_detections_reassigned_to_n():
+    from scripts.p_report import assess
+    from scripts.s_guard import aggregate
+
+    # Correct an N->S error but reassign an extra S detection to N.
+    y = np.array([0, 0, 1, 2, 5])
+    row = {
+        kind: counts(y, np.asarray(pred), np.zeros(4, dtype=int))
+        for kind, pred in (("reference", [0, 1, 1, 2, 1]), ("candidate", [0, 0, 1, 2, 0]))
+    }
+    result = assess(aggregate({"only": row}))
+    assert result["failed"] == ["full.N_precision"]
+    assert result["unmatched_n_change"] == {"only": 1}
+    np.testing.assert_allclose(result["full"]["N"]["intervals_95"]["precision"], [-1 / 3, -1 / 3])
+    np.testing.assert_array_equal(result["full"]["V"]["intervals_95"]["recall"], [0, 0])
+
+
+def test_binary_control_export():
+    import json
+    from sklearn.ensemble import HistGradientBoostingClassifier
+    from threadpoolctl import threadpool_limits
+    from scripts.p_export_controls import binary_model
+    from src.batch import predict
+    from src.portable import hgb_predict_proba
+
+    x = np.random.default_rng(42).normal(size=(111, 42))
+    y = (x[:, 4] > 0.3).astype(int)
+    with threadpool_limits(1):
+        tree = HistGradientBoostingClassifier(max_iter=3, random_state=42).fit(x, y)
+        model = json.loads(json.dumps(binary_model(tree)))
+        expected = tree.predict_proba(x)
+    np.testing.assert_allclose(predict(model, x)[:, :2], expected, atol=1e-12, rtol=0)
+    np.testing.assert_allclose(hgb_predict_proba(model, x[0]), expected[0], atol=1e-12, rtol=0)

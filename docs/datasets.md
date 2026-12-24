@@ -11,3 +11,7 @@ Validation never fetches data. It writes ignored metadata.json per dataset with 
 ## Optional independent S evaluation
 
 Use `uv run --locked python -m scripts.download_data --dataset incartdb` to acquire the [St Petersburg INCART 12-lead Arrhythmia Database](https://physionet.org/content/incartdb/1.0.0/). The [S study](research/s_specialist.md) uses channel II and groups multiple recordings per patient for paired resampling. The extra database is unnecessary for the default three-database workflow. The [manifest](../configs/incartdb.json) pins RECORDS and the corresponding SHA256SUMS.txt entries at version 1.0.0.
+
+## Optional pre-QRS CNN and RR experiment
+
+The [hybrid study](research/p_hybrid.md) uses MIT-BIH DS1 and INCART for development. It tests on the [European ST-T Database](https://physionet.org/content/edb/1.0.0/) with the [EDB manifest](../configs/edb.json). Run `uv run --locked python -m scripts.download_data --dataset edb` to acquire the 270 pinned files. The [evaluation code](../scripts/p_external.py) groups the 90 records by 79 patients and verifies all file hashes before scoring. Data stay outside version control.

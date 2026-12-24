@@ -1,0 +1,16 @@
+{
+  "rr_tree": {
+    "sha256": "0ec7761d42d16e7e8e12fa2bb663a9feadc7629851b25995574c48c8ab7ef7e5",
+    "bytes": 88281,
+    "parity_rows": 237235,
+    "max_abs_error": 1.1102230246251565e-16,
+    "baseline": "179f7214a4d2bf62247c54fb5e2fd5d28db306aa75ac673fe83f28bcda00d6ed"
+  },
+  "p_tree": {
+    "sha256": "bc573eb6489a95c769ca3a80ed18c0a0598f696f2984445709cc851d17b010db",
+    "bytes": 88447,
+    "parity_rows": 237235,
+    "max_abs_error": 1.6653345369377348e-16,
+    "baseline": "179f7214a4d2bf62247c54fb5e2fd5d28db306aa75ac673fe83f28bcda00d6ed"
+  }
+}

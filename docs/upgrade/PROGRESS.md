@@ -47,3 +47,11 @@ See the [verification record](VALIDATION_REPORT.md) for commands and outcomes an
 VERIFIED locally. [Experiments and reproduction](../research/s_specialist.md) cover ten configurations, nine averages, two grouped partitions, nested limits, leave-one-out and duration checks. All V labels stayed fixed. REJECTED AFTER EXPERIMENT for deployment. Full substitution failed B, and both bounded candidates failed on INCART. Original mobile and web assets remain unchanged.
 
 The optional INCART download recovered from a truncated response after extending retry handling. The plotting code uses a noninteractive Figure to avoid an observed Tk teardown failure during Streamlit tests. After fixes, 108 Python tests passed with PyTorch. The locked environment passed 107 and skipped the optional PyTorch test. Ruff checks passed. No Flutter or production model changes.
+
+## P-region and RR follow-up
+
+VERIFIED locally for [patient-grouped research](../research/p_hybrid.md). The four-fold study used 54 development patients. The independent EDB test used 79 subjects, including all repeat recordings. The primary CNN ensemble was REJECTED AFTER EXPERIMENT for deployment. Full S F1 increased from 0.0514 to 0.0767. Full N precision fell by 0.104 percentage points. V predictions were unchanged. Retain the original web and mobile assets.
+
+The full Python suite passed 119 tests with PyTorch and produced one Dash plugin warning. The locked default environment passed 117 with two optional tests skipped. Ruff and the deployed asset verification passed. The local CSV comparison ran on the record 100 sample with all three research models. Each returned 73 paired labels with zero changes.
+
+Both secondary tree models met the pooled checks on EDB. RR alone had the highest full S F1 at 0.0799. RR with shape features had fewer patients with reduced full N F1 (2 of 79 versus 16 of 79). Full S precision stayed below 0.05 for all models. Neither secondary result authorizes a production change.
