@@ -55,3 +55,9 @@ VERIFIED locally for [patient-grouped research](../research/p_hybrid.md). The fo
 The full Python suite passed 119 tests with PyTorch and produced one Dash plugin warning. The locked default environment passed 117 with two optional tests skipped. Ruff and the deployed asset verification passed. The local CSV comparison ran on the record 100 sample with all three research models. Each returned 73 paired labels with zero changes.
 
 Both secondary tree models met the pooled checks on EDB. RR alone had the highest full S F1 at 0.0799. RR with shape features had fewer patients with reduced full N F1 (2 of 79 versus 16 of 79). Full S precision stayed below 0.05 for all models. Neither secondary result authorizes a production change.
+
+## R-peak confirmation
+
+VERIFIED locally for [offline research](../research/r_confirmation.md). The conservative policy preserves N and V decisions by construction. The broader policy failed the new long-term study. Keep the current deployment assets unchanged. The research CSV output retains original labels for review.
+
+All 127 tests passed with PyTorch, with one third-party Dash warning. The locked default environment passed 125 and skipped two optional tests. Ruff and the model registry checks passed. The sample CSV returned 73 labels with no suppression. Comparing accelerated and portable results on MIT-BIH record 232 gave exact agreement on 1,854 classified peaks including 24 S-only and 59 broad suppressions.
