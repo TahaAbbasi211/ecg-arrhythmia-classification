@@ -1,0 +1,61 @@
+{
+  "models": {
+    "shape": {
+      "sha256": "df16c54a12a7b3f3d31dff9689d0472c32108afa32ce58a058d7be3ab3c402fe",
+      "bytes": 106488,
+      "max_error": 1.1102230246251565e-16,
+      "rows": 237235
+    },
+    "timing": {
+      "sha256": "71924c46a37f4467d987b412d14ae56e2be2c1cded594dc089594b0d661961a9",
+      "bytes": 106617,
+      "max_error": 1.1102230246251565e-16,
+      "rows": 237235
+    }
+  },
+  "controls": {
+    "rr_tree": {
+      "sha256": "0ec7761d42d16e7e8e12fa2bb663a9feadc7629851b25995574c48c8ab7ef7e5",
+      "bytes": 88281,
+      "parity_rows": 237235,
+      "max_abs_error": 1.1102230246251565e-16,
+      "baseline": "179f7214a4d2bf62247c54fb5e2fd5d28db306aa75ac673fe83f28bcda00d6ed"
+    },
+    "p_tree": {
+      "sha256": "bc573eb6489a95c769ca3a80ed18c0a0598f696f2984445709cc851d17b010db",
+      "bytes": 88447,
+      "parity_rows": 237235,
+      "max_abs_error": 1.6653345369377348e-16,
+      "baseline": "179f7214a4d2bf62247c54fb5e2fd5d28db306aa75ac673fe83f28bcda00d6ed"
+    }
+  },
+  "rules": {
+    "S": {
+      "shape": 0.5,
+      "timing": 0,
+      "slope": 0.2,
+      "eligible": 255
+    },
+    "all": {
+      "shape": 0.95,
+      "timing": 0.95,
+      "slope": 0.5,
+      "eligible": 210
+    }
+  },
+  "baseline": "179f7214a4d2bf62247c54fb5e2fd5d28db306aa75ac673fe83f28bcda00d6ed",
+  "primary": "base-S",
+  "secondary": [
+    "base-all",
+    "p_tree-S",
+    "p_tree-all",
+    "rr_tree-S",
+    "rr_tree-all"
+  ],
+  "fresh": "ltdb",
+  "retrospective": [
+    "mitdb strict DS2",
+    "svdb",
+    "edb"
+  ]
+}
