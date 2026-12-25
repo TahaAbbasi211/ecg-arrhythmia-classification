@@ -61,3 +61,9 @@ Both secondary tree models met the pooled checks on EDB. RR alone had the highes
 VERIFIED locally for [offline research](../research/r_confirmation.md). The conservative policy preserves N and V decisions by construction. The broader policy failed the new long-term study. Keep the current deployment assets unchanged. The research CSV output retains original labels for review.
 
 All 127 tests passed with PyTorch, with one third-party Dash warning. The locked default environment passed 125 and skipped two optional tests. Ruff and the model registry checks passed. The sample CSV returned 73 labels with no suppression. Comparing accelerated and portable results on MIT-BIH record 232 gave exact agreement on 1,854 classified peaks including 24 S-only and 59 broad suppressions.
+
+## N/S classification after peak confirmation
+
+[Research results](../research/ns_rhythm.md) cover three specialist models, six policies, nested selection on 54 patients and retrospective comparison on 196 recordings. No policy passed every check. Preserve the current production assets.
+
+The full suite passed 137 tests with one Dash plugin warning. The locked environment passed 135 with two optional skips. After a Windows Tk teardown failure, the test suite defaults to the headless Agg backend. Ruff and the deployed asset verification passed. The CSV sample gave 73 unchanged classifications. The portable and accelerated paths agreed on 6,501 events in records 219, 222 and 232.

@@ -3,6 +3,7 @@ import pytest
 from scripts.ns_evaluate import assess
 from scripts.ns_select import choose
 from scripts.ns_nested import partition
+from scripts.ns_report import audit
 from src.ns_decision import revise, combine, regular_score
 from src.ns_rhythm import features, weighted_fit
 
@@ -118,3 +119,18 @@ def test_repetition_preserves_training_mass_and_minimum_leaf_size():
     leaf, count, mass = weighted_fit(Recorder(), np.ones((n, 1)), y, np.ones(n))
     assert (leaf, count) == (80, n * 2)
     np.testing.assert_allclose(mass, np.bincount(y))
+
+
+def test_patient_regression_visible_despite_pooled_gain():
+    before = np.stack([np.diag([100, 10, 9, 0, 0])] * 2)
+    before[:, 0, 1] = 100
+    before[0, 0, 0] = 10
+    before[0, 1, 0] = 10
+    before[1, 3, 1] = 1
+    after = before.copy()
+    after[0, 0, :2] += [100, -100]
+    after[1, 3, :2] += [1, -1]
+    result = audit(["A", "B"], before, after)
+    assert not result["failed"]
+    assert result["losses"]["full.N_precision"] == ["B"]
+    assert result["losses"]["matched.N_f1"] == ["B"]

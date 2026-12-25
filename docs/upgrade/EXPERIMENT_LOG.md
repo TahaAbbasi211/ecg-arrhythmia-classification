@@ -29,3 +29,7 @@ Both secondary tree models met the pooled checks on EDB. RR alone had the highes
 ## Post-detection confirmation
 
 [Experiment and full protocol](../research/r_confirmation.md). Fit timing, template and waveform verifiers on the DS1 and INCART partitions. Locked S-only and broader rules in `e95fcc8`. The new MIT-BIH long-term test covered 147.45 hours. S-only removed 620 false detections and raised S precision from 1.712% to 1.733%. The broader rule removed 22,645 false detections and one real V beat, failing the no-loss requirement. The main residual error was confusion of real N beats with S, concentrated in 14149. No cases were excluded and no thresholds were revised after scoring.
+
+## Patient-adaptive N/S classification
+
+[Protocol and results](../research/ns_rhythm.md). Froze six policies in `6754250`. Selecting a three-model agreement rule inside the development folds raised full S precision from 33.089% to 39.158% with one true S lost. Strict DS2 improved by four N corrections. SVDB lost four S and European ST-T lost one. Long-term N precision fell. The fixed conservative control corrected 3,161 N beats across the retrospective sets, preserved pooled N and V metrics and lost no S. It left DS2 unchanged and reduced N precision and F1 on long-term record 15814. No thresholds were changed after replay. No production changes.
