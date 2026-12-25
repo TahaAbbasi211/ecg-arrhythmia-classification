@@ -5,7 +5,6 @@ from sklearn.ensemble import HistGradientBoostingClassifier
 from threadpoolctl import threadpool_limits
 from src.r_verify import evidence
 from src.research import RUN
-from scripts.p_train import development
 
 WIDTHS = {"timing": 14, "template": 24, "shape": 54}
 
@@ -33,6 +32,8 @@ def prepare(d):
 
 
 def train():
+    from scripts.p_train import development
+
     d = development()
     z = prepare(d)
     groups = d["subjects"][d["rec"]]

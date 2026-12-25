@@ -1,0 +1,77 @@
+{
+  "primary": "consensus",
+  "models": {
+    "short": {
+      "width": 42,
+      "sha256": "a1b78434064c2bfaed2fe6f03dbcd8f7dd60a1e4145725f09628c93bec2598d2",
+      "bytes": 96830,
+      "rows": 237235,
+      "max_error": 2.220446049250313e-16
+    },
+    "long": {
+      "width": 91,
+      "sha256": "0cafd37902f3f74c052c36d08a3ffab7b4cefcf11fd8e62a95d7fd9e676818c4",
+      "bytes": 97330,
+      "rows": 237235,
+      "max_error": 1.6653345369377348e-16
+    },
+    "adaptive": {
+      "width": 133,
+      "sha256": "0aa1a3219cda701e5022b407976dfccb8399a85c658961b8330863e2339d46ef",
+      "bytes": 97610,
+      "rows": 237235,
+      "max_error": 1.1102230246251565e-16
+    }
+  },
+  "settings": {
+    "short": [
+      0.01,
+      0,
+      0.5
+    ],
+    "long": [
+      0.02,
+      0.9,
+      0.9
+    ],
+    "adaptive": [
+      0.02,
+      0.9,
+      0.75
+    ],
+    "consensus": [
+      0.05,
+      0.9,
+      0.75
+    ],
+    "regular": [
+      0.3,
+      0.9,
+      -1
+    ],
+    "strict": [
+      0.005,
+      0.9,
+      0.9
+    ]
+  },
+  "peak_filter": {
+    "sha256": "df16c54a12a7b3f3d31dff9689d0472c32108afa32ce58a058d7be3ab3c402fe",
+    "bytes": 106488,
+    "max_error": 1.1102230246251565e-16,
+    "rows": 237235
+  },
+  "rule": {
+    "shape": 0.5,
+    "timing": 0,
+    "slope": 0.2,
+    "eligible": 255
+  },
+  "baseline": "179f7214a4d2bf62247c54fb5e2fd5d28db306aa75ac673fe83f28bcda00d6ed",
+  "retrospective": [
+    "mitdb",
+    "svdb",
+    "edb",
+    "ltdb"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "short": {
+    "width": 42,
+    "sha256": "a1b78434064c2bfaed2fe6f03dbcd8f7dd60a1e4145725f09628c93bec2598d2",
+    "bytes": 96830,
+    "rows": 237235,
+    "max_error": 2.220446049250313e-16
+  },
+  "long": {
+    "width": 91,
+    "sha256": "0cafd37902f3f74c052c36d08a3ffab7b4cefcf11fd8e62a95d7fd9e676818c4",
+    "bytes": 97330,
+    "rows": 237235,
+    "max_error": 1.6653345369377348e-16
+  },
+  "adaptive": {
+    "width": 133,
+    "sha256": "0aa1a3219cda701e5022b407976dfccb8399a85c658961b8330863e2339d46ef",
+    "bytes": 97610,
+    "rows": 237235,
+    "max_error": 1.1102230246251565e-16
+  }
+}
