@@ -33,3 +33,7 @@ Both secondary tree models met the pooled checks on EDB. RR alone had the highes
 ## Patient-adaptive N/S classification
 
 [Protocol and results](../research/ns_rhythm.md). Froze six policies in `6754250`. Selecting a three-model agreement rule inside the development folds raised full S precision from 33.089% to 39.158% with one true S lost. Strict DS2 improved by four N corrections. SVDB lost four S and European ST-T lost one. Long-term N precision fell. The fixed conservative control corrected 3,161 N beats across the retrospective sets, preserved pooled N and V metrics and lost no S. It left DS2 unchanged and reduced N precision and F1 on long-term record 15814. No thresholds were changed after replay. No production changes.
+
+## Five-class screening of retained S calls
+
+[Study and reproduction](../research/vf_guard.md). Locked the primary rule, alternate policies and external cohort in `a40b3dc`. On 12 new Long Term AF records the primary rule corrected 1,217 N beats with no S lost. Across the four prior cohorts it corrected 9,993 N beats and moved four unmatched detections to N. No N or V metric declined in the pooled or per-unit comparisons. Strict DS2 was unchanged. The unscreened agreement model performed better on the new cohort but failed the earlier safety checks. Direct F recognition remains weak. No post-test tuning or deployment change.

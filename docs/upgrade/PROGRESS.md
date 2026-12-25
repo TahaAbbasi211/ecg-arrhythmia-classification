@@ -67,3 +67,9 @@ All 127 tests passed with PyTorch, with one third-party Dash warning. The locked
 [Research results](../research/ns_rhythm.md) cover three specialist models, six policies, nested selection on 54 patients and retrospective comparison on 196 recordings. No policy passed every check. Preserve the current production assets.
 
 The full suite passed 137 tests with one Dash plugin warning. The locked environment passed 135 with two optional skips. After a Windows Tk teardown failure, the test suite defaults to the headless Agg backend. Ruff and the deployed asset verification passed. The CSV sample gave 73 unchanged classifications. The portable and accelerated paths agreed on 6,501 events in records 219, 222 and 232.
+
+## Multiclass screening
+
+[Five-class screening](../research/vf_guard.md) improved S precision on a new 72-hour test and three retrospective cohorts. It made no changes on strict DS2. The deployed model remains unchanged. The research export and paired CSV tool are local.
+
+All 146 tests passed with one Dash plugin warning. The locked environment passed 144 with two optional skips. Ruff and deployed asset verification passed. WFDB emitted deprecation warnings for its legacy readers.

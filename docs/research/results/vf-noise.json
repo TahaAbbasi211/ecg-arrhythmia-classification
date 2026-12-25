@@ -1,0 +1,19 @@
+{
+  "source": "bw",
+  "detections": 8148,
+  "predicted": [
+    3,
+    0,
+    6,
+    0,
+    8139
+  ],
+  "eligible_as_N": {
+    "guard": 0,
+    "broad": 0,
+    "cautious": 0,
+    "strict": 0,
+    "short": 0,
+    "standalone": 0
+  }
+}

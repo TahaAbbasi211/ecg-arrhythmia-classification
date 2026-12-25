@@ -19,3 +19,7 @@ The [hybrid study](research/p_hybrid.md) uses MIT-BIH DS1 and INCART for develop
 ## Optional long-term R-peak evaluation
 
 The [confirmation study](research/r_confirmation.md) uses all seven records of the [MIT-BIH Long-Term ECG Database](https://physionet.org/content/ltdb/1.0.0/) (George Moody, PhysioNet, version 1.0.0, ODC-By 1.0). Run `uv run --locked python -m scripts.download_data --dataset ltdb` to acquire the [21 pinned files](../configs/ltdb.json). The first channel uses digital counts, with a fixed factor of 1/200 for processing. This does not establish physical mV calibration. Group the 151 non-overlapping analysis blocks by source record for resampling.
+
+## Optional external multiclass screening test
+
+The [screening study](research/vf_guard.md) evaluates the first 12 entries of RECORDS from the [Long Term AF Database](https://physionet.org/content/ltafdb/1.0.0/) hosted by PhysioNet, version 1.0.0. Use `uv run --locked python -m scripts.download_data --dataset ltafdb` to acquire the 36 [pinned files](../configs/ltafdb.json). Evaluation verifies the [first six hours](../configs/ltafdb-6h.json) of each waveform separately. The study also uses both channels of the three [NSTDB noise recordings](https://physionet.org/content/nstdb/1.0.0/). The data stay local.
