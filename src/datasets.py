@@ -11,7 +11,7 @@ import numpy as np
 import wfdb
 
 DATABASES = ("mitdb", "svdb", "nstdb")
-AVAILABLE = (*DATABASES, "incartdb", "edb", "ltdb")
+AVAILABLE = (*DATABASES, "incartdb", "edb", "ltdb", "ltafdb")
 
 
 def spec(db):

@@ -1,0 +1,52 @@
+{
+  "model": "1fb9a9bacd469d6e7f138957a0629bb317c415485ba18dce19051996d1d41f7f",
+  "parent": "583ae94ff93fa5b24c1babc5dfebc46bc2796caa34187900afc533c210caf8f2",
+  "primary": "cautious",
+  "settings": {
+    "guard": [
+      "consensus",
+      0.975,
+      0.005
+    ],
+    "broad": [
+      "consensus",
+      0.9,
+      0.02
+    ],
+    "cautious": [
+      "consensus",
+      0.99,
+      0.001
+    ],
+    "strict": [
+      "strict",
+      0.975,
+      0.005
+    ],
+    "short": [
+      "short",
+      0.975,
+      0.005
+    ],
+    "standalone": [
+      "all",
+      0.975,
+      0.005
+    ]
+  },
+  "retrospective": [
+    "mitdb",
+    "svdb",
+    "edb",
+    "ltdb"
+  ],
+  "external": {
+    "dataset": "ltafdb",
+    "manifest": "0d2460c2dc9e8a9a4cb7d4806a97d20bfe3d02941e7b11a7414dbd81d93b2a24",
+    "prefixes": "6864604f50a3fa1feac6ce4fe8ec1cc4bb8be42cc5a6f25c6ee695cde63ff42e",
+    "channel": 0,
+    "hours": 6,
+    "block_seconds": 3600
+  },
+  "noise_holdout": "bw"
+}
