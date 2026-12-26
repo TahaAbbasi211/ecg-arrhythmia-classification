@@ -82,14 +82,12 @@ def align(peaks, sample, labels):
     return y, start, missed
 
 
-def external(db):
-    cfg = protocol()
+def external_signals(db):
     original, manifest = source(db)
     folder = CACHE / db
     index = json.loads((folder / "index.json").read_text())
     if list(index) != list(manifest):
         raise ValueError("Incomplete external cache")
-    rows = []
     for key, meta in index.items():
         file = folder / f"{key}.npz"
         path = ROOT / original / key
@@ -102,9 +100,16 @@ def external(db):
         labels = np.array(["NSVFQ".index(AAMI_MAP[ann.symbol[i]]) for i in keep], int)
         sample = np.rint(ann.sample[keep] * 360.0 / h.fs).astype(int)
         with np.load(file) as a:
-            y, start, missed = align(a["peaks"], sample, labels)
-            p = a["p"]
-            args = a["x"], {k: a[k] for k in NAMES}, p, a["valid"], a["scores"]
+            args = a["x"], {k: a[k] for k in NAMES}, a["p"], a["valid"], a["scores"]
+            yield key, meta, args, a["peaks"], sample, labels
+
+
+def external(db):
+    cfg = protocol()
+    rows = []
+    for key, meta, args, peaks, sample, labels in external_signals(db):
+        y, start, missed = align(peaks, sample, labels)
+        p = args[2]
         trace, _, pending = schedule(*args, y.__getitem__, **cfg["policies"]["adaptive"])
         assert pending is None
         add, begin = decide(*args, trace, corroborate=True)

@@ -40,7 +40,9 @@ def compare(
     conformal_review=False,
     conformal_cap=False,
     domain_review=False,
+    metric_review=False,
 ):
+    domain_review = domain_review or metric_review
     if domain_review and conformal_cap:
         raise ValueError("Domain review requires the uncapped comparator")
     conformal_review = conformal_review or conformal_cap or domain_review
@@ -296,9 +298,32 @@ def compare(
                 i: (float(s[3]), float(u)) for i, s, u in zip(ids, scores, uncertainty, strict=True)
             }
             labels_by_id = {3: "F", 6: "REVIEW"}
-            return [
+            domain_rows = [
                 r + details.get(i, (None, None)) + (labels_by_id[updates[i]] if i in updates else r[-1],)
                 for i, r in enumerate(output)
+            ]
+            if not metric_review:
+                return domain_rows
+            from src.replay_metric import (
+                score as metric_score,
+                load as load_metric,
+                decide as metric_decide,
+            )
+
+            cfg, encoders = load_metric()
+            base = parent.copy()
+            for i, (_, action) in decisions.items():
+                if action == "REVIEW":
+                    base[i] = 6
+            for i, label in updates.items():
+                base[i] = label
+            selected, ev, relative = metric_score(features, parent, usable, ranks, base, encoders)
+            delta = metric_decide(selected, base[selected], ev, cfg, "sparse")
+            confidence = dict(zip(selected, relative[:, :2].mean(1).tolist(), strict=True))
+            names = {2: "V", 3: "F", 6: "REVIEW"}
+            return [
+                r + (confidence.get(i), int(delta.get(i) == 6), names[delta[i]] if i in delta else r[-1])
+                for i, r in enumerate(domain_rows)
             ]
         return output
     if few_shot is None:
@@ -471,7 +496,13 @@ if __name__ == "__main__":
         action="store_true",
         help="Append exploratory domain-calibrated hierarchical F review",
     )
+    parser.add_argument(
+        "--metric-review",
+        action="store_true",
+        help="Append experimental contrastive F/V decisions for sparse F calls",
+    )
     args = parser.parse_args()
+    args.domain_review = args.domain_review or args.metric_review
     if args.domain_review and args.conformal_cap:
         parser.error("--domain-review cannot be combined with --conformal-cap")
     args.conformal_review = args.conformal_review or args.conformal_cap or args.domain_review
@@ -571,6 +602,8 @@ if __name__ == "__main__":
         headers.extend(["conformal_F_score", "conformal_set", "refer_F", "conformal_decision"])
     if args.domain_review:
         headers.extend(["domain_F_score", "expert_F_std", "domain_decision"])
+    if args.metric_review:
+        headers.extend(["metric_F_rank", "metric_refer", "metric_decision"])
     few_shot = None
     if args.few_shot:
         from scripts.shot_study import load as load_shots
@@ -612,6 +645,7 @@ if __name__ == "__main__":
         conformal_review=args.conformal_review,
         conformal_cap=args.conformal_cap,
         domain_review=args.domain_review,
+        metric_review=args.metric_review,
     )
     with args.output.open("x", encoding="utf-8", newline="") as stream:
         writer = csv.writer(stream)
@@ -641,4 +675,12 @@ if __name__ == "__main__":
             "additional F calls referred by conformal review.",
         )
     if args.domain_review:
-        print(sum(r[-1] != r[-4] for r in rows), "changes from conformal review. Exploratory only.")
+        prev, dom = headers.index("conformal_decision"), headers.index("domain_decision")
+        print(sum(r[dom] != r[prev] for r in rows), "changes from conformal review. Exploratory only.")
+    if args.metric_review:
+        print(
+            sum(r[-1] != r[dom] for r in rows),
+            "metric changes including",
+            sum(r[-2] for r in rows),
+            "referrals.",
+        )

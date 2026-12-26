@@ -37,7 +37,7 @@ def contrast(z, y, g, w, shape=True):
         rival = (~same) & (y[:, None] > 0) & (y > 0)
         logits = logits + 2 * cos * rival
         weights = weights * (0.2 + cos**2)
-    logp = logits - logits.masked_fill(~use, -torch.inf).logsumexp(1, keepdim=True)
+    logp = logits - logits.masked_fill(~use, torch.finfo(logits.dtype).min).logsumexp(1, keepdim=True)
     return -(weights * logp).sum(1).div(weights.sum(1).clamp_min(1)).mean()
 
 

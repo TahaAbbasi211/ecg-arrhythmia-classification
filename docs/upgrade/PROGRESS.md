@@ -192,3 +192,13 @@ lost five correct V calls. The revision maintained N, S and V in every arm
 but did not improve the independent Long-Term ST confirmation. Production
 is unchanged. Full tests passed 278 with one Dash warning. Locked tests
 passed 258 with 20 optional skips. Ruff and release asset checks passed.
+
+## Patient-balanced metric learning and hard-example replay
+
+Added the [metric study](../research/metric_replay.md), portable encoders
+and optional offline CSV review. The paired selector lost one correct V.
+The later sparse rule made one direct F correction in Long-Term ST and
+deferred two SVDB errors. No new automatic F detection was made in SVDB.
+The 56 additional negative controls showed no change. Keep the release
+model unchanged. Full tests passed 289 with one Dash warning. The locked
+suite passed 267 and skipped 22 optional tests. Ruff and asset checks passed.

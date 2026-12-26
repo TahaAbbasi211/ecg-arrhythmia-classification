@@ -130,16 +130,55 @@ def report(db):
     return result
 
 
+def controls():
+    data = read("mr-controls")
+    if data["frozen"] != digest(REPORT / "mr-frozen.json"):
+        raise ValueError("Stale negative controls")
+    groups = data["groups"]
+    if {k: len(v) for k, v in groups.items()} != {"stdb": 28, "ltafdb": 12, "ltafdb2": 16} or set(
+        groups["ltafdb"]
+    ) & set(groups["ltafdb2"]):
+        raise ValueError("Control cohort changed")
+    cfg, _ = load()
+    parent = read("ha-frozen")
+    policy = frozen()["primary"]
+    results = {}
+    for db, rows in groups.items():
+        base = []
+        for r in rows.values():
+            audit(r["ha"], r["cp"], policy)
+            cm = patient(r["cp"], policy, "combined")[0]
+            base.append(replay(r["ha"], cm, parent, "guarded")[0])
+        base = np.stack(base)
+        group = {k: r["metric"] for k, r in rows.items()}
+        results[db] = dict(
+            patients=len(rows),
+            before=summary(base.sum(0)),
+            methods={"sparse": assess(base, group, cfg, "sparse")},
+        )
+    return results
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--write", action="store_true")
     args = parser.parse_args()
     out = {db: report(db) for db in (*DATABASES, "ltstdb")}
+    out["controls"] = controls()
     if args.write:
         save(REPORT / "mr-summary.json", out)
     if out != read("mr-summary"):
         raise ValueError("Summary drift")
     for db, groups in out.items():
         for arm, r in groups.items():
-            m = r["methods"]["paired"]
-            print(db, arm, r["patients"], m["fewer_errors"], m["lost_V"], m["lost_F"], m["success"])
+            m = r["methods"]["sparse"]
+            print(
+                db,
+                arm,
+                r["patients"],
+                m["fewer_errors"],
+                m["lost_V"],
+                m["lost_F"],
+                m["referred"],
+                m["success"],
+            )

@@ -152,3 +152,13 @@ in Long-Term ECG. One new false F came from review. SVDB was unchanged.
 Only the original rule recovered two F in Long-Term ST, both from one patient.
 The revision did not transfer to that archive. See the [paired analysis](../research/domain_review.md)
 and [per-arm results](../research/results/ha-summary.json).
+
+## Morphology metric and contrastive replay
+
+Commit f9c7a0d fixed the initial patient-balanced metric and 4fedf94
+recorded its failed V check. The exploratory policy at a646050 recovered
+one F on s3075 and deferred two incorrect F calls on SVDB 804 and 859.
+No correct N, S, V or F call was lost by this revision. One-patient
+dependence and reuse of the inspected cohorts prevent a generalization
+claim. The [paired analysis](../research/metric_replay.md) separates
+conditional ranking, direct corrections and new review volume.
