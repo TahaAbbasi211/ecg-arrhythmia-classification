@@ -37,3 +37,7 @@ Both secondary tree models met the pooled checks on EDB. RR alone had the highes
 ## Five-class screening of retained S calls
 
 [Study and reproduction](../research/vf_guard.md). Locked the primary rule, alternate policies and external cohort in `a40b3dc`. On 12 new Long Term AF records the primary rule corrected 1,217 N beats with no S lost. Across the four prior cohorts it corrected 9,993 N beats and moved four unmatched detections to N. No N or V metric declined in the pooled or per-unit comparisons. Strict DS2 was unchanged. The unscreened agreement model performed better on the new cohort but failed the earlier safety checks. Direct F recognition remains weak. No post-test tuning or deployment change.
+
+## QRS morphology and hard negatives for F
+
+[Protocol and results](../research/fusion.md). Locked the geometric mean of two QRS specialists and the secondary S rule in `a06ee23`. F1 improved on strict DS2, SVDB and EDB but fell from 38.62% to 11.90% on LTDB. The negative control had 40 false flags. The extra S rule corrected only matched N across all five retrospective comparisons. The tie correction for a two-beat template left all model scores unchanged. No retuning or production change.

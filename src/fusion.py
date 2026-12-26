@@ -39,6 +39,10 @@ def qrs_features(beats, z):
     coeff = np.clip(residual @ contrast / max(contrast @ contrast, 1e-6), -2, 3)
     error = norm(residual - coeff[:, None] * contrast)
     other = norm(residual - contrast)
+    if unusual.sum() == 2:
+        # A two-beat median is their midpoint. Roundoff must not break the
+        # exact distance tie when deriving within-record ranks.
+        other[unusual] = other[unusual].mean()
     gradient = np.diff(q, axis=1)
     energy = gradient**2
     cumulative = energy.cumsum(1) / np.maximum(energy.sum(1, keepdims=True), 1e-10)
