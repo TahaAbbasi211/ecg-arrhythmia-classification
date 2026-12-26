@@ -63,14 +63,14 @@ def infer(beats, second, features, prior, fs, bundle):
     return masks, low, valid
 
 
-def classify(signal, fs, parents, bundle):
+def aligned(signal, fs, parents):
     hybrid, tree, ssl, rec = parents
     if fs < 180:
         raise ValueError("Replay requires the high-rate parent route")
     try:
         main = raw(signal[:, 0], fs)
     except portable.SignalError:
-        return np.empty(0, int), np.empty(0, int), None, "primary_gap"
+        return np.empty(0, int), np.empty(0, int), None
     x, centers, b = detector_inputs(main)
     b = b.astype(np.float32)
     x = x.astype(np.float32)
@@ -87,6 +87,14 @@ def classify(signal, fs, parents, bundle):
         second = secondary(signal[:, 1], fs, centers)
     except portable.SignalError:
         second = None
+    return centers, prior, (b, second, features)
+
+
+def classify(signal, fs, parents, bundle):
+    centers, prior, block = aligned(signal, fs, parents)
+    if block is None:
+        return centers, prior, None, "primary_gap"
+    b, second, features = block
     return (
         centers,
         prior,

@@ -51,7 +51,7 @@ def events(y, prior, missed):
     return reviewed(matrix(y, np.where(prior == 6, 3, prior), missed), counts(y, prior == 6))
 
 
-def report(units, cm, switch):
+def report(units, cm, switch, primary="fusion"):
     total = cm.sum(0)
     models = {}
     for k, m in switch.items():
@@ -69,7 +69,7 @@ def report(units, cm, switch):
         reference_cm=cm,
         reference=summary(total),
         models=models,
-        paired=paired(cm, switch["fusion"]),
+        paired=paired(cm, switch[primary]),
     )
 
 

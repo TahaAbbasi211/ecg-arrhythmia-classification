@@ -1,0 +1,871 @@
+{
+  "torch": "2.15.0+cpu",
+  "options": {
+    "cluster": false
+  },
+  "folds": [
+    {
+      "fold": 0,
+      "train": [
+        "incartdb-10",
+        "incartdb-12",
+        "incartdb-13",
+        "incartdb-14",
+        "incartdb-18",
+        "incartdb-2",
+        "incartdb-20",
+        "incartdb-21",
+        "incartdb-23",
+        "incartdb-25",
+        "incartdb-26",
+        "incartdb-27",
+        "incartdb-28",
+        "incartdb-29",
+        "incartdb-3",
+        "incartdb-30",
+        "incartdb-32",
+        "incartdb-4",
+        "incartdb-5",
+        "incartdb-6",
+        "incartdb-7",
+        "incartdb-9",
+        "mitdb-101",
+        "mitdb-108",
+        "mitdb-109",
+        "mitdb-112",
+        "mitdb-115",
+        "mitdb-118",
+        "mitdb-119",
+        "mitdb-122",
+        "mitdb-201",
+        "mitdb-203",
+        "mitdb-205",
+        "mitdb-207",
+        "mitdb-209",
+        "mitdb-223",
+        "mitdb-230",
+        "sddb-30",
+        "sddb-31",
+        "sddb-32",
+        "sddb-34",
+        "sddb-36",
+        "sddb-41",
+        "sddb-45",
+        "sddb-46",
+        "sddb-49",
+        "sddb-51",
+        "sddb-52"
+      ],
+      "test": [
+        "incartdb-1",
+        "incartdb-11",
+        "incartdb-15",
+        "incartdb-16",
+        "incartdb-17",
+        "incartdb-19",
+        "incartdb-22",
+        "incartdb-24",
+        "incartdb-31",
+        "incartdb-8",
+        "mitdb-106",
+        "mitdb-114",
+        "mitdb-116",
+        "mitdb-124",
+        "mitdb-215",
+        "mitdb-220"
+      ],
+      "counts": [
+        253073,
+        2767,
+        23258,
+        454,
+        0,
+        11974
+      ],
+      "F_patients": [
+        "incartdb-10",
+        "incartdb-2",
+        "incartdb-20",
+        "incartdb-21",
+        "incartdb-23",
+        "incartdb-25",
+        "incartdb-27",
+        "incartdb-28",
+        "incartdb-29",
+        "incartdb-32",
+        "incartdb-6",
+        "incartdb-9",
+        "mitdb-108",
+        "mitdb-109",
+        "mitdb-201",
+        "mitdb-203",
+        "mitdb-205",
+        "mitdb-223",
+        "sddb-30",
+        "sddb-31",
+        "sddb-32",
+        "sddb-36",
+        "sddb-41",
+        "sddb-45",
+        "sddb-46",
+        "sddb-49",
+        "sddb-51",
+        "sddb-52"
+      ],
+      "clusters": [],
+      "history": [
+        {
+          "loss": 0.6022003293037415,
+          "worst": 2.8917013802778406,
+          "largest_F_share": 0.08255102452093874
+        },
+        {
+          "loss": 0.26086366176605225,
+          "worst": 2.7789652379560135,
+          "largest_F_share": 0.0855340072491527
+        },
+        {
+          "loss": 0.2009979486465454,
+          "worst": 3.4209668211824917,
+          "largest_F_share": 0.08956178916423457
+        },
+        {
+          "loss": 0.17946691811084747,
+          "worst": 2.3456847187916665,
+          "largest_F_share": 0.09189918629325657
+        },
+        {
+          "loss": 0.17183654010295868,
+          "worst": 2.304501399444455,
+          "largest_F_share": 0.09587008003855063
+        },
+        {
+          "loss": 0.14614690840244293,
+          "worst": 1.9585641153985052,
+          "largest_F_share": 0.09887284346133583
+        },
+        {
+          "loss": 0.15767210721969604,
+          "worst": 2.036526490080711,
+          "largest_F_share": 0.1005784327132285
+        },
+        {
+          "loss": 0.14944078028202057,
+          "worst": 1.449785713913351,
+          "largest_F_share": 0.10538546521899526
+        },
+        {
+          "loss": 0.1286201924085617,
+          "worst": 1.565540023602017,
+          "largest_F_share": 0.10959551019149785
+        },
+        {
+          "loss": 0.12456440925598145,
+          "worst": 1.9512103317918787,
+          "largest_F_share": 0.11241460258635798
+        },
+        {
+          "loss": 0.10678771138191223,
+          "worst": 1.0115919087752567,
+          "largest_F_share": 0.11401933705855787
+        },
+        {
+          "loss": 0.12004482746124268,
+          "worst": 1.8017587642090056,
+          "largest_F_share": 0.11630033726416228
+        }
+      ]
+    },
+    {
+      "fold": 1,
+      "train": [
+        "incartdb-1",
+        "incartdb-10",
+        "incartdb-11",
+        "incartdb-12",
+        "incartdb-14",
+        "incartdb-15",
+        "incartdb-16",
+        "incartdb-17",
+        "incartdb-19",
+        "incartdb-2",
+        "incartdb-21",
+        "incartdb-22",
+        "incartdb-23",
+        "incartdb-24",
+        "incartdb-25",
+        "incartdb-26",
+        "incartdb-28",
+        "incartdb-29",
+        "incartdb-3",
+        "incartdb-31",
+        "incartdb-7",
+        "incartdb-8",
+        "incartdb-9",
+        "mitdb-106",
+        "mitdb-108",
+        "mitdb-109",
+        "mitdb-112",
+        "mitdb-114",
+        "mitdb-115",
+        "mitdb-116",
+        "mitdb-124",
+        "mitdb-203",
+        "mitdb-207",
+        "mitdb-209",
+        "mitdb-215",
+        "mitdb-220",
+        "mitdb-223",
+        "mitdb-230",
+        "sddb-30",
+        "sddb-31",
+        "sddb-32",
+        "sddb-34",
+        "sddb-36",
+        "sddb-41",
+        "sddb-45",
+        "sddb-46",
+        "sddb-49",
+        "sddb-51",
+        "sddb-52"
+      ],
+      "test": [
+        "incartdb-13",
+        "incartdb-18",
+        "incartdb-20",
+        "incartdb-27",
+        "incartdb-30",
+        "incartdb-32",
+        "incartdb-4",
+        "incartdb-5",
+        "incartdb-6",
+        "mitdb-101",
+        "mitdb-118",
+        "mitdb-119",
+        "mitdb-122",
+        "mitdb-201",
+        "mitdb-205"
+      ],
+      "counts": [
+        256432,
+        3695,
+        24430,
+        412,
+        0,
+        13995
+      ],
+      "F_patients": [
+        "incartdb-10",
+        "incartdb-16",
+        "incartdb-19",
+        "incartdb-2",
+        "incartdb-21",
+        "incartdb-23",
+        "incartdb-25",
+        "incartdb-28",
+        "incartdb-29",
+        "incartdb-9",
+        "mitdb-108",
+        "mitdb-109",
+        "mitdb-114",
+        "mitdb-124",
+        "mitdb-203",
+        "mitdb-215",
+        "mitdb-223",
+        "sddb-30",
+        "sddb-31",
+        "sddb-32",
+        "sddb-36",
+        "sddb-41",
+        "sddb-45",
+        "sddb-46",
+        "sddb-49",
+        "sddb-51",
+        "sddb-52"
+      ],
+      "clusters": [],
+      "history": [
+        {
+          "loss": 0.60813969373703,
+          "worst": 3.051184965657587,
+          "largest_F_share": 0.08758750540501913
+        },
+        {
+          "loss": 0.2687930166721344,
+          "worst": 2.3978332301786827,
+          "largest_F_share": 0.08928277843866739
+        },
+        {
+          "loss": 0.2110728621482849,
+          "worst": 2.9344913905158916,
+          "largest_F_share": 0.09200953543825473
+        },
+        {
+          "loss": 0.1693628877401352,
+          "worst": 1.587660021970336,
+          "largest_F_share": 0.09340775647513966
+        },
+        {
+          "loss": 0.17705082893371582,
+          "worst": 2.551247620671119,
+          "largest_F_share": 0.09651602716681511
+        },
+        {
+          "loss": 0.1462681144475937,
+          "worst": 1.6549646815189634,
+          "largest_F_share": 0.10125951190725235
+        },
+        {
+          "loss": 0.13870497047901154,
+          "worst": 1.643698483281657,
+          "largest_F_share": 0.10390610640021496
+        },
+        {
+          "loss": 0.1453394889831543,
+          "worst": 2.0313362187797925,
+          "largest_F_share": 0.10609441368495898
+        },
+        {
+          "loss": 0.13034290075302124,
+          "worst": 1.5190651152322294,
+          "largest_F_share": 0.10876392035322738
+        },
+        {
+          "loss": 0.13806456327438354,
+          "worst": 1.8201633847779508,
+          "largest_F_share": 0.11147374091539264
+        },
+        {
+          "loss": 0.12137669324874878,
+          "worst": 1.3532831462117134,
+          "largest_F_share": 0.11270831527767966
+        },
+        {
+          "loss": 0.12614621222019196,
+          "worst": 1.333755787334647,
+          "largest_F_share": 0.11483212884214979
+        }
+      ]
+    },
+    {
+      "fold": 2,
+      "train": [
+        "incartdb-1",
+        "incartdb-11",
+        "incartdb-13",
+        "incartdb-14",
+        "incartdb-15",
+        "incartdb-16",
+        "incartdb-17",
+        "incartdb-18",
+        "incartdb-19",
+        "incartdb-2",
+        "incartdb-20",
+        "incartdb-21",
+        "incartdb-22",
+        "incartdb-24",
+        "incartdb-26",
+        "incartdb-27",
+        "incartdb-3",
+        "incartdb-30",
+        "incartdb-31",
+        "incartdb-32",
+        "incartdb-4",
+        "incartdb-5",
+        "incartdb-6",
+        "incartdb-7",
+        "incartdb-8",
+        "mitdb-101",
+        "mitdb-106",
+        "mitdb-108",
+        "mitdb-114",
+        "mitdb-115",
+        "mitdb-116",
+        "mitdb-118",
+        "mitdb-119",
+        "mitdb-122",
+        "mitdb-124",
+        "mitdb-201",
+        "mitdb-203",
+        "mitdb-205",
+        "mitdb-209",
+        "mitdb-215",
+        "mitdb-220",
+        "sddb-30",
+        "sddb-31",
+        "sddb-32",
+        "sddb-34",
+        "sddb-36",
+        "sddb-41",
+        "sddb-45",
+        "sddb-46",
+        "sddb-49",
+        "sddb-51",
+        "sddb-52"
+      ],
+      "test": [
+        "incartdb-10",
+        "incartdb-12",
+        "incartdb-23",
+        "incartdb-25",
+        "incartdb-28",
+        "incartdb-29",
+        "incartdb-9",
+        "mitdb-109",
+        "mitdb-112",
+        "mitdb-207",
+        "mitdb-223",
+        "mitdb-230"
+      ],
+      "counts": [
+        264115,
+        3469,
+        24542,
+        422,
+        0,
+        12171
+      ],
+      "F_patients": [
+        "incartdb-16",
+        "incartdb-19",
+        "incartdb-2",
+        "incartdb-20",
+        "incartdb-21",
+        "incartdb-27",
+        "incartdb-32",
+        "incartdb-6",
+        "mitdb-108",
+        "mitdb-114",
+        "mitdb-124",
+        "mitdb-201",
+        "mitdb-203",
+        "mitdb-205",
+        "mitdb-215",
+        "sddb-30",
+        "sddb-31",
+        "sddb-32",
+        "sddb-36",
+        "sddb-41",
+        "sddb-45",
+        "sddb-46",
+        "sddb-49",
+        "sddb-51",
+        "sddb-52"
+      ],
+      "clusters": [],
+      "history": [
+        {
+          "loss": 0.5809438824653625,
+          "worst": 2.9041174190672328,
+          "largest_F_share": 0.08932015394763256
+        },
+        {
+          "loss": 0.27117088437080383,
+          "worst": 2.7474804186911292,
+          "largest_F_share": 0.09021271331187347
+        },
+        {
+          "loss": 0.1998775750398636,
+          "worst": 2.524898190140184,
+          "largest_F_share": 0.0923048050312985
+        },
+        {
+          "loss": 0.1986563354730606,
+          "worst": 2.40943111672945,
+          "largest_F_share": 0.09507410668206193
+        },
+        {
+          "loss": 0.16443882882595062,
+          "worst": 1.7333049048397573,
+          "largest_F_share": 0.09969375109296258
+        },
+        {
+          "loss": 0.14735941588878632,
+          "worst": 1.6844777386899281,
+          "largest_F_share": 0.10294904756039264
+        },
+        {
+          "loss": 0.13645778596401215,
+          "worst": 1.8508260061065742,
+          "largest_F_share": 0.10634988601297725
+        },
+        {
+          "loss": 0.13433513045310974,
+          "worst": 1.48797790505061,
+          "largest_F_share": 0.10825482342526707
+        },
+        {
+          "loss": 0.14283232390880585,
+          "worst": 2.8057215088451173,
+          "largest_F_share": 0.11036432083943243
+        },
+        {
+          "loss": 0.14401276409626007,
+          "worst": 1.5823404992447823,
+          "largest_F_share": 0.11260530309065625
+        },
+        {
+          "loss": 0.11711651086807251,
+          "worst": 1.4024475077060914,
+          "largest_F_share": 0.11543477438925864
+        },
+        {
+          "loss": 0.11586292833089828,
+          "worst": 2.1136007030207016,
+          "largest_F_share": 0.11836076539104787
+        }
+      ]
+    },
+    {
+      "fold": 3,
+      "train": [
+        "incartdb-1",
+        "incartdb-10",
+        "incartdb-11",
+        "incartdb-12",
+        "incartdb-13",
+        "incartdb-15",
+        "incartdb-16",
+        "incartdb-17",
+        "incartdb-18",
+        "incartdb-19",
+        "incartdb-20",
+        "incartdb-22",
+        "incartdb-23",
+        "incartdb-24",
+        "incartdb-25",
+        "incartdb-27",
+        "incartdb-28",
+        "incartdb-29",
+        "incartdb-30",
+        "incartdb-31",
+        "incartdb-32",
+        "incartdb-4",
+        "incartdb-5",
+        "incartdb-6",
+        "incartdb-8",
+        "incartdb-9",
+        "mitdb-101",
+        "mitdb-106",
+        "mitdb-109",
+        "mitdb-112",
+        "mitdb-114",
+        "mitdb-116",
+        "mitdb-118",
+        "mitdb-119",
+        "mitdb-122",
+        "mitdb-124",
+        "mitdb-201",
+        "mitdb-205",
+        "mitdb-207",
+        "mitdb-215",
+        "mitdb-220",
+        "mitdb-223",
+        "mitdb-230",
+        "sddb-30",
+        "sddb-31",
+        "sddb-32",
+        "sddb-34",
+        "sddb-36",
+        "sddb-41",
+        "sddb-45",
+        "sddb-46",
+        "sddb-49",
+        "sddb-51",
+        "sddb-52"
+      ],
+      "test": [
+        "incartdb-14",
+        "incartdb-2",
+        "incartdb-21",
+        "incartdb-26",
+        "incartdb-3",
+        "incartdb-7",
+        "mitdb-108",
+        "mitdb-115",
+        "mitdb-203",
+        "mitdb-209"
+      ],
+      "counts": [
+        271181,
+        3563,
+        25866,
+        475,
+        0,
+        11117
+      ],
+      "F_patients": [
+        "incartdb-10",
+        "incartdb-16",
+        "incartdb-19",
+        "incartdb-20",
+        "incartdb-23",
+        "incartdb-25",
+        "incartdb-27",
+        "incartdb-28",
+        "incartdb-29",
+        "incartdb-32",
+        "incartdb-6",
+        "incartdb-9",
+        "mitdb-109",
+        "mitdb-114",
+        "mitdb-124",
+        "mitdb-201",
+        "mitdb-205",
+        "mitdb-215",
+        "mitdb-223",
+        "sddb-30",
+        "sddb-31",
+        "sddb-32",
+        "sddb-36",
+        "sddb-41",
+        "sddb-45",
+        "sddb-46",
+        "sddb-49",
+        "sddb-51",
+        "sddb-52"
+      ],
+      "clusters": [],
+      "history": [
+        {
+          "loss": 0.5839025378227234,
+          "worst": 2.758057669397523,
+          "largest_F_share": 0.07799307479601059
+        },
+        {
+          "loss": 0.26351699233055115,
+          "worst": 3.2832110822840033,
+          "largest_F_share": 0.07969087393926505
+        },
+        {
+          "loss": 0.21261592209339142,
+          "worst": 2.581361645920676,
+          "largest_F_share": 0.08230814161713142
+        },
+        {
+          "loss": 0.17628812789916992,
+          "worst": 2.944272936251282,
+          "largest_F_share": 0.08614589606970861
+        },
+        {
+          "loss": 0.16722631454467773,
+          "worst": 1.8756262177779572,
+          "largest_F_share": 0.0887930693664165
+        },
+        {
+          "loss": 0.14744429290294647,
+          "worst": 2.0198967418247515,
+          "largest_F_share": 0.09343578098817445
+        },
+        {
+          "loss": 0.1424526870250702,
+          "worst": 2.0458047120177345,
+          "largest_F_share": 0.09861852474142614
+        },
+        {
+          "loss": 0.12705188989639282,
+          "worst": 1.6009861681216209,
+          "largest_F_share": 0.1000329038406458
+        },
+        {
+          "loss": 0.1311360001564026,
+          "worst": 1.6880961771616665,
+          "largest_F_share": 0.10307278999910881
+        },
+        {
+          "loss": 0.12334761768579483,
+          "worst": 2.2955050991118577,
+          "largest_F_share": 0.1071113327934782
+        },
+        {
+          "loss": 0.12250665575265884,
+          "worst": 1.650755230984478,
+          "largest_F_share": 0.10947117774398135
+        },
+        {
+          "loss": 0.12188132852315903,
+          "worst": 0.9753217244898278,
+          "largest_F_share": 0.11195537470946365
+        }
+      ]
+    },
+    {
+      "fold": null,
+      "train": [
+        "incartdb-1",
+        "incartdb-10",
+        "incartdb-11",
+        "incartdb-12",
+        "incartdb-13",
+        "incartdb-14",
+        "incartdb-15",
+        "incartdb-16",
+        "incartdb-17",
+        "incartdb-18",
+        "incartdb-19",
+        "incartdb-2",
+        "incartdb-20",
+        "incartdb-21",
+        "incartdb-22",
+        "incartdb-23",
+        "incartdb-24",
+        "incartdb-25",
+        "incartdb-26",
+        "incartdb-27",
+        "incartdb-28",
+        "incartdb-29",
+        "incartdb-3",
+        "incartdb-30",
+        "incartdb-31",
+        "incartdb-32",
+        "incartdb-4",
+        "incartdb-5",
+        "incartdb-6",
+        "incartdb-7",
+        "incartdb-8",
+        "incartdb-9",
+        "mitdb-101",
+        "mitdb-106",
+        "mitdb-108",
+        "mitdb-109",
+        "mitdb-112",
+        "mitdb-114",
+        "mitdb-115",
+        "mitdb-116",
+        "mitdb-118",
+        "mitdb-119",
+        "mitdb-122",
+        "mitdb-124",
+        "mitdb-201",
+        "mitdb-203",
+        "mitdb-205",
+        "mitdb-207",
+        "mitdb-209",
+        "mitdb-215",
+        "mitdb-220",
+        "mitdb-223",
+        "mitdb-230",
+        "sddb-30",
+        "sddb-31",
+        "sddb-32",
+        "sddb-34",
+        "sddb-36",
+        "sddb-41",
+        "sddb-45",
+        "sddb-46",
+        "sddb-49",
+        "sddb-51",
+        "sddb-52"
+      ],
+      "test": [],
+      "counts": [
+        310485,
+        4086,
+        30164,
+        505,
+        0,
+        15179
+      ],
+      "F_patients": [
+        "incartdb-10",
+        "incartdb-16",
+        "incartdb-19",
+        "incartdb-2",
+        "incartdb-20",
+        "incartdb-21",
+        "incartdb-23",
+        "incartdb-25",
+        "incartdb-27",
+        "incartdb-28",
+        "incartdb-29",
+        "incartdb-32",
+        "incartdb-6",
+        "incartdb-9",
+        "mitdb-108",
+        "mitdb-109",
+        "mitdb-114",
+        "mitdb-124",
+        "mitdb-201",
+        "mitdb-203",
+        "mitdb-205",
+        "mitdb-215",
+        "mitdb-223",
+        "sddb-30",
+        "sddb-31",
+        "sddb-32",
+        "sddb-36",
+        "sddb-41",
+        "sddb-45",
+        "sddb-46",
+        "sddb-49",
+        "sddb-51",
+        "sddb-52"
+      ],
+      "clusters": [],
+      "history": [
+        {
+          "loss": 0.5850844979286194,
+          "worst": 2.574094308539704,
+          "largest_F_share": 0.07068144515385036
+        },
+        {
+          "loss": 0.24403484165668488,
+          "worst": 3.078391625807609,
+          "largest_F_share": 0.0725714649301568
+        },
+        {
+          "loss": 0.22339344024658203,
+          "worst": 3.1019294164387237,
+          "largest_F_share": 0.0747057073172305
+        },
+        {
+          "loss": 0.18462784588336945,
+          "worst": 2.783390085401973,
+          "largest_F_share": 0.07957777471520705
+        },
+        {
+          "loss": 0.19206416606903076,
+          "worst": 2.3968035088023214,
+          "largest_F_share": 0.08371577343921058
+        },
+        {
+          "loss": 0.1591813862323761,
+          "worst": 2.2649039327751406,
+          "largest_F_share": 0.08827920859695627
+        },
+        {
+          "loss": 0.1693822592496872,
+          "worst": 1.8301874016282884,
+          "largest_F_share": 0.09171002401248245
+        },
+        {
+          "loss": 0.13990972936153412,
+          "worst": 2.167259318956666,
+          "largest_F_share": 0.09647751810109975
+        },
+        {
+          "loss": 0.1450755000114441,
+          "worst": 1.7068248593939408,
+          "largest_F_share": 0.09900880180718372
+        },
+        {
+          "loss": 0.13855575025081635,
+          "worst": 1.4916947554074174,
+          "largest_F_share": 0.1025070278307421
+        },
+        {
+          "loss": 0.12838208675384521,
+          "worst": 1.4383525147717893,
+          "largest_F_share": 0.10468881699925064
+        },
+        {
+          "loss": 0.11825419217348099,
+          "worst": 1.2714460101572298,
+          "largest_F_share": 0.10852130636669229
+        }
+      ],
+      "sha256": "b52e7e09f3eab6846b7bb347211a3e8eb8482213cd43ca0ced6acea0f3c4de77"
+    }
+  ],
+  "AP": 0.005579087503872462
+}

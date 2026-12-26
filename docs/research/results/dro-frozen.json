@@ -1,0 +1,40 @@
+{
+  "rule": [
+    0.9,
+    0.95,
+    0.95,
+    0.75,
+    0.07
+  ],
+  "primary": "robust",
+  "variants": [
+    "robust",
+    "uncapped",
+    "no_exclusion",
+    "without_208",
+    "no_parent",
+    "loose",
+    "ranking_only",
+    "full",
+    "erm",
+    "original",
+    "unclustered"
+  ],
+  "weights": {
+    "full": "57707461fbc05a237365be0962aa17b2072ab1b1b600996536131e7870757e41",
+    "replicate": "638dc0222e363ea1455cad3ff11dfe677ba4eeeca4dadff383575bd0943ce5ae",
+    "erm": "e7d8181c557b47ba1942841d2e6870af6ce53a4402f85b06ff93b131346ebc08",
+    "unclustered": "6543efe3300c073543cbaeb07b89521f5300486e6005e0eaafc0072a701129c6",
+    "original": "d43f347d415816252f911df5fb163a854cb7da5edb823cdcd7c0ec72a92d3d5d",
+    "exclude": "f72f877a7583decdacedfa1c7aa276048d7299b5b37a1d6ed4f27f38206211b6",
+    "exclude73": "7fd7f02e8cafcabfc63ced6c6ef9493c93723f79d7d5ca8d6672a6612430627a",
+    "exclude_plain": "b52e7e09f3eab6846b7bb347211a3e8eb8482213cd43ca0ced6acea0f3c4de77"
+  },
+  "parent": "265cb9838a442a20b2a57957a91946075494b70d232f762f874019259d50931b",
+  "cohorts": {
+    "mitdb": "14c2a50eba0e2036426203ccc07e412610d906b5c748fb0a043a1102963ea353",
+    "edb": "3ea88bd334fc9439ce77534634fe9b880ea820c171114cca0bdd319312f871cf",
+    "ltstdb": "b57dcb7005c54bb48c6f28fb09a1421397c9f3f283fcc8a5c3fecb4e37c31e74",
+    "sddb": "d7b4cdbe67ca1a658a1c2dc995a12768f599cfaae03f0f782a6dec7b32c2f24c"
+  }
+}
