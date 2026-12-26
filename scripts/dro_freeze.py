@@ -14,17 +14,13 @@ RULE = (0.90, 0.95, 0.95, 0.75, 0.07)
 EXTERNAL = ("mitdb", "edb", "ltstdb")
 
 
-def evaluate(exploratory=False):
-    d, x, data = core()
-    units = np.unique(d["id"])
-    y = d["y"]
-    rec = d["rec"]
+def development_scores(d):
     scores = {}
     weights = {}
     for name in CONFIG:
         log = json.loads((REPORT / f"dro-{name}.json").read_text())
         rows = log["folds"]
-        keep = d["id"] != "mitdb-208" if name.startswith("exclude") else np.ones(len(y), bool)
+        keep = d["id"] != "mitdb-208" if name.startswith("exclude") else np.ones(len(d["id"]), bool)
         for part, row in enumerate(rows[:-1]):
             test = set(d["id"][keep & (d["fold"] == part)])
             if test != set(row["test"]) or test & set(row["train"]):
@@ -43,6 +39,15 @@ def evaluate(exploratory=False):
         if not np.isnan(scores[dst][j]).all():
             raise ValueError("Invalid exclusion scores")
         scores[dst][j] = scores[src][j]
+    return scores, weights
+
+
+def evaluate(exploratory=False):
+    d, x, data = core()
+    units = np.unique(d["id"])
+    y = d["y"]
+    rec = d["rec"]
+    scores, weights = development_scores(d)
     prior = data["prior"]
     masks, _ = decisions(prior, data["valid"], data["low"], x[:, 55], scores, RULE, 360, rec)
     if exploratory:

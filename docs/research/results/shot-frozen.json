@@ -1,0 +1,69 @@
+{
+  "rule": [
+    0.6,
+    0.3,
+    0.95,
+    0.05
+  ],
+  "grid": [
+    [
+      0.4,
+      0.6,
+      0.75,
+      0.85,
+      0.9
+    ],
+    [
+      0.0,
+      0.1,
+      0.2,
+      0.3,
+      0.5
+    ],
+    [
+      0.6,
+      0.75,
+      0.85,
+      0.9,
+      0.95
+    ],
+    [
+      -0.05,
+      0.0,
+      0.01,
+      0.03,
+      0.05
+    ]
+  ],
+  "eligible": 140,
+  "primary": "shot_5",
+  "variants": [
+    "shot_1",
+    "shot_3",
+    "shot_5",
+    "pair",
+    "independent",
+    "meta",
+    "supervised",
+    "uncapped",
+    "no_shape",
+    "shape_only",
+    "ranking_only"
+  ],
+  "parent": "48c4981c00137a7bfbcd56484630d31dedcbfdd52cd60bf660c180c3bd90ce27",
+  "weights": {
+    "meta": "9c5264a108743ed578b9eb35e1ce2b9ef161b2d295e8eea3ab9626ee2153300b",
+    "replicate": "d243c915cb71023080c580aaf74a1621655409663c5817006b53995c97d363bb",
+    "supervised": "16d0b961b15b7a56152a7aa6c98f4940577aaa9511ebc4c6709a83fb76057060",
+    "exclude": "cd022ce90cb764312ad559a69d49f006178d80229d2777388d42c93e8daf5125",
+    "exclude73": "5835dab65bd70ddf1ee1388d09aafaa3e9be76d9ef4a2886b16a76a0dad331fd"
+  },
+  "cohorts": {
+    "development": "1e80b9e7e3e20d8ca6c009cc6c38733c7efe6f8d422fb32c5855f9d037929f1f",
+    "mitdb": "25a2ea056b0205cada9ec76127f9637a0847eb916274a9f4a97eb257451372d9",
+    "edb": "20d524587d188be664b09f0a653a5ec7fb557a9ff3c908c898b463ec454425c3",
+    "ltstdb": "594ea0631d751f6b46dfaa3da75bfddb229e5c7ceb7005ef6cc7b53275c2a8ca",
+    "svdb": "1edf4f5a3fbf2dee6c9c9a223230e268a181ed90d450273c2eb1a70d4a917052",
+    "ltdb": "0607ef4c036d1a0948708aec9fadcd8e0803f887a62fd074f9e439a803e3369a"
+  }
+}
