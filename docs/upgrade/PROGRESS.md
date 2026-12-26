@@ -107,3 +107,7 @@ The [multi-resolution study](../research/vf_multirate.md) completed 28 fits, inc
 ## Test-time adaptation and V/F prototype learning
 
 The [prototype study](../research/vf_adapt.md) completed four patient folds, a full metric refit and two five-cohort replays. The new CSV option `--adapt` exposes the research comparisons. Label parity covered 4,930 events. All 190 tests passed with one Dash plugin warning. The locked environment passed 179 with 11 optional skips. The deployed model remains unchanged.
+
+## Self-supervised pretraining and patient invariance
+
+The [self-supervised study](../research/vf_ssl.md) completed 84 fits and audited five cohorts. The offline CSV supports `--ssl` for F review with separate uncertainty flags. Portable parity covered 7,544 events. All 195 tests passed with one Dash plugin warning. The locked environment passed 182 with 13 optional skips. Ruff and deployed assets passed verification. The production classifier remains unchanged.

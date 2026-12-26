@@ -65,3 +65,7 @@ Both secondary tree models met the pooled checks on EDB. RR alone had the highes
 ## Test-time adaptation and V/F prototype learning
 
 [Results and reproduction](../research/vf_adapt.md). Commit `156930d` froze one-way prototype recovery. Strict DS2 errors rose from 72 to 73 and European ST-T fell from 169 to 159. Exploratory routing with prototype arbitration in `d7499c3` yielded 67 and 153, compared with 66 and 156 for routing alone. The DS2 gain disappeared without subject 213. All guarded rules retained 25 errors on SVDB and 1,551 on long-term ECG. Unguarded recovery increased the latter to 2,645. N and S decisions remained fixed. Evaluate the simple routing comparator on unused patients before considering deployment.
+
+## Self-supervised pretraining and patient invariance
+
+[Results and reproduction](../research/vf_ssl.md). Commit `f1dc0bf` fixed a selective rule using two binary classifiers and two patient-aligned three-way encoders. Two false F calls on strict DS2 and 92 on European ST-T went to review. Full F F1 changed from 46.00% to 46.15% and 11.95% to 13.02%, respectively. All correct F calls and all N, S and V decisions were retained. No missed F was recovered. Both DS2 referrals came from 105. The 128 Hz guard preserved all prior predictions. Removing it lost 31 correct F on long-term ECG. Alignment reduced patient identification but gave no clear incremental detection benefit.

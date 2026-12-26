@@ -1,0 +1,2462 @@
+{
+  "mitdb": {
+    "reference": {
+      "N": {
+        "precision": 0.959385720535077,
+        "recall": 0.9874638608464856,
+        "f1": 0.9732223143487756,
+        "support": 42198,
+        "predicted": 43433
+      },
+      "S": {
+        "precision": 0.4056603773584906,
+        "recall": 0.12065095398428732,
+        "f1": 0.18598615916955016,
+        "support": 1782,
+        "predicted": 530
+      },
+      "V": {
+        "precision": 0.9485766758494031,
+        "recall": 0.9678326046221112,
+        "f1": 0.9581078992116246,
+        "support": 3202,
+        "predicted": 3267
+      },
+      "F": {
+        "precision": 0.6238938053097345,
+        "recall": 0.3643410852713178,
+        "f1": 0.4600326264274062,
+        "support": 387,
+        "predicted": 226
+      },
+      "V_to_F": 34,
+      "F_to_V": 32,
+      "confusions": 66
+    },
+    "units": 21,
+    "models": {
+      "review": {
+        "F": {
+          "precision": 0.6294642857142857,
+          "recall": 0.3643410852713178,
+          "f1": 0.46153846153846156,
+          "support": 387,
+          "predicted": 224
+        },
+        "review": 2,
+        "lost": 0,
+        "false_alerts_removed": 2,
+        "by_truth": [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "paired": {
+          "delta_F_f1": {
+            "valid": 1998,
+            "interval": [
+              0.0,
+              0.005118026802474213
+            ]
+          },
+          "lost": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "removed": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              6.0
+            ]
+          }
+        },
+        "units_changed": 1,
+        "largest": 2,
+        "remaining": 0
+      },
+      "binary_only": {
+        "F": {
+          "precision": 0.6511627906976745,
+          "recall": 0.36175710594315247,
+          "f1": 0.46511627906976744,
+          "support": 387,
+          "predicted": 215
+        },
+        "review": 11,
+        "lost": 1,
+        "false_alerts_removed": 10,
+        "by_truth": [
+          8,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "paired": {
+          "delta_F_f1": {
+            "valid": 1998,
+            "interval": [
+              -0.002130802227757653,
+              0.02411114627764201
+            ]
+          },
+          "lost": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              3.0
+            ]
+          },
+          "removed": {
+            "valid": 2000,
+            "interval": [
+              1.0,
+              26.0
+            ]
+          }
+        },
+        "units_changed": 5,
+        "largest": 7,
+        "remaining": 4
+      },
+      "background_only": {
+        "F": {
+          "precision": 0.7351351351351352,
+          "recall": 0.35142118863049093,
+          "f1": 0.4755244755244755,
+          "support": 387,
+          "predicted": 185
+        },
+        "review": 41,
+        "lost": 5,
+        "false_alerts_removed": 36,
+        "by_truth": [
+          35,
+          0,
+          1,
+          5,
+          0,
+          0
+        ],
+        "paired": {
+          "delta_F_f1": {
+            "valid": 1998,
+            "interval": [
+              -0.02652194697957408,
+              0.05091330291330292
+            ]
+          },
+          "lost": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              14.0
+            ]
+          },
+          "removed": {
+            "valid": 2000,
+            "interval": [
+              8.0,
+              85.0
+            ]
+          }
+        },
+        "units_changed": 11,
+        "largest": 22,
+        "remaining": 19
+      },
+      "no_alignment": {
+        "F": {
+          "precision": 0.6294642857142857,
+          "recall": 0.3643410852713178,
+          "f1": 0.46153846153846156,
+          "support": 387,
+          "predicted": 224
+        },
+        "review": 2,
+        "lost": 0,
+        "false_alerts_removed": 2,
+        "by_truth": [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "paired": {
+          "delta_F_f1": {
+            "valid": 1998,
+            "interval": [
+              0.0,
+              0.005118026802474213
+            ]
+          },
+          "lost": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "removed": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              6.0
+            ]
+          }
+        },
+        "units_changed": 1,
+        "largest": 2,
+        "remaining": 0
+      },
+      "scratch": {
+        "F": {
+          "precision": 0.6435185185185185,
+          "recall": 0.35917312661498707,
+          "f1": 0.46102819237147596,
+          "support": 387,
+          "predicted": 216
+        },
+        "review": 10,
+        "lost": 2,
+        "false_alerts_removed": 8,
+        "by_truth": [
+          7,
+          0,
+          1,
+          2,
+          0,
+          0
+        ],
+        "paired": {
+          "delta_F_f1": {
+            "valid": 1998,
+            "interval": [
+              -0.04375196151906046,
+              0.011878087763350642
+            ]
+          },
+          "lost": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              5.0
+            ]
+          },
+          "removed": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              22.0
+            ]
+          }
+        },
+        "units_changed": 5,
+        "largest": 6,
+        "remaining": 4
+      },
+      "ssl_only": {
+        "F": {
+          "precision": 0.6451612903225806,
+          "recall": 0.36175710594315247,
+          "f1": 0.46357615894039733,
+          "support": 387,
+          "predicted": 217
+        },
+        "review": 9,
+        "lost": 1,
+        "false_alerts_removed": 8,
+        "by_truth": [
+          5,
+          2,
+          1,
+          1,
+          0,
+          0
+        ],
+        "paired": {
+          "delta_F_f1": {
+            "valid": 1998,
+            "interval": [
+              -0.002551076564401682,
+              0.0183334373959374
+            ]
+          },
+          "lost": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              3.0
+            ]
+          },
+          "removed": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              20.024999999999864
+            ]
+          }
+        },
+        "units_changed": 4,
+        "largest": 5,
+        "remaining": 4
+      },
+      "adversary_only": {
+        "F": {
+          "precision": 0.639269406392694,
+          "recall": 0.36175710594315247,
+          "f1": 0.46204620462046203,
+          "support": 387,
+          "predicted": 219
+        },
+        "review": 7,
+        "lost": 1,
+        "false_alerts_removed": 6,
+        "by_truth": [
+          4,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "paired": {
+          "delta_F_f1": {
+            "valid": 1998,
+            "interval": [
+              -0.045147190151004685,
+              0.009578363918772169
+            ]
+          },
+          "lost": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              3.0
+            ]
+          },
+          "removed": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              16.0
+            ]
+          }
+        },
+        "units_changed": 4,
+        "largest": 4,
+        "remaining": 3
+      },
+      "full": {
+        "F": {
+          "precision": 0.6527777777777778,
+          "recall": 0.3643410852713178,
+          "f1": 0.46766169154228854,
+          "support": 387,
+          "predicted": 216
+        },
+        "review": 10,
+        "lost": 0,
+        "false_alerts_removed": 10,
+        "by_truth": [
+          9,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "paired": {
+          "delta_F_f1": {
+            "valid": 1998,
+            "interval": [
+              0.0,
+              0.025254221639587696
+            ]
+          },
+          "lost": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "removed": {
+            "valid": 2000,
+            "interval": [
+              1.0,
+              26.0
+            ]
+          }
+        },
+        "units_changed": 4,
+        "largest": 7,
+        "remaining": 3
+      },
+      "replicate": {
+        "F": {
+          "precision": 0.6334841628959276,
+          "recall": 0.36175710594315247,
+          "f1": 0.4605263157894737,
+          "support": 387,
+          "predicted": 221
+        },
+        "review": 5,
+        "lost": 1,
+        "false_alerts_removed": 4,
+        "by_truth": [
+          3,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "paired": {
+          "delta_F_f1": {
+            "valid": 1998,
+            "interval": [
+              -0.04634146341463416,
+              0.005648552769846053
+            ]
+          },
+          "lost": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              3.0
+            ]
+          },
+          "removed": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              10.0
+            ]
+          }
+        },
+        "units_changed": 3,
+        "largest": 2,
+        "remaining": 3
+      },
+      "all_rates": {
+        "F": {
+          "precision": 0.6294642857142857,
+          "recall": 0.3643410852713178,
+          "f1": 0.46153846153846156,
+          "support": 387,
+          "predicted": 224
+        },
+        "review": 2,
+        "lost": 0,
+        "false_alerts_removed": 2,
+        "by_truth": [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "paired": {
+          "delta_F_f1": {
+            "valid": 1998,
+            "interval": [
+              0.0,
+              0.005118026802474213
+            ]
+          },
+          "lost": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "removed": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              6.0
+            ]
+          }
+        },
+        "units_changed": 1,
+        "largest": 2,
+        "remaining": 0
+      }
+    }
+  },
+  "edb": {
+    "reference": {
+      "N": {
+        "precision": 0.9963879498816787,
+        "recall": 0.9868486285945149,
+        "f1": 0.9915953472826066,
+        "support": 784633,
+        "predicted": 777121
+      },
+      "S": {
+        "precision": 0.5739400206825233,
+        "recall": 0.5068493150684932,
+        "f1": 0.5383123181377304,
+        "support": 1095,
+        "predicted": 967
+      },
+      "V": {
+        "precision": 0.5737446197991392,
+        "recall": 0.8952316991269308,
+        "f1": 0.6993092594211768,
+        "support": 4467,
+        "predicted": 6970
+      },
+      "F": {
+        "precision": 0.08735332464146023,
+        "recall": 0.18926553672316385,
+        "f1": 0.11953612845673506,
+        "support": 354,
+        "predicted": 767
+      },
+      "V_to_F": 13,
+      "F_to_V": 143,
+      "confusions": 156
+    },
+    "units": 79,
+    "models": {
+      "review": {
+        "F": {
+          "precision": 0.09925925925925926,
+          "recall": 0.18926553672316385,
+          "f1": 0.13022351797862003,
+          "support": 354,
+          "predicted": 675
+        },
+        "review": 92,
+        "lost": 0,
+        "false_alerts_removed": 92,
+        "by_truth": [
+          85,
+          2,
+          3,
+          0,
+          0,
+          2
+        ],
+        "paired": {
+          "delta_F_f1": {
+            "valid": 2000,
+            "interval": [
+              0.00035820981521856286,
+              0.024414654367811678
+            ]
+          },
+          "lost": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "removed": {
+            "valid": 2000,
+            "interval": [
+              34.0,
+              186.02499999999986
+            ]
+          }
+        },
+        "units_changed": 23,
+        "largest": 39,
+        "remaining": 53
+      },
+      "binary_only": {
+        "F": {
+          "precision": 0.10983606557377049,
+          "recall": 0.18926553672316385,
+          "f1": 0.13900414937759337,
+          "support": 354,
+          "predicted": 610
+        },
+        "review": 157,
+        "lost": 0,
+        "false_alerts_removed": 157,
+        "by_truth": [
+          148,
+          2,
+          3,
+          0,
+          0,
+          4
+        ],
+        "paired": {
+          "delta_F_f1": {
+            "valid": 2000,
+            "interval": [
+              0.0007378424631360187,
+              0.03847475138819722
+            ]
+          },
+          "lost": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "removed": {
+            "valid": 2000,
+            "interval": [
+              77.975,
+              263.02499999999986
+            ]
+          }
+        },
+        "units_changed": 29,
+        "largest": 40,
+        "remaining": 117
+      },
+      "background_only": {
+        "F": {
+          "precision": 0.1366742596810934,
+          "recall": 0.1694915254237288,
+          "f1": 0.15132408575031525,
+          "support": 354,
+          "predicted": 439
+        },
+        "review": 328,
+        "lost": 7,
+        "false_alerts_removed": 321,
+        "by_truth": [
+          305,
+          2,
+          7,
+          7,
+          0,
+          7
+        ],
+        "paired": {
+          "delta_F_f1": {
+            "valid": 2000,
+            "interval": [
+              -0.0159482832624525,
+              0.08836019593301442
+            ]
+          },
+          "lost": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              19.0
+            ]
+          },
+          "removed": {
+            "valid": 2000,
+            "interval": [
+              163.95,
+              523.0499999999997
+            ]
+          }
+        },
+        "units_changed": 47,
+        "largest": 60,
+        "remaining": 268
+      },
+      "no_alignment": {
+        "F": {
+          "precision": 0.10029940119760479,
+          "recall": 0.18926553672316385,
+          "f1": 0.13111545988258316,
+          "support": 354,
+          "predicted": 668
+        },
+        "review": 99,
+        "lost": 0,
+        "false_alerts_removed": 99,
+        "by_truth": [
+          94,
+          1,
+          2,
+          0,
+          0,
+          2
+        ],
+        "paired": {
+          "delta_F_f1": {
+            "valid": 2000,
+            "interval": [
+              0.00039520688818471365,
+              0.0259416224578006
+            ]
+          },
+          "lost": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "removed": {
+            "valid": 2000,
+            "interval": [
+              38.0,
+              196.02499999999986
+            ]
+          }
+        },
+        "units_changed": 24,
+        "largest": 39,
+        "remaining": 60
+      },
+      "scratch": {
+        "F": {
+          "precision": 0.09838472834067548,
+          "recall": 0.18926553672316385,
+          "f1": 0.1294685990338164,
+          "support": 354,
+          "predicted": 681
+        },
+        "review": 86,
+        "lost": 0,
+        "false_alerts_removed": 86,
+        "by_truth": [
+          79,
+          0,
+          2,
+          0,
+          0,
+          5
+        ],
+        "paired": {
+          "delta_F_f1": {
+            "valid": 2000,
+            "interval": [
+              0.00035847550902401594,
+              0.019709099779350245
+            ]
+          },
+          "lost": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "removed": {
+            "valid": 2000,
+            "interval": [
+              45.0,
+              145.0
+            ]
+          }
+        },
+        "units_changed": 30,
+        "largest": 24,
+        "remaining": 62
+      },
+      "ssl_only": {
+        "F": {
+          "precision": 0.10606060606060606,
+          "recall": 0.17796610169491525,
+          "f1": 0.13291139240506328,
+          "support": 354,
+          "predicted": 594
+        },
+        "review": 173,
+        "lost": 4,
+        "false_alerts_removed": 169,
+        "by_truth": [
+          159,
+          1,
+          3,
+          4,
+          0,
+          6
+        ],
+        "paired": {
+          "delta_F_f1": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.03385045648213299
+            ]
+          },
+          "lost": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              12.0
+            ]
+          },
+          "removed": {
+            "valid": 2000,
+            "interval": [
+              83.0,
+              295.02499999999986
+            ]
+          }
+        },
+        "units_changed": 35,
+        "largest": 48,
+        "remaining": 125
+      },
+      "adversary_only": {
+        "F": {
+          "precision": 0.10060975609756098,
+          "recall": 0.1864406779661017,
+          "f1": 0.1306930693069307,
+          "support": 354,
+          "predicted": 656
+        },
+        "review": 111,
+        "lost": 1,
+        "false_alerts_removed": 110,
+        "by_truth": [
+          102,
+          1,
+          3,
+          1,
+          0,
+          4
+        ],
+        "paired": {
+          "delta_F_f1": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.024713393558012792
+            ]
+          },
+          "lost": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              3.0
+            ]
+          },
+          "removed": {
+            "valid": 2000,
+            "interval": [
+              60.975,
+              176.0
+            ]
+          }
+        },
+        "units_changed": 34,
+        "largest": 21,
+        "remaining": 90
+      },
+      "full": {
+        "F": {
+          "precision": 0.11056105610561057,
+          "recall": 0.18926553672316385,
+          "f1": 0.13958333333333334,
+          "support": 354,
+          "predicted": 606
+        },
+        "review": 161,
+        "lost": 0,
+        "false_alerts_removed": 161,
+        "by_truth": [
+          154,
+          1,
+          2,
+          0,
+          0,
+          4
+        ],
+        "paired": {
+          "delta_F_f1": {
+            "valid": 2000,
+            "interval": [
+              0.0007470182455964866,
+              0.0407125814784791
+            ]
+          },
+          "lost": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "removed": {
+            "valid": 2000,
+            "interval": [
+              75.0,
+              282.0749999999996
+            ]
+          }
+        },
+        "units_changed": 32,
+        "largest": 46,
+        "remaining": 115
+      },
+      "replicate": {
+        "F": {
+          "precision": 0.10426540284360189,
+          "recall": 0.1864406779661017,
+          "f1": 0.1337386018237082,
+          "support": 354,
+          "predicted": 633
+        },
+        "review": 134,
+        "lost": 1,
+        "false_alerts_removed": 133,
+        "by_truth": [
+          123,
+          2,
+          3,
+          1,
+          0,
+          5
+        ],
+        "paired": {
+          "delta_F_f1": {
+            "valid": 2000,
+            "interval": [
+              -0.0037605535393959604,
+              0.03312648045692517
+            ]
+          },
+          "lost": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              3.0
+            ]
+          },
+          "removed": {
+            "valid": 2000,
+            "interval": [
+              60.0,
+              241.02499999999986
+            ]
+          }
+        },
+        "units_changed": 34,
+        "largest": 43,
+        "remaining": 91
+      },
+      "all_rates": {
+        "F": {
+          "precision": 0.09925925925925926,
+          "recall": 0.18926553672316385,
+          "f1": 0.13022351797862003,
+          "support": 354,
+          "predicted": 675
+        },
+        "review": 92,
+        "lost": 0,
+        "false_alerts_removed": 92,
+        "by_truth": [
+          85,
+          2,
+          3,
+          0,
+          0,
+          2
+        ],
+        "paired": {
+          "delta_F_f1": {
+            "valid": 2000,
+            "interval": [
+              0.00035820981521856286,
+              0.024414654367811678
+            ]
+          },
+          "lost": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "removed": {
+            "valid": 2000,
+            "interval": [
+              34.0,
+              186.02499999999986
+            ]
+          }
+        },
+        "units_changed": 23,
+        "largest": 39,
+        "remaining": 53
+      }
+    }
+  },
+  "svdb": {
+    "reference": {
+      "N": {
+        "precision": 0.9607926712131399,
+        "recall": 0.9858690764388102,
+        "f1": 0.9731693598650107,
+        "support": 162339,
+        "predicted": 166576
+      },
+      "S": {
+        "precision": 0.743844320889595,
+        "recall": 0.4606492867683227,
+        "f1": 0.568955042527339,
+        "support": 12198,
+        "predicted": 7554
+      },
+      "V": {
+        "precision": 0.8437013189323918,
+        "recall": 0.8170572261892789,
+        "f1": 0.8301655426118946,
+        "support": 9943,
+        "predicted": 9629
+      },
+      "F": {
+        "precision": 0.024691358024691357,
+        "recall": 0.08695652173913043,
+        "f1": 0.038461538461538464,
+        "support": 23,
+        "predicted": 81
+      },
+      "V_to_F": 22,
+      "F_to_V": 3,
+      "confusions": 25
+    },
+    "units": 78,
+    "models": {
+      "review": {
+        "F": {
+          "precision": 0.024691358024691357,
+          "recall": 0.08695652173913043,
+          "f1": 0.038461538461538464,
+          "support": 23,
+          "predicted": 81
+        },
+        "review": 0,
+        "lost": 0,
+        "false_alerts_removed": 0,
+        "by_truth": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "paired": {
+          "delta_F_f1": {
+            "valid": 1994,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "lost": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "removed": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "units_changed": 0,
+        "largest": 0,
+        "remaining": 0
+      },
+      "binary_only": {
+        "F": {
+          "precision": 0.024691358024691357,
+          "recall": 0.08695652173913043,
+          "f1": 0.038461538461538464,
+          "support": 23,
+          "predicted": 81
+        },
+        "review": 0,
+        "lost": 0,
+        "false_alerts_removed": 0,
+        "by_truth": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "paired": {
+          "delta_F_f1": {
+            "valid": 1994,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "lost": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "removed": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "units_changed": 0,
+        "largest": 0,
+        "remaining": 0
+      },
+      "background_only": {
+        "F": {
+          "precision": 0.024691358024691357,
+          "recall": 0.08695652173913043,
+          "f1": 0.038461538461538464,
+          "support": 23,
+          "predicted": 81
+        },
+        "review": 0,
+        "lost": 0,
+        "false_alerts_removed": 0,
+        "by_truth": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "paired": {
+          "delta_F_f1": {
+            "valid": 1994,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "lost": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "removed": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "units_changed": 0,
+        "largest": 0,
+        "remaining": 0
+      },
+      "no_alignment": {
+        "F": {
+          "precision": 0.024691358024691357,
+          "recall": 0.08695652173913043,
+          "f1": 0.038461538461538464,
+          "support": 23,
+          "predicted": 81
+        },
+        "review": 0,
+        "lost": 0,
+        "false_alerts_removed": 0,
+        "by_truth": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "paired": {
+          "delta_F_f1": {
+            "valid": 1994,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "lost": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "removed": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "units_changed": 0,
+        "largest": 0,
+        "remaining": 0
+      },
+      "scratch": {
+        "F": {
+          "precision": 0.024691358024691357,
+          "recall": 0.08695652173913043,
+          "f1": 0.038461538461538464,
+          "support": 23,
+          "predicted": 81
+        },
+        "review": 0,
+        "lost": 0,
+        "false_alerts_removed": 0,
+        "by_truth": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "paired": {
+          "delta_F_f1": {
+            "valid": 1994,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "lost": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "removed": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "units_changed": 0,
+        "largest": 0,
+        "remaining": 0
+      },
+      "ssl_only": {
+        "F": {
+          "precision": 0.024691358024691357,
+          "recall": 0.08695652173913043,
+          "f1": 0.038461538461538464,
+          "support": 23,
+          "predicted": 81
+        },
+        "review": 0,
+        "lost": 0,
+        "false_alerts_removed": 0,
+        "by_truth": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "paired": {
+          "delta_F_f1": {
+            "valid": 1994,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "lost": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "removed": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "units_changed": 0,
+        "largest": 0,
+        "remaining": 0
+      },
+      "adversary_only": {
+        "F": {
+          "precision": 0.024691358024691357,
+          "recall": 0.08695652173913043,
+          "f1": 0.038461538461538464,
+          "support": 23,
+          "predicted": 81
+        },
+        "review": 0,
+        "lost": 0,
+        "false_alerts_removed": 0,
+        "by_truth": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "paired": {
+          "delta_F_f1": {
+            "valid": 1994,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "lost": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "removed": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "units_changed": 0,
+        "largest": 0,
+        "remaining": 0
+      },
+      "full": {
+        "F": {
+          "precision": 0.024691358024691357,
+          "recall": 0.08695652173913043,
+          "f1": 0.038461538461538464,
+          "support": 23,
+          "predicted": 81
+        },
+        "review": 0,
+        "lost": 0,
+        "false_alerts_removed": 0,
+        "by_truth": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "paired": {
+          "delta_F_f1": {
+            "valid": 1994,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "lost": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "removed": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "units_changed": 0,
+        "largest": 0,
+        "remaining": 0
+      },
+      "replicate": {
+        "F": {
+          "precision": 0.024691358024691357,
+          "recall": 0.08695652173913043,
+          "f1": 0.038461538461538464,
+          "support": 23,
+          "predicted": 81
+        },
+        "review": 0,
+        "lost": 0,
+        "false_alerts_removed": 0,
+        "by_truth": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "paired": {
+          "delta_F_f1": {
+            "valid": 1994,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "lost": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "removed": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "units_changed": 0,
+        "largest": 0,
+        "remaining": 0
+      },
+      "all_rates": {
+        "F": {
+          "precision": 0.028169014084507043,
+          "recall": 0.08695652173913043,
+          "f1": 0.0425531914893617,
+          "support": 23,
+          "predicted": 71
+        },
+        "review": 10,
+        "lost": 0,
+        "false_alerts_removed": 10,
+        "by_truth": [
+          10,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "paired": {
+          "delta_F_f1": {
+            "valid": 1994,
+            "interval": [
+              0.0,
+              0.010607923497267758
+            ]
+          },
+          "lost": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "removed": {
+            "valid": 2000,
+            "interval": [
+              3.0,
+              19.024999999999864
+            ]
+          }
+        },
+        "units_changed": 7,
+        "largest": 3,
+        "remaining": 7
+      }
+    }
+  },
+  "ltdb": {
+    "reference": {
+      "N": {
+        "precision": 0.9910727132192774,
+        "recall": 0.9869217236002079,
+        "f1": 0.9889928628072958,
+        "support": 600232,
+        "predicted": 597718
+      },
+      "S": {
+        "precision": 0.2505800464037123,
+        "recall": 0.792,
+        "f1": 0.38070821983656467,
+        "support": 1500,
+        "predicted": 4741
+      },
+      "V": {
+        "precision": 0.9235159079151578,
+        "recall": 0.891255168109837,
+        "f1": 0.9070987923875158,
+        "support": 64095,
+        "predicted": 61856
+      },
+      "F": {
+        "precision": 0.38623454727697965,
+        "recall": 0.39752407152682256,
+        "f1": 0.3917980003389256,
+        "support": 2908,
+        "predicted": 2993
+      },
+      "V_to_F": 1301,
+      "F_to_V": 250,
+      "confusions": 1551
+    },
+    "units": 7,
+    "models": {
+      "review": {
+        "F": {
+          "precision": 0.38623454727697965,
+          "recall": 0.39752407152682256,
+          "f1": 0.3917980003389256,
+          "support": 2908,
+          "predicted": 2993
+        },
+        "review": 0,
+        "lost": 0,
+        "false_alerts_removed": 0,
+        "by_truth": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "paired": {
+          "delta_F_f1": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "lost": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "removed": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "units_changed": 0,
+        "largest": 0,
+        "remaining": 0
+      },
+      "binary_only": {
+        "F": {
+          "precision": 0.38623454727697965,
+          "recall": 0.39752407152682256,
+          "f1": 0.3917980003389256,
+          "support": 2908,
+          "predicted": 2993
+        },
+        "review": 0,
+        "lost": 0,
+        "false_alerts_removed": 0,
+        "by_truth": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "paired": {
+          "delta_F_f1": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "lost": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "removed": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "units_changed": 0,
+        "largest": 0,
+        "remaining": 0
+      },
+      "background_only": {
+        "F": {
+          "precision": 0.38623454727697965,
+          "recall": 0.39752407152682256,
+          "f1": 0.3917980003389256,
+          "support": 2908,
+          "predicted": 2993
+        },
+        "review": 0,
+        "lost": 0,
+        "false_alerts_removed": 0,
+        "by_truth": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "paired": {
+          "delta_F_f1": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "lost": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "removed": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "units_changed": 0,
+        "largest": 0,
+        "remaining": 0
+      },
+      "no_alignment": {
+        "F": {
+          "precision": 0.38623454727697965,
+          "recall": 0.39752407152682256,
+          "f1": 0.3917980003389256,
+          "support": 2908,
+          "predicted": 2993
+        },
+        "review": 0,
+        "lost": 0,
+        "false_alerts_removed": 0,
+        "by_truth": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "paired": {
+          "delta_F_f1": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "lost": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "removed": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "units_changed": 0,
+        "largest": 0,
+        "remaining": 0
+      },
+      "scratch": {
+        "F": {
+          "precision": 0.38623454727697965,
+          "recall": 0.39752407152682256,
+          "f1": 0.3917980003389256,
+          "support": 2908,
+          "predicted": 2993
+        },
+        "review": 0,
+        "lost": 0,
+        "false_alerts_removed": 0,
+        "by_truth": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "paired": {
+          "delta_F_f1": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "lost": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "removed": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "units_changed": 0,
+        "largest": 0,
+        "remaining": 0
+      },
+      "ssl_only": {
+        "F": {
+          "precision": 0.38623454727697965,
+          "recall": 0.39752407152682256,
+          "f1": 0.3917980003389256,
+          "support": 2908,
+          "predicted": 2993
+        },
+        "review": 0,
+        "lost": 0,
+        "false_alerts_removed": 0,
+        "by_truth": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "paired": {
+          "delta_F_f1": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "lost": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "removed": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "units_changed": 0,
+        "largest": 0,
+        "remaining": 0
+      },
+      "adversary_only": {
+        "F": {
+          "precision": 0.38623454727697965,
+          "recall": 0.39752407152682256,
+          "f1": 0.3917980003389256,
+          "support": 2908,
+          "predicted": 2993
+        },
+        "review": 0,
+        "lost": 0,
+        "false_alerts_removed": 0,
+        "by_truth": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "paired": {
+          "delta_F_f1": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "lost": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "removed": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "units_changed": 0,
+        "largest": 0,
+        "remaining": 0
+      },
+      "full": {
+        "F": {
+          "precision": 0.38623454727697965,
+          "recall": 0.39752407152682256,
+          "f1": 0.3917980003389256,
+          "support": 2908,
+          "predicted": 2993
+        },
+        "review": 0,
+        "lost": 0,
+        "false_alerts_removed": 0,
+        "by_truth": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "paired": {
+          "delta_F_f1": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "lost": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "removed": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "units_changed": 0,
+        "largest": 0,
+        "remaining": 0
+      },
+      "replicate": {
+        "F": {
+          "precision": 0.38623454727697965,
+          "recall": 0.39752407152682256,
+          "f1": 0.3917980003389256,
+          "support": 2908,
+          "predicted": 2993
+        },
+        "review": 0,
+        "lost": 0,
+        "false_alerts_removed": 0,
+        "by_truth": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "paired": {
+          "delta_F_f1": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "lost": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "removed": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "units_changed": 0,
+        "largest": 0,
+        "remaining": 0
+      },
+      "all_rates": {
+        "F": {
+          "precision": 0.3951527924130664,
+          "recall": 0.3868638239339752,
+          "f1": 0.39096437880104257,
+          "support": 2908,
+          "predicted": 2847
+        },
+        "review": 146,
+        "lost": 31,
+        "false_alerts_removed": 115,
+        "by_truth": [
+          75,
+          0,
+          40,
+          31,
+          0,
+          0
+        ],
+        "paired": {
+          "delta_F_f1": {
+            "valid": 2000,
+            "interval": [
+              -0.011235183972335028,
+              0.014174498021624406
+            ]
+          },
+          "lost": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              93.0
+            ]
+          },
+          "removed": {
+            "valid": 2000,
+            "interval": [
+              28.0,
+              218.0
+            ]
+          }
+        },
+        "units_changed": 3,
+        "largest": 59,
+        "remaining": 87
+      }
+    }
+  },
+  "ltafdb": {
+    "reference": {
+      "N": {
+        "precision": 0.9906622833418222,
+        "recall": 0.9827416203768916,
+        "f1": 0.9866860562533722,
+        "support": 326566,
+        "predicted": 323955
+      },
+      "S": {
+        "precision": 0.7253797702852909,
+        "recall": 0.7979295728725139,
+        "f1": 0.7599270271319334,
+        "support": 12268,
+        "predicted": 13495
+      },
+      "V": {
+        "precision": 0.5376762275157997,
+        "recall": 0.7620578778135049,
+        "f1": 0.6304988123515439,
+        "support": 4354,
+        "predicted": 6171
+      },
+      "F": {
+        "precision": 0.0,
+        "recall": null,
+        "f1": 0.0,
+        "support": 0,
+        "predicted": 416
+      },
+      "V_to_F": 45,
+      "F_to_V": 0,
+      "confusions": 45
+    },
+    "units": 12,
+    "models": {
+      "review": {
+        "F": {
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "support": 0,
+          "predicted": 416
+        },
+        "review": 0,
+        "lost": 0,
+        "false_alerts_removed": 0,
+        "by_truth": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "paired": {
+          "delta_F_f1": {
+            "valid": 0,
+            "interval": null
+          },
+          "lost": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "removed": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "units_changed": 0,
+        "largest": 0,
+        "remaining": 0
+      },
+      "binary_only": {
+        "F": {
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "support": 0,
+          "predicted": 416
+        },
+        "review": 0,
+        "lost": 0,
+        "false_alerts_removed": 0,
+        "by_truth": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "paired": {
+          "delta_F_f1": {
+            "valid": 0,
+            "interval": null
+          },
+          "lost": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "removed": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "units_changed": 0,
+        "largest": 0,
+        "remaining": 0
+      },
+      "background_only": {
+        "F": {
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "support": 0,
+          "predicted": 416
+        },
+        "review": 0,
+        "lost": 0,
+        "false_alerts_removed": 0,
+        "by_truth": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "paired": {
+          "delta_F_f1": {
+            "valid": 0,
+            "interval": null
+          },
+          "lost": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "removed": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "units_changed": 0,
+        "largest": 0,
+        "remaining": 0
+      },
+      "no_alignment": {
+        "F": {
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "support": 0,
+          "predicted": 416
+        },
+        "review": 0,
+        "lost": 0,
+        "false_alerts_removed": 0,
+        "by_truth": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "paired": {
+          "delta_F_f1": {
+            "valid": 0,
+            "interval": null
+          },
+          "lost": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "removed": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "units_changed": 0,
+        "largest": 0,
+        "remaining": 0
+      },
+      "scratch": {
+        "F": {
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "support": 0,
+          "predicted": 416
+        },
+        "review": 0,
+        "lost": 0,
+        "false_alerts_removed": 0,
+        "by_truth": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "paired": {
+          "delta_F_f1": {
+            "valid": 0,
+            "interval": null
+          },
+          "lost": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "removed": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "units_changed": 0,
+        "largest": 0,
+        "remaining": 0
+      },
+      "ssl_only": {
+        "F": {
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "support": 0,
+          "predicted": 416
+        },
+        "review": 0,
+        "lost": 0,
+        "false_alerts_removed": 0,
+        "by_truth": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "paired": {
+          "delta_F_f1": {
+            "valid": 0,
+            "interval": null
+          },
+          "lost": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "removed": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "units_changed": 0,
+        "largest": 0,
+        "remaining": 0
+      },
+      "adversary_only": {
+        "F": {
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "support": 0,
+          "predicted": 416
+        },
+        "review": 0,
+        "lost": 0,
+        "false_alerts_removed": 0,
+        "by_truth": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "paired": {
+          "delta_F_f1": {
+            "valid": 0,
+            "interval": null
+          },
+          "lost": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "removed": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "units_changed": 0,
+        "largest": 0,
+        "remaining": 0
+      },
+      "full": {
+        "F": {
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "support": 0,
+          "predicted": 416
+        },
+        "review": 0,
+        "lost": 0,
+        "false_alerts_removed": 0,
+        "by_truth": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "paired": {
+          "delta_F_f1": {
+            "valid": 0,
+            "interval": null
+          },
+          "lost": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "removed": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "units_changed": 0,
+        "largest": 0,
+        "remaining": 0
+      },
+      "replicate": {
+        "F": {
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "support": 0,
+          "predicted": 416
+        },
+        "review": 0,
+        "lost": 0,
+        "false_alerts_removed": 0,
+        "by_truth": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "paired": {
+          "delta_F_f1": {
+            "valid": 0,
+            "interval": null
+          },
+          "lost": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "removed": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "units_changed": 0,
+        "largest": 0,
+        "remaining": 0
+      },
+      "all_rates": {
+        "F": {
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "support": 0,
+          "predicted": 378
+        },
+        "review": 38,
+        "lost": 0,
+        "false_alerts_removed": 38,
+        "by_truth": [
+          34,
+          0,
+          4,
+          0,
+          0,
+          0
+        ],
+        "paired": {
+          "delta_F_f1": {
+            "valid": 0,
+            "interval": null
+          },
+          "lost": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "removed": {
+            "valid": 2000,
+            "interval": [
+              5.0,
+              96.0
+            ]
+          }
+        },
+        "units_changed": 6,
+        "largest": 28,
+        "remaining": 10
+      }
+    }
+  }
+}

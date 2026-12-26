@@ -51,3 +51,51 @@ def test_referral_is_still_a_miss_and_never_credited_as_correct():
     assert measure(cm, n)["F"]["recall"] == 0.9
     with pytest.raises(ValueError):
         reviewed(cm, n * 3)
+
+
+def test_saved_folds_and_replay():
+    import json
+    from scripts.vfs_report import audit
+    from src.research import REPORT
+
+    for name in MODELS:
+        log = json.loads((REPORT / f"vfs-{name}.json").read_text())
+        rows = log["folds"]
+        patients = set(rows[-1]["train"])
+        assert len(patients) == 54
+        held = []
+        for i, row in enumerate(rows[:-1]):
+            train, test = set(row["train"]), set(row["test"])
+            assert not train & test and train | test == patients
+            if i < 4:
+                held.extend(test)
+        assert sorted(held) == sorted(patients)
+        for row in rows:
+            if log["options"]["ssl"]:
+                assert row["reconstruction"]["last"] < row["reconstruction"]["first"]
+    cfg = json.loads((REPORT / "vfs-frozen.json").read_text())
+    for db in cfg["cohorts"]:
+        result = audit(db, cfg)
+        assert result["models"]["review"]["lost"] == 0
+
+
+def test_small_training_roundtrip():
+    torch = pytest.importorskip("torch")
+    from src.vf_ssl import train, predict, restore
+
+    rng = np.random.default_rng(42)
+    w = rng.normal(size=(24, 2, 96)).astype("float32")
+    x = rng.normal(size=(24, 22)).astype("float32")
+    y = np.tile([0, 2, 3, 5], 6)
+    subjects = np.repeat(np.arange(6), 4)
+    threads = torch.get_num_threads()
+    try:
+        torch.set_num_threads(1)
+        for tri in [False, True]:
+            state = train(w, x, y, subjects, tri=tri, align=tri, steps=2, epochs=1)
+            p, z = predict(restore(state), state, w, x)
+            assert z.shape == (24, 24) and np.isfinite(z).all()
+            assert p.shape == ((24, 3) if tri else (24,))
+            assert ((p >= 0) & (p <= 1)).all()
+    finally:
+        torch.set_num_threads(threads)

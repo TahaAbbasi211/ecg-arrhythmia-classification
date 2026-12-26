@@ -18,7 +18,9 @@ from src.vf_guard import design
 from src.vft_decision import blend
 
 
-def compare(signal, fs, bundle, tree, contrastive=None, gate=None, multirate=None, adapt=None):
+def compare(signal, fs, bundle, tree, contrastive=None, gate=None, multirate=None, adapt=None, ssl=None):
+    if ssl is not None and adapt is None:
+        raise ValueError("SSL verification requires routed labels")
     if adapt is not None and multirate is None:
         raise ValueError("Adaptation requires multi-resolution review")
     if multirate is not None and gate is None:
@@ -111,9 +113,34 @@ def compare(signal, fs, bundle, tree, contrastive=None, gate=None, multirate=Non
     np.testing.assert_array_equal(selected, ids)
     margins = dict(zip(ids, stats["local"], strict=True)) if stats["ready"] else {}
     routed, arbitration = arbitrate(previous, pred[primary], ids, stats, fs, adapt[0]["rule"][2])
-    return [
+    rows = [
         row
         + ("NSVFX"[decisions["adapt"][i]], margins.get(i), "NSVFX"[routed[i]], "NSVFX"[arbitration[i]])
+        for i, row in enumerate(rows)
+    ]
+
+    if ssl is None:
+        return rows
+    from scripts.vfs_evaluate import infer as review_ssl
+    from src.vfs_policy import revise
+
+    selected, flags, scores = review_ssl(b, qrs, routed, fs, ssl)
+    outcome = revise(routed, flags["review"])
+    values = dict(
+        zip(
+            selected,
+            zip(
+                scores["full"],
+                scores["replicate"],
+                scores["tri_align"][:, 2],
+                scores["tri_align73"][:, 2],
+                strict=True,
+            ),
+            strict=True,
+        )
+    )
+    return [
+        row + ("REVIEW" if outcome[i] == 6 else "NSVFX"[outcome[i]], *values.get(i, (None,) * 4))
         for i, row in enumerate(rows)
     ]
 
@@ -138,7 +165,12 @@ if __name__ == "__main__":
         action="store_true",
         help="Include V/F prototype recovery, margin and exploratory routing",
     )
+    parser.add_argument(
+        "--ssl", action="store_true", help="Include selective F review and the four encoder scores"
+    )
     args = parser.parse_args()
+    if args.ssl:
+        args.adapt = True
     frame = read_signal_frame(decode_uploaded(args.input.read_bytes()))
     if args.column not in frame:
         parser.error("Column not found")
@@ -168,6 +200,12 @@ if __name__ == "__main__":
 
         adapt = load_adapt()
         headers.extend(["adapt", "local_F_margin", "exploratory_route", "exploratory_arbitration"])
+    ssl = None
+    if args.ssl:
+        from scripts.vfs_evaluate import load as load_ssl
+
+        ssl = load_ssl()
+        headers.extend(["ssl_decision", "binary_F_42", "binary_F_73", "background_42", "background_73"])
     rows = compare(
         frame[args.column].to_numpy(dtype=float),
         args.fs,
@@ -177,6 +215,7 @@ if __name__ == "__main__":
         gate,
         multirate,
         adapt,
+        ssl,
     )
     with args.output.open("x", encoding="utf-8", newline="") as stream:
         writer = csv.writer(stream)
@@ -196,3 +235,5 @@ if __name__ == "__main__":
         print(sum(r[9] != r[14] for r in rows), "multi-resolution changes from mixture labels.")
     if adapt is not None:
         print(sum(r[14] != r[17] for r in rows), "prototype changes from multi-resolution labels.")
+    if ssl is not None:
+        print(sum(r[21] == "REVIEW" for r in rows), "routed F calls referred for review.")
