@@ -65,3 +65,7 @@ uv run --locked --group deep python -m scripts.vft_review app/samples/record_100
 ```
 
 [Replay](../../scripts/vfm_evaluate.py) verifies both experts against archived per-unit confusion matrices. The [CSV](../../scripts/vft_review.py) retains all prior columns and adds the decision, route and three F support quartiles. Only disagreements have quartiles, even when the low-rate guard overrides the estimate. Use the native sample rate. The 73-event sample preserved prior values. On MIT-BIH 213 and SVDB 855, portable and cached paths matched exactly on 5,786 peak positions and label sets, 660 eligible routes and 63 sets of quartiles.
+
+## Follow-up
+
+The [patient-separated gate check](vf_gate_validation.md) tests the parent F score floor with separate expert, gate and evaluation patients. Removing the floor increased development errors by 13, all on one patient. The original frozen mixture is unchanged.

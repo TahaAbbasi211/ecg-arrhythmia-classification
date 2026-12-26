@@ -95,3 +95,7 @@ The full suite passed 171 tests with one Dash plugin warning. The locked environ
 ## Mixture of experts
 
 The [V/F mixture](../research/vf_moe.md) produced 70, 169, 28 and 1,633 pair errors on strict DS2, European ST-T, SVDB and long-term ECG. Every original five-class N and S call was preserved. The CSV tool supports `--moe`. Portable checks covered 5,786 events and 63 disputed scores. All 176 tests passed with one Dash plugin warning. The locked environment passed 167 with nine optional skips. Ruff and deployed assets passed verification.
+
+## Patient-separated gate check
+
+The [follow-up analysis](../research/vf_gate_validation.md) covered 54 subjects. Of 88 labeled V/F disputes, separate gate fits covered 59 and the original Transformer fallback covered 29. The full suite passed 178 tests with one Dash plugin warning. The locked environment passed 169 with nine optional skips. Ruff and asset checks passed. Repeating training and validation reproduced all three JSON files byte for byte.

@@ -53,3 +53,7 @@ Both secondary tree models met the pooled checks on EDB. RR alone had the highes
 ## Mixture of V/F experts
 
 [Protocol and results](../research/vf_moe.md). Commit `082ca06` froze a two-way gate based on 256 patient-weighted logistic fits. Of 110 development disagreements, 88 had a matched V or F reference. Strict DS2 and European ST-T recovered part of the gap between the contrastive model and the Transformer. SVDB tied the contrastive model. Long-term ECG had five fewer pair errors but seven more F labeled V. The deterministic low-rate guard drove protection on 128 Hz data. The rate-only control beat the mixture on both higher-rate cohorts. No production change.
+
+## Parent F threshold sensitivity
+
+[Patient-separated gate analysis](../research/vf_gate_validation.md). Restricting gate training to other subjects in the held-out expert fold gave 427 V/F errors with the original floor and 440 without. MIT-BIH 223 accounted for all 13 extra errors. Previously examined external data suggested a gain from removing the floor, driven by 213 and e0605. Keep the 0.10 threshold and avoid selecting on the archived cohorts.

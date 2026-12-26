@@ -86,3 +86,40 @@ def test_frozen_mixture_matches_archives_and_preserves_every_unit():
     assert set(frozen["cohorts"]) == set(report)
     for db in frozen["cohorts"]:
         assert summarize(db, frozen) == report[db]
+
+
+def test_gate_validation_excludes_patient_and_every_other_expert_fold():
+    from scripts.vfm_validate import separate
+
+    ids = np.array(["p", "p", "q", "r", "s", "t"])
+    fold = np.array([0, 0, 0, 1, 1, 0])
+    eligible = np.array([True, False, True, True, True, False])
+    tr, test = separate("p", ids, fold, eligible)
+    np.testing.assert_array_equal(np.flatnonzero(tr), [2])
+    np.testing.assert_array_equal(np.flatnonzero(test), [0, 1])
+    fold[0] = 1
+    with pytest.raises(ValueError):
+        separate("p", ids, fold, eligible)
+
+
+def test_gate_study_accounting_and_low_rate_guard():
+    from scripts.vfm_validate import archived_sensitivity
+
+    study = json.loads((REPORT / "vfm-floor-study.json").read_text())
+    gate = json.loads((REPORT / "vfm-frozen.json").read_text())
+    dev = json.loads((REPORT / "vfm-development.json").read_text())
+    units = study["by_patient"]
+    assert len(units) == 54
+    assert study["gate_pairs"] + study["fallback_pairs"] == dev["training_pairs"]
+    for patient, row in units.items():
+        assert patient not in row["gate_patients"]
+        for k in row["gate_patients"]:
+            assert row["fold"] == units[k]["fold"]
+        if row["mode"] != "fit":
+            assert row["changes"] == 0
+    assert study["retrospective"] == archived_sensitivity(gate)
+    for db in ("svdb", "ltdb", "ltafdb"):
+        row = study["retrospective"][db]
+        assert row["removed"] == row["original"]
+    for cls in "NS":
+        assert all(v[cls] == study["pooled"]["reference"][cls] for v in study["pooled"].values())

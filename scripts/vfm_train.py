@@ -28,7 +28,7 @@ def fit(x, y, patient, draws=256):
     return np.array(weights)
 
 
-def run():
+def development_inputs():
     d = data()
     vf = np.load(RUN / "vf-oof.npy")
     use = np.isin(vf.argmax(1), [2, 3])
@@ -45,6 +45,11 @@ def run():
                 raise ValueError("Different patient folds")
     rules = [t["rules"]["hybrid"], c["rule"]]
     block = inputs(vf[use], *scores, rules)
+    return d, vf, use, block, rules, c
+
+
+def run():
+    d, vf, use, block, rules, c = development_inputs()
     y = d["y"][use]
     selected = (block["t"] != block["c"]) & np.isin(y, [2, 3])
     patients = d["id"][use][selected]
