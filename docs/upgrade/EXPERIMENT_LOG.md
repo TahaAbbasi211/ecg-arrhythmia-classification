@@ -81,3 +81,11 @@ It gained five F in development. Excluding patient 208 from fitting erased the r
 Equal F sampling per patient lost one N. The primary rule preserved N, S and V but gained no F
 in external replay. The seed 42 control gained one F in SDDB 49 and one in LTSTDB s2010, both in
 F-enriched samples. Both intervals include zero. Patient dependence remains unresolved.
+
+## Group DRO and morphology clustering
+
+[Results and reproduction](../research/group_dro.md). Commit `799c3ba` fixed a rule trained
+with additional SDDB patients. It recovered seven F in development, but lost ten correct N on
+European ST-T and four on LTSTDB. The exploratory confirmed rule recovered six F in development
+and one F on MIT-BIH 213 with no protected-class losses. Broader support recovered three F on
+213 but lost three N in development. No external gain survived removal of the largest contributor.

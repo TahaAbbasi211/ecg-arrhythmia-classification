@@ -44,7 +44,7 @@ def infer(x, prior, valid, low, fs, bundle):
     return masks, worst, use
 
 
-def evaluate(db, bundle, exploratory=False):
+def evaluate(db, bundle, exploratory=False, morphology_check=False):
     cfg, _ = bundle
     if db not in EXTERNAL or digest(CACHE / db / "index.json") != cfg["cohorts"][db]:
         raise ValueError("Invalid test cohort")
@@ -52,7 +52,11 @@ def evaluate(db, bundle, exploratory=False):
     arms = {}
     for row, data in blocks(db):
         masks, worst, _ = infer(data["x"], data["prior"], data["valid"], data["low"], fs, bundle)
-        if exploratory:
+        if morphology_check:
+            from src.dro_policy import morphology
+
+            masks = morphology(data["prior"], data["x"], data["valid"], worst, masks)
+        elif exploratory:
             from src.dro_policy import supported
 
             masks = supported(data["prior"], data["x"], worst, masks)
@@ -72,23 +76,25 @@ def evaluate(db, bundle, exploratory=False):
         units = sorted(group)
         before = np.stack([group[u][0] for u in units])
         switch = {k: np.stack([group[u][1][k] for u in units]) for k in group[units[0]][1]}
-        primary = "confirmed" if exploratory else cfg["primary"]
+        primary = "paired_shape" if morphology_check else "confirmed" if exploratory else cfg["primary"]
         result = report(units, before, switch, primary=primary)
         for k, m in result["models"].items():
             m["ignored_Q"] = sum(group[u][2][k] for u in units)
         results[arm] = result
         print(db, arm, result["reference"]["F"], switch[primary].sum(0), flush=True)
-    prefix = "dro-support" if exploratory else "dro"
+    prefix = "dro-shape" if morphology_check else "dro-support" if exploratory else "dro"
     save(REPORT / f"{prefix}-{db}.json", results)
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("sources", nargs="+", choices=EXTERNAL)
-    parser.add_argument("--exploratory", action="store_true")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--exploratory", action="store_true")
+    mode.add_argument("--morphology", action="store_true")
     args = parser.parse_args()
     torch.set_num_threads(1)
     with threadpool_limits(1):
         bundle = load()
         for db in args.sources:
-            evaluate(db, bundle, args.exploratory)
+            evaluate(db, bundle, args.exploratory, args.morphology)

@@ -74,3 +74,49 @@ def supported(prior, features, score, masks):
         dense_loose=limit((candidates | masks["loose"]) & dense, score),
         dual_support=limit(candidates & (dense | local), score),
     )
+
+
+def neighbors(prior, features, valid, score, queries):
+    """Use one common F neighbor across leads and compare against confident N neighbors."""
+    out = np.zeros(len(prior), bool)
+    ids = np.flatnonzero(queries & valid & (prior == 0))
+    normal = valid & (prior == 0) & (score < 0.01)
+    fusion = valid & (prior == 3)
+    if not len(ids) or not normal.any() or not fusion.any():
+        return out
+    # The first half of each lead contains the oriented, normalized QRS waveform.
+    shape = features[:, 150:].reshape(-1, 2, 64)[:, :, :32].astype(float)
+    shape /= np.maximum(np.linalg.norm(shape, axis=-1, keepdims=True), 1e-8)
+
+    def closest(mask):
+        sim = np.einsum("qld,nld->qnl", shape[ids], shape[mask])
+        return sim.min(2).max(1)
+
+    f = closest(fusion)
+    out[ids] = (f >= 0.95) & (f > closest(normal))
+    return out
+
+
+def morphology(prior, features, valid, score, masks):
+    base = supported(prior, features, score, masks)["dual_support"]
+    broad = (
+        masks["robust"]
+        | masks["without_208"]
+        | masks["unclustered"]
+        | masks["loose"]
+        | masks["ranking_only"]
+    )
+    close = neighbors(prior, features, valid, score, broad)
+
+    # Reserve the original decisions before allocating remaining review capacity.
+    def extend(candidates):
+        return limit(base | candidates, score + 2 * base)
+
+    v = (prior == 2).mean() if len(prior) else 0
+    return dict(
+        paired_shape=extend(close & (score >= 0.9)),
+        nearest=extend(close),
+        shape_only=limit(close, score),
+        ventricular=extend(masks["robust"] & (v >= 0.10)),
+        ventricular_shape=extend(close & (v >= 0.05)),
+    )

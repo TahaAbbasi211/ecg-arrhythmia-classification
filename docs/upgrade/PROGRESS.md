@@ -124,3 +124,11 @@ and strict MIT-BIH DS2. The primary rule left all external labels unchanged. A s
 control recovered two additional F in selected windows. All 206 tests passed with one Dash
 plugin warning. The locked environment passed 190 with 16 optional skips. Deployed assets
 were verified and remain unchanged.
+
+## Patient-diverse Group DRO
+
+The [Group DRO study](../research/group_dro.md) covers 40 fits, 440 held-out recordings
+or blocks and patient-level checks. The research CSV accepts `--group-dro` with two synchronized
+leads. Portable parity covered 3,248 events and 2,814 scores. All 214 tests passed with one Dash
+plugin warning. The locked environment passed 196 and skipped 18 optional tests.
+Ruff and the deployed asset verification passed. Production remains unchanged.

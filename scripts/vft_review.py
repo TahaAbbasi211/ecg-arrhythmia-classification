@@ -30,7 +30,10 @@ def compare(
     ssl=None,
     recovery=None,
     multilead=None,
+    group_dro=None,
 ):
+    if group_dro is not None and multilead is None:
+        raise ValueError("Group DRO requires two synchronized channels")
     if multilead is not None and recovery is None:
         raise ValueError("Two-lead comparison requires the recovery model")
     if recovery is not None and ssl is None:
@@ -199,7 +202,7 @@ def compare(
     except SignalError:
         second = None
     changes, low, valid = dual(b, second, qrs, prior, fs, models)
-    return [
+    rows = [
         row
         + (
             "F" if changes["fusion"][i] else row[29],
@@ -207,6 +210,32 @@ def compare(
             "F" if changes["cross"][i] else row[29],
         )
         for i, row in enumerate(rows)
+    ]
+
+    if group_dro is None:
+        return rows
+    from scripts.dro_data import encode
+    from scripts.dro_evaluate import infer as score_groups
+    from src.multilead import inputs, reliable
+    from src.dro_policy import supported, morphology
+
+    previous = recovered(prior, changes["fusion"])
+    features = np.zeros((len(previous), 278), np.float32)
+    usable = np.zeros(len(previous), bool)
+    if second is not None and fs >= 180:
+        features = encode(*inputs(b, second, qrs))
+        usable = reliable(b, second)
+    m, score, eligible = score_groups(features, previous, usable, low, fs, group_dro)
+    local = supported(previous, features, score, m)
+    paired = morphology(previous, features, usable, score, m)
+    return [
+        r
+        + tuple(
+            "F" if mask[i] else r[32]
+            for mask in (m["robust"], local["confirmed"], local["dual_support"], paired["paired_shape"])
+        )
+        + (float(score[i]) if eligible[i] else None,)
+        for i, r in enumerate(rows)
     ]
 
 
@@ -239,7 +268,14 @@ if __name__ == "__main__":
     parser.add_argument(
         "--second-column", help="Synchronized auxiliary ECG in mV for dual-lead F review"
     )
+    parser.add_argument(
+        "--group-dro",
+        action="store_true",
+        help="Include frozen and exploratory two-lead Group DRO results",
+    )
     args = parser.parse_args()
+    if args.group_dro and args.second_column is None:
+        parser.error("--group-dro requires --second-column")
     if args.second_column is not None:
         args.recover_f = True
     if args.recover_f:
@@ -304,6 +340,20 @@ if __name__ == "__main__":
             parser.error("Choose a distinct synchronized second ECG column")
         multilead = frame[args.second_column].to_numpy(dtype=float), load_dual()
         headers.extend(["multilead", "cross_lead_F_score", "exploratory_cross_42"])
+    group_dro = None
+    if args.group_dro:
+        from scripts.dro_evaluate import load as load_groups
+
+        group_dro = load_groups()
+        headers.extend(
+            [
+                "group_dro",
+                "exploratory_confirmed",
+                "exploratory_dual_support",
+                "exploratory_paired_shape",
+                "group_dro_F_score",
+            ]
+        )
     rows = compare(
         frame[args.column].to_numpy(dtype=float),
         args.fs,
@@ -316,6 +366,7 @@ if __name__ == "__main__":
         ssl,
         recovery,
         multilead,
+        group_dro,
     )
     with args.output.open("x", encoding="utf-8", newline="") as stream:
         writer = csv.writer(stream)
