@@ -1,0 +1,68 @@
+{
+  "primary": "active_15",
+  "rule": [
+    0.75,
+    0.3,
+    0.9,
+    0.05
+  ],
+  "grid": [
+    [
+      0.4,
+      0.6,
+      0.75,
+      0.85
+    ],
+    [
+      0.0,
+      0.1,
+      0.2,
+      0.3,
+      0.5
+    ],
+    [
+      0.75,
+      0.85,
+      0.9,
+      0.95
+    ],
+    [
+      0.0,
+      0.01,
+      0.03,
+      0.05
+    ]
+  ],
+  "eligible": 160,
+  "variants": [
+    "active_5",
+    "verified_5",
+    "fixed_5",
+    "active_10",
+    "verified_10",
+    "fixed_10",
+    "active_15",
+    "verified_15",
+    "fixed_15",
+    "uncapped_15",
+    "greedy_5",
+    "greedy_10",
+    "greedy_15",
+    "uncertain_5",
+    "uncertain_10",
+    "uncertain_15",
+    "uniform_5",
+    "uniform_10",
+    "uniform_15"
+  ],
+  "parent": "c51b223a271761c2b2059e3bf64ac50b0dc783c45f7df6561caf2cf5ff4b7d3d",
+  "training": "67ff9a4af095f8841ed9a7e1a786e594302c2b35d876c0611f1c6fb9ca8a33db",
+  "cohorts": {
+    "development": "8bd49f4dbe8bd4e5a59026892e7581deb6a28702079be6cccf3460cc47b95573",
+    "mitdb": "b444c79713b9b113f00cdce6abd9de847f13e9a78e3c0e0b891109c0fd9ac665",
+    "edb": "eb7aca5db1a8542184f775336f4abd7a13c297d92ca9934f2c84198fa4af715d",
+    "ltstdb": "ffaea604a9aeca768f24f664ed388a6ec782a72b40f44821b2a93229604b2cf7",
+    "svdb": "1bff4e6f7a2be5efaae6b7e86c1c22dcafa9ac89a2e3ad011d768895b3c10511",
+    "ltdb": "4bbb88bf0475f7b547f5feae9e29f440c56e998a2bbc5e5085cdce8f54cdecfc"
+  }
+}
