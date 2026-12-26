@@ -65,18 +65,28 @@ def evidence(features, embeddings, prior, valid, labels, begin, k=5):
     return out
 
 
-def select(values, rule, name="all", cap=3):
+def select(values, rule, name="all", cap=3, mode="full"):
     score, margin, shape, contrast = rule
     if not all(-1 <= v <= 1 for v in rule) or cap < 1:
         raise ValueError("Invalid operating point")
-    eligible = (
-        (values[name] >= score)
-        & (values[name + "_margin"] >= margin)
-        & (values["shape"] >= shape)
-        & (values["contrast"] >= contrast)
-    )
+    eligible = np.ones(len(values["index"]), bool)
+    rank = np.zeros(len(eligible), dtype=np.float32)
+    if mode not in ("no_shape", "shape_only", "ranking", "full"):
+        raise ValueError("Invalid control")
+    if mode != "shape_only":
+        if mode != "ranking":
+            eligible &= (values[name] >= score) & (values[name + "_margin"] >= margin)
+        rank = values[name] + 0.25 * values[name + "_margin"]
+    if mode != "no_shape":
+        if mode != "ranking":
+            eligible &= (values["shape"] >= shape) & (values["contrast"] >= contrast)
+        rank = (
+            values["shape"]
+            if mode == "shape_only"
+            else values[name] + values["shape"] + 0.25 * values[name + "_margin"]
+        )
     ids = np.flatnonzero(eligible)
-    rank = values[name][ids] + values["shape"][ids] + 0.25 * values[name + "_margin"][ids]
+    rank = rank[ids]
     return values["index"][ids[np.argsort(-rank, kind="stable")[:cap]]]
 
 
@@ -86,9 +96,9 @@ def variants(values, rule):
     for name in ("pair", "independent", "meta", "supervised"):
         out[name] = select(five, rule, name)
     out["uncapped"] = select(five, rule, cap=10**9)
-    out["no_shape"] = select(five, (*rule[:2], -1, -1))
-    out["shape_only"] = select(five, (-1, -1, *rule[2:]))
-    out["ranking_only"] = select(five, (-1, -1, -1, -1))
+    out["no_shape"] = select(five, rule, mode="no_shape")
+    out["shape_only"] = select(five, rule, mode="shape_only")
+    out["ranking_only"] = select(five, rule, mode="ranking")
     return out
 
 
@@ -140,3 +150,40 @@ def annotations(peaks, reviewed, valid):
             raise ValueError("Invalid, duplicated or out-of-prefix annotation")
         labels[i] = "NSVFQX".index(label)
     return labels
+
+
+def active_ids(prior, valid, embeddings):
+    """Select diverse candidates without labels, including N calls near predicted F."""
+    if (
+        valid.shape != prior.shape
+        or valid.dtype != bool
+        or any(v.shape != (len(prior), 32) for v in embeddings.values())
+    ):
+        raise ValueError("Invalid calibration data")
+    z = unit(np.column_stack([embeddings[k] for k in ("meta", "replicate", "exclude", "exclude73")]))
+    normal, ventricular, fusion = [np.flatnonzero(valid & (prior == c)) for c in (0, 2, 3)]
+
+    def diverse(ids, n):
+        if len(ids) <= n:
+            return ids.tolist()
+        block = z[ids]
+        pick = [int(np.argmax(block @ block.mean(0)))]
+        dist = np.full(len(ids), np.inf)
+        while len(pick) < n:
+            dist = np.minimum(dist, 1 - block @ block[pick[-1]])
+            dist[pick] = -np.inf
+            pick.append(int(np.argmax(dist)))
+        return ids[pick].tolist()
+
+    chosen = diverse(fusion, 5) + diverse(ventricular, 2)
+    if len(normal):
+        ref = unit(z[normal].mean(0))
+        typical = normal[np.argsort(-(z[normal] @ ref), kind="stable")[:3]]
+        chosen.extend(typical.tolist())
+        rest = np.setdiff1d(normal, typical)
+        score = -(z[rest] @ ref)
+        if len(fusion):
+            score += z[rest] @ unit(z[fusion].mean(0))
+        n = 15 - len(chosen)
+        chosen.extend(diverse(rest[np.argsort(-score, kind="stable")[: 4 * n]], n))
+    return np.sort(np.array(chosen, int))

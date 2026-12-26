@@ -42,8 +42,16 @@ def infer(x, prior, valid, labels, begin, models, index=None, followup=False):
         z = {k: embed(*model, x) for k, model in models.items()}
     else:
         z = {k: model[index] for k, model in models.items()}
-    values = {k: evidence(x, z, prior, valid, labels, begin, k) for k in (1, 3, 5)}
 
+    if followup == "active":
+        from src.shot_policy import active_ids
+
+        stop = len(labels)
+        ids = active_ids(prior[:stop], valid[:stop], {k: v[:stop] for k, v in z.items()})
+        sparse = np.full(stop, -1, int)
+        sparse[ids] = labels[ids]
+        return dict(active=evidence(x, z, prior, valid, sparse, begin), requested=len(ids))
+    values = {k: evidence(x, z, prior, valid, labels, begin, k) for k in (1, 3, 5)}
     if followup:
         stop = len(labels)
         ids = review_ids(prior[:stop], valid[:stop])
@@ -79,9 +87,15 @@ def collect(db, models, followup=False):
                 followup,
             )
             meta = dict(
-                n=len(y), stop=stop, begin=begin, shots=evidence_by_k[5]["nshots"], removed=b["removed"]
+                n=len(y),
+                stop=stop,
+                begin=begin,
+                shots=evidence_by_k["active" if followup == "active" else 5]["nshots"],
+                removed=b["removed"],
             )
-            if followup:
+            if followup == "active":
+                meta["requested"] = evidence_by_k["requested"]
+            elif followup:
                 meta.update(
                     requested=evidence_by_k["requested"],
                     budget_shots=evidence_by_k["budget"]["nshots"],
@@ -92,7 +106,7 @@ def collect(db, models, followup=False):
 
 
 def choose(rows):
-    # Reject every setting with a false change. Prioritize gains after removing the largest contributor.
+    # Prefer broad patient benefit, then gains beyond the largest contributor.
     options = []
     for rule in product(*GRID):
         sizes = []
@@ -118,7 +132,14 @@ def evaluate(rows, rule, followup=False):
     for key, _, meta, values, y, p in rows:
         units.append(key)
         details.append(meta)
-        for k, ids in (exploratory if followup else variants)(values, rule).items():
+        if followup == "active":
+            changes = dict(
+                budget=select(values["active"], rule),
+                independent=select(values["active"], rule, "independent"),
+            )
+        else:
+            changes = (exploratory if followup else variants)(values, rule)
+        for k, ids in changes.items():
             if len(np.unique(ids)) != len(ids) or (ids < meta["begin"]).any() or p[ids].any():
                 raise ValueError("Invalid intervention")
             counts = np.bincount(y[ids], minlength=6)
@@ -168,18 +189,20 @@ def freeze():
     )
 
 
-def follow(db):
+def follow(db, active=False):
     cfg, models = load()
     if digest(OUT / db / "index.json") != cfg["cohorts"][db]:
         raise ValueError("Invalid source")
     if db == "development":
         models = {k: np.load(CACHE / f"shot-{k}.npy", mmap_mode="r") for k in NAMES}
     out = {}
-    for arm, rows in collect(db, models, True).items():
-        result = evaluate(rows, cfg["rule"], True)
+    mode = "active" if active else True
+    for arm, rows in collect(db, models, mode).items():
+        result = evaluate(rows, cfg["rule"], mode)
         print(db, arm, result["models"]["budget"]["by_truth"], flush=True)
         out[arm] = result
-    save(REPORT / f"shot-follow-{db}.json", out)
+    prefix = "shot-active" if active else "shot-follow"
+    save(REPORT / f"{prefix}-{db}.json", out)
 
 
 def replay(db):
@@ -199,15 +222,18 @@ def replay(db):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("sources", nargs="+", choices=("freeze", "development", *SOURCES))
-    parser.add_argument("--followup", action="store_true")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--followup", action="store_true")
+    mode.add_argument("--active", action="store_true")
     args = parser.parse_args()
     torch.set_num_threads(1)
+    args.followup |= args.active
     with threadpool_limits(1):
         for db in args.sources:
             if db == "freeze" and not args.followup:
                 freeze()
             elif args.followup and db != "freeze":
-                follow(db)
+                follow(db, args.active)
             elif db in SOURCES:
                 replay(db)
             else:

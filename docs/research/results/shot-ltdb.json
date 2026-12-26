@@ -1143,36 +1143,36 @@
       },
       "no_shape": {
         "N": {
-          "precision": 0.9922049020761468,
-          "recall": 0.9872159061732959,
-          "f1": 0.9897041169118116,
+          "precision": 0.9922028376963999,
+          "recall": 0.9872138521736451,
+          "f1": 0.989702057735194,
           "support": 486855,
           "predicted": 484407
         },
         "F": {
-          "precision": 0.40109674892283587,
-          "recall": 0.40780565511748307,
-          "f1": 0.40442338072669826,
+          "precision": 0.4007050528789659,
+          "recall": 0.4074074074074074,
+          "f1": 0.4040284360189573,
           "support": 2511,
           "predicted": 2553
         },
         "by_truth": [
-          2,
+          3,
           0,
           3,
-          7,
+          6,
           0,
           0
         ],
-        "recovered": 7,
-        "lost_N": 2,
-        "extra_false_F": 5,
+        "recovered": 6,
+        "lost_N": 3,
+        "extra_false_F": 6,
         "by_unit": [
           [
-            2,
+            3,
             0,
             0,
-            1,
+            0,
             0,
             0
           ],
@@ -1225,9 +1225,9 @@
             0
           ]
         ],
-        "benefit": 3,
+        "benefit": 2,
         "harmed_N": 1,
-        "outside_largest": 4
+        "outside_largest": 3
       },
       "shape_only": {
         "N": {

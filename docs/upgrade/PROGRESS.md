@@ -132,3 +132,10 @@ or blocks and patient-level checks. The research CSV accepts `--group-dro` with 
 leads. Portable parity covered 3,248 events and 2,814 scores. All 214 tests passed with one Dash
 plugin warning. The locked environment passed 196 and skipped 18 optional tests.
 Ruff and the deployed asset verification passed. Production remains unchanged.
+
+## Patient-specific few-shot learning
+
+The [few-shot study](../research/few_shot.md) completed 25 fits and replayed five independent
+evaluation sources. CSV review now supports `--few-shot` and `--support`. All 226 tests passed
+with one Dash plugin warning. The locked environment passed 207 tests with 19 optional skips.
+Ruff and the deployed asset verification passed. Production remains unchanged.

@@ -89,3 +89,13 @@ with additional SDDB patients. It recovered seven F in development, but lost ten
 European ST-T and four on LTSTDB. The exploratory confirmed rule recovered six F in development
 and one F on MIT-BIH 213 with no protected-class losses. Broader support recovered three F on
 213 but lost three N in development. No external gain survived removal of the largest contributor.
+
+## Patient-specific prototypes
+
+[Results and reproduction](../research/few_shot.md). Commit `2f9a41d` fixed a five-shot
+rule before external scoring. An annotated prefix enabled six extra F on Long-Term ECG
+and five on selected later LTSTDB blocks, with two contributors per arm. Correct N, S and V
+were preserved. One V previously labeled N became a false F. Both paired intervals included
+zero. A 15-review budget retained only three LTSTDB recoveries from one person and none on
+Long-Term ECG. Validate recruitment and annotation cost on unused patients before considering
+the method for deployment.
