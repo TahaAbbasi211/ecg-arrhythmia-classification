@@ -1,0 +1,19 @@
+# Fusion review using QRS morphology and hard negatives
+
+## Protocol
+
+This retrospective experiment adds a review flag for fusion beats. A positive flag never overwrites an N, S or V prediction. Separately, a very low fusion score can allow additional S to N corrections beyond the [previous multiclass screen](vf_guard.md). The reference for the latter experiment is the frozen cautious rule. Keep the deployed model unchanged.
+
+Use all 54 development patients in the same four [patient folds](results/fusion-training.json). A binary histogram gradient boosting model uses 90 iterations, 12 leaves, minimum leaf size 30, learning rate 0.09, L2 penalty 2 and seed 42. The evidence control uses the previous verifier's 54 features. The QRS and mined models add 60 features. Use every matched F and draw 3,000 more F in each fit with per-beat probability proportional to the inverse square root of that patient's F count. Draw up to 15,000 N, 1,500 S, 6,000 V and 2,000 unmatched events without replacement. Exclude Q. Validation retains the original event counts.
+
+The [extractor](../../src/fusion.py) centers a 72-sample window around each detection at 360 Hz. It normalizes amplitude and orients waveforms to a median template. An alternative template uses the most dissimilar quartile of early beats with a fallback to all beats for sparse segments. Projection toward that template, residual error, slope, derivative energy distribution, ranks and neighboring morphology describe each beat. These are signal descriptors. Neither template is a labeled ventricular reference. The procedure uses future samples and resets for every recording or long-term block.
+
+In each outer split, the [training script](../../scripts/fusion_train.py) trains pilot QRS models on two of the remaining three folds and scores the third. The mined fit replaces half of each subsampled negative pool with its most convincing false positives. A pilot fit serves both directions for each unordered pair of excluded folds. Neither pilot nor final training uses the outer test patients. For full-data refitting the four out-of-fold QRS predictions supply mining scores.
+
+## Selection and endpoints
+
+Compare the previous five-class argmax and a threshold on its F score with the evidence control, QRS model, mined model and geometric mean of the last two. Choose each threshold to maximize the lower of two full F1 scores, one pooled and one omitting the most F-rich subject from scoring. Ties favor the higher threshold. Choose the specialist with the best such minimum. The omission is a sensitivity analysis of the predictions. It leaves the fold fits untouched. This search uses development labels, making the selection estimates optimistic.
+
+F evaluation uses classified detections before peak confirmation, one-to-one reference matching within 100 ms and missed F references as false negatives. Unmatched flagged events count as false positives. Q is ignored. Average precision covers scored detections only. Thresholds for the [selected model and comparators](results/fusion-frozen.json) stay fixed for all cohorts. Strict DS2 and European ST-T use patient groups. SVDB, long-term ECG and Long Term AF use records. Long Term AF is a negative control without F references. All cohorts have been examined in earlier studies.
+
+The S experiment uses the original N/S agreement proposals after peak confirmation and preserves every prior cautious correction. Test relaxing the five-class V + F + X score ceiling from 0.001 to 0.005 with the N floor fixed at 0.99. Additional changes require a specialist score at or below the smaller of 0.001 and one tenth of the F flag threshold. A separate control omits this extra check. Require higher S precision with unchanged or better N and V precision, recall and F1 plus S recall and F1, on full and matched counts. Check individual units for losses as well.

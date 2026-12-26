@@ -1,0 +1,130 @@
+{
+  "models": {
+    "evidence": {
+      "width": 54,
+      "sha256": "f645bb33f47f428c96c57998dceee9ee1dbf692e1fa78a45aae83a5a5b8f4ef0",
+      "max_error": 1.1102230246251565e-16,
+      "rows": 237235
+    },
+    "qrs": {
+      "width": 114,
+      "sha256": "6e6bffc79aa9b14986580945cb07e4f6204935b14aca55d161e373229635bff8",
+      "max_error": 1.1102230246251565e-16,
+      "rows": 237235
+    },
+    "mined": {
+      "width": 114,
+      "sha256": "846446422b52ce5f5b096027d3adc243a6368860c5f31408844756a2973a1d07",
+      "max_error": 2.220446049250313e-16,
+      "rows": 237235
+    }
+  },
+  "folds": [
+    {
+      "fold": 0,
+      "patients": [
+        "incartdb-1",
+        "incartdb-11",
+        "incartdb-15",
+        "incartdb-16",
+        "incartdb-17",
+        "incartdb-19",
+        "incartdb-22",
+        "incartdb-24",
+        "incartdb-31",
+        "incartdb-8",
+        "mitdb-106",
+        "mitdb-114",
+        "mitdb-116",
+        "mitdb-124",
+        "mitdb-215",
+        "mitdb-220"
+      ],
+      "counts": [
+        57412,
+        1319,
+        6906,
+        51,
+        0,
+        3210
+      ]
+    },
+    {
+      "fold": 1,
+      "patients": [
+        "incartdb-13",
+        "incartdb-18",
+        "incartdb-20",
+        "incartdb-27",
+        "incartdb-30",
+        "incartdb-32",
+        "incartdb-4",
+        "incartdb-5",
+        "incartdb-6",
+        "mitdb-101",
+        "mitdb-118",
+        "mitdb-119",
+        "mitdb-122",
+        "mitdb-201",
+        "mitdb-205"
+      ],
+      "counts": [
+        54053,
+        391,
+        5734,
+        93,
+        3,
+        1184
+      ]
+    },
+    {
+      "fold": 2,
+      "patients": [
+        "incartdb-10",
+        "incartdb-12",
+        "incartdb-23",
+        "incartdb-25",
+        "incartdb-28",
+        "incartdb-29",
+        "incartdb-9",
+        "mitdb-109",
+        "mitdb-112",
+        "mitdb-207",
+        "mitdb-223",
+        "mitdb-230"
+      ],
+      "counts": [
+        46370,
+        617,
+        5623,
+        83,
+        2,
+        3012
+      ]
+    },
+    {
+      "fold": 3,
+      "patients": [
+        "incartdb-14",
+        "incartdb-2",
+        "incartdb-21",
+        "incartdb-26",
+        "incartdb-3",
+        "incartdb-7",
+        "mitdb-108",
+        "mitdb-115",
+        "mitdb-203",
+        "mitdb-208",
+        "mitdb-209"
+      ],
+      "counts": [
+        40883,
+        525,
+        5285,
+        400,
+        5,
+        4074
+      ]
+    }
+  ]
+}

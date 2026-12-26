@@ -1,0 +1,39 @@
+{
+  "models": {
+    "evidence": {
+      "width": 54,
+      "sha256": "f645bb33f47f428c96c57998dceee9ee1dbf692e1fa78a45aae83a5a5b8f4ef0",
+      "max_error": 1.1102230246251565e-16,
+      "rows": 237235
+    },
+    "qrs": {
+      "width": 114,
+      "sha256": "6e6bffc79aa9b14986580945cb07e4f6204935b14aca55d161e373229635bff8",
+      "max_error": 1.1102230246251565e-16,
+      "rows": 237235
+    },
+    "mined": {
+      "width": 114,
+      "sha256": "846446422b52ce5f5b096027d3adc243a6368860c5f31408844756a2973a1d07",
+      "max_error": 2.220446049250313e-16,
+      "rows": 237235
+    }
+  },
+  "parent": "4f9f5fc774254dae453348cfb049753e8d22b29e7bcdf43ee8da5e95a3c2eeee",
+  "primary": "combined",
+  "thresholds": {
+    "vf": 0.1558024584444798,
+    "evidence": 0.6917361983297127,
+    "qrs": 0.6063463998283987,
+    "mined": 0.33327336751783,
+    "combined": 0.4694836698171068
+  },
+  "limit": 0.001,
+  "retrospective": [
+    "mitdb",
+    "svdb",
+    "edb",
+    "ltdb",
+    "ltafdb"
+  ]
+}
