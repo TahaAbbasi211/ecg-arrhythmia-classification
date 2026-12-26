@@ -1,7 +1,7 @@
 """Inventory expert annotations, then fetch the complete F-positive records and control prefixes."""
 
 from concurrent.futures import ThreadPoolExecutor
-from hashlib import sha256
+from hashlib import file_digest
 import json
 from pathlib import Path
 import time
@@ -47,18 +47,20 @@ def signal_file(k):
     return SOURCE / (k + ".segment")
 
 
+def checksum(file):
+    with file.open("rb") as stream:
+        return file_digest(stream, "sha256").hexdigest()
+
+
 def acquire(k, row, expected=None):
     target = signal_file(k)
     full = row["bytes"] == row["total"]
     expected = row["files"]["dat"] if full else expected
     if target.exists():
-        if (
-            target.stat().st_size != row["bytes"]
-            or expected
-            and sha256(target.read_bytes()).hexdigest() != expected
-        ):
+        digest = checksum(target)
+        if target.stat().st_size != row["bytes"] or (expected and digest != expected):
             raise ValueError("Changed cached signal " + k)
-        return sha256(target.read_bytes()).hexdigest()
+        return digest
     temp = target.with_suffix(".part")
     size = row["bytes"]
     for attempt in range(10):
@@ -83,7 +85,7 @@ def acquire(k, row, expected=None):
                             raise OSError("Short response")
                         stream.write(data)
                         remaining -= len(data)
-            digest = sha256(temp.read_bytes()).hexdigest()
+            digest = checksum(temp)
             if expected and digest != expected:
                 raise ValueError("Checksum mismatch " + k)
             temp.replace(target)

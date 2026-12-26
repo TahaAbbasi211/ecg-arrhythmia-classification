@@ -69,3 +69,16 @@ def decide(score, policy, mode="combined"):
     labels = ("empty", "other", "F", "other|F")[int(score <= q) + 2 * int(1 - score <= q)]
     keep = (mode == "risk" or labels == "F") and (mode == "sets" or score > threshold)
     return labels, "F" if keep else "REVIEW"
+
+
+def select(calls, policy, mode="combined"):
+    """Optionally cap automatic calls in one offline recording, including unknown references."""
+    selector = "combined" if mode == "capped" else mode
+    decisions = {i: decide(score, policy, selector) for i, score in calls.items()}
+    if mode == "capped":
+        limit = int(sum(s is not None for s in calls.values()) * policy["budget"])
+        kept = [i for i, (_, action) in decisions.items() if action == "F"]
+        kept.sort(key=lambda i: (-calls[i], i))
+        for i in kept[limit:]:
+            decisions[i] = decisions[i][0], "REVIEW"
+    return decisions

@@ -1,0 +1,1265 @@
+{
+  "leipzig": {
+    "positive": {
+      "patients": 10,
+      "before": {
+        "N": {
+          "precision": 0.9814028342795833,
+          "recall": 0.9809204647006255,
+          "f1": 0.981161590203133,
+          "support": 22380,
+          "predicted": 22369
+        },
+        "S": {
+          "precision": 0.6324786324786325,
+          "recall": 0.2356687898089172,
+          "f1": 0.3433874709976798,
+          "support": 314,
+          "predicted": 117
+        },
+        "V": {
+          "precision": 0.7465975372650681,
+          "recall": 0.7654485049833887,
+          "f1": 0.7559055118110236,
+          "support": 1505,
+          "predicted": 1543
+        },
+        "F": {
+          "precision": 0.2896551724137931,
+          "recall": 0.2625,
+          "f1": 0.2754098360655738,
+          "support": 160,
+          "predicted": 145
+        },
+        "V_to_F": 16,
+        "F_to_V": 62,
+        "confusions": 78
+      },
+      "cm": [
+        [
+          21953,
+          28,
+          88,
+          64,
+          173,
+          74,
+          0
+        ],
+        [
+          64,
+          74,
+          153,
+          11,
+          2,
+          10,
+          0
+        ],
+        [
+          56,
+          6,
+          1152,
+          16,
+          152,
+          122,
+          1
+        ],
+        [
+          35,
+          0,
+          62,
+          42,
+          19,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          261,
+          9,
+          88,
+          12,
+          776,
+          0,
+          0
+        ]
+      ],
+      "proposed": 176,
+      "methods": {
+        "primary": {
+          "auto": {
+            "precision": 0.5227272727272727,
+            "recall": 0.14375,
+            "f1": 0.22549019607843138,
+            "support": 160,
+            "predicted": 44
+          },
+          "tp": 23,
+          "fp": 21,
+          "deferred_tp": 19,
+          "deferred_fp": 82,
+          "referred": 130,
+          "unknown_referred": 29,
+          "unknown_kept": 2,
+          "outside_largest": 23,
+          "deferred_fp_interval": [
+            14.0,
+            201.0
+          ],
+          "eligible": 9,
+          "coverage": 0.3333333333333333,
+          "risk": 0.1429204323941166,
+          "worst": 0.4090909090909091,
+          "above_budget": 5
+        },
+        "strict": {
+          "auto": {
+            "precision": 0.7142857142857143,
+            "recall": 0.0625,
+            "f1": 0.11494252873563218,
+            "support": 160,
+            "predicted": 14
+          },
+          "tp": 10,
+          "fp": 4,
+          "deferred_tp": 32,
+          "deferred_fp": 99,
+          "referred": 162,
+          "unknown_referred": 31,
+          "unknown_kept": 0,
+          "outside_largest": 40,
+          "deferred_fp_interval": [
+            21.0,
+            222.0
+          ],
+          "eligible": 9,
+          "coverage": 0.6666666666666666,
+          "risk": 0.026913875598086126,
+          "worst": 0.125,
+          "above_budget": 2
+        },
+        "relaxed": {
+          "auto": {
+            "precision": 0.46153846153846156,
+            "recall": 0.15,
+            "f1": 0.22641509433962265,
+            "support": 160,
+            "predicted": 52
+          },
+          "tp": 24,
+          "fp": 28,
+          "deferred_tp": 18,
+          "deferred_fp": 75,
+          "referred": 121,
+          "unknown_referred": 28,
+          "unknown_kept": 3,
+          "outside_largest": 16,
+          "deferred_fp_interval": [
+            8.0,
+            194.0
+          ],
+          "eligible": 9,
+          "coverage": 0.2222222222222222,
+          "risk": 0.23081694134325714,
+          "worst": 0.75,
+          "above_budget": 5
+        },
+        "sets": {
+          "auto": {
+            "precision": 0.5227272727272727,
+            "recall": 0.14375,
+            "f1": 0.22549019607843138,
+            "support": 160,
+            "predicted": 44
+          },
+          "tp": 23,
+          "fp": 21,
+          "deferred_tp": 19,
+          "deferred_fp": 82,
+          "referred": 130,
+          "unknown_referred": 29,
+          "unknown_kept": 2,
+          "outside_largest": 23,
+          "deferred_fp_interval": [
+            14.0,
+            201.0
+          ],
+          "eligible": 9,
+          "coverage": 0.3333333333333333,
+          "risk": 0.1429204323941166,
+          "worst": 0.4090909090909091,
+          "above_budget": 5
+        },
+        "risk": {
+          "auto": {
+            "precision": 0.45454545454545453,
+            "recall": 0.15625,
+            "f1": 0.23255813953488372,
+            "support": 160,
+            "predicted": 55
+          },
+          "tp": 25,
+          "fp": 30,
+          "deferred_tp": 17,
+          "deferred_fp": 73,
+          "referred": 117,
+          "unknown_referred": 27,
+          "unknown_kept": 4,
+          "outside_largest": 14,
+          "deferred_fp_interval": [
+            8.0,
+            191.0
+          ],
+          "eligible": 9,
+          "coverage": 0.3333333333333333,
+          "risk": 0.24091795144426723,
+          "worst": 0.75,
+          "above_budget": 5
+        },
+        "capped": {
+          "auto": {
+            "precision": 0.5,
+            "recall": 0.01875,
+            "f1": 0.03614457831325301,
+            "support": 160,
+            "predicted": 6
+          },
+          "tp": 3,
+          "fp": 3,
+          "deferred_tp": 39,
+          "deferred_fp": 100,
+          "referred": 170,
+          "unknown_referred": 31,
+          "unknown_kept": 0,
+          "outside_largest": 41,
+          "deferred_fp_interval": [
+            21.0,
+            223.0
+          ],
+          "eligible": 9,
+          "coverage": 0.3333333333333333,
+          "risk": 0.02398989898989899,
+          "worst": 0.125,
+          "above_budget": 1
+        }
+      }
+    },
+    "controls": {
+      "patients": 29,
+      "before": {
+        "N": {
+          "precision": 0.9340974212034384,
+          "recall": 0.9825195901145268,
+          "f1": 0.9576968272620446,
+          "support": 3318,
+          "predicted": 3490
+        },
+        "S": {
+          "precision": 0.8181818181818182,
+          "recall": 0.059602649006622516,
+          "f1": 0.1111111111111111,
+          "support": 151,
+          "predicted": 11
+        },
+        "V": {
+          "precision": 0.25,
+          "recall": 0.7872340425531915,
+          "f1": 0.37948717948717947,
+          "support": 47,
+          "predicted": 148
+        },
+        "F": {
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "support": 0,
+          "predicted": 13
+        },
+        "V_to_F": 0,
+        "F_to_V": 0,
+        "confusions": 0
+      },
+      "cm": [
+        [
+          3260,
+          2,
+          18,
+          10,
+          1,
+          26,
+          1
+        ],
+        [
+          64,
+          9,
+          72,
+          3,
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          37,
+          0,
+          2,
+          7,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          165,
+          0,
+          21,
+          0,
+          235,
+          0,
+          0
+        ]
+      ],
+      "proposed": 29,
+      "methods": {
+        "primary": {
+          "auto": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "tp": 0,
+          "fp": 0,
+          "deferred_tp": 0,
+          "deferred_fp": 13,
+          "referred": 28,
+          "unknown_referred": 15,
+          "unknown_kept": 1,
+          "outside_largest": 4,
+          "deferred_fp_interval": [
+            1.0,
+            33.0
+          ],
+          "eligible": 4,
+          "coverage": 1.0,
+          "risk": 0.0,
+          "worst": 0.0,
+          "above_budget": 0
+        },
+        "strict": {
+          "auto": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "tp": 0,
+          "fp": 0,
+          "deferred_tp": 0,
+          "deferred_fp": 13,
+          "referred": 29,
+          "unknown_referred": 16,
+          "unknown_kept": 0,
+          "outside_largest": 4,
+          "deferred_fp_interval": [
+            1.0,
+            33.0
+          ],
+          "eligible": 4,
+          "coverage": 1.0,
+          "risk": 0.0,
+          "worst": 0.0,
+          "above_budget": 0
+        },
+        "relaxed": {
+          "auto": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "tp": 0,
+          "fp": 0,
+          "deferred_tp": 0,
+          "deferred_fp": 13,
+          "referred": 26,
+          "unknown_referred": 13,
+          "unknown_kept": 3,
+          "outside_largest": 4,
+          "deferred_fp_interval": [
+            1.0,
+            33.0
+          ],
+          "eligible": 4,
+          "coverage": 1.0,
+          "risk": 0.0,
+          "worst": 0.0,
+          "above_budget": 0
+        },
+        "sets": {
+          "auto": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "tp": 0,
+          "fp": 0,
+          "deferred_tp": 0,
+          "deferred_fp": 13,
+          "referred": 28,
+          "unknown_referred": 15,
+          "unknown_kept": 1,
+          "outside_largest": 4,
+          "deferred_fp_interval": [
+            1.0,
+            33.0
+          ],
+          "eligible": 4,
+          "coverage": 1.0,
+          "risk": 0.0,
+          "worst": 0.0,
+          "above_budget": 0
+        },
+        "risk": {
+          "auto": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "tp": 0,
+          "fp": 0,
+          "deferred_tp": 0,
+          "deferred_fp": 13,
+          "referred": 25,
+          "unknown_referred": 12,
+          "unknown_kept": 4,
+          "outside_largest": 4,
+          "deferred_fp_interval": [
+            1.0,
+            33.0
+          ],
+          "eligible": 4,
+          "coverage": 1.0,
+          "risk": 0.0,
+          "worst": 0.0,
+          "above_budget": 0
+        },
+        "capped": {
+          "auto": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "tp": 0,
+          "fp": 0,
+          "deferred_tp": 0,
+          "deferred_fp": 13,
+          "referred": 29,
+          "unknown_referred": 16,
+          "unknown_kept": 0,
+          "outside_largest": 4,
+          "deferred_fp_interval": [
+            1.0,
+            33.0
+          ],
+          "eligible": 4,
+          "coverage": 1.0,
+          "risk": 0.0,
+          "worst": 0.0,
+          "above_budget": 0
+        }
+      }
+    }
+  },
+  "mitdb": {
+    "full": {
+      "patients": 21,
+      "before": {
+        "N": {
+          "precision": 0.959827701379771,
+          "recall": 0.9874638608464856,
+          "f1": 0.9734496735232622,
+          "support": 42198,
+          "predicted": 43413
+        },
+        "S": {
+          "precision": 0.4056603773584906,
+          "recall": 0.12065095398428732,
+          "f1": 0.18598615916955016,
+          "support": 1782,
+          "predicted": 530
+        },
+        "V": {
+          "precision": 0.9485766758494031,
+          "recall": 0.9678326046221112,
+          "f1": 0.9581078992116246,
+          "support": 3202,
+          "predicted": 3267
+        },
+        "F": {
+          "precision": 0.6598360655737705,
+          "recall": 0.4160206718346253,
+          "f1": 0.5103011093502378,
+          "support": 387,
+          "predicted": 244
+        },
+        "V_to_F": 34,
+        "F_to_V": 32,
+        "confusions": 66
+      },
+      "cm": [
+        [
+          41669,
+          298,
+          95,
+          46,
+          8,
+          80,
+          2
+        ],
+        [
+          1531,
+          215,
+          26,
+          3,
+          0,
+          7,
+          0
+        ],
+        [
+          16,
+          16,
+          3099,
+          34,
+          2,
+          35,
+          0
+        ],
+        [
+          188,
+          1,
+          32,
+          161,
+          0,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          9,
+          0,
+          15,
+          0,
+          177,
+          0,
+          0
+        ]
+      ],
+      "proposed": 244,
+      "methods": {
+        "primary": {
+          "auto": {
+            "precision": 0.8770491803278688,
+            "recall": 0.27648578811369506,
+            "f1": 0.4204322200392927,
+            "support": 387,
+            "predicted": 122
+          },
+          "tp": 107,
+          "fp": 15,
+          "deferred_tp": 54,
+          "deferred_fp": 68,
+          "referred": 122,
+          "unknown_referred": 0,
+          "unknown_kept": 0,
+          "outside_largest": 46,
+          "deferred_fp_interval": [
+            28.0,
+            121.0
+          ],
+          "eligible": 14,
+          "coverage": 0.7142857142857143,
+          "risk": 0.038034946420039586,
+          "worst": 0.42857142857142855,
+          "above_budget": 1
+        },
+        "strict": {
+          "auto": {
+            "precision": 0.9333333333333333,
+            "recall": 0.07235142118863049,
+            "f1": 0.1342925659472422,
+            "support": 387,
+            "predicted": 30
+          },
+          "tp": 28,
+          "fp": 2,
+          "deferred_tp": 133,
+          "deferred_fp": 81,
+          "referred": 214,
+          "unknown_referred": 0,
+          "unknown_kept": 0,
+          "outside_largest": 58,
+          "deferred_fp_interval": [
+            30.0,
+            147.0
+          ],
+          "eligible": 14,
+          "coverage": 0.8571428571428571,
+          "risk": 0.010596546310832025,
+          "worst": 0.14285714285714285,
+          "above_budget": 1
+        },
+        "relaxed": {
+          "auto": {
+            "precision": 0.8368794326241135,
+            "recall": 0.3049095607235142,
+            "f1": 0.44696969696969696,
+            "support": 387,
+            "predicted": 141
+          },
+          "tp": 118,
+          "fp": 23,
+          "deferred_tp": 43,
+          "deferred_fp": 60,
+          "referred": 103,
+          "unknown_referred": 0,
+          "unknown_kept": 0,
+          "outside_largest": 43,
+          "deferred_fp_interval": [
+            28.0,
+            100.02499999999986
+          ],
+          "eligible": 14,
+          "coverage": 0.7142857142857143,
+          "risk": 0.05474029076513549,
+          "worst": 0.42857142857142855,
+          "above_budget": 2
+        },
+        "sets": {
+          "auto": {
+            "precision": 0.8770491803278688,
+            "recall": 0.27648578811369506,
+            "f1": 0.4204322200392927,
+            "support": 387,
+            "predicted": 122
+          },
+          "tp": 107,
+          "fp": 15,
+          "deferred_tp": 54,
+          "deferred_fp": 68,
+          "referred": 122,
+          "unknown_referred": 0,
+          "unknown_kept": 0,
+          "outside_largest": 46,
+          "deferred_fp_interval": [
+            28.0,
+            121.0
+          ],
+          "eligible": 14,
+          "coverage": 0.7142857142857143,
+          "risk": 0.038034946420039586,
+          "worst": 0.42857142857142855,
+          "above_budget": 1
+        },
+        "risk": {
+          "auto": {
+            "precision": 0.8132530120481928,
+            "recall": 0.3488372093023256,
+            "f1": 0.488245931283906,
+            "support": 387,
+            "predicted": 166
+          },
+          "tp": 135,
+          "fp": 31,
+          "deferred_tp": 26,
+          "deferred_fp": 52,
+          "referred": 78,
+          "unknown_referred": 0,
+          "unknown_kept": 0,
+          "outside_largest": 38,
+          "deferred_fp_interval": [
+            25.0,
+            85.02499999999986
+          ],
+          "eligible": 14,
+          "coverage": 0.7142857142857143,
+          "risk": 0.14686710804723227,
+          "worst": 1.0,
+          "above_budget": 4
+        },
+        "capped": {
+          "auto": {
+            "precision": 0.8947368421052632,
+            "recall": 0.04392764857881137,
+            "f1": 0.08374384236453201,
+            "support": 387,
+            "predicted": 19
+          },
+          "tp": 17,
+          "fp": 2,
+          "deferred_tp": 144,
+          "deferred_fp": 81,
+          "referred": 225,
+          "unknown_referred": 0,
+          "unknown_kept": 0,
+          "outside_largest": 58,
+          "deferred_fp_interval": [
+            31.0,
+            144.02499999999986
+          ],
+          "eligible": 14,
+          "coverage": 0.7142857142857143,
+          "risk": 0.0034980547402907653,
+          "worst": 0.043478260869565216,
+          "above_budget": 0
+        }
+      }
+    }
+  },
+  "svdb": {
+    "full": {
+      "patients": 78,
+      "before": {
+        "N": {
+          "precision": 0.9607926712131399,
+          "recall": 0.9858690764388102,
+          "f1": 0.9731693598650107,
+          "support": 162339,
+          "predicted": 166576
+        },
+        "S": {
+          "precision": 0.743844320889595,
+          "recall": 0.4606492867683227,
+          "f1": 0.568955042527339,
+          "support": 12198,
+          "predicted": 7554
+        },
+        "V": {
+          "precision": 0.8437013189323918,
+          "recall": 0.8170572261892789,
+          "f1": 0.8301655426118946,
+          "support": 9943,
+          "predicted": 9629
+        },
+        "F": {
+          "precision": 0.024691358024691357,
+          "recall": 0.08695652173913043,
+          "f1": 0.038461538461538464,
+          "support": 23,
+          "predicted": 81
+        },
+        "V_to_F": 22,
+        "F_to_V": 3,
+        "confusions": 25
+      },
+      "cm": [
+        [
+          160045,
+          1505,
+          355,
+          53,
+          132,
+          249,
+          0
+        ],
+        [
+          5435,
+          5619,
+          1112,
+          4,
+          7,
+          21,
+          0
+        ],
+        [
+          1052,
+          425,
+          8124,
+          22,
+          205,
+          115,
+          0
+        ],
+        [
+          18,
+          0,
+          3,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          26,
+          5,
+          35,
+          0,
+          4100,
+          0,
+          0
+        ]
+      ],
+      "proposed": 81,
+      "methods": {
+        "primary": {
+          "auto": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 23,
+            "predicted": 17
+          },
+          "tp": 0,
+          "fp": 17,
+          "deferred_tp": 2,
+          "deferred_fp": 62,
+          "referred": 64,
+          "unknown_referred": 0,
+          "unknown_kept": 0,
+          "outside_largest": 49,
+          "deferred_fp_interval": [
+            32.0,
+            100.0
+          ],
+          "eligible": 25,
+          "coverage": 0.68,
+          "risk": 0.1811904761904762,
+          "worst": 1.0,
+          "above_budget": 7
+        },
+        "strict": {
+          "auto": {
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 23,
+            "predicted": 0
+          },
+          "tp": 0,
+          "fp": 0,
+          "deferred_tp": 2,
+          "deferred_fp": 79,
+          "referred": 81,
+          "unknown_referred": 0,
+          "unknown_kept": 0,
+          "outside_largest": 65,
+          "deferred_fp_interval": [
+            44.0,
+            121.0
+          ],
+          "eligible": 25,
+          "coverage": 1.0,
+          "risk": 0.0,
+          "worst": 0.0,
+          "above_budget": 0
+        },
+        "relaxed": {
+          "auto": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 23,
+            "predicted": 20
+          },
+          "tp": 0,
+          "fp": 20,
+          "deferred_tp": 2,
+          "deferred_fp": 59,
+          "referred": 61,
+          "unknown_referred": 0,
+          "unknown_kept": 0,
+          "outside_largest": 46,
+          "deferred_fp_interval": [
+            30.975,
+            95.0
+          ],
+          "eligible": 25,
+          "coverage": 0.64,
+          "risk": 0.1961904761904762,
+          "worst": 1.0,
+          "above_budget": 8
+        },
+        "sets": {
+          "auto": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 23,
+            "predicted": 17
+          },
+          "tp": 0,
+          "fp": 17,
+          "deferred_tp": 2,
+          "deferred_fp": 62,
+          "referred": 64,
+          "unknown_referred": 0,
+          "unknown_kept": 0,
+          "outside_largest": 49,
+          "deferred_fp_interval": [
+            32.0,
+            100.0
+          ],
+          "eligible": 25,
+          "coverage": 0.68,
+          "risk": 0.1811904761904762,
+          "worst": 1.0,
+          "above_budget": 7
+        },
+        "risk": {
+          "auto": {
+            "precision": 0.037037037037037035,
+            "recall": 0.043478260869565216,
+            "f1": 0.04,
+            "support": 23,
+            "predicted": 27
+          },
+          "tp": 1,
+          "fp": 26,
+          "deferred_tp": 1,
+          "deferred_fp": 53,
+          "referred": 54,
+          "unknown_referred": 0,
+          "unknown_kept": 0,
+          "outside_largest": 40,
+          "deferred_fp_interval": [
+            27.0,
+            88.0
+          ],
+          "eligible": 25,
+          "coverage": 0.68,
+          "risk": 0.23452380952380952,
+          "worst": 1.0,
+          "above_budget": 9
+        },
+        "capped": {
+          "auto": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 23,
+            "predicted": 1
+          },
+          "tp": 0,
+          "fp": 1,
+          "deferred_tp": 2,
+          "deferred_fp": 78,
+          "referred": 80,
+          "unknown_referred": 0,
+          "unknown_kept": 0,
+          "outside_largest": 65,
+          "deferred_fp_interval": [
+            44.0,
+            119.0
+          ],
+          "eligible": 25,
+          "coverage": 0.68,
+          "risk": 0.002857142857142857,
+          "worst": 0.07142857142857142,
+          "above_budget": 0
+        }
+      }
+    }
+  },
+  "ltdb": {
+    "full": {
+      "patients": 7,
+      "before": {
+        "N": {
+          "precision": 0.9910727132192774,
+          "recall": 0.9869217236002079,
+          "f1": 0.9889928628072958,
+          "support": 600232,
+          "predicted": 597718
+        },
+        "S": {
+          "precision": 0.2505800464037123,
+          "recall": 0.792,
+          "f1": 0.38070821983656467,
+          "support": 1500,
+          "predicted": 4741
+        },
+        "V": {
+          "precision": 0.9235159079151578,
+          "recall": 0.891255168109837,
+          "f1": 0.9070987923875158,
+          "support": 64095,
+          "predicted": 61856
+        },
+        "F": {
+          "precision": 0.38623454727697965,
+          "recall": 0.39752407152682256,
+          "f1": 0.3917980003389256,
+          "support": 2908,
+          "predicted": 2993
+        },
+        "V_to_F": 1301,
+        "F_to_V": 250,
+        "confusions": 1551
+      },
+      "cm": [
+        [
+          592382,
+          2104,
+          4377,
+          536,
+          362,
+          471,
+          0
+        ],
+        [
+          302,
+          1188,
+          8,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          3454,
+          1442,
+          57125,
+          1301,
+          155,
+          618,
+          0
+        ],
+        [
+          1491,
+          2,
+          250,
+          1156,
+          4,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          89,
+          5,
+          96,
+          0,
+          28498,
+          0,
+          0
+        ]
+      ],
+      "proposed": 2993,
+      "methods": {
+        "primary": {
+          "auto": {
+            "precision": 0.570771001150748,
+            "recall": 0.17056396148555708,
+            "f1": 0.2626423087106169,
+            "support": 2908,
+            "predicted": 869
+          },
+          "tp": 496,
+          "fp": 373,
+          "deferred_tp": 660,
+          "deferred_fp": 1464,
+          "referred": 2124,
+          "unknown_referred": 0,
+          "unknown_kept": 0,
+          "outside_largest": 750,
+          "deferred_fp_interval": [
+            426.0,
+            2753.0499999999997
+          ],
+          "eligible": 7,
+          "coverage": 0.14285714285714285,
+          "risk": 0.14619186593959416,
+          "worst": 0.3083832335329341,
+          "above_budget": 5
+        },
+        "strict": {
+          "auto": {
+            "precision": 0.12903225806451613,
+            "recall": 0.001375515818431912,
+            "f1": 0.0027220142905750254,
+            "support": 2908,
+            "predicted": 31
+          },
+          "tp": 4,
+          "fp": 27,
+          "deferred_tp": 1152,
+          "deferred_fp": 1810,
+          "referred": 2962,
+          "unknown_referred": 0,
+          "unknown_kept": 0,
+          "outside_largest": 918,
+          "deferred_fp_interval": [
+            536.925,
+            3445.0
+          ],
+          "eligible": 7,
+          "coverage": 0.42857142857142855,
+          "risk": 0.01780708726571769,
+          "worst": 0.1,
+          "above_budget": 1
+        },
+        "relaxed": {
+          "auto": {
+            "precision": 0.5796875,
+            "recall": 0.2551581843191197,
+            "f1": 0.3543457497612225,
+            "support": 2908,
+            "predicted": 1280
+          },
+          "tp": 742,
+          "fp": 538,
+          "deferred_tp": 414,
+          "deferred_fp": 1299,
+          "referred": 1713,
+          "unknown_referred": 0,
+          "unknown_kept": 0,
+          "outside_largest": 638,
+          "deferred_fp_interval": [
+            354.85,
+            2499.0
+          ],
+          "eligible": 7,
+          "coverage": 0.14285714285714285,
+          "risk": 0.23018871783227457,
+          "worst": 0.46706586826347307,
+          "above_budget": 4
+        },
+        "sets": {
+          "auto": {
+            "precision": 0.570771001150748,
+            "recall": 0.17056396148555708,
+            "f1": 0.2626423087106169,
+            "support": 2908,
+            "predicted": 869
+          },
+          "tp": 496,
+          "fp": 373,
+          "deferred_tp": 660,
+          "deferred_fp": 1464,
+          "referred": 2124,
+          "unknown_referred": 0,
+          "unknown_kept": 0,
+          "outside_largest": 750,
+          "deferred_fp_interval": [
+            426.0,
+            2753.0499999999997
+          ],
+          "eligible": 7,
+          "coverage": 0.14285714285714285,
+          "risk": 0.14619186593959416,
+          "worst": 0.3083832335329341,
+          "above_budget": 5
+        },
+        "risk": {
+          "auto": {
+            "precision": 0.5455065827132227,
+            "recall": 0.327716643741403,
+            "f1": 0.4094522019334049,
+            "support": 2908,
+            "predicted": 1747
+          },
+          "tp": 953,
+          "fp": 794,
+          "deferred_tp": 203,
+          "deferred_fp": 1043,
+          "referred": 1246,
+          "unknown_referred": 0,
+          "unknown_kept": 0,
+          "outside_largest": 481,
+          "deferred_fp_interval": [
+            279.925,
+            2068.0
+          ],
+          "eligible": 7,
+          "coverage": 0.14285714285714285,
+          "risk": 0.31917058866226194,
+          "worst": 0.6616766467065869,
+          "above_budget": 5
+        },
+        "capped": {
+          "auto": {
+            "precision": 0.40344827586206894,
+            "recall": 0.040233837689133425,
+            "f1": 0.07317073170731707,
+            "support": 2908,
+            "predicted": 290
+          },
+          "tp": 117,
+          "fp": 173,
+          "deferred_tp": 1039,
+          "deferred_fp": 1664,
+          "referred": 2703,
+          "unknown_referred": 0,
+          "unknown_kept": 0,
+          "outside_largest": 846,
+          "deferred_fp_interval": [
+            500.925,
+            3153.0
+          ],
+          "eligible": 7,
+          "coverage": 0.14285714285714285,
+          "risk": 0.06423900882598318,
+          "worst": 0.1,
+          "above_budget": 0
+        }
+      }
+    }
+  }
+}

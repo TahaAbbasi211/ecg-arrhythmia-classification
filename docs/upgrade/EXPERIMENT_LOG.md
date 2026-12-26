@@ -131,3 +131,14 @@ with 11 corrections outside the largest contributor. It corrected another 13
 in European ST-T. The separate 16-record confirmation study showed no change
 in false alarms and no protected-class decline. These negative-control cohorts
 cannot establish F recall. Preserve the existing production model.
+
+## Frozen conformal review on Leipzig
+
+Commit fd73fb9 fixed the calibration before scoring the ten F-positive
+patients and 29 separate control prefixes. The primary rule yielded 52.3%
+precision and 14.4% recall. It deferred 130 calls, including 19 true F.
+Only three of nine eligible patients had complete set coverage. The set
+threshold dominated the risk cutoff. The later exploratory recording cap
+retained only three true positives. Historical SVDB lost both automatic true
+positives. All N, S and V columns were unchanged. See the [full analysis](../research/conformal_review.md)
+for patient concentration, negative controls and reproducible commands.

@@ -5,7 +5,7 @@ import numpy as np
 from threadpoolctl import threadpool_limits
 import torch
 import wfdb
-from scripts.cp_fetch import FILE, SOURCE, signal_file
+from scripts.cp_fetch import FILE, SOURCE, signal_file, checksum
 from scripts.tcp_external import models, rank, embed, vft_review, sha
 from src.portable import SignalError
 from src.research import save
@@ -30,7 +30,7 @@ def decode(file, h, end):
 
 def extract(k, row, bundle):
     parents, dual, group, nets, rank_models = bundle
-    if sha(signal_file(k)) != row["sha256"] or sha(SOURCE / (k + ".hea")) != row["files"]["hea"]:
+    if checksum(signal_file(k)) != row["sha256"] or sha(SOURCE / (k + ".hea")) != row["files"]["hea"]:
         raise ValueError("Input drift")
     h = wfdb.rdheader(str(SOURCE / k))
     signal = decode(signal_file(k), h, row["end"])

@@ -171,3 +171,14 @@ new arms. The historical replays preserved N, S and V under the revised rule.
 The patient audit and ST Change 327 CSV parity check passed. All 257 tests
 passed with one Dash plugin warning. The locked environment passed 237 and
 skipped 20 optional tests. Ruff and asset verification passed.
+
+## Patient-level conformal review
+
+Added [selective F review](../research/conformal_review.md), a frozen EDB
+calibration, the Leipzig acquisition manifest and an offline CSV mode.
+Of 160 expert-annotated F beats, automatic detection fell from 42 to 23
+while false alarms fell from 103 to 21. Mean eligible patient loss was
+14.3% against a 10% target. Keep the system research-only. The model assets
+were verified unchanged. Full tests passed 266 with a Dash warning. The
+locked suite passed 246 and skipped 20 optional tests. Ruff and the
+patient-level report replay passed.

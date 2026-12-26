@@ -37,7 +37,12 @@ def compare(
     adaptive_budget=False,
     export_inputs=False,
     temporal_review=False,
+    conformal_review=False,
+    conformal_cap=False,
 ):
+    conformal_review = conformal_review or conformal_cap
+    if conformal_review and (group_dro is None or few_shot is not None or export_inputs):
+        raise ValueError("Conformal review requires the standalone two-lead comparator")
     if temporal_review:
         adaptive_budget = True
     if export_inputs and group_dro is None:
@@ -240,7 +245,7 @@ def compare(
     previous = recovered(prior, changes["fusion"])
     features = np.zeros((len(previous), 278), np.float32)
     usable = np.zeros(len(previous), bool)
-    if second is not None and (fs >= 180 or few_shot is not None or export_inputs):
+    if second is not None and (fs >= 180 or few_shot is not None or export_inputs or conformal_review):
         features = encode(*inputs(b, second, qrs))
         usable = reliable(b, second)
     m, score, eligible = score_groups(features, previous, usable, low, fs, group_dro)
@@ -258,6 +263,26 @@ def compare(
         for i, r in enumerate(rows)
     ]
 
+    if conformal_review:
+        from scripts.al_study import rank, rankers
+        from scripts.shot_study import load as load_shots
+        from scripts.tcp_study import load as load_temporal
+        from scripts.cp_report import frozen
+        from src.shot_encoder import embed
+        from src.conformal_review import proposals, select as select_calls
+
+        parent = recovered(previous, local["confirmed"])
+        policy = frozen()["primary"]
+        z = {k: embed(*model, features) for k, model in load_shots()[1].items()}
+        calls = proposals(
+            features, z, parent, usable, rank(features, rankers()), load_temporal()["models"]["full"]
+        )
+        decisions = select_calls(calls, policy, "capped" if conformal_cap else "combined")
+        output = []
+        for i, row in enumerate(rows):
+            labels, action = decisions.get(i, ("", row[36]))
+            output.append(row + (calls.get(i), labels, int(i in calls and action == "REVIEW"), action))
+        return output
     if few_shot is None:
         return rows
     from scripts.shot_study import infer as score_shots
@@ -413,7 +438,18 @@ if __name__ == "__main__":
         action="store_true",
         help="Add calibrated temporal checks to adaptive two-lead review",
     )
+    parser.add_argument(
+        "--conformal-review",
+        action="store_true",
+        help="Apply frozen patient-level selective F review without support labels",
+    )
+    parser.add_argument(
+        "--conformal-cap",
+        action="store_true",
+        help="Also cap automated F calls at 10 percent of scorable proposals",
+    )
     args = parser.parse_args()
+    args.conformal_review = args.conformal_review or args.conformal_cap
     if args.temporal_review:
         args.adaptive_budget = True
     if args.adaptive_budget and (args.active_budget is not None or args.active_consensus):
@@ -422,7 +458,9 @@ if __name__ == "__main__":
         parser.error("--active-consensus requires --active-budget")
     if args.support is not None or args.active_budget is not None or args.adaptive_budget:
         args.few_shot = True
-    if args.few_shot:
+    if args.conformal_review and args.few_shot:
+        parser.error("--conformal-review cannot be combined with support or active review")
+    if args.few_shot or args.conformal_review:
         args.group_dro = True
     if args.group_dro and args.second_column is None:
         parser.error("--group-dro requires --second-column")
@@ -504,6 +542,8 @@ if __name__ == "__main__":
                 "group_dro_F_score",
             ]
         )
+    if args.conformal_review:
+        headers.extend(["conformal_F_score", "conformal_set", "refer_F", "conformal_decision"])
     few_shot = None
     if args.few_shot:
         from scripts.shot_study import load as load_shots
@@ -542,6 +582,8 @@ if __name__ == "__main__":
         args.active_consensus,
         args.adaptive_budget,
         temporal_review=args.temporal_review,
+        conformal_review=args.conformal_review,
+        conformal_cap=args.conformal_cap,
     )
     with args.output.open("x", encoding="utf-8", newline="") as stream:
         writer = csv.writer(stream)
@@ -565,3 +607,5 @@ if __name__ == "__main__":
         print(sum(r[21] == "REVIEW" for r in rows), "routed F calls referred for review.")
     if recovery is not None:
         print(sum(r[21] != r[26] for r in rows), "N-to-F changes by the frozen model.")
+    if args.conformal_review:
+        print(sum(r[-2] for r in rows), "additional F calls referred by conformal review.")
