@@ -1,0 +1,334 @@
+{
+  "pooled": {
+    "combined": {
+      "N": {
+        "precision": 0.9917602354506421,
+        "recall": 0.9862234517044031,
+        "f1": 0.9889840942784632,
+        "support": 199542,
+        "predicted": 198428
+      },
+      "F": {
+        "precision": 0.265625,
+        "recall": 0.13406940063091483,
+        "f1": 0.17819706498951782,
+        "support": 634,
+        "predicted": 320
+      },
+      "by_truth": [
+        0,
+        0,
+        0,
+        5,
+        0,
+        0
+      ],
+      "recovered": 5,
+      "lost_N": 0,
+      "extra_false_F": 0
+    },
+    "corroborated": {
+      "N": {
+        "precision": 0.9917602354506421,
+        "recall": 0.9862234517044031,
+        "f1": 0.9889840942784632,
+        "support": 199542,
+        "predicted": 198428
+      },
+      "F": {
+        "precision": 0.265625,
+        "recall": 0.13406940063091483,
+        "f1": 0.17819706498951782,
+        "support": 634,
+        "predicted": 320
+      },
+      "by_truth": [
+        0,
+        0,
+        0,
+        5,
+        0,
+        0
+      ],
+      "recovered": 5,
+      "lost_N": 0,
+      "extra_false_F": 0
+    },
+    "union": {
+      "N": {
+        "precision": 0.9917852265110395,
+        "recall": 0.9862234517044031,
+        "f1": 0.9889965197944542,
+        "support": 199542,
+        "predicted": 198423
+      },
+      "F": {
+        "precision": 0.27692307692307694,
+        "recall": 0.14195583596214512,
+        "f1": 0.18769551616266944,
+        "support": 634,
+        "predicted": 325
+      },
+      "by_truth": [
+        0,
+        0,
+        0,
+        10,
+        0,
+        0
+      ],
+      "recovered": 10,
+      "lost_N": 0,
+      "extra_false_F": 0
+    }
+  },
+  "without_208": {
+    "combined": {
+      "N": {
+        "precision": 0.9925062024647171,
+        "recall": 0.9861888500474854,
+        "f1": 0.9893374415941133,
+        "support": 197956,
+        "predicted": 196696
+      },
+      "F": {
+        "precision": 0.23452768729641693,
+        "recall": 0.27586206896551724,
+        "f1": 0.2535211267605634,
+        "support": 261,
+        "predicted": 307
+      },
+      "by_truth": [
+        0,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      "recovered": 3,
+      "lost_N": 0,
+      "extra_false_F": 0
+    },
+    "corroborated": {
+      "N": {
+        "precision": 0.9925062024647171,
+        "recall": 0.9861888500474854,
+        "f1": 0.9893374415941133,
+        "support": 197956,
+        "predicted": 196696
+      },
+      "F": {
+        "precision": 0.23452768729641693,
+        "recall": 0.27586206896551724,
+        "f1": 0.2535211267605634,
+        "support": 261,
+        "predicted": 307
+      },
+      "by_truth": [
+        0,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      "recovered": 3,
+      "lost_N": 0,
+      "extra_false_F": 0
+    },
+    "union": {
+      "N": {
+        "precision": 0.9925162943455317,
+        "recall": 0.9861888500474854,
+        "f1": 0.9893424553401748,
+        "support": 197956,
+        "predicted": 196694
+      },
+      "F": {
+        "precision": 0.23948220064724918,
+        "recall": 0.2835249042145594,
+        "f1": 0.2596491228070175,
+        "support": 261,
+        "predicted": 309
+      },
+      "by_truth": [
+        0,
+        0,
+        0,
+        5,
+        0,
+        0
+      ],
+      "recovered": 5,
+      "lost_N": 0,
+      "extra_false_F": 0
+    }
+  },
+  "mitdb": {
+    "combined": {
+      "N": {
+        "precision": 0.9860344978548288,
+        "recall": 0.9821218331661797,
+        "f1": 0.9840742763517204,
+        "support": 45866,
+        "predicted": 45684
+      },
+      "F": {
+        "precision": 0.5106382978723404,
+        "recall": 0.05783132530120482,
+        "f1": 0.1038961038961039,
+        "support": 415,
+        "predicted": 47
+      },
+      "by_truth": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "recovered": 2,
+      "lost_N": 0,
+      "extra_false_F": 0
+    },
+    "corroborated": {
+      "N": {
+        "precision": 0.9860344978548288,
+        "recall": 0.9821218331661797,
+        "f1": 0.9840742763517204,
+        "support": 45866,
+        "predicted": 45684
+      },
+      "F": {
+        "precision": 0.5106382978723404,
+        "recall": 0.05783132530120482,
+        "f1": 0.1038961038961039,
+        "support": 415,
+        "predicted": 47
+      },
+      "by_truth": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "recovered": 2,
+      "lost_N": 0,
+      "extra_false_F": 0
+    },
+    "union": {
+      "N": {
+        "precision": 0.9860992535189685,
+        "recall": 0.9821218331661797,
+        "f1": 0.984106524517461,
+        "support": 45866,
+        "predicted": 45681
+      },
+      "F": {
+        "precision": 0.54,
+        "recall": 0.06506024096385542,
+        "f1": 0.11612903225806452,
+        "support": 415,
+        "predicted": 50
+      },
+      "by_truth": [
+        0,
+        0,
+        0,
+        5,
+        0,
+        0
+      ],
+      "recovered": 5,
+      "lost_N": 0,
+      "extra_false_F": 0
+    }
+  },
+  "incartdb": {
+    "combined": {
+      "N": {
+        "precision": 0.9934727387000472,
+        "recall": 0.9874476170644733,
+        "f1": 0.990451014946805,
+        "support": 153676,
+        "predicted": 152744
+      },
+      "F": {
+        "precision": 0.22344322344322345,
+        "recall": 0.2785388127853881,
+        "f1": 0.24796747967479674,
+        "support": 219,
+        "predicted": 273
+      },
+      "by_truth": [
+        0,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      "recovered": 3,
+      "lost_N": 0,
+      "extra_false_F": 0
+    },
+    "corroborated": {
+      "N": {
+        "precision": 0.9934727387000472,
+        "recall": 0.9874476170644733,
+        "f1": 0.990451014946805,
+        "support": 153676,
+        "predicted": 152744
+      },
+      "F": {
+        "precision": 0.22344322344322345,
+        "recall": 0.2785388127853881,
+        "f1": 0.24796747967479674,
+        "support": 219,
+        "predicted": 273
+      },
+      "by_truth": [
+        0,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      "recovered": 3,
+      "lost_N": 0,
+      "extra_false_F": 0
+    },
+    "union": {
+      "N": {
+        "precision": 0.9934857472077098,
+        "recall": 0.9874476170644733,
+        "f1": 0.9904574796519787,
+        "support": 153676,
+        "predicted": 152742
+      },
+      "F": {
+        "precision": 0.2290909090909091,
+        "recall": 0.2876712328767123,
+        "f1": 0.2550607287449393,
+        "support": 219,
+        "predicted": 275
+      },
+      "by_truth": [
+        0,
+        0,
+        0,
+        5,
+        0,
+        0
+      ],
+      "recovered": 5,
+      "lost_N": 0,
+      "extra_false_F": 0
+    }
+  }
+}

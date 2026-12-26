@@ -69,3 +69,7 @@ Both secondary tree models met the pooled checks on EDB. RR alone had the highes
 ## Self-supervised pretraining and patient invariance
 
 [Results and reproduction](../research/vf_ssl.md). Commit `f1dc0bf` fixed a selective rule using two binary classifiers and two patient-aligned three-way encoders. Two false F calls on strict DS2 and 92 on European ST-T went to review. Full F F1 changed from 46.00% to 46.15% and 11.95% to 13.02%, respectively. All correct F calls and all N, S and V decisions were retained. No missed F was recovered. Both DS2 referrals came from 105. The 128 Hz guard preserved all prior predictions. Removing it lost 31 correct F on long-term ECG. Alignment reduced patient identification but gave no clear incremental detection benefit.
+
+## Multi-task learning and F recall
+
+[Results and reproduction](../research/f_recall.md). Commit `7eab0e6` fixed a multi-task attention model with asymmetric costs. It recovered nine F on European ST-T but lost one correct N, failing the preservation criterion. Exploratory combination `b02ffaf` recovered 19 F on strict DS2 and two on European ST-T without losing N or changing S or V. The DS2 gains came from the single-task path. Only patients 213 and e0605 benefited. All 128 Hz decisions were protected. Confirm on unused patients before considering deployment.

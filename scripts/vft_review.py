@@ -18,7 +18,20 @@ from src.vf_guard import design
 from src.vft_decision import blend
 
 
-def compare(signal, fs, bundle, tree, contrastive=None, gate=None, multirate=None, adapt=None, ssl=None):
+def compare(
+    signal,
+    fs,
+    bundle,
+    tree,
+    contrastive=None,
+    gate=None,
+    multirate=None,
+    adapt=None,
+    ssl=None,
+    recovery=None,
+):
+    if recovery is not None and ssl is None:
+        raise ValueError("Recovery requires the previous F review")
     if ssl is not None and adapt is None:
         raise ValueError("SSL verification requires routed labels")
     if adapt is not None and multirate is None:
@@ -139,8 +152,31 @@ def compare(signal, fs, bundle, tree, contrastive=None, gate=None, multirate=Non
             strict=True,
         )
     )
-    return [
+    rows = [
         row + ("REVIEW" if outcome[i] == 6 else "NSVFX"[outcome[i]], *values.get(i, (None,) * 4))
+        for i, row in enumerate(rows)
+    ]
+
+    if recovery is None:
+        return rows
+    from scripts.frec_evaluate import infer as recover
+    from src.frec_policy import combine
+
+    masks, data = recover(b, qrs, outcome, fs, recovery)
+    followup = combine(outcome, masks)
+    return [
+        row
+        + tuple(
+            "F" if m[i] else row[21]
+            for m in (
+                masks["recovery"],
+                masks["strict"],
+                masks["single"],
+                followup["combined"],
+                followup["corroborated"],
+            )
+        )
+        + (float(data["consensus"][i]) if outcome[i] == 0 else None,)
         for i, row in enumerate(rows)
     ]
 
@@ -168,7 +204,12 @@ if __name__ == "__main__":
     parser.add_argument(
         "--ssl", action="store_true", help="Include selective F review and the four encoder scores"
     )
+    parser.add_argument(
+        "--recover-f", action="store_true", help="Include N-to-F recovery and exploratory controls"
+    )
     args = parser.parse_args()
+    if args.recover_f:
+        args.ssl = True
     if args.ssl:
         args.adapt = True
     frame = read_signal_frame(decode_uploaded(args.input.read_bytes()))
@@ -206,6 +247,21 @@ if __name__ == "__main__":
 
         ssl = load_ssl()
         headers.extend(["ssl_decision", "binary_F_42", "binary_F_73", "background_42", "background_73"])
+    recovery = None
+    if args.recover_f:
+        from scripts.frec_evaluate import load as load_recovery
+
+        recovery = load_recovery()
+        headers.extend(
+            [
+                "recovery",
+                "strict_recovery",
+                "single_task",
+                "exploratory_combined",
+                "exploratory_corroborated",
+                "recovery_score",
+            ]
+        )
     rows = compare(
         frame[args.column].to_numpy(dtype=float),
         args.fs,
@@ -216,6 +272,7 @@ if __name__ == "__main__":
         multirate,
         adapt,
         ssl,
+        recovery,
     )
     with args.output.open("x", encoding="utf-8", newline="") as stream:
         writer = csv.writer(stream)
@@ -237,3 +294,5 @@ if __name__ == "__main__":
         print(sum(r[14] != r[17] for r in rows), "prototype changes from multi-resolution labels.")
     if ssl is not None:
         print(sum(r[21] == "REVIEW" for r in rows), "routed F calls referred for review.")
+    if recovery is not None:
+        print(sum(r[21] != r[26] for r in rows), "N-to-F changes by the frozen model.")

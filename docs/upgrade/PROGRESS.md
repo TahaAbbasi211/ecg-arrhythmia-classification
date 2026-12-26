@@ -111,3 +111,7 @@ The [prototype study](../research/vf_adapt.md) completed four patient folds, a f
 ## Self-supervised pretraining and patient invariance
 
 The [self-supervised study](../research/vf_ssl.md) completed 84 fits and audited five cohorts. The offline CSV supports `--ssl` for F review with separate uncertainty flags. Portable parity covered 7,544 events. All 195 tests passed with one Dash plugin warning. The locked environment passed 182 with 13 optional skips. Ruff and deployed assets passed verification. The production classifier remains unchanged.
+
+## Multi-task learning and F recall
+
+The [N-to-F recovery study](../research/f_recall.md) completed 25 fits and two five-cohort replays. The offline CSV includes `--recover-f`. Portable parity covered 4,930 events and 4,480 scores. All 200 tests passed with one Dash plugin warning. The locked environment passed 186 with 14 optional skips. Ruff and deployed assets passed verification. The production classifier remains unchanged.
