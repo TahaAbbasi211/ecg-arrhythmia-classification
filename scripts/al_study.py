@@ -136,7 +136,9 @@ def evaluate(rows, rule):
         ignored = 0
         for _, _, values, _, y, p in rows:
             v = values[key]
-            thresholds = (0.6, 0.3, 0.95, 0.05) if key.startswith("fixed_") else rule
+            thresholds = rule[key.split("_")[0]] if isinstance(rule, dict) else rule
+            if key.startswith("fixed_"):
+                thresholds = (0.6, 0.3, 0.95, 0.05)
             ids = choose(v, thresholds, cap=len(p) + 1 if key == "uncapped_15" else 3)
             if len(np.unique(ids)) != len(ids) or (ids < len(p) // 5 + 3).any() or p[ids].any():
                 raise ValueError("Invalid change")
@@ -154,7 +156,7 @@ def evaluate(rows, rule):
             benefit=int((s[:, 3] > 0).sum()),
             outside_largest=int(s[:, 3].sum() - s[:, 3].max()),
         )
-        if key.startswith("active_"):
+        if key.startswith("active_") or isinstance(rule, dict):
             result["paired"] = paired(cm, s)
         out["models"][key] = result
     return out

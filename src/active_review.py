@@ -197,6 +197,16 @@ def features(review, x, z, prior, valid, begin, semi=True, exemplar=False):
     return out
 
 
+def consensus(semi, verified):
+    """Use the lower evidence with and without pseudo-labels at each query beat."""
+    if not np.array_equal(semi["index"], verified["index"]):
+        raise ValueError("Mismatched queries")
+    out = semi.copy()
+    for k in ("similarity", "margin", "shape", "contrast"):
+        out[k] = np.minimum(semi[k], verified[k])
+    return out
+
+
 def choose(v, rule, cap=3):
     sim, margin, shape, contrast = rule
     if not all(-1 <= a <= 1 for a in rule) or cap < 1:
