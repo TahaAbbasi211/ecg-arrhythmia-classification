@@ -1,0 +1,778 @@
+{
+  "torch": "2.15.0+cpu",
+  "rates": [
+    360,
+    250,
+    180,
+    128
+  ],
+  "parameters": 7297,
+  "options": {
+    "seed": 42,
+    "dg": true,
+    "multirate": false
+  },
+  "folds": [
+    {
+      "fold": 0,
+      "train": [
+        "incartdb-10",
+        "incartdb-12",
+        "incartdb-13",
+        "incartdb-14",
+        "incartdb-18",
+        "incartdb-2",
+        "incartdb-20",
+        "incartdb-21",
+        "incartdb-23",
+        "incartdb-25",
+        "incartdb-26",
+        "incartdb-27",
+        "incartdb-28",
+        "incartdb-29",
+        "incartdb-3",
+        "incartdb-32",
+        "incartdb-4",
+        "incartdb-5",
+        "incartdb-6",
+        "incartdb-7",
+        "incartdb-9",
+        "mitdb-108",
+        "mitdb-109",
+        "mitdb-118",
+        "mitdb-119",
+        "mitdb-201",
+        "mitdb-203",
+        "mitdb-205",
+        "mitdb-207",
+        "mitdb-208",
+        "mitdb-209",
+        "mitdb-223",
+        "mitdb-230"
+      ],
+      "test": [
+        "incartdb-1",
+        "incartdb-11",
+        "incartdb-15",
+        "incartdb-16",
+        "incartdb-17",
+        "incartdb-19",
+        "incartdb-22",
+        "incartdb-24",
+        "incartdb-31",
+        "incartdb-8",
+        "mitdb-106",
+        "mitdb-114",
+        "mitdb-116",
+        "mitdb-124",
+        "mitdb-215"
+      ],
+      "counts": [
+        0,
+        0,
+        16642,
+        576
+      ],
+      "history": [
+        {
+          "bce": 0.3465125076472759,
+          "alignment": 0.06326941814040765,
+          "consistency": 0.001781163782652584
+        },
+        {
+          "bce": 0.1838622719515115,
+          "alignment": 0.040332146862056106,
+          "consistency": 0.0014591523104172666
+        },
+        {
+          "bce": 0.3232121109031141,
+          "alignment": 0.04588733316631988,
+          "consistency": 0.002786728789942572
+        },
+        {
+          "bce": 0.2436831220984459,
+          "alignment": 0.03857013920787722,
+          "consistency": 0.003033765409782063
+        },
+        {
+          "bce": 0.19250803859904408,
+          "alignment": 0.032913428120082244,
+          "consistency": 0.0034785102870955598
+        },
+        {
+          "bce": 0.14464617217890918,
+          "alignment": 0.02580805023899302,
+          "consistency": 0.0036416428847587667
+        },
+        {
+          "bce": 0.13497891067527235,
+          "alignment": 0.022104068906628527,
+          "consistency": 0.0037375940082711168
+        },
+        {
+          "bce": 0.12120651127770543,
+          "alignment": 0.02065001497976482,
+          "consistency": 0.003816497905063443
+        }
+      ],
+      "AP": [
+        0.2338889488212317,
+        0.23561119663578894,
+        0.2292455860969411,
+        0.22515584091777233
+      ],
+      "shift": 0.004980790428817272
+    },
+    {
+      "fold": 1,
+      "train": [
+        "incartdb-1",
+        "incartdb-10",
+        "incartdb-11",
+        "incartdb-12",
+        "incartdb-14",
+        "incartdb-16",
+        "incartdb-17",
+        "incartdb-19",
+        "incartdb-2",
+        "incartdb-21",
+        "incartdb-22",
+        "incartdb-23",
+        "incartdb-24",
+        "incartdb-25",
+        "incartdb-26",
+        "incartdb-28",
+        "incartdb-29",
+        "incartdb-3",
+        "incartdb-31",
+        "incartdb-7",
+        "incartdb-8",
+        "incartdb-9",
+        "mitdb-106",
+        "mitdb-108",
+        "mitdb-109",
+        "mitdb-114",
+        "mitdb-116",
+        "mitdb-124",
+        "mitdb-203",
+        "mitdb-207",
+        "mitdb-208",
+        "mitdb-209",
+        "mitdb-215",
+        "mitdb-223",
+        "mitdb-230"
+      ],
+      "test": [
+        "incartdb-13",
+        "incartdb-18",
+        "incartdb-20",
+        "incartdb-27",
+        "incartdb-30",
+        "incartdb-32",
+        "incartdb-4",
+        "incartdb-5",
+        "incartdb-6",
+        "mitdb-101",
+        "mitdb-118",
+        "mitdb-119",
+        "mitdb-201",
+        "mitdb-205"
+      ],
+      "counts": [
+        0,
+        0,
+        17814,
+        534
+      ],
+      "history": [
+        {
+          "bce": 0.3442821940407157,
+          "alignment": 0.055504503834526986,
+          "consistency": 0.0017328643561995705
+        },
+        {
+          "bce": 0.19692691857926548,
+          "alignment": 0.04086231833207421,
+          "consistency": 0.0018297900296602165
+        },
+        {
+          "bce": 0.3485035547055304,
+          "alignment": 0.04669388476759195,
+          "consistency": 0.0025931706113624386
+        },
+        {
+          "bce": 0.2742583188228309,
+          "alignment": 0.03422723078983836,
+          "consistency": 0.002819479712343309
+        },
+        {
+          "bce": 0.21248886547982693,
+          "alignment": 0.024993561033625156,
+          "consistency": 0.0032679813557479065
+        },
+        {
+          "bce": 0.16896753245964646,
+          "alignment": 0.030534053861629218,
+          "consistency": 0.0042185275779047515
+        },
+        {
+          "bce": 0.15851623401977122,
+          "alignment": 0.02386433756328188,
+          "consistency": 0.004696764866821468
+        },
+        {
+          "bce": 0.14860985917039216,
+          "alignment": 0.020360795795568265,
+          "consistency": 0.003522037841321435
+        }
+      ],
+      "AP": [
+        0.534728961366304,
+        0.5285136199835254,
+        0.5296995013174794,
+        0.518482083135069
+      ],
+      "shift": 0.001914854277856648
+    },
+    {
+      "fold": 2,
+      "train": [
+        "incartdb-1",
+        "incartdb-11",
+        "incartdb-13",
+        "incartdb-14",
+        "incartdb-16",
+        "incartdb-17",
+        "incartdb-18",
+        "incartdb-19",
+        "incartdb-2",
+        "incartdb-20",
+        "incartdb-21",
+        "incartdb-22",
+        "incartdb-24",
+        "incartdb-26",
+        "incartdb-27",
+        "incartdb-3",
+        "incartdb-31",
+        "incartdb-32",
+        "incartdb-4",
+        "incartdb-5",
+        "incartdb-6",
+        "incartdb-7",
+        "incartdb-8",
+        "mitdb-106",
+        "mitdb-108",
+        "mitdb-114",
+        "mitdb-116",
+        "mitdb-118",
+        "mitdb-119",
+        "mitdb-124",
+        "mitdb-201",
+        "mitdb-203",
+        "mitdb-205",
+        "mitdb-208",
+        "mitdb-209",
+        "mitdb-215"
+      ],
+      "test": [
+        "incartdb-10",
+        "incartdb-12",
+        "incartdb-23",
+        "incartdb-25",
+        "incartdb-28",
+        "incartdb-29",
+        "incartdb-9",
+        "mitdb-109",
+        "mitdb-207",
+        "mitdb-223",
+        "mitdb-230"
+      ],
+      "counts": [
+        0,
+        0,
+        17925,
+        544
+      ],
+      "history": [
+        {
+          "bce": 0.32607467914931476,
+          "alignment": 0.06043363513890654,
+          "consistency": 0.002062636516711791
+        },
+        {
+          "bce": 0.14515984058380127,
+          "alignment": 0.035495193253154866,
+          "consistency": 0.0017920901318575488
+        },
+        {
+          "bce": 0.2742198593914509,
+          "alignment": 0.04203335693455301,
+          "consistency": 0.0027697419172909576
+        },
+        {
+          "bce": 0.19087038561701775,
+          "alignment": 0.03475653368514031,
+          "consistency": 0.003441693159402348
+        },
+        {
+          "bce": 0.16285219602286816,
+          "alignment": 0.03291137906489894,
+          "consistency": 0.004006036448117811
+        },
+        {
+          "bce": 0.14845363167114556,
+          "alignment": 0.028031367459334433,
+          "consistency": 0.004878200394159649
+        },
+        {
+          "bce": 0.13056446320842952,
+          "alignment": 0.026209162271698005,
+          "consistency": 0.004957807996106567
+        },
+        {
+          "bce": 0.11563926422968507,
+          "alignment": 0.03110789123456925,
+          "consistency": 0.004150110675254837
+        }
+      ],
+      "AP": [
+        0.4030836730921352,
+        0.4037349443126487,
+        0.38414067499064714,
+        0.4063816005943698
+      ],
+      "shift": 0.0026369665283709764
+    },
+    {
+      "fold": 3,
+      "train": [
+        "incartdb-1",
+        "incartdb-10",
+        "incartdb-11",
+        "incartdb-12",
+        "incartdb-13",
+        "incartdb-16",
+        "incartdb-17",
+        "incartdb-18",
+        "incartdb-19",
+        "incartdb-20",
+        "incartdb-22",
+        "incartdb-23",
+        "incartdb-24",
+        "incartdb-25",
+        "incartdb-27",
+        "incartdb-28",
+        "incartdb-29",
+        "incartdb-31",
+        "incartdb-32",
+        "incartdb-4",
+        "incartdb-5",
+        "incartdb-6",
+        "incartdb-8",
+        "incartdb-9",
+        "mitdb-106",
+        "mitdb-109",
+        "mitdb-114",
+        "mitdb-116",
+        "mitdb-118",
+        "mitdb-119",
+        "mitdb-124",
+        "mitdb-201",
+        "mitdb-205",
+        "mitdb-207",
+        "mitdb-215",
+        "mitdb-223",
+        "mitdb-230"
+      ],
+      "test": [
+        "incartdb-14",
+        "incartdb-2",
+        "incartdb-21",
+        "incartdb-26",
+        "incartdb-3",
+        "incartdb-7",
+        "mitdb-108",
+        "mitdb-203",
+        "mitdb-208",
+        "mitdb-209"
+      ],
+      "counts": [
+        0,
+        0,
+        18263,
+        227
+      ],
+      "history": [
+        {
+          "bce": 0.3340769475325942,
+          "alignment": 0.06185899587580934,
+          "consistency": 0.0018484907523088623
+        },
+        {
+          "bce": 0.16763457166962326,
+          "alignment": 0.056836151343304664,
+          "consistency": 0.0016965498743957141
+        },
+        {
+          "bce": 0.2928076791577041,
+          "alignment": 0.029679502709768713,
+          "consistency": 0.002480781480699079
+        },
+        {
+          "bce": 0.20915469899773598,
+          "alignment": 0.03619118349160999,
+          "consistency": 0.0023808880541764665
+        },
+        {
+          "bce": 0.18330480437725782,
+          "alignment": 0.027955696379649453,
+          "consistency": 0.0031479168101213872
+        },
+        {
+          "bce": 0.17445396282710135,
+          "alignment": 0.028147466015070677,
+          "consistency": 0.0036685432169178966
+        },
+        {
+          "bce": 0.1452783951535821,
+          "alignment": 0.020119929031352513,
+          "consistency": 0.0031316225504269823
+        },
+        {
+          "bce": 0.12105907313525677,
+          "alignment": 0.021467168669914827,
+          "consistency": 0.0035267124403617345
+        }
+      ],
+      "AP": [
+        0.7794328458709746,
+        0.7779227978174261,
+        0.7753764027213136,
+        0.761557693603727
+      ],
+      "shift": 0.004536672029644251
+    },
+    {
+      "fold": "mitdb",
+      "train": [
+        "incartdb-1",
+        "incartdb-10",
+        "incartdb-11",
+        "incartdb-12",
+        "incartdb-13",
+        "incartdb-14",
+        "incartdb-16",
+        "incartdb-17",
+        "incartdb-18",
+        "incartdb-19",
+        "incartdb-2",
+        "incartdb-20",
+        "incartdb-21",
+        "incartdb-22",
+        "incartdb-23",
+        "incartdb-24",
+        "incartdb-25",
+        "incartdb-26",
+        "incartdb-27",
+        "incartdb-28",
+        "incartdb-29",
+        "incartdb-3",
+        "incartdb-31",
+        "incartdb-32",
+        "incartdb-4",
+        "incartdb-5",
+        "incartdb-6",
+        "incartdb-7",
+        "incartdb-8",
+        "incartdb-9"
+      ],
+      "test": [
+        "mitdb-101",
+        "mitdb-106",
+        "mitdb-108",
+        "mitdb-109",
+        "mitdb-114",
+        "mitdb-116",
+        "mitdb-118",
+        "mitdb-119",
+        "mitdb-124",
+        "mitdb-201",
+        "mitdb-203",
+        "mitdb-205",
+        "mitdb-207",
+        "mitdb-208",
+        "mitdb-209",
+        "mitdb-215",
+        "mitdb-223",
+        "mitdb-230"
+      ],
+      "counts": [
+        0,
+        0,
+        19811,
+        216
+      ],
+      "history": [
+        {
+          "bce": 0.3316079839132726,
+          "alignment": 0.0,
+          "consistency": 0.001763579801263404
+        },
+        {
+          "bce": 0.15006047883071005,
+          "alignment": 0.0,
+          "consistency": 0.0012188916061859345
+        },
+        {
+          "bce": 0.3039696956984699,
+          "alignment": 0.0,
+          "consistency": 0.00236810323985992
+        },
+        {
+          "bce": 0.21141701145097613,
+          "alignment": 0.0,
+          "consistency": 0.0024664755383128067
+        },
+        {
+          "bce": 0.17934782290831208,
+          "alignment": 0.0,
+          "consistency": 0.0030881817256158683
+        },
+        {
+          "bce": 0.15611712564714253,
+          "alignment": 0.0,
+          "consistency": 0.0028497427992988378
+        },
+        {
+          "bce": 0.13379335310310125,
+          "alignment": 0.0,
+          "consistency": 0.0027720894795493223
+        },
+        {
+          "bce": 0.11403163825161755,
+          "alignment": 0.0,
+          "consistency": 0.0029352539331739536
+        }
+      ],
+      "AP": [
+        0.6274849502825764,
+        0.628155689868366,
+        0.6282448630498131,
+        0.6272428452308714
+      ],
+      "shift": 0.0035985850263386965
+    },
+    {
+      "fold": "incartdb",
+      "train": [
+        "mitdb-106",
+        "mitdb-108",
+        "mitdb-109",
+        "mitdb-114",
+        "mitdb-116",
+        "mitdb-118",
+        "mitdb-119",
+        "mitdb-124",
+        "mitdb-201",
+        "mitdb-203",
+        "mitdb-205",
+        "mitdb-207",
+        "mitdb-208",
+        "mitdb-209",
+        "mitdb-215",
+        "mitdb-223",
+        "mitdb-230"
+      ],
+      "test": [
+        "incartdb-1",
+        "incartdb-10",
+        "incartdb-11",
+        "incartdb-12",
+        "incartdb-13",
+        "incartdb-14",
+        "incartdb-15",
+        "incartdb-16",
+        "incartdb-17",
+        "incartdb-18",
+        "incartdb-19",
+        "incartdb-2",
+        "incartdb-20",
+        "incartdb-21",
+        "incartdb-22",
+        "incartdb-23",
+        "incartdb-24",
+        "incartdb-25",
+        "incartdb-26",
+        "incartdb-27",
+        "incartdb-28",
+        "incartdb-29",
+        "incartdb-3",
+        "incartdb-30",
+        "incartdb-31",
+        "incartdb-32",
+        "incartdb-4",
+        "incartdb-5",
+        "incartdb-6",
+        "incartdb-7",
+        "incartdb-8",
+        "incartdb-9"
+      ],
+      "counts": [
+        0,
+        0,
+        3737,
+        411
+      ],
+      "history": [
+        {
+          "bce": 0.31030833534896374,
+          "alignment": 0.0,
+          "consistency": 0.0014720967210450908
+        },
+        {
+          "bce": 0.12603488692548126,
+          "alignment": 0.0,
+          "consistency": 0.001315535162575543
+        },
+        {
+          "bce": 0.17665670020505786,
+          "alignment": 0.0,
+          "consistency": 0.003027763759746449
+        },
+        {
+          "bce": 0.10580366617068648,
+          "alignment": 0.0,
+          "consistency": 0.0023738820618746104
+        },
+        {
+          "bce": 0.07744756364263594,
+          "alignment": 0.0,
+          "consistency": 0.0027614006812655134
+        },
+        {
+          "bce": 0.06940029462566599,
+          "alignment": 0.0,
+          "consistency": 0.002402385814093577
+        },
+        {
+          "bce": 0.05392625246895477,
+          "alignment": 0.0,
+          "consistency": 0.002537448655857588
+        },
+        {
+          "bce": 0.04871811511111446,
+          "alignment": 0.0,
+          "consistency": 0.002493059188054758
+        }
+      ],
+      "AP": [
+        0.3337210920248429,
+        0.33385306720445557,
+        0.3404840453540907,
+        0.34087876840470693
+      ],
+      "shift": 0.0027563972398638725
+    },
+    {
+      "fold": null,
+      "train": [
+        "incartdb-1",
+        "incartdb-10",
+        "incartdb-11",
+        "incartdb-12",
+        "incartdb-13",
+        "incartdb-14",
+        "incartdb-16",
+        "incartdb-17",
+        "incartdb-18",
+        "incartdb-19",
+        "incartdb-2",
+        "incartdb-20",
+        "incartdb-21",
+        "incartdb-22",
+        "incartdb-23",
+        "incartdb-24",
+        "incartdb-25",
+        "incartdb-26",
+        "incartdb-27",
+        "incartdb-28",
+        "incartdb-29",
+        "incartdb-3",
+        "incartdb-31",
+        "incartdb-32",
+        "incartdb-4",
+        "incartdb-5",
+        "incartdb-6",
+        "incartdb-7",
+        "incartdb-8",
+        "incartdb-9",
+        "mitdb-106",
+        "mitdb-108",
+        "mitdb-109",
+        "mitdb-114",
+        "mitdb-116",
+        "mitdb-118",
+        "mitdb-119",
+        "mitdb-124",
+        "mitdb-201",
+        "mitdb-203",
+        "mitdb-205",
+        "mitdb-207",
+        "mitdb-208",
+        "mitdb-209",
+        "mitdb-215",
+        "mitdb-223",
+        "mitdb-230"
+      ],
+      "test": [],
+      "counts": [
+        0,
+        0,
+        23548,
+        627
+      ],
+      "history": [
+        {
+          "bce": 0.3322497205808759,
+          "alignment": 0.05854883563006297,
+          "consistency": 0.0017316512785328086
+        },
+        {
+          "bce": 0.1955171604640782,
+          "alignment": 0.04862645114189945,
+          "consistency": 0.0015818718457012437
+        },
+        {
+          "bce": 0.34997302666306496,
+          "alignment": 0.02306312216387596,
+          "consistency": 0.002726233386056265
+        },
+        {
+          "bce": 0.27191022504121065,
+          "alignment": 0.03765377259696834,
+          "consistency": 0.0023895062258816324
+        },
+        {
+          "bce": 0.2332611600868404,
+          "alignment": 0.031821753684198484,
+          "consistency": 0.003355869892402552
+        },
+        {
+          "bce": 0.19992908276617527,
+          "alignment": 0.029877323104301468,
+          "consistency": 0.0041969482190324925
+        },
+        {
+          "bce": 0.16320774075575173,
+          "alignment": 0.022593262779992074,
+          "consistency": 0.004338721315434668
+        },
+        {
+          "bce": 0.14030071441084146,
+          "alignment": 0.017156588000943884,
+          "consistency": 0.0038135503527882975
+        }
+      ]
+    }
+  ]
+}

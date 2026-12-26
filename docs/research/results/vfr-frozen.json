@@ -1,0 +1,58 @@
+{
+  "primary": "multirate",
+  "rule": [
+    0.05,
+    1,
+    1.0
+  ],
+  "eligible": 112,
+  "variants": [
+    "full",
+    "replicate",
+    "plain",
+    "single",
+    "multirate",
+    "unblended",
+    "conservative",
+    "mean"
+  ],
+  "low_grid": [
+    0,
+    0.0001,
+    0.0005,
+    0.001,
+    0.0025,
+    0.005,
+    0.01,
+    0.025,
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.3
+  ],
+  "high_grid": [
+    0.9,
+    0.95,
+    0.975,
+    0.99,
+    0.995,
+    0.999,
+    0.9999,
+    1
+  ],
+  "parent": "97eec77a5978f21962cd98c702bca9e8eb30155ab4a69e5303719f80f111a4f6",
+  "checkpoints": {
+    "full": "ac8e9913748626499eaec7e29ec3c82e7032a812b069fc083e7ea3cde43e600d",
+    "replicate": "cb8fd32fbb2ae20dddb6a1f9fb8e8f4e89a8349fc909d570785cbb460410fdf8",
+    "plain": "57fb4880009e72323886b0b9641a2cc52990f806b8764a421c0ef59f0f829948",
+    "single": "ba4c33549daa5f22c0b459c22bb47fba32f3f7af0b5385218cad17a7134a20bd"
+  },
+  "cohorts": {
+    "mitdb": "d3cb25aee2eb10e7c1cd87a2f0e025561f61f2ade17ad770e2eaddf4fb68ba9e",
+    "svdb": "ae189ebec27015d9939c5d4a5a046a735021b8f4fd2be60b3afc6cde423b02fb",
+    "edb": "8c7ff07bf83279abbfa6f0a165460b7053174b5ded002ba613b2d5d80c652af4",
+    "ltdb": "53f66786de094266fa6fa4c0ed5878ea76e11683989ae0903aab138fa25818b7",
+    "ltafdb": "d5f3965555aef675ee38868eb58cdb42353e40f16c7b14271d7e8235a831f238"
+  }
+}
