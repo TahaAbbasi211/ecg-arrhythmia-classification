@@ -2,7 +2,7 @@
 
 import numpy as np
 from scipy.special import digamma, xlogy
-from src.active_review import Review, INTERMEDIATE, features, consensus, choose
+from src.active_review import Review, INTERMEDIATE, features, consensus, choose, waveform, ENCODERS
 from src.shot_policy import annotations
 
 LATE_RULE = (*INTERMEDIATE[:3], 0.10)
@@ -149,6 +149,37 @@ def decide(x, z, p, valid, scores, requests, *, corroborate=False):
     return choose(joint, rule), begin
 
 
+def ventricular_matches(x, z, p, valid, scores, path, begin, *, strict=False):
+    """Challenge original F calls only with a reviewed V exemplar and a verified N contrast."""
+    anchors = np.array([i for i, y, _, _ in path if y == 2], int)
+    other = np.array([i for i, y, _, _ in path if y in (0, 3)], int)
+    if not len(anchors) or not any(y == 0 for _, y, _, _ in path):
+        return np.empty(0, int)
+    if any(i < 0 or i + 3 >= begin or not valid[i] for i in np.r_[anchors, other]):
+        raise ValueError("Invalid reviewed exemplar")
+    threshold = 0.05 if strict else 0.5
+    idx = np.flatnonzero((np.arange(len(p)) >= begin) & valid & (p == 3) & (scores.max(1) <= threshold))
+    if not len(idx):
+        return idx
+    wave = waveform(x[idx])
+
+    def similarity(ids):
+        return np.einsum("qld,nld->qnl", wave, waveform(x[ids])).min(2)
+
+    matches = similarity(anchors)
+    best = anchors[matches.argmax(1)]
+    shape = matches.max(1)
+    use = (shape >= (0.98 if strict else 0.9)) & (shape - similarity(other).max(1) >= 0.05)
+    confidence = shape.copy()
+    for k in ENCODERS:
+        v = z[k]
+        sim = (v[idx] * v[best]).sum(1)
+        use &= (sim >= (0.9 if strict else 0.6)) & (sim - (v[idx] @ v[other].T).max(1) >= 0.10)
+        confidence += sim
+    keep = np.flatnonzero(use)
+    return idx[keep[np.argsort(-confidence[keep], kind="stable")[:10]]]
+
+
 def replay(x, z, p, valid, scores, peaks, reviewed, *, corroborate=False, **settings):
     labels = annotations(peaks, reviewed, valid)
     answers = iter(reviewed)
@@ -165,6 +196,10 @@ def replay(x, z, p, valid, scores, peaks, reviewed, *, corroborate=False, **sett
     if len(path) != len(reviewed):
         raise ValueError("Answers after stopping")
     if pending is not None:
-        return pending, (), None
+        return pending, {}, None
     changed, begin = decide(x, z, p, valid, scores, path, corroborate=corroborate)
-    return None, changed, begin
+    decisions = dict.fromkeys(changed, "F")
+    if corroborate:
+        corrected = ventricular_matches(x, z, p, valid, scores, path, begin)
+        decisions.update(dict.fromkeys(corrected, "V"))
+    return None, decisions, begin

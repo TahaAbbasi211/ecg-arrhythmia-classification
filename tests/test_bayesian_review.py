@@ -2,7 +2,16 @@
 
 import numpy as np
 import pytest
-from src.bayesian_review import information, posterior, schedule, replay, decide, horizon, make_pool
+from src.bayesian_review import (
+    information,
+    posterior,
+    schedule,
+    replay,
+    decide,
+    horizon,
+    make_pool,
+    ventricular_matches,
+)
 from src.shot_policy import NAMES
 from scripts.bal_report import check_path, check_changes
 from scripts.dro_report import read
@@ -47,7 +56,7 @@ def test_nested_seed_and_late_anchor():
     peaks = np.arange(100) * 10
     reviewed = []
     for i, y, _, _ in path:
-        assert replay(*args, peaks, reviewed, cost=0) == (i, (), None)
+        assert replay(*args, peaks, reviewed, cost=0) == (i, {}, None)
         reviewed.append((peaks[i], "NSVFQX"[y]))
     pending, changes, begin = replay(*args, peaks, reviewed, cost=0)
     assert pending is None and begin == 29 and all(i >= begin for i in changes)
@@ -98,6 +107,24 @@ def test_report_rejects_reuse_and_early_changes():
         check_path(dict(path=[[0, 0, 0, 0]] * 5), 100, {}, [[0, 0]] * 5)
     with pytest.raises(AssertionError):
         check_changes(dict(changes=[[20, 3]]), 29, 100, 1, [0, 0, 0, 1, 0, 0])
+
+
+def test_ventricular_correction_needs_both_labels_and_rankers():
+    args = inputs()
+    path = [[0, 0, 0, 0], [1, 2, 0, 0]]
+    args[2][:] = 3
+    args[-1][:] = 0.1
+    args[-1][23, 1] = 0.51
+    args[3][25] = False
+    args[2][27] = 0
+    ids = ventricular_matches(*args, path, 23)
+    np.testing.assert_array_equal(ids, np.arange(29, 49, 2))
+    for sub in (path[:1], path[1:]):
+        assert not len(ventricular_matches(*args, sub, 23))
+    with pytest.raises(ValueError):
+        ventricular_matches(*args, path, 4)
+    assert not len(ventricular_matches(*args, path, 23, strict=True))
+    assert not len(ventricular_matches(*args, [*path, [3, 3, 0, 0]], 23))
 
 
 def test_archived_follow_up_and_primary_outcomes():

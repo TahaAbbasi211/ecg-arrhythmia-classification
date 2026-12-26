@@ -150,3 +150,13 @@ available offline through `--active-budget` and `--active-consensus`.
 All 237 tests passed with one Dash plugin warning. The locked environment
 passed 218 tests and skipped 19 optional tests. The patient audit, Ruff and
 asset verification passed. Production remains unchanged.
+
+## Bayesian active review
+
+The [adaptive budget study](../research/bayesian_review.md) evaluated sequential
+review across five external sources. The offline CSV command now accepts
+`--adaptive-budget` for exploratory ranker confirmation and V correction.
+The patient audit and a full SVDB 873 review replay passed. All 249 tests
+passed with one Dash plugin warning. The locked environment passed 230 and
+skipped 19 optional tests. Ruff and deployed asset verification passed.
+Production remains unchanged.

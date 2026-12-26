@@ -3,7 +3,8 @@
 import numpy as np
 from scripts.al_report import folds
 from scripts.dro_report import audit, read
-from scripts.frec_metrics import paired
+from scripts.frec_metrics import paired, update
+from scripts.vft_metrics import summary
 from scripts.shot_report import SOURCES, reference
 from scripts.verify_assets import digest
 from src.bayesian_review import INTERMEDIATE, LATE_RULE, horizon
@@ -87,12 +88,35 @@ def check_arm(base, seeds, primary, follow, cfg):
     return follow["models"]["adaptive"]
 
 
+def check_ventricular(base, primary, follow, result):
+    assert result["keys"] == base["keys"]
+    before = update(np.array(base["reference_cm"]), np.array(follow["by_unit"]))
+    after = before.copy()
+    logs = primary["models"]["adaptive"]["logs"]
+    for i, (log, detail, changes, f) in enumerate(
+        zip(logs, base["details"], result["changes"], follow["logs"], strict=True)
+    ):
+        ids = {j for j, y in changes}
+        assert len(ids) == len(changes) <= 10 and not ids.intersection(j for j, _ in f["changes"])
+        if ids:
+            assert {0, 2} <= {r[1] for r in log["path"]}
+        assert all(log["begin"] <= j < detail["n"] and y == 2 for j, y in changes)
+        after[i, 2, 3] -= len(ids)
+        after[i, 2, 2] += len(ids)
+    assert (after >= 0).all()
+    np.testing.assert_array_equal(before.sum(2), after.sum(2))
+    assert summary(before.sum(0)) == result["before"]
+    assert summary(after.sum(0)) == result["after"]
+    return int((before - after)[:, 2, 3].sum())
+
+
 def verify(db, cfg):
     base = read(f"shot-{db}")
     if db == "development":
         base = {"full": base}
     seeds, primary, follow, old = [read(k + db) for k in ("al-", "bal-", "bal-follow-", "al-guard-")]
-    assert set(base) == set(primary) == set(follow) == set(old)
+    ventricular = read("bal-v-" + db)
+    assert set(base) == set(primary) == set(follow) == set(old) == set(ventricular)
     for arm, data in base.items():
         ref = reference(db, arm)
         for key, row, cm in zip(data["keys"], data["details"], data["reference_cm"], strict=True):
@@ -102,10 +126,20 @@ def verify(db, cfg):
             p["models"]["fixed5"]["by_unit"], old[arm]["models"]["intermediate_5"]["by_unit"]
         )
         m = check_arm(data, seeds[arm], p, follow[arm], cfg)
+        fixed = check_ventricular(data, p, m, ventricular[arm])
         if db == "development":
             for k, v in cfg["grid"][str(cfg["cost"])].items():
                 np.testing.assert_equal(v, p["models"]["adaptive"][k])
-        print(db, arm, m["labels"], m["by_truth"], m["benefit"], m["paired"]["F"]["recall"])
+        print(
+            db,
+            arm,
+            m["labels"],
+            m["by_truth"],
+            m["benefit"],
+            m["paired"]["F"]["recall"],
+            "corrected V",
+            fixed,
+        )
 
 
 def main():

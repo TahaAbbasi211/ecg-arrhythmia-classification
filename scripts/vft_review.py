@@ -280,7 +280,6 @@ def compare(
             corroborate=True,
             **load_budget()["policies"]["adaptive"],
         )
-        accepted = set(changed)
         requested = set() if pending is None else {pending}
 
     elif active_budget is not None:
@@ -299,7 +298,7 @@ def compare(
         pool = init_review(features, z, parent, usable, rank(features[:stop], models))
         pending = review_sequence(pool, peaks[:stop], reviewed, active_budget)
         requested = set() if pending is None else {pending}
-        accepted = set()
+        changed = {}
         if pending is None:
             inputs = pool, features, z, parent, usable, begin
             values = score_active(*inputs, exemplar=active_consensus)
@@ -307,12 +306,12 @@ def compare(
             if active_consensus:
                 values = consensus(values, score_active(*inputs, semi=False, exemplar=True))
                 rule = INTERMEDIATE
-            accepted.update(choose(values, rule))
+            changed = dict.fromkeys(choose(values, rule), "F")
     else:
         labels = annotations(peaks[:stop], reviewed, usable[:stop])
         requested = set(review_ids(parent[:stop], usable[:stop]))
         values = score_shots(features, parent, usable, labels, begin, encoders)[5]
-        accepted = set(select(values, cfg["rule"]))
+        changed = dict.fromkeys(select(values, cfg["rule"]), "F")
 
     def partition(i):
         if i < stop:
@@ -328,7 +327,7 @@ def compare(
         + (
             partition(i),
             int(i in requested),
-            ("F" if i in accepted else row[36]) if i >= begin and pending is None else None,
+            changed.get(i, row[36]) if i >= begin and pending is None else None,
         )
         for i, row in enumerate(rows)
     ]

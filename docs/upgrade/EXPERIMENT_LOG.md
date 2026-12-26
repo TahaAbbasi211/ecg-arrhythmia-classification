@@ -110,3 +110,14 @@ European ST-T and six on Long-Term ECG without extra false F. At 15 reviews,
 Long-Term ECG gained seven F and three false F. Semi-supervised updating showed
 no incremental aggregate gain over verified labels with the same final thresholds.
 Evaluate five sequential requests on previously unused patients before deployment.
+
+## Bayesian active learning with deferred review
+
+[Protocol and results](../research/bayesian_review.md). The acquisition threshold
+of 0.16 was frozen in `5bddf45`. The primary replay did not recover SVDB F and
+lost one N on the remaining LTSTDB arm. Exploratory ranker confirmation found
+three F on SVDB 873, with no protected-class losses. Rechecking original F calls
+against verified V examples corrected 24 false F in five Long-Term ECG patients.
+The final replay used 63 answers there versus 105 for the previous 15-review
+control. It recovered six F versus seven. These post hoc checks require validation
+on previously unused patients.
