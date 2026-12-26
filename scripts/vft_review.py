@@ -34,7 +34,10 @@ def compare(
     few_shot=None,
     active_budget=None,
     active_consensus=False,
+    adaptive_budget=False,
 ):
+    if adaptive_budget and (few_shot is None or active_budget is not None or active_consensus):
+        raise ValueError("Adaptive review requires encoders and a separate review sequence")
     if active_consensus and active_budget is None:
         raise ValueError("Consensus requires an active review budget")
     if active_budget is not None and few_shot is None:
@@ -256,8 +259,31 @@ def compare(
     parent = recovered(previous, local["confirmed"])
     stop = len(peaks) // 5
     begin = min(len(peaks), stop + 3)
+    cutoff = begin
     pending = None
-    if active_budget is not None:
+    if adaptive_budget:
+        from scripts.al_study import load as load_rankers, rank
+        from scripts.bal_study import protocol as load_budget
+        from src.bayesian_review import replay
+        from src.shot_encoder import embed
+
+        _, models = load_rankers()
+        z = {k: embed(*model, features) for k, model in encoders.items()}
+        pending, changed, cutoff = replay(
+            features,
+            z,
+            parent,
+            usable,
+            rank(features, models),
+            peaks,
+            reviewed,
+            corroborate=True,
+            **load_budget()["policies"]["adaptive"],
+        )
+        accepted = set(changed)
+        requested = set() if pending is None else {pending}
+
+    elif active_budget is not None:
         from scripts.al_study import init_review, load, rank
         from src.active_review import (
             INTERMEDIATE,
@@ -287,10 +313,20 @@ def compare(
         requested = set(review_ids(parent[:stop], usable[:stop]))
         values = score_shots(features, parent, usable, labels, begin, encoders)[5]
         accepted = set(select(values, cfg["rule"]))
+
+    def partition(i):
+        if i < stop:
+            return "support"
+        if i < begin:
+            return "gap"
+        if cutoff is None:
+            return "pending"
+        return "unchanged" if i < cutoff else "query"
+
     return [
         row
         + (
-            "support" if i < stop else "gap" if i < begin else "query",
+            partition(i),
             int(i in requested),
             ("F" if i in accepted else row[36]) if i >= begin and pending is None else None,
         )
@@ -351,10 +387,17 @@ if __name__ == "__main__":
         action="store_true",
         help="Use exploratory matched F templates with verified-only agreement",
     )
+    parser.add_argument(
+        "--adaptive-budget",
+        action="store_true",
+        help="Exploratory Bayesian review with ranker confirmation and up to 15 requests",
+    )
     args = parser.parse_args()
+    if args.adaptive_budget and (args.active_budget is not None or args.active_consensus):
+        parser.error("--adaptive-budget cannot be combined with fixed active review")
     if args.active_consensus and args.active_budget is None:
         parser.error("--active-consensus requires --active-budget")
-    if args.support is not None or args.active_budget is not None:
+    if args.support is not None or args.active_budget is not None or args.adaptive_budget:
         args.few_shot = True
     if args.few_shot:
         args.group_dro = True
@@ -453,6 +496,8 @@ if __name__ == "__main__":
         decision = "active_decision" if args.active_budget is not None else "few_shot"
         if args.active_consensus:
             decision = "active_consensus"
+        if args.adaptive_budget:
+            decision = "adaptive_decision"
         headers.extend(["shot_partition", "request_review", decision])
     rows = compare(
         frame[args.column].to_numpy(dtype=float),
@@ -470,6 +515,7 @@ if __name__ == "__main__":
         few_shot,
         args.active_budget,
         args.active_consensus,
+        args.adaptive_budget,
     )
     with args.output.open("x", encoding="utf-8", newline="") as stream:
         writer = csv.writer(stream)

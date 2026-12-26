@@ -69,18 +69,21 @@ def make_pool(x, z, p, valid, scores, cut):
     return Review(x[:cut], {k: v[:cut] for k, v in z.items()}, p[:cut], valid[:cut], scores[:cut])
 
 
-def schedule(x, z, p, valid, scores, ask, *, mode="adaptive", cost=0.1, limit=15):
+def schedule(x, z, p, valid, scores, ask, *, mode="adaptive", cost=0.16, limit=15):
     """Ask up to five seed questions, then spend remaining labels on useful new windows.
 
     A callback returning None suspends the replay before that label is observed.
     """
     if (
         mode not in ("adaptive", "prefix", "fixed", "no_shape", "no_bayes")
+        or not isinstance(limit, (int, np.integer))
         or not 5 <= limit <= 15
         or not 0 <= cost <= 1
     ):
         raise ValueError("Invalid review settings")
     n = len(p)
+    if scores.shape != (n, 2) or not ((scores >= 0) & (scores <= 1)).all():
+        raise ValueError("Invalid ranker alignment")
     start = horizon(n, 0)
     pool = make_pool(x, z, p, valid, scores, start)
     requests = []
@@ -108,8 +111,8 @@ def schedule(x, z, p, valid, scores, ask, *, mode="adaptive", cost=0.1, limit=15
             return "limit"
         return None
 
-    if done():
-        return requests, done(), None
+    if reason := done():
+        return requests, reason, None
     if moving:
         pool = make_pool(x, z, p, valid, scores, horizon(n, 10))
         for i, label, _, _ in requests:
@@ -123,12 +126,12 @@ def schedule(x, z, p, valid, scores, ask, *, mode="adaptive", cost=0.1, limit=15
             break
         if not request(i, step if moving else 0, utility):
             return requests, "pending", i
-        if done():
-            return requests, done(), None
+        if reason := done():
+            return requests, reason, None
     return requests, "exhausted", None
 
 
-def decide(x, z, p, valid, scores, requests):
+def decide(x, z, p, valid, scores, requests, *, corroborate=False):
     """Only alter predictions after the final review window and a three-beat gap."""
     cut = horizon(len(p), max((r[2] for r in requests), default=0))
     begin = min(cut + 3, len(p))
@@ -138,10 +141,15 @@ def decide(x, z, p, valid, scores, requests):
     args = pool, x, z, p, valid, begin
     joint = consensus(features(*args, exemplar=True), features(*args, exemplar=True, semi=False))
     rule = LATE_RULE if cut > len(p) // 5 else INTERMEDIATE
+    if corroborate and cut > len(p) // 5:
+        # Exploratory alternative for late support. Both rankers must agree on each change.
+        rule = (0.9, *INTERMEDIATE[1:])
+        reject = scores[joint["index"]].min(axis=1) < 0.5
+        joint["similarity"][reject] = -1
     return choose(joint, rule), begin
 
 
-def replay(x, z, p, valid, scores, peaks, reviewed, **settings):
+def replay(x, z, p, valid, scores, peaks, reviewed, *, corroborate=False, **settings):
     labels = annotations(peaks, reviewed, valid)
     answers = iter(reviewed)
 
@@ -158,5 +166,5 @@ def replay(x, z, p, valid, scores, peaks, reviewed, **settings):
         raise ValueError("Answers after stopping")
     if pending is not None:
         return pending, (), None
-    changed, begin = decide(x, z, p, valid, scores, path)
+    changed, begin = decide(x, z, p, valid, scores, path, corroborate=corroborate)
     return None, changed, begin

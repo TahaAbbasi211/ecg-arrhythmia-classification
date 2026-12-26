@@ -47,7 +47,7 @@ def variants(cost):
     )
 
 
-def run(db, policies):
+def run(db, policies, corroborate=False):
     groups = {}
     old = read(f"al-{db}")
     for meta, args, y, cm in inputs(db):
@@ -68,7 +68,7 @@ def run(db, policies):
             assert pending is None and [r[:2] for r in path[:5]] == trace[:5]
             history = tuple(row[0] for row in path)
             if history not in decisions:
-                decisions[history] = decide(*args, path)
+                decisions[history] = decide(*args, path, corroborate=corroborate)
             idx, begin = decisions[history]
             assert (idx >= begin).all() and (p[idx] == 0).all() and v[idx].all()
             results[name] = dict(
@@ -161,16 +161,32 @@ def protocol():
     return cfg
 
 
-def replay(db):
+def replay(db, follow=False):
     cfg = protocol()
     if digest(CACHE / db / "index.json") != cfg["cohorts"][db]:
         raise ValueError("Score cache changed")
-    save(REPORT / f"bal-{db}.json", run(db, cfg["policies"]))
+    if follow:
+        primary = read(f"bal-{db}")
+        controls = {k: cfg["policies"][k] for k in ("adaptive", "no_bayes", "no_shape", "exhaustive")}
+        data = run(db, controls, corroborate=True)
+        for arm, result in data.items():
+            assert result["keys"] == primary[arm]["keys"]
+            for name, m in result["models"].items():
+                for log, ref in zip(m["logs"], primary[arm]["models"][name]["logs"], strict=True):
+                    for field in ("path", "reason", "begin"):
+                        assert log.pop(field) == ref[field]
+        save(REPORT / f"bal-follow-{db}.json", data)
+    else:
+        save(REPORT / f"bal-{db}.json", run(db, cfg["policies"]))
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("sources", nargs="+", choices=("freeze", *SOURCES))
+    parser.add_argument("--follow", action="store_true")
+    parser.add_argument("sources", nargs="+", choices=("freeze", "development", *SOURCES))
+    args = parser.parse_args()
+    if args.follow and "freeze" in args.sources or not args.follow and "development" in args.sources:
+        parser.error("Use freeze for development or --follow development")
     with threadpool_limits(1):
-        for db in parser.parse_args().sources:
-            freeze() if db == "freeze" else replay(db)
+        for db in args.sources:
+            freeze() if db == "freeze" else replay(db, args.follow)
