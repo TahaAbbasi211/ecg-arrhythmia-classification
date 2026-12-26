@@ -1,0 +1,50 @@
+{
+  "primary": "adapt",
+  "variants": [
+    "adapt",
+    "uniform",
+    "static",
+    "no_margin",
+    "no_restore",
+    "all_rates",
+    "symmetric"
+  ],
+  "rule": [
+    0.1,
+    0.4,
+    0.3
+  ],
+  "k": 5,
+  "grid": [
+    [
+      0.05,
+      0.1,
+      0.15,
+      0.2
+    ],
+    [
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7
+    ],
+    [
+      0,
+      0.1,
+      0.2,
+      0.3,
+      0.4
+    ]
+  ],
+  "eligible": 76,
+  "parent": "83b88538ce6b9f7cc1243631ac7bcf0d205fce8061034b821259fec63a21fee5",
+  "training": "f3ef4494dcda5b638a2abc2beea347f7fdcb8c9402d377d0041e638c733dd274",
+  "cohorts": {
+    "mitdb": "7e137a7d392728338c95ffe8704f7dd045d6135e526f5be67c80b43e3385a92b",
+    "svdb": "8e36280d77854bcbdac734c3728b82b28da937a8361a3db9bb16bf21b824f75a",
+    "edb": "c9baa7f484d29c5240e360fb75577e3c9438ddf60f38f8d0d2666c34b23ce8d2",
+    "ltdb": "4f2be064392d383e18c1f8b7fe7a6ec8302a974cd0cec69bfe5d15838dc97cd8",
+    "ltafdb": "20e7156b811f52f62194fdde9cf674a46dbf3bbac58c3e5308a86c39a9b40e83"
+  }
+}
