@@ -4,6 +4,7 @@ import numpy as np
 from src.shot_policy import unit, NAMES, annotations
 
 BUDGETS = (5, 10, 15)
+INTERMEDIATE = (0.6, 0.1, 0.9, 0.05)
 STRATEGIES = ("active", "greedy", "uncertain", "uniform")
 ENCODERS = tuple(k for k in NAMES if k != "supervised")
 
@@ -55,6 +56,7 @@ class Review:
             or not 0 <= index < len(self.prior)
             or not self.valid[index]
             or self.labels[index] >= 0
+            or not isinstance(label, (int, np.integer))
             or label not in range(6)
             or len(self.history) >= 15
         ):

@@ -99,3 +99,14 @@ were preserved. One V previously labeled N became a false F. Both paired interva
 zero. A 15-review budget retained only three LTSTDB recoveries from one person and none on
 Long-Term ECG. Validate recruitment and annotation cost on unused patients before considering
 the method for deployment.
+
+## Active learning with a total annotation budget
+
+[Protocol, controls and results](../research/active_learning.md). Commit `aa32cdf`
+froze a centroid rule before replay. Its primary 15-review result added one false
+F and no correct external F. Separate templates lost correct N on LTSTDB.
+Exploratory consensus at five reviews recovered four F on MIT-BIH, three on
+European ST-T and six on Long-Term ECG without extra false F. At 15 reviews,
+Long-Term ECG gained seven F and three false F. Semi-supervised updating showed
+no incremental aggregate gain over verified labels with the same final thresholds.
+Evaluate five sequential requests on previously unused patients before deployment.

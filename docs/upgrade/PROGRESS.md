@@ -139,3 +139,14 @@ The [few-shot study](../research/few_shot.md) completed 25 fits and replayed fiv
 evaluation sources. CSV review now supports `--few-shot` and `--support`. All 226 tests passed
 with one Dash plugin warning. The locked environment passed 207 tests with 19 optional skips.
 Ruff and the deployed asset verification passed. Production remains unchanged.
+
+## Sequential active review
+
+The [active review study](../research/active_learning.md) trained two F rankers
+in four disjoint folds plus two refits and evaluated 5, 10 and 15 requests.
+The original 15-request rule failed to recover external F. Exploratory consensus
+at five requests preserved N, S and V, with gains in three sources. Review is
+available offline through `--active-budget` and `--active-consensus`.
+All 237 tests passed with one Dash plugin warning. The locked environment
+passed 218 tests and skipped 19 optional tests. The patient audit, Ruff and
+asset verification passed. Production remains unchanged.

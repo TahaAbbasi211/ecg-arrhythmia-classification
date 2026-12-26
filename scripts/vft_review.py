@@ -32,7 +32,13 @@ def compare(
     multilead=None,
     group_dro=None,
     few_shot=None,
+    active_budget=None,
+    active_consensus=False,
 ):
+    if active_consensus and active_budget is None:
+        raise ValueError("Consensus requires an active review budget")
+    if active_budget is not None and few_shot is None:
+        raise ValueError("Active review requires the few-shot encoders")
     if few_shot is not None and group_dro is None:
         raise ValueError("Few-shot review requires Group DRO")
     if group_dro is not None and multilead is None:
@@ -250,16 +256,43 @@ def compare(
     parent = recovered(previous, local["confirmed"])
     stop = len(peaks) // 5
     begin = min(len(peaks), stop + 3)
-    labels = annotations(peaks[:stop], reviewed, usable[:stop])
-    requested = set(review_ids(parent[:stop], usable[:stop]))
-    values = score_shots(features, parent, usable, labels, begin, encoders)[5]
-    accepted = set(select(values, cfg["rule"]))
+    pending = None
+    if active_budget is not None:
+        from scripts.al_study import init_review, load, rank
+        from src.active_review import (
+            INTERMEDIATE,
+            choose,
+            consensus,
+            features as score_active,
+            review_sequence,
+        )
+        from src.shot_encoder import embed
+
+        protocol, models = load()
+        z = {k: embed(*model, features) for k, model in encoders.items()}
+        pool = init_review(features, z, parent, usable, rank(features[:stop], models))
+        pending = review_sequence(pool, peaks[:stop], reviewed, active_budget)
+        requested = set() if pending is None else {pending}
+        accepted = set()
+        if pending is None:
+            inputs = pool, features, z, parent, usable, begin
+            values = score_active(*inputs, exemplar=active_consensus)
+            rule = protocol["rule"]
+            if active_consensus:
+                values = consensus(values, score_active(*inputs, semi=False, exemplar=True))
+                rule = INTERMEDIATE
+            accepted.update(choose(values, rule))
+    else:
+        labels = annotations(peaks[:stop], reviewed, usable[:stop])
+        requested = set(review_ids(parent[:stop], usable[:stop]))
+        values = score_shots(features, parent, usable, labels, begin, encoders)[5]
+        accepted = set(select(values, cfg["rule"]))
     return [
         row
         + (
             "support" if i < stop else "gap" if i < begin else "query",
             int(i in requested),
-            ("F" if i in accepted else row[36]) if i >= begin else None,
+            ("F" if i in accepted else row[36]) if i >= begin and pending is None else None,
         )
         for i, row in enumerate(rows)
     ]
@@ -307,8 +340,21 @@ if __name__ == "__main__":
     parser.add_argument(
         "--support", type=Path, help="CSV of verified early peak_360hz,label pairs for one recording"
     )
+    parser.add_argument(
+        "--active-budget",
+        type=int,
+        choices=(5, 10, 15),
+        help="Request one early peak at a time and replay --support in review order",
+    )
+    parser.add_argument(
+        "--active-consensus",
+        action="store_true",
+        help="Use exploratory matched F templates with verified-only agreement",
+    )
     args = parser.parse_args()
-    if args.support is not None:
+    if args.active_consensus and args.active_budget is None:
+        parser.error("--active-consensus requires --active-budget")
+    if args.support is not None or args.active_budget is not None:
         args.few_shot = True
     if args.few_shot:
         args.group_dro = True
@@ -404,7 +450,10 @@ if __name__ == "__main__":
                     parser.error("Expected peak_360hz,label columns")
                 verified = [(int(r["peak_360hz"]), r["label"]) for r in reader]
         few_shot = verified, load_shots()
-        headers.extend(["shot_partition", "request_review", "few_shot"])
+        decision = "active_decision" if args.active_budget is not None else "few_shot"
+        if args.active_consensus:
+            decision = "active_consensus"
+        headers.extend(["shot_partition", "request_review", decision])
     rows = compare(
         frame[args.column].to_numpy(dtype=float),
         args.fs,
@@ -419,6 +468,8 @@ if __name__ == "__main__":
         multilead,
         group_dro,
         few_shot,
+        args.active_budget,
+        args.active_consensus,
     )
     with args.output.open("x", encoding="utf-8", newline="") as stream:
         writer = csv.writer(stream)
