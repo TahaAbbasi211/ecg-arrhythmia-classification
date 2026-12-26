@@ -91,3 +91,7 @@ All 164 tests passed with one Dash plugin warning. The locked environment passed
 The [contrastive study](../research/vf_contrast.md) lowered combined V/F errors on both target cohorts while preserving N and S for every unit. The prior hybrid remained ahead on strict DS2 and European ST-T. Keep deployment unchanged. Use the optional `--contrastive` flag in the research CSV tool to compare decisions.
 
 The full suite passed 171 tests with one Dash plugin warning. The locked environment passed 162 with nine optional skips. Ruff and deployed asset verification passed. The sample retained all original columns. Portable checks covered 7,675 events and 1,599 eligible scores per seed.
+
+## Mixture of experts
+
+The [V/F mixture](../research/vf_moe.md) produced 70, 169, 28 and 1,633 pair errors on strict DS2, European ST-T, SVDB and long-term ECG. Every original five-class N and S call was preserved. The CSV tool supports `--moe`. Portable checks covered 5,786 events and 63 disputed scores. All 176 tests passed with one Dash plugin warning. The locked environment passed 167 with nine optional skips. Ruff and deployed assets passed verification.

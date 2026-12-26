@@ -49,3 +49,7 @@ Both secondary tree models met the pooled checks on EDB. RR alone had the highes
 ## Contrastive V/F training with hard negatives and patient adaptation
 
 [Protocol and results](../research/vf_contrast.md). Commit `687c686` froze two seeds, three ablations and agreement thresholds after four patient-held-out development folds. Of 54 development patients, 47 supplied training pairs. SVDB errors fell to 28 from 53 for the prior hybrid and 31 for five-class. Long-term ECG errors fell to 1,638 from 2,236 and 1,657 respectively. Both intervals against five-class included zero. Hard-negative mining helped most in the single-seed comparisons. Seed variation on long-term ECG and regressions against the prior hybrid on strict DS2 and European ST-T limit generalization. N and S were unchanged. No post-replay tuning or deployment change.
+
+## Mixture of V/F experts
+
+[Protocol and results](../research/vf_moe.md). Commit `082ca06` froze a two-way gate based on 256 patient-weighted logistic fits. Of 110 development disagreements, 88 had a matched V or F reference. Strict DS2 and European ST-T recovered part of the gap between the contrastive model and the Transformer. SVDB tied the contrastive model. Long-term ECG had five fewer pair errors but seven more F labeled V. The deterministic low-rate guard drove protection on 128 Hz data. The rate-only control beat the mixture on both higher-rate cohorts. No production change.

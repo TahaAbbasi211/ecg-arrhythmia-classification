@@ -18,7 +18,9 @@ from src.vf_guard import design
 from src.vft_decision import blend
 
 
-def compare(signal, fs, bundle, tree, contrastive=None):
+def compare(signal, fs, bundle, tree, contrastive=None, gate=None):
+    if gate is not None and contrastive is None:
+        raise ValueError("Both experts are required")
     out = analyze_portable(signal, fs, load_model())
     peaks = out["peaks"]
     if not len(peaks):
@@ -54,7 +56,31 @@ def compare(signal, fs, bundle, tree, contrastive=None):
     decision = labels[contrastive[0]["primary"]]
     weight = contrastive[0]["rule"][2]
     a, c = [dict(zip(ids, blend(pair[k], vf[ids], weight), strict=True)) for k in ("full", "replicate")]
-    return [row + ("NSVFX"[decision[i]], a.get(i), c.get(i)) for i, row in enumerate(rows)]
+    rows = [row + ("NSVFX"[decision[i]], a.get(i), c.get(i)) for i, row in enumerate(rows)]
+    if gate is None:
+        return rows
+    from src.vf_moe import inputs, route
+
+    block = inputs(
+        vf[ids], scores["sequence"], scores["replicate"], pair["full"], pair["replicate"], gate["rules"]
+    )
+    np.testing.assert_array_equal(block["hybrid"], pred[primary][ids])
+    np.testing.assert_array_equal(block["c"], decision[ids])
+    variants, details = route(block, fs, gate)
+    labels = pred["reference"].copy()
+    labels[ids] = variants["moe"]
+    sources = dict(zip(ids, details["source"], strict=True))
+    quartiles = dict(
+        zip(
+            ids[details["disputed"]],
+            zip(details["low"], details["median"], details["high"], strict=True),
+            strict=True,
+        )
+    )
+    return [
+        row + ("NSVFX"[labels[i]], sources.get(i, "fixed"), *quartiles.get(i, (None, None, None)))
+        for i, row in enumerate(rows)
+    ]
 
 
 if __name__ == "__main__":
@@ -66,6 +92,9 @@ if __name__ == "__main__":
     parser.add_argument(
         "--contrastive", action="store_true", help="Append agreement label and both F scores"
     )
+    parser.add_argument(
+        "--moe", action="store_true", help="Include both experts, routing and F support quartiles"
+    )
     args = parser.parse_args()
     frame = read_signal_frame(decode_uploaded(args.input.read_bytes()))
     if args.column not in frame:
@@ -73,13 +102,19 @@ if __name__ == "__main__":
     torch.set_num_threads(1)
     headers = ["peak_360hz", "production", "five_class", "cnn", "hybrid", "hybrid_F_score"]
     contrastive = None
-    if args.contrastive:
+    gate = None
+    if args.contrastive or args.moe:
         from scripts.vfc_evaluate import load as contrast_load
 
         contrastive = contrast_load()
         headers.extend(["contrastive", "F_score_42", "F_score_73"])
+    if args.moe:
+        from scripts.vfm_evaluate import load_gate
+
+        gate = load_gate()
+        headers.extend(["moe", "route", "gate_F_q25", "gate_F_q50", "gate_F_q75"])
     rows = compare(
-        frame[args.column].to_numpy(dtype=float), args.fs, load(), load_parent()[1], contrastive
+        frame[args.column].to_numpy(dtype=float), args.fs, load(), load_parent()[1], contrastive, gate
     )
     with args.output.open("x", encoding="utf-8", newline="") as stream:
         writer = csv.writer(stream)
@@ -91,5 +126,7 @@ if __name__ == "__main__":
         sum(r[2] != r[4] for r in rows),
         "hybrid changes. Research only.",
     )
-    if args.contrastive:
+    if contrastive is not None:
         print(sum(r[2] != r[6] for r in rows), "contrastive changes from five-class labels.")
+    if gate is not None:
+        print(sum(r[2] != r[9] for r in rows), "mixture changes from five-class labels.")
