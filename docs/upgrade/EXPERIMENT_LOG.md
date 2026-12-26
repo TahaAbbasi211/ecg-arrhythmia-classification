@@ -41,3 +41,7 @@ Both secondary tree models met the pooled checks on EDB. RR alone had the highes
 ## QRS morphology and hard negatives for F
 
 [Protocol and results](../research/fusion.md). Locked the geometric mean of two QRS specialists and the secondary S rule in `a06ee23`. F1 improved on strict DS2, SVDB and EDB but fell from 38.62% to 11.90% on LTDB. The negative control had 40 false flags. The extra S rule corrected only matched N across all five retrospective comparisons. The tie correction for a two-beat template left all model scores unchanged. No retuning or production change.
+
+## Patient-held-out 1D CNN and Transformer
+
+[Protocol, comparison and reproduction](../research/vf_sequence.md). Commit `6299e73` froze two Transformer runs, their average and a CNN control after four patient-held-out folds. Hybrid pair errors changed from 82 to 66 on strict DS2, 196 to 156 on European ST-T, 31 to 53 on SVDB and 1,657 to 2,236 on long-term ECG. False F labels rose from 427 to 475 on the AF negative control. The gains were concentrated in patients 213 and e0605. N and S predictions remained identical to the five-class reference. No post-replay tuning or deployment change.

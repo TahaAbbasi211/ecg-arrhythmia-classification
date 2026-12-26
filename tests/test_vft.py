@@ -87,3 +87,34 @@ def test_training_rejects_context_across_folds():
             True,
             42,
         )
+
+
+def test_replay_preserves_n_and_s_in_each_unit_and_reconstructs_all_models():
+    import json
+    from scripts.vft_report import NAMES, audit
+    from src.research import REPORT
+
+    freeze = json.loads((REPORT / "vft-frozen.json").read_text())
+    assert set(NAMES) == set(freeze["retrospective"])
+    for db in NAMES:
+        replay = json.loads((REPORT / f"vft-{db}.json").read_text())
+        assert replay["primary"] == freeze["primary"]
+        assert set(replay["models"]) == set(freeze["rules"]) | {"cnn_same_rule", "unanimous"}
+        result = audit(replay)
+        for k in "NS":
+            assert result["reference"][k] == result["primary"][k]
+
+
+def test_development_folds_hold_out_each_patient_exactly_once():
+    import json
+    from src.research import REPORT
+
+    for name in ("cnn", "sequence", "replicate"):
+        folds = json.loads((REPORT / f"vft-{name}.json").read_text())["folds"]
+        subjects = set(folds[-1]["train"])
+        held_out = []
+        for fold in folds[:-1]:
+            assert set(fold["train"]).isdisjoint(fold["test"])
+            assert set(fold["train"]).union(fold["test"]) == subjects
+            held_out.extend(fold["test"])
+        assert sorted(held_out) == sorted(subjects)

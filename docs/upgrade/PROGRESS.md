@@ -79,3 +79,9 @@ All 146 tests passed with one Dash plugin warning. The locked environment passed
 [Retrospective results](../research/fusion.md) cover three binary specialists and a two-model combination. The secondary rule added 1,036 correct S to N changes beyond the prior multiclass screen. F review regressed on long-term ECG. Keep the existing deployment and use the research CSV only for review.
 
 The full suite passed 156 tests with one Dash plugin warning. The locked environment passed 154 with two optional skips. Ruff and the deployed asset check passed. The sample produced 73 events without fusion flags. Paired portable checks covered 6,245 classified beats.
+
+## V and F sequence classification
+
+The [hybrid study](../research/vf_sequence.md) preserved every five-class N and S decision. Combined errors declined on strict DS2 and European ST-T but increased on SVDB and long-term ECG. Retain the current production assets. Trained checkpoints and the sample CSV remain local.
+
+All 164 tests passed with one Dash plugin warning. The locked environment passed 159 with five optional skips. Ruff and deployed asset verification passed. The portable and cached paths agreed across 16,308 classified events in three recordings.
