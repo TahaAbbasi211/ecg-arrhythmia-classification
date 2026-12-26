@@ -10,7 +10,7 @@ from urllib.request import urlopen
 import wfdb
 
 ROOT = Path(tempfile.gettempdir()) / "biovanta-mlf"
-SOURCES = ("ltstdb", "sddb", "ahadb")
+SOURCES = ("ltstdb", "sddb", "ahadb", "stdb", "ltafdb")
 
 
 def fetch(db, name, digest=None):

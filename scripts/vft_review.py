@@ -35,7 +35,10 @@ def compare(
     active_budget=None,
     active_consensus=False,
     adaptive_budget=False,
+    export_inputs=False,
 ):
+    if export_inputs and group_dro is None:
+        raise ValueError("Two-lead inputs require the complete research comparator")
     if adaptive_budget and (few_shot is None or active_budget is not None or active_consensus):
         raise ValueError("Adaptive review requires encoders and a separate review sequence")
     if active_consensus and active_budget is None:
@@ -206,11 +209,11 @@ def compare(
     from src.portable import SignalError
 
     other, models = multilead
-    if np.shape(other) != np.shape(signal):
+    if np.shape(other) != np.shape(signal) and not (export_inputs and other is None):
         raise ValueError("Provide two synchronized ECG channels")
     prior = recovered(outcome, followup["combined"])
     try:
-        second = secondary(other, fs, peaks)
+        second = secondary(other, fs, peaks) if other is not None else None
     except SignalError:
         second = None
     changes, low, valid = dual(b, second, qrs, prior, fs, models)
@@ -234,11 +237,13 @@ def compare(
     previous = recovered(prior, changes["fusion"])
     features = np.zeros((len(previous), 278), np.float32)
     usable = np.zeros(len(previous), bool)
-    if second is not None and (fs >= 180 or few_shot is not None):
+    if second is not None and (fs >= 180 or few_shot is not None or export_inputs):
         features = encode(*inputs(b, second, qrs))
         usable = reliable(b, second)
     m, score, eligible = score_groups(features, previous, usable, low, fs, group_dro)
     local = supported(previous, features, score, m)
+    if export_inputs:
+        return peaks, features, recovered(previous, local["confirmed"]), usable
     paired = morphology(previous, features, usable, score, m)
     rows = [
         r
