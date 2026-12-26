@@ -31,7 +31,10 @@ def compare(
     recovery=None,
     multilead=None,
     group_dro=None,
+    few_shot=None,
 ):
+    if few_shot is not None and group_dro is None:
+        raise ValueError("Few-shot review requires Group DRO")
     if group_dro is not None and multilead is None:
         raise ValueError("Group DRO requires two synchronized channels")
     if multilead is not None and recovery is None:
@@ -222,13 +225,13 @@ def compare(
     previous = recovered(prior, changes["fusion"])
     features = np.zeros((len(previous), 278), np.float32)
     usable = np.zeros(len(previous), bool)
-    if second is not None and fs >= 180:
+    if second is not None and (fs >= 180 or few_shot is not None):
         features = encode(*inputs(b, second, qrs))
         usable = reliable(b, second)
     m, score, eligible = score_groups(features, previous, usable, low, fs, group_dro)
     local = supported(previous, features, score, m)
     paired = morphology(previous, features, usable, score, m)
-    return [
+    rows = [
         r
         + tuple(
             "F" if mask[i] else r[32]
@@ -236,6 +239,29 @@ def compare(
         )
         + (float(score[i]) if eligible[i] else None,)
         for i, r in enumerate(rows)
+    ]
+
+    if few_shot is None:
+        return rows
+    from scripts.shot_study import infer as score_shots
+    from src.shot_policy import annotations, review_ids, select
+
+    reviewed, (cfg, encoders) = few_shot
+    parent = recovered(previous, local["confirmed"])
+    stop = len(peaks) // 5
+    begin = min(len(peaks), stop + 3)
+    labels = annotations(peaks[:stop], reviewed, usable[:stop])
+    requested = set(review_ids(parent[:stop], usable[:stop]))
+    values = score_shots(features, parent, usable, labels, begin, encoders)[5]
+    accepted = set(select(values, cfg["rule"]))
+    return [
+        row
+        + (
+            "support" if i < stop else "gap" if i < begin else "query",
+            int(i in requested),
+            ("F" if i in accepted else row[36]) if i >= begin else None,
+        )
+        for i, row in enumerate(rows)
     ]
 
 
@@ -273,7 +299,19 @@ if __name__ == "__main__":
         action="store_true",
         help="Include frozen and exploratory two-lead Group DRO results",
     )
+    parser.add_argument(
+        "--few-shot",
+        action="store_true",
+        help="Flag up to 15 early review candidates and show query labels",
+    )
+    parser.add_argument(
+        "--support", type=Path, help="CSV of verified early peak_360hz,label pairs for one recording"
+    )
     args = parser.parse_args()
+    if args.support is not None:
+        args.few_shot = True
+    if args.few_shot:
+        args.group_dro = True
     if args.group_dro and args.second_column is None:
         parser.error("--group-dro requires --second-column")
     if args.second_column is not None:
@@ -354,6 +392,19 @@ if __name__ == "__main__":
                 "group_dro_F_score",
             ]
         )
+    few_shot = None
+    if args.few_shot:
+        from scripts.shot_study import load as load_shots
+
+        verified = []
+        if args.support is not None:
+            with args.support.open(encoding="utf-8-sig", newline="") as stream:
+                reader = csv.DictReader(stream)
+                if reader.fieldnames != ["peak_360hz", "label"]:
+                    parser.error("Expected peak_360hz,label columns")
+                verified = [(int(r["peak_360hz"]), r["label"]) for r in reader]
+        few_shot = verified, load_shots()
+        headers.extend(["shot_partition", "request_review", "few_shot"])
     rows = compare(
         frame[args.column].to_numpy(dtype=float),
         args.fs,
@@ -367,6 +418,7 @@ if __name__ == "__main__":
         recovery,
         multilead,
         group_dro,
+        few_shot,
     )
     with args.output.open("x", encoding="utf-8", newline="") as stream:
         writer = csv.writer(stream)

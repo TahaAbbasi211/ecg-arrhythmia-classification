@@ -90,3 +90,53 @@ def variants(values, rule):
     out["shape_only"] = select(five, (-1, -1, *rule[2:]))
     out["ranking_only"] = select(five, (-1, -1, -1, -1))
     return out
+
+
+def review_ids(prior, valid):
+    """Choose at most 15 detections before any annotations are read."""
+    if prior.ndim != 1 or valid.shape != prior.shape or valid.dtype != bool:
+        raise ValueError("Invalid review candidates")
+    chosen = []
+    for label, budget in ((3, 8), (2, 3), (0, 4)):
+        ix = np.flatnonzero(valid & (prior == label))
+        if len(ix):
+            chosen.extend(ix[np.linspace(0, len(ix) - 1, min(len(ix), budget), dtype=int)])
+    return np.sort(np.array(chosen, int))
+
+
+def exploratory(values, rule):
+    five = values[5]
+    mixed = dict(five)
+    # Agreement of the supervised projection with at least one episodic encoder.
+    votes = []
+    for name in ("meta", "replicate", "exclude", "exclude73"):
+        votes.append((five[name] >= rule[0]) & (five[name + "_margin"] >= rule[1]))
+    mixed["consensus"] = five["supervised"]
+    mixed["consensus_margin"] = np.where(np.any(votes, axis=0), five["supervised_margin"], -2.0)
+    return dict(
+        budget=select(values["budget"], rule),
+        budget_no_208=select(values["budget"], rule, "independent"),
+        pseudo=select(values["pseudo"], rule),
+        agreement=select(mixed, rule, "consensus"),
+        cap_10=select(five, rule, cap=10),
+        cap_30=select(five, rule, cap=30),
+    )
+
+
+def annotations(peaks, reviewed, valid):
+    """Align at most 15 explicit annotations to this recording's early detections."""
+    if len(reviewed) > 15 or len(peaks) != len(valid) or np.any(np.diff(peaks) <= 0):
+        raise ValueError("Invalid annotation budget or timeline")
+    labels = np.full(len(peaks), -1, int)
+    for t, label in reviewed:
+        i = np.searchsorted(peaks, t)
+        if (
+            i >= len(peaks)
+            or peaks[i] != t
+            or not valid[i]
+            or labels[i] != -1
+            or label not in tuple("NSVFQX")
+        ):
+            raise ValueError("Invalid, duplicated or out-of-prefix annotation")
+        labels[i] = "NSVFQX".index(label)
+    return labels

@@ -12,7 +12,7 @@ from scripts.mlf_freeze import report
 from scripts.verify_assets import digest
 from src.research import REPORT, RUN, save
 from src.shot_encoder import restore, embed
-from src.shot_policy import NAMES, evidence, variants, select
+from src.shot_policy import NAMES, evidence, variants, select, review_ids, exploratory
 
 GRID = (
     (0.4, 0.6, 0.75, 0.85, 0.9),
@@ -37,15 +37,25 @@ def load():
     return cfg, models
 
 
-def infer(x, prior, valid, labels, begin, models, index=None):
+def infer(x, prior, valid, labels, begin, models, index=None, followup=False):
     if index is None:
         z = {k: embed(*model, x) for k, model in models.items()}
     else:
         z = {k: model[index] for k, model in models.items()}
-    return {k: evidence(x, z, prior, valid, labels, begin, k) for k in (1, 3, 5)}
+    values = {k: evidence(x, z, prior, valid, labels, begin, k) for k in (1, 3, 5)}
+
+    if followup:
+        stop = len(labels)
+        ids = review_ids(prior[:stop], valid[:stop])
+        sparse = np.full(stop, -1, int)
+        sparse[ids] = labels[ids]
+        values["budget"] = evidence(x, z, prior, valid, sparse, begin)
+        values["pseudo"] = evidence(x, z, prior, valid, prior[:stop], begin)
+        values["requested"] = len(ids)
+    return values
 
 
-def collect(db, models):
+def collect(db, models, followup=False):
     directory = OUT / db
     arms = {}
     for row in json.loads((directory / "index.json").read_text()):
@@ -66,10 +76,17 @@ def collect(db, models):
                 begin,
                 models,
                 b["index"] if db == "development" else None,
+                followup,
             )
             meta = dict(
                 n=len(y), stop=stop, begin=begin, shots=evidence_by_k[5]["nshots"], removed=b["removed"]
             )
+            if followup:
+                meta.update(
+                    requested=evidence_by_k["requested"],
+                    budget_shots=evidence_by_k["budget"]["nshots"],
+                    pseudo_shots=evidence_by_k["pseudo"]["nshots"],
+                )
             arms.setdefault(row["arm"], []).append((row["patient"], b["cm"], meta, evidence_by_k, y, p))
     return arms
 
@@ -93,7 +110,7 @@ def choose(rows):
     return max(options)[-1], len(options)
 
 
-def evaluate(rows, rule):
+def evaluate(rows, rule, followup=False):
     switches = {}
     ignored = {}
     units = []
@@ -101,7 +118,7 @@ def evaluate(rows, rule):
     for key, _, meta, values, y, p in rows:
         units.append(key)
         details.append(meta)
-        for k, ids in variants(values, rule).items():
+        for k, ids in (exploratory if followup else variants)(values, rule).items():
             if len(np.unique(ids)) != len(ids) or (ids < meta["begin"]).any() or p[ids].any():
                 raise ValueError("Invalid intervention")
             counts = np.bincount(y[ids], minlength=6)
@@ -109,7 +126,12 @@ def evaluate(rows, rule):
             counts[4] = 0
             switches.setdefault(k, []).append(counts)
     cm = np.stack([r[1] for r in rows])
-    out = report(units, cm, {k: np.stack(v) for k, v in switches.items()}, primary=PRIMARY)
+    out = report(
+        units,
+        cm,
+        {k: np.stack(v) for k, v in switches.items()},
+        primary="budget" if followup else PRIMARY,
+    )
     out.update(details=details, ignored=ignored)
     return out
 
@@ -146,6 +168,20 @@ def freeze():
     )
 
 
+def follow(db):
+    cfg, models = load()
+    if digest(OUT / db / "index.json") != cfg["cohorts"][db]:
+        raise ValueError("Invalid source")
+    if db == "development":
+        models = {k: np.load(CACHE / f"shot-{k}.npy", mmap_mode="r") for k in NAMES}
+    out = {}
+    for arm, rows in collect(db, models, True).items():
+        result = evaluate(rows, cfg["rule"], True)
+        print(db, arm, result["models"]["budget"]["by_truth"], flush=True)
+        out[arm] = result
+    save(REPORT / f"shot-follow-{db}.json", out)
+
+
 def replay(db):
     cfg, models = load()
     if db not in SOURCES or cfg["cohorts"][db] != digest(OUT / db / "index.json"):
@@ -162,8 +198,17 @@ def replay(db):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("sources", nargs="+", choices=("freeze", *SOURCES))
+    parser.add_argument("sources", nargs="+", choices=("freeze", "development", *SOURCES))
+    parser.add_argument("--followup", action="store_true")
+    args = parser.parse_args()
     torch.set_num_threads(1)
     with threadpool_limits(1):
-        for db in parser.parse_args().sources:
-            freeze() if db == "freeze" else replay(db)
+        for db in args.sources:
+            if db == "freeze" and not args.followup:
+                freeze()
+            elif args.followup and db != "freeze":
+                follow(db)
+            elif db in SOURCES:
+                replay(db)
+            else:
+                parser.error("Use --followup for development, or freeze for primary development")
