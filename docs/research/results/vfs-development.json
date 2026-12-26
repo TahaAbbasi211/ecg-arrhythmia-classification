@@ -1,0 +1,1050 @@
+{
+  "diagnostics": {
+    "full": {
+      "AP": 0.3396574288587549,
+      "identity": 0.510551948051948,
+      "transfer": {
+        "mitdb": 0.638808719625784,
+        "incartdb": 0.21511794773266724
+      }
+    },
+    "replicate": {
+      "AP": 0.45602739402197806,
+      "identity": 0.5008116883116883,
+      "transfer": {
+        "mitdb": 0.49554982330329034,
+        "incartdb": 0.2669700103426985
+      }
+    },
+    "tri_align": {
+      "AP": 0.11458620277077801,
+      "identity": 0.3573593073593073,
+      "transfer": {
+        "mitdb": 0.4150829751157649,
+        "incartdb": 0.15630449939324062
+      }
+    },
+    "tri_align73": {
+      "AP": 0.2848480517907948,
+      "identity": 0.3742694805194805,
+      "transfer": {
+        "mitdb": 0.47463885817743734,
+        "incartdb": 0.17471957505060637
+      }
+    },
+    "tri_full": {
+      "AP": 0.09950207864995454,
+      "identity": 0.4835227272727273,
+      "transfer": {
+        "mitdb": 0.4974367291545902,
+        "incartdb": 0.20269131994284328
+      }
+    },
+    "tri_replicate": {
+      "AP": 0.1684490925041103,
+      "identity": 0.41304112554112554,
+      "transfer": {
+        "mitdb": 0.45554786327164803,
+        "incartdb": 0.1805437888846434
+      }
+    },
+    "tri_scratch": {
+      "AP": 0.14965309601294308,
+      "identity": 0.49293831168831165,
+      "transfer": {
+        "mitdb": 0.48397913165875733,
+        "incartdb": 0.20699603970372554
+      }
+    },
+    "tri_ssl_only": {
+      "AP": 0.07729215717223638,
+      "identity": 0.5002164502164502,
+      "transfer": {
+        "mitdb": 0.5203465930155005,
+        "incartdb": 0.17780725700055802
+      }
+    },
+    "tri_adversary_only": {
+      "AP": 0.22465190540967298,
+      "identity": 0.4646915584415584,
+      "transfer": {
+        "mitdb": 0.5612936535346963,
+        "incartdb": 0.17812008870449927
+      }
+    },
+    "scratch": {
+      "AP": 0.3686430342684962,
+      "identity": 0.44732142857142854,
+      "transfer": {
+        "mitdb": 0.6891948926326333,
+        "incartdb": 0.2927777518247992
+      }
+    },
+    "ssl_only": {
+      "AP": 0.4486776512236285,
+      "identity": 0.5033549783549784,
+      "transfer": {
+        "mitdb": 0.5694769971883002,
+        "incartdb": 0.2668690099730522
+      }
+    },
+    "adversary_only": {
+      "AP": 0.38930821835258106,
+      "identity": 0.4946699134199134,
+      "transfer": {
+        "mitdb": 0.5421227406628679,
+        "incartdb": 0.20589758765197724
+      }
+    }
+  },
+  "scenarios": {
+    "pooled": {
+      "reference": {
+        "N": {
+          "precision": 0.9917352456496651,
+          "recall": 0.9862234517044031,
+          "f1": 0.9889716690746906,
+          "support": 199542,
+          "predicted": 198433
+        },
+        "S": {
+          "precision": 0.6839752407152683,
+          "recall": 0.6849173553719008,
+          "f1": 0.6844459738472126,
+          "support": 2904,
+          "predicted": 2908
+        },
+        "V": {
+          "precision": 0.9046563192904656,
+          "recall": 0.9256753917902609,
+          "f1": 0.9150451666493614,
+          "support": 23801,
+          "predicted": 24354
+        },
+        "F": {
+          "precision": 0.24316109422492402,
+          "recall": 0.12618296529968454,
+          "f1": 0.16614745586708204,
+          "support": 634,
+          "predicted": 329
+        },
+        "V_to_F": 139,
+        "F_to_V": 283,
+        "confusions": 422
+      },
+      "models": {
+        "review": {
+          "F": {
+            "precision": 0.25396825396825395,
+            "recall": 0.12618296529968454,
+            "f1": 0.16859852476290832,
+            "support": 634,
+            "predicted": 315
+          },
+          "review": 14,
+          "lost": 0,
+          "false_alerts_removed": 14,
+          "by_truth": [
+            11,
+            0,
+            3,
+            0,
+            0,
+            0
+          ]
+        },
+        "binary_only": {
+          "F": {
+            "precision": 0.2397003745318352,
+            "recall": 0.10094637223974763,
+            "f1": 0.14206437291897892,
+            "support": 634,
+            "predicted": 267
+          },
+          "review": 62,
+          "lost": 16,
+          "false_alerts_removed": 46,
+          "by_truth": [
+            18,
+            0,
+            28,
+            16,
+            0,
+            0
+          ]
+        },
+        "background_only": {
+          "F": {
+            "precision": 0.2578125,
+            "recall": 0.10410094637223975,
+            "f1": 0.14831460674157304,
+            "support": 634,
+            "predicted": 256
+          },
+          "review": 73,
+          "lost": 14,
+          "false_alerts_removed": 59,
+          "by_truth": [
+            50,
+            0,
+            9,
+            14,
+            0,
+            0
+          ]
+        },
+        "no_alignment": {
+          "F": {
+            "precision": 0.25396825396825395,
+            "recall": 0.12618296529968454,
+            "f1": 0.16859852476290832,
+            "support": 634,
+            "predicted": 315
+          },
+          "review": 14,
+          "lost": 0,
+          "false_alerts_removed": 14,
+          "by_truth": [
+            11,
+            0,
+            3,
+            0,
+            0,
+            0
+          ]
+        },
+        "scratch": {
+          "F": {
+            "precision": 0.25161290322580643,
+            "recall": 0.12302839116719243,
+            "f1": 0.1652542372881356,
+            "support": 634,
+            "predicted": 310
+          },
+          "review": 19,
+          "lost": 2,
+          "false_alerts_removed": 17,
+          "by_truth": [
+            16,
+            0,
+            1,
+            2,
+            0,
+            0
+          ]
+        },
+        "ssl_only": {
+          "F": {
+            "precision": 0.24358974358974358,
+            "recall": 0.11987381703470032,
+            "f1": 0.160676532769556,
+            "support": 634,
+            "predicted": 312
+          },
+          "review": 17,
+          "lost": 4,
+          "false_alerts_removed": 13,
+          "by_truth": [
+            11,
+            0,
+            2,
+            4,
+            0,
+            0
+          ]
+        },
+        "adversary_only": {
+          "F": {
+            "precision": 0.250814332247557,
+            "recall": 0.12145110410094637,
+            "f1": 0.1636556854410202,
+            "support": 634,
+            "predicted": 307
+          },
+          "review": 22,
+          "lost": 3,
+          "false_alerts_removed": 19,
+          "by_truth": [
+            19,
+            0,
+            0,
+            3,
+            0,
+            0
+          ]
+        },
+        "full": {
+          "F": {
+            "precision": 0.25559105431309903,
+            "recall": 0.12618296529968454,
+            "f1": 0.1689545934530095,
+            "support": 634,
+            "predicted": 313
+          },
+          "review": 16,
+          "lost": 0,
+          "false_alerts_removed": 16,
+          "by_truth": [
+            13,
+            0,
+            3,
+            0,
+            0,
+            0
+          ]
+        },
+        "replicate": {
+          "F": {
+            "precision": 0.25,
+            "recall": 0.12145110410094637,
+            "f1": 0.16348195329087048,
+            "support": 634,
+            "predicted": 308
+          },
+          "review": 21,
+          "lost": 3,
+          "false_alerts_removed": 18,
+          "by_truth": [
+            15,
+            0,
+            3,
+            3,
+            0,
+            0
+          ]
+        },
+        "all_rates": {
+          "F": {
+            "precision": 0.25396825396825395,
+            "recall": 0.12618296529968454,
+            "f1": 0.16859852476290832,
+            "support": 634,
+            "predicted": 315
+          },
+          "review": 14,
+          "lost": 0,
+          "false_alerts_removed": 14,
+          "by_truth": [
+            11,
+            0,
+            3,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "without_208": {
+      "reference": {
+        "N": {
+          "precision": 0.992491065028292,
+          "recall": 0.9861888500474854,
+          "f1": 0.9893299210703019,
+          "support": 197956,
+          "predicted": 196699
+        },
+        "S": {
+          "precision": 0.6842105263157895,
+          "recall": 0.6853893866299104,
+          "f1": 0.6847994491306594,
+          "support": 2902,
+          "predicted": 2907
+        },
+        "V": {
+          "precision": 0.9086866419134789,
+          "recall": 0.9227497917488711,
+          "f1": 0.91566422309717,
+          "support": 22809,
+          "predicted": 23162
+        },
+        "F": {
+          "precision": 0.2169811320754717,
+          "recall": 0.26436781609195403,
+          "f1": 0.23834196891191708,
+          "support": 261,
+          "predicted": 318
+        },
+        "V_to_F": 139,
+        "F_to_V": 83,
+        "confusions": 222
+      },
+      "models": {
+        "review": {
+          "F": {
+            "precision": 0.22697368421052633,
+            "recall": 0.26436781609195403,
+            "f1": 0.24424778761061947,
+            "support": 261,
+            "predicted": 304
+          },
+          "review": 14,
+          "lost": 0,
+          "false_alerts_removed": 14,
+          "by_truth": [
+            11,
+            0,
+            3,
+            0,
+            0,
+            0
+          ]
+        },
+        "binary_only": {
+          "F": {
+            "precision": 0.21011673151750973,
+            "recall": 0.20689655172413793,
+            "f1": 0.2084942084942085,
+            "support": 261,
+            "predicted": 257
+          },
+          "review": 61,
+          "lost": 15,
+          "false_alerts_removed": 46,
+          "by_truth": [
+            18,
+            0,
+            28,
+            15,
+            0,
+            0
+          ]
+        },
+        "background_only": {
+          "F": {
+            "precision": 0.22448979591836735,
+            "recall": 0.210727969348659,
+            "f1": 0.21739130434782608,
+            "support": 261,
+            "predicted": 245
+          },
+          "review": 73,
+          "lost": 14,
+          "false_alerts_removed": 59,
+          "by_truth": [
+            50,
+            0,
+            9,
+            14,
+            0,
+            0
+          ]
+        },
+        "no_alignment": {
+          "F": {
+            "precision": 0.22697368421052633,
+            "recall": 0.26436781609195403,
+            "f1": 0.24424778761061947,
+            "support": 261,
+            "predicted": 304
+          },
+          "review": 14,
+          "lost": 0,
+          "false_alerts_removed": 14,
+          "by_truth": [
+            11,
+            0,
+            3,
+            0,
+            0,
+            0
+          ]
+        },
+        "scratch": {
+          "F": {
+            "precision": 0.22666666666666666,
+            "recall": 0.26053639846743293,
+            "f1": 0.24242424242424243,
+            "support": 261,
+            "predicted": 300
+          },
+          "review": 18,
+          "lost": 1,
+          "false_alerts_removed": 17,
+          "by_truth": [
+            16,
+            0,
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        "ssl_only": {
+          "F": {
+            "precision": 0.2159468438538206,
+            "recall": 0.24904214559386972,
+            "f1": 0.2313167259786477,
+            "support": 261,
+            "predicted": 301
+          },
+          "review": 17,
+          "lost": 4,
+          "false_alerts_removed": 13,
+          "by_truth": [
+            11,
+            0,
+            2,
+            4,
+            0,
+            0
+          ]
+        },
+        "adversary_only": {
+          "F": {
+            "precision": 0.2255892255892256,
+            "recall": 0.2567049808429119,
+            "f1": 0.24014336917562723,
+            "support": 261,
+            "predicted": 297
+          },
+          "review": 21,
+          "lost": 2,
+          "false_alerts_removed": 19,
+          "by_truth": [
+            19,
+            0,
+            0,
+            2,
+            0,
+            0
+          ]
+        },
+        "full": {
+          "F": {
+            "precision": 0.22847682119205298,
+            "recall": 0.26436781609195403,
+            "f1": 0.24511545293072823,
+            "support": 261,
+            "predicted": 302
+          },
+          "review": 16,
+          "lost": 0,
+          "false_alerts_removed": 16,
+          "by_truth": [
+            13,
+            0,
+            3,
+            0,
+            0,
+            0
+          ]
+        },
+        "replicate": {
+          "F": {
+            "precision": 0.2222222222222222,
+            "recall": 0.25287356321839083,
+            "f1": 0.23655913978494625,
+            "support": 261,
+            "predicted": 297
+          },
+          "review": 21,
+          "lost": 3,
+          "false_alerts_removed": 18,
+          "by_truth": [
+            15,
+            0,
+            3,
+            3,
+            0,
+            0
+          ]
+        },
+        "all_rates": {
+          "F": {
+            "precision": 0.22697368421052633,
+            "recall": 0.26436781609195403,
+            "f1": 0.24424778761061947,
+            "support": 261,
+            "predicted": 304
+          },
+          "review": 14,
+          "lost": 0,
+          "false_alerts_removed": 14,
+          "by_truth": [
+            11,
+            0,
+            3,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "mitdb": {
+      "reference": {
+        "N": {
+          "precision": 0.9859913321367596,
+          "recall": 0.9821218331661797,
+          "f1": 0.9840527787486892,
+          "support": 45866,
+          "predicted": 45686
+        },
+        "S": {
+          "precision": 0.6344410876132931,
+          "recall": 0.4449152542372881,
+          "f1": 0.523038605230386,
+          "support": 944,
+          "predicted": 662
+        },
+        "V": {
+          "precision": 0.828986845141934,
+          "recall": 0.9482576557550159,
+          "f1": 0.8846201206747938,
+          "support": 3788,
+          "predicted": 4333
+        },
+        "F": {
+          "precision": 0.4583333333333333,
+          "recall": 0.05301204819277108,
+          "f1": 0.09503239740820735,
+          "support": 415,
+          "predicted": 48
+        },
+        "V_to_F": 9,
+        "F_to_V": 215,
+        "confusions": 224
+      },
+      "models": {
+        "review": {
+          "F": {
+            "precision": 0.4888888888888889,
+            "recall": 0.05301204819277108,
+            "f1": 0.09565217391304348,
+            "support": 415,
+            "predicted": 45
+          },
+          "review": 3,
+          "lost": 0,
+          "false_alerts_removed": 3,
+          "by_truth": [
+            3,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "binary_only": {
+          "F": {
+            "precision": 0.46511627906976744,
+            "recall": 0.04819277108433735,
+            "f1": 0.08733624454148471,
+            "support": 415,
+            "predicted": 43
+          },
+          "review": 5,
+          "lost": 2,
+          "false_alerts_removed": 3,
+          "by_truth": [
+            3,
+            0,
+            0,
+            2,
+            0,
+            0
+          ]
+        },
+        "background_only": {
+          "F": {
+            "precision": 0.6086956521739131,
+            "recall": 0.033734939759036145,
+            "f1": 0.0639269406392694,
+            "support": 415,
+            "predicted": 23
+          },
+          "review": 25,
+          "lost": 8,
+          "false_alerts_removed": 17,
+          "by_truth": [
+            13,
+            0,
+            4,
+            8,
+            0,
+            0
+          ]
+        },
+        "no_alignment": {
+          "F": {
+            "precision": 0.4782608695652174,
+            "recall": 0.05301204819277108,
+            "f1": 0.09544468546637744,
+            "support": 415,
+            "predicted": 46
+          },
+          "review": 2,
+          "lost": 0,
+          "false_alerts_removed": 2,
+          "by_truth": [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "scratch": {
+          "F": {
+            "precision": 0.5384615384615384,
+            "recall": 0.05060240963855422,
+            "f1": 0.09251101321585903,
+            "support": 415,
+            "predicted": 39
+          },
+          "review": 9,
+          "lost": 1,
+          "false_alerts_removed": 8,
+          "by_truth": [
+            8,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "ssl_only": {
+          "F": {
+            "precision": 0.4772727272727273,
+            "recall": 0.05060240963855422,
+            "f1": 0.0915032679738562,
+            "support": 415,
+            "predicted": 44
+          },
+          "review": 4,
+          "lost": 1,
+          "false_alerts_removed": 3,
+          "by_truth": [
+            3,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "adversary_only": {
+          "F": {
+            "precision": 0.5,
+            "recall": 0.04819277108433735,
+            "f1": 0.08791208791208792,
+            "support": 415,
+            "predicted": 40
+          },
+          "review": 8,
+          "lost": 2,
+          "false_alerts_removed": 6,
+          "by_truth": [
+            6,
+            0,
+            0,
+            2,
+            0,
+            0
+          ]
+        },
+        "full": {
+          "F": {
+            "precision": 0.4782608695652174,
+            "recall": 0.05301204819277108,
+            "f1": 0.09544468546637744,
+            "support": 415,
+            "predicted": 46
+          },
+          "review": 2,
+          "lost": 0,
+          "false_alerts_removed": 2,
+          "by_truth": [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "replicate": {
+          "F": {
+            "precision": 0.4888888888888889,
+            "recall": 0.05301204819277108,
+            "f1": 0.09565217391304348,
+            "support": 415,
+            "predicted": 45
+          },
+          "review": 3,
+          "lost": 0,
+          "false_alerts_removed": 3,
+          "by_truth": [
+            3,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "all_rates": {
+          "F": {
+            "precision": 0.4888888888888889,
+            "recall": 0.05301204819277108,
+            "f1": 0.09565217391304348,
+            "support": 415,
+            "predicted": 45
+          },
+          "review": 3,
+          "lost": 0,
+          "false_alerts_removed": 3,
+          "by_truth": [
+            3,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "incartdb": {
+      "reference": {
+        "N": {
+          "precision": 0.9934532265772814,
+          "recall": 0.9874476170644733,
+          "f1": 0.9904413180472745,
+          "support": 153676,
+          "predicted": 152747
+        },
+        "S": {
+          "precision": 0.6985752448797863,
+          "recall": 0.8005102040816326,
+          "f1": 0.746077032810271,
+          "support": 1960,
+          "predicted": 2246
+        },
+        "V": {
+          "precision": 0.9210329154387893,
+          "recall": 0.9214010892919602,
+          "f1": 0.9212169655792576,
+          "support": 20013,
+          "predicted": 20021
+        },
+        "F": {
+          "precision": 0.20640569395017794,
+          "recall": 0.2648401826484018,
+          "f1": 0.232,
+          "support": 219,
+          "predicted": 281
+        },
+        "V_to_F": 130,
+        "F_to_V": 68,
+        "confusions": 198
+      },
+      "models": {
+        "review": {
+          "F": {
+            "precision": 0.21481481481481482,
+            "recall": 0.2648401826484018,
+            "f1": 0.23721881390593047,
+            "support": 219,
+            "predicted": 270
+          },
+          "review": 11,
+          "lost": 0,
+          "false_alerts_removed": 11,
+          "by_truth": [
+            8,
+            0,
+            3,
+            0,
+            0,
+            0
+          ]
+        },
+        "binary_only": {
+          "F": {
+            "precision": 0.19642857142857142,
+            "recall": 0.2009132420091324,
+            "f1": 0.1986455981941309,
+            "support": 219,
+            "predicted": 224
+          },
+          "review": 57,
+          "lost": 14,
+          "false_alerts_removed": 43,
+          "by_truth": [
+            15,
+            0,
+            28,
+            14,
+            0,
+            0
+          ]
+        },
+        "background_only": {
+          "F": {
+            "precision": 0.22317596566523606,
+            "recall": 0.2374429223744292,
+            "f1": 0.23008849557522124,
+            "support": 219,
+            "predicted": 233
+          },
+          "review": 48,
+          "lost": 6,
+          "false_alerts_removed": 42,
+          "by_truth": [
+            37,
+            0,
+            5,
+            6,
+            0,
+            0
+          ]
+        },
+        "no_alignment": {
+          "F": {
+            "precision": 0.21561338289962825,
+            "recall": 0.2648401826484018,
+            "f1": 0.23770491803278687,
+            "support": 219,
+            "predicted": 269
+          },
+          "review": 12,
+          "lost": 0,
+          "false_alerts_removed": 12,
+          "by_truth": [
+            9,
+            0,
+            3,
+            0,
+            0,
+            0
+          ]
+        },
+        "scratch": {
+          "F": {
+            "precision": 0.21033210332103322,
+            "recall": 0.2602739726027397,
+            "f1": 0.23265306122448978,
+            "support": 219,
+            "predicted": 271
+          },
+          "review": 10,
+          "lost": 1,
+          "false_alerts_removed": 9,
+          "by_truth": [
+            8,
+            0,
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        "ssl_only": {
+          "F": {
+            "precision": 0.20522388059701493,
+            "recall": 0.2511415525114155,
+            "f1": 0.22587268993839835,
+            "support": 219,
+            "predicted": 268
+          },
+          "review": 13,
+          "lost": 3,
+          "false_alerts_removed": 10,
+          "by_truth": [
+            8,
+            0,
+            2,
+            3,
+            0,
+            0
+          ]
+        },
+        "adversary_only": {
+          "F": {
+            "precision": 0.21348314606741572,
+            "recall": 0.2602739726027397,
+            "f1": 0.2345679012345679,
+            "support": 219,
+            "predicted": 267
+          },
+          "review": 14,
+          "lost": 1,
+          "false_alerts_removed": 13,
+          "by_truth": [
+            13,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "full": {
+          "F": {
+            "precision": 0.21722846441947566,
+            "recall": 0.2648401826484018,
+            "f1": 0.23868312757201646,
+            "support": 219,
+            "predicted": 267
+          },
+          "review": 14,
+          "lost": 0,
+          "false_alerts_removed": 14,
+          "by_truth": [
+            11,
+            0,
+            3,
+            0,
+            0,
+            0
+          ]
+        },
+        "replicate": {
+          "F": {
+            "precision": 0.20912547528517111,
+            "recall": 0.2511415525114155,
+            "f1": 0.22821576763485477,
+            "support": 219,
+            "predicted": 263
+          },
+          "review": 18,
+          "lost": 3,
+          "false_alerts_removed": 15,
+          "by_truth": [
+            12,
+            0,
+            3,
+            3,
+            0,
+            0
+          ]
+        },
+        "all_rates": {
+          "F": {
+            "precision": 0.21481481481481482,
+            "recall": 0.2648401826484018,
+            "f1": 0.23721881390593047,
+            "support": 219,
+            "predicted": 270
+          },
+          "review": 11,
+          "lost": 0,
+          "false_alerts_removed": 11,
+          "by_truth": [
+            8,
+            0,
+            3,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    }
+  }
+}

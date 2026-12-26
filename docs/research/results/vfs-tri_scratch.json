@@ -1,0 +1,831 @@
+{
+  "torch": "2.15.0+cpu",
+  "parameters": 36051,
+  "options": {
+    "seed": 42,
+    "ssl": false,
+    "invariant": false
+  },
+  "folds": [
+    {
+      "fold": 0,
+      "train": [
+        "incartdb-10",
+        "incartdb-12",
+        "incartdb-13",
+        "incartdb-14",
+        "incartdb-18",
+        "incartdb-2",
+        "incartdb-20",
+        "incartdb-21",
+        "incartdb-23",
+        "incartdb-25",
+        "incartdb-26",
+        "incartdb-27",
+        "incartdb-28",
+        "incartdb-29",
+        "incartdb-3",
+        "incartdb-30",
+        "incartdb-32",
+        "incartdb-4",
+        "incartdb-5",
+        "incartdb-6",
+        "incartdb-7",
+        "incartdb-9",
+        "mitdb-101",
+        "mitdb-108",
+        "mitdb-109",
+        "mitdb-112",
+        "mitdb-115",
+        "mitdb-118",
+        "mitdb-119",
+        "mitdb-122",
+        "mitdb-201",
+        "mitdb-203",
+        "mitdb-205",
+        "mitdb-207",
+        "mitdb-208",
+        "mitdb-209",
+        "mitdb-223",
+        "mitdb-230"
+      ],
+      "test": [
+        "incartdb-1",
+        "incartdb-11",
+        "incartdb-15",
+        "incartdb-16",
+        "incartdb-17",
+        "incartdb-19",
+        "incartdb-22",
+        "incartdb-24",
+        "incartdb-31",
+        "incartdb-8",
+        "mitdb-106",
+        "mitdb-114",
+        "mitdb-116",
+        "mitdb-124",
+        "mitdb-215",
+        "mitdb-220"
+      ],
+      "counts": [
+        141306,
+        1533,
+        16642,
+        576,
+        10,
+        8270
+      ],
+      "reconstruction": null,
+      "history": [
+        {
+          "ce": 0.4309135782532394,
+          "patient_ce": 3.4564440846443176
+        },
+        {
+          "ce": 0.20342607283964753,
+          "patient_ce": 3.114483743906021
+        },
+        {
+          "ce": 0.1416121982038021,
+          "patient_ce": 2.936598427593708
+        },
+        {
+          "ce": 0.20916042057797313,
+          "patient_ce": 2.757263720035553
+        },
+        {
+          "ce": 0.1473585010971874,
+          "patient_ce": 2.5501275807619095
+        },
+        {
+          "ce": 0.13953142520040274,
+          "patient_ce": 2.476715609431267
+        },
+        {
+          "ce": 0.1162044518860057,
+          "patient_ce": 2.4795256853103638
+        },
+        {
+          "ce": 0.12157812505029142,
+          "patient_ce": 2.379388637840748
+        },
+        {
+          "ce": 0.10621572146192193,
+          "patient_ce": 2.2655972614884377
+        },
+        {
+          "ce": 0.09718040924053639,
+          "patient_ce": 2.1861255057156086
+        }
+      ],
+      "AP": 0.2308088337300654,
+      "probe": {
+        "patients": 11,
+        "accuracy": 0.37727272727272726,
+        "chance": 0.09090909090909091
+      }
+    },
+    {
+      "fold": 1,
+      "train": [
+        "incartdb-1",
+        "incartdb-10",
+        "incartdb-11",
+        "incartdb-12",
+        "incartdb-14",
+        "incartdb-15",
+        "incartdb-16",
+        "incartdb-17",
+        "incartdb-19",
+        "incartdb-2",
+        "incartdb-21",
+        "incartdb-22",
+        "incartdb-23",
+        "incartdb-24",
+        "incartdb-25",
+        "incartdb-26",
+        "incartdb-28",
+        "incartdb-29",
+        "incartdb-3",
+        "incartdb-31",
+        "incartdb-7",
+        "incartdb-8",
+        "incartdb-9",
+        "mitdb-106",
+        "mitdb-108",
+        "mitdb-109",
+        "mitdb-112",
+        "mitdb-114",
+        "mitdb-115",
+        "mitdb-116",
+        "mitdb-124",
+        "mitdb-203",
+        "mitdb-207",
+        "mitdb-208",
+        "mitdb-209",
+        "mitdb-215",
+        "mitdb-220",
+        "mitdb-223",
+        "mitdb-230"
+      ],
+      "test": [
+        "incartdb-13",
+        "incartdb-18",
+        "incartdb-20",
+        "incartdb-27",
+        "incartdb-30",
+        "incartdb-32",
+        "incartdb-4",
+        "incartdb-5",
+        "incartdb-6",
+        "mitdb-101",
+        "mitdb-118",
+        "mitdb-119",
+        "mitdb-122",
+        "mitdb-201",
+        "mitdb-205"
+      ],
+      "counts": [
+        144665,
+        2461,
+        17814,
+        534,
+        7,
+        10296
+      ],
+      "reconstruction": null,
+      "history": [
+        {
+          "ce": 0.48069458082318306,
+          "patient_ce": 3.4944314137101173
+        },
+        {
+          "ce": 0.20951625984162092,
+          "patient_ce": 3.1050519794225693
+        },
+        {
+          "ce": 0.14250268414616585,
+          "patient_ce": 2.964684598147869
+        },
+        {
+          "ce": 0.18947629118338227,
+          "patient_ce": 2.7874757796525955
+        },
+        {
+          "ce": 0.1528513446683064,
+          "patient_ce": 2.649154454469681
+        },
+        {
+          "ce": 0.13178360066376626,
+          "patient_ce": 2.521787777543068
+        },
+        {
+          "ce": 0.1447279518470168,
+          "patient_ce": 2.4564778432250023
+        },
+        {
+          "ce": 0.11037964886054397,
+          "patient_ce": 2.408382423222065
+        },
+        {
+          "ce": 0.1135466288542375,
+          "patient_ce": 2.288660943508148
+        },
+        {
+          "ce": 0.09933459875173867,
+          "patient_ce": 2.2568878196179867
+        }
+      ],
+      "AP": 0.18508375533642138,
+      "probe": {
+        "patients": 11,
+        "accuracy": 0.6409090909090909,
+        "chance": 0.09090909090909091
+      }
+    },
+    {
+      "fold": 2,
+      "train": [
+        "incartdb-1",
+        "incartdb-11",
+        "incartdb-13",
+        "incartdb-14",
+        "incartdb-15",
+        "incartdb-16",
+        "incartdb-17",
+        "incartdb-18",
+        "incartdb-19",
+        "incartdb-2",
+        "incartdb-20",
+        "incartdb-21",
+        "incartdb-22",
+        "incartdb-24",
+        "incartdb-26",
+        "incartdb-27",
+        "incartdb-3",
+        "incartdb-30",
+        "incartdb-31",
+        "incartdb-32",
+        "incartdb-4",
+        "incartdb-5",
+        "incartdb-6",
+        "incartdb-7",
+        "incartdb-8",
+        "mitdb-101",
+        "mitdb-106",
+        "mitdb-108",
+        "mitdb-114",
+        "mitdb-115",
+        "mitdb-116",
+        "mitdb-118",
+        "mitdb-119",
+        "mitdb-122",
+        "mitdb-124",
+        "mitdb-201",
+        "mitdb-203",
+        "mitdb-205",
+        "mitdb-208",
+        "mitdb-209",
+        "mitdb-215",
+        "mitdb-220"
+      ],
+      "test": [
+        "incartdb-10",
+        "incartdb-12",
+        "incartdb-23",
+        "incartdb-25",
+        "incartdb-28",
+        "incartdb-29",
+        "incartdb-9",
+        "mitdb-109",
+        "mitdb-112",
+        "mitdb-207",
+        "mitdb-223",
+        "mitdb-230"
+      ],
+      "counts": [
+        152348,
+        2235,
+        17925,
+        544,
+        8,
+        8468
+      ],
+      "reconstruction": null,
+      "history": [
+        {
+          "ce": 0.4181874068453908,
+          "patient_ce": 3.555489145219326
+        },
+        {
+          "ce": 0.20101966499350965,
+          "patient_ce": 3.1778170987963676
+        },
+        {
+          "ce": 0.14678049832582474,
+          "patient_ce": 3.0164777636528015
+        },
+        {
+          "ce": 0.18473785067908466,
+          "patient_ce": 2.7836100086569786
+        },
+        {
+          "ce": 0.15508299320936203,
+          "patient_ce": 2.6721416413784027
+        },
+        {
+          "ce": 0.13050308951642364,
+          "patient_ce": 2.478305272758007
+        },
+        {
+          "ce": 0.1299382512224838,
+          "patient_ce": 2.411739833652973
+        },
+        {
+          "ce": 0.11506233550608158,
+          "patient_ce": 2.328919753432274
+        },
+        {
+          "ce": 0.10386935854330659,
+          "patient_ce": 2.266813926398754
+        },
+        {
+          "ce": 0.0866073303623125,
+          "patient_ce": 2.185439385473728
+        }
+      ],
+      "AP": 0.408170762698953,
+      "probe": {
+        "patients": 7,
+        "accuracy": 0.37857142857142856,
+        "chance": 0.14285714285714285
+      }
+    },
+    {
+      "fold": 3,
+      "train": [
+        "incartdb-1",
+        "incartdb-10",
+        "incartdb-11",
+        "incartdb-12",
+        "incartdb-13",
+        "incartdb-15",
+        "incartdb-16",
+        "incartdb-17",
+        "incartdb-18",
+        "incartdb-19",
+        "incartdb-20",
+        "incartdb-22",
+        "incartdb-23",
+        "incartdb-24",
+        "incartdb-25",
+        "incartdb-27",
+        "incartdb-28",
+        "incartdb-29",
+        "incartdb-30",
+        "incartdb-31",
+        "incartdb-32",
+        "incartdb-4",
+        "incartdb-5",
+        "incartdb-6",
+        "incartdb-8",
+        "incartdb-9",
+        "mitdb-101",
+        "mitdb-106",
+        "mitdb-109",
+        "mitdb-112",
+        "mitdb-114",
+        "mitdb-116",
+        "mitdb-118",
+        "mitdb-119",
+        "mitdb-122",
+        "mitdb-124",
+        "mitdb-201",
+        "mitdb-205",
+        "mitdb-207",
+        "mitdb-215",
+        "mitdb-220",
+        "mitdb-223",
+        "mitdb-230"
+      ],
+      "test": [
+        "incartdb-14",
+        "incartdb-2",
+        "incartdb-21",
+        "incartdb-26",
+        "incartdb-3",
+        "incartdb-7",
+        "mitdb-108",
+        "mitdb-115",
+        "mitdb-203",
+        "mitdb-208",
+        "mitdb-209"
+      ],
+      "counts": [
+        157835,
+        2327,
+        18263,
+        227,
+        5,
+        7406
+      ],
+      "reconstruction": null,
+      "history": [
+        {
+          "ce": 0.3957900609821081,
+          "patient_ce": 3.6140828877687454
+        },
+        {
+          "ce": 0.1930698030628264,
+          "patient_ce": 3.2981284633278847
+        },
+        {
+          "ce": 0.13843080319929868,
+          "patient_ce": 3.1493106484413147
+        },
+        {
+          "ce": 0.15814490872435272,
+          "patient_ce": 3.0099242851138115
+        },
+        {
+          "ce": 0.1385635252809152,
+          "patient_ce": 2.8359894156455994
+        },
+        {
+          "ce": 0.13047470303718,
+          "patient_ce": 2.697689041495323
+        },
+        {
+          "ce": 0.1300144966226071,
+          "patient_ce": 2.572996214032173
+        },
+        {
+          "ce": 0.11019016895443201,
+          "patient_ce": 2.531991846859455
+        },
+        {
+          "ce": 0.09952184092253447,
+          "patient_ce": 2.4741107001900673
+        },
+        {
+          "ce": 0.08736154425423592,
+          "patient_ce": 2.377029672265053
+        }
+      ],
+      "AP": 0.26679766300972674,
+      "probe": {
+        "patients": 6,
+        "accuracy": 0.575,
+        "chance": 0.16666666666666666
+      }
+    },
+    {
+      "fold": "mitdb",
+      "train": [
+        "incartdb-1",
+        "incartdb-10",
+        "incartdb-11",
+        "incartdb-12",
+        "incartdb-13",
+        "incartdb-14",
+        "incartdb-15",
+        "incartdb-16",
+        "incartdb-17",
+        "incartdb-18",
+        "incartdb-19",
+        "incartdb-2",
+        "incartdb-20",
+        "incartdb-21",
+        "incartdb-22",
+        "incartdb-23",
+        "incartdb-24",
+        "incartdb-25",
+        "incartdb-26",
+        "incartdb-27",
+        "incartdb-28",
+        "incartdb-29",
+        "incartdb-3",
+        "incartdb-30",
+        "incartdb-31",
+        "incartdb-32",
+        "incartdb-4",
+        "incartdb-5",
+        "incartdb-6",
+        "incartdb-7",
+        "incartdb-8",
+        "incartdb-9"
+      ],
+      "test": [
+        "mitdb-101",
+        "mitdb-106",
+        "mitdb-108",
+        "mitdb-109",
+        "mitdb-112",
+        "mitdb-114",
+        "mitdb-115",
+        "mitdb-116",
+        "mitdb-118",
+        "mitdb-119",
+        "mitdb-122",
+        "mitdb-124",
+        "mitdb-201",
+        "mitdb-203",
+        "mitdb-205",
+        "mitdb-207",
+        "mitdb-208",
+        "mitdb-209",
+        "mitdb-215",
+        "mitdb-220",
+        "mitdb-223",
+        "mitdb-230"
+      ],
+      "counts": [
+        152961,
+        1940,
+        19811,
+        216,
+        5,
+        11007
+      ],
+      "reconstruction": null,
+      "history": [
+        {
+          "ce": 0.3975065387785435,
+          "patient_ce": 3.344760239124298
+        },
+        {
+          "ce": 0.18518746620975435,
+          "patient_ce": 3.04728677123785
+        },
+        {
+          "ce": 0.14967082138173282,
+          "patient_ce": 2.8612148091197014
+        },
+        {
+          "ce": 0.20756712276488543,
+          "patient_ce": 2.6798935756087303
+        },
+        {
+          "ce": 0.16139741521328688,
+          "patient_ce": 2.5419420301914215
+        },
+        {
+          "ce": 0.13267351069953293,
+          "patient_ce": 2.431585669517517
+        },
+        {
+          "ce": 0.1203929070616141,
+          "patient_ce": 2.3308932334184647
+        },
+        {
+          "ce": 0.12404265569057316,
+          "patient_ce": 2.281929112970829
+        },
+        {
+          "ce": 0.11131389765068889,
+          "patient_ce": 2.1316967271268368
+        },
+        {
+          "ce": 0.1061852287966758,
+          "patient_ce": 2.1210986115038395
+        }
+      ],
+      "AP": 0.48397913165875733,
+      "probe": {
+        "patients": 12,
+        "accuracy": 0.49166666666666664,
+        "chance": 0.08333333333333333
+      }
+    },
+    {
+      "fold": "incartdb",
+      "train": [
+        "mitdb-101",
+        "mitdb-106",
+        "mitdb-108",
+        "mitdb-109",
+        "mitdb-112",
+        "mitdb-114",
+        "mitdb-115",
+        "mitdb-116",
+        "mitdb-118",
+        "mitdb-119",
+        "mitdb-122",
+        "mitdb-124",
+        "mitdb-201",
+        "mitdb-203",
+        "mitdb-205",
+        "mitdb-207",
+        "mitdb-208",
+        "mitdb-209",
+        "mitdb-215",
+        "mitdb-220",
+        "mitdb-223",
+        "mitdb-230"
+      ],
+      "test": [
+        "incartdb-1",
+        "incartdb-10",
+        "incartdb-11",
+        "incartdb-12",
+        "incartdb-13",
+        "incartdb-14",
+        "incartdb-15",
+        "incartdb-16",
+        "incartdb-17",
+        "incartdb-18",
+        "incartdb-19",
+        "incartdb-2",
+        "incartdb-20",
+        "incartdb-21",
+        "incartdb-22",
+        "incartdb-23",
+        "incartdb-24",
+        "incartdb-25",
+        "incartdb-26",
+        "incartdb-27",
+        "incartdb-28",
+        "incartdb-29",
+        "incartdb-3",
+        "incartdb-30",
+        "incartdb-31",
+        "incartdb-32",
+        "incartdb-4",
+        "incartdb-5",
+        "incartdb-6",
+        "incartdb-7",
+        "incartdb-8",
+        "incartdb-9"
+      ],
+      "counts": [
+        45757,
+        912,
+        3737,
+        411,
+        5,
+        473
+      ],
+      "reconstruction": null,
+      "history": [
+        {
+          "ce": 0.37475900910794735,
+          "patient_ce": 2.8483346849679947
+        },
+        {
+          "ce": 0.12462823675014079,
+          "patient_ce": 2.477767251431942
+        },
+        {
+          "ce": 0.0774796202313155,
+          "patient_ce": 2.313149966299534
+        },
+        {
+          "ce": 0.11741558567155153,
+          "patient_ce": 2.1666019037365913
+        },
+        {
+          "ce": 0.06595345080131665,
+          "patient_ce": 2.0055535063147545
+        },
+        {
+          "ce": 0.06897168146679178,
+          "patient_ce": 1.9235404171049595
+        },
+        {
+          "ce": 0.06375740334624425,
+          "patient_ce": 1.8409332372248173
+        },
+        {
+          "ce": 0.05004558799555525,
+          "patient_ce": 1.6969357281923294
+        },
+        {
+          "ce": 0.04815552313812077,
+          "patient_ce": 1.6192406974732876
+        },
+        {
+          "ce": 0.05353028269018978,
+          "patient_ce": 1.5594938099384308
+        }
+      ],
+      "AP": 0.20699603970372554,
+      "probe": {
+        "patients": 23,
+        "accuracy": 0.29782608695652174,
+        "chance": 0.043478260869565216
+      }
+    },
+    {
+      "fold": null,
+      "train": [
+        "incartdb-1",
+        "incartdb-10",
+        "incartdb-11",
+        "incartdb-12",
+        "incartdb-13",
+        "incartdb-14",
+        "incartdb-15",
+        "incartdb-16",
+        "incartdb-17",
+        "incartdb-18",
+        "incartdb-19",
+        "incartdb-2",
+        "incartdb-20",
+        "incartdb-21",
+        "incartdb-22",
+        "incartdb-23",
+        "incartdb-24",
+        "incartdb-25",
+        "incartdb-26",
+        "incartdb-27",
+        "incartdb-28",
+        "incartdb-29",
+        "incartdb-3",
+        "incartdb-30",
+        "incartdb-31",
+        "incartdb-32",
+        "incartdb-4",
+        "incartdb-5",
+        "incartdb-6",
+        "incartdb-7",
+        "incartdb-8",
+        "incartdb-9",
+        "mitdb-101",
+        "mitdb-106",
+        "mitdb-108",
+        "mitdb-109",
+        "mitdb-112",
+        "mitdb-114",
+        "mitdb-115",
+        "mitdb-116",
+        "mitdb-118",
+        "mitdb-119",
+        "mitdb-122",
+        "mitdb-124",
+        "mitdb-201",
+        "mitdb-203",
+        "mitdb-205",
+        "mitdb-207",
+        "mitdb-208",
+        "mitdb-209",
+        "mitdb-215",
+        "mitdb-220",
+        "mitdb-223",
+        "mitdb-230"
+      ],
+      "test": [],
+      "counts": [
+        198718,
+        2852,
+        23548,
+        627,
+        10,
+        11480
+      ],
+      "reconstruction": null,
+      "history": [
+        {
+          "ce": 0.4617613856680691,
+          "patient_ce": 3.828668601810932
+        },
+        {
+          "ce": 0.23423580010421574,
+          "patient_ce": 3.465809293091297
+        },
+        {
+          "ce": 0.15805069240741432,
+          "patient_ce": 3.3014630377292633
+        },
+        {
+          "ce": 0.21258043637499213,
+          "patient_ce": 3.092105433344841
+        },
+        {
+          "ce": 0.18423437955789268,
+          "patient_ce": 2.9058119654655457
+        },
+        {
+          "ce": 0.15413047675974667,
+          "patient_ce": 2.7418506741523743
+        },
+        {
+          "ce": 0.15301677538082004,
+          "patient_ce": 2.655172675848007
+        },
+        {
+          "ce": 0.13084203586913645,
+          "patient_ce": 2.6064726263284683
+        },
+        {
+          "ce": 0.14588485145941377,
+          "patient_ce": 2.5050837248563766
+        },
+        {
+          "ce": 0.12211011361796409,
+          "patient_ce": 2.51561938226223
+        }
+      ]
+    }
+  ],
+  "AP": 0.14965309601294308
+}

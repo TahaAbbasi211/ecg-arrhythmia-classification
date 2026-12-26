@@ -1,0 +1,64 @@
+{
+  "primary": "review",
+  "rule": [
+    0.25,
+    0.1
+  ],
+  "grid": [
+    [
+      0,
+      0.025,
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.5,
+      0.75
+    ],
+    [
+      0.1,
+      0.25,
+      0.5,
+      0.75,
+      0.9,
+      0.95,
+      0.99
+    ]
+  ],
+  "eligible": 51,
+  "variants": [
+    "review",
+    "binary_only",
+    "background_only",
+    "no_alignment",
+    "scratch",
+    "ssl_only",
+    "adversary_only",
+    "full",
+    "replicate",
+    "all_rates"
+  ],
+  "parent": "83b88538ce6b9f7cc1243631ac7bcf0d205fce8061034b821259fec63a21fee5",
+  "checkpoints": {
+    "full": "09a70a43a0eb4f04de51dc06cc6920a8e58b9a016e201f1125828514ab557aa0",
+    "replicate": "c980da074aa3bc73b08b78c571548c0f94607f0046afe6622f42008d38d93d2b",
+    "tri_align": "385520d047883b3236283b95de27071101e6c61376f88f585d2cb655ea1c28c4",
+    "tri_align73": "c41c370b3dec311d61220dbb9a699261a8d1afac674907020cef885b9be30ec6",
+    "tri_full": "6424eec2a05576d9067c98eb638a07b15b05052fdcc85b240935e6a12fc1ebd6",
+    "tri_replicate": "c2f5895fea607d42c47020781fe0660703c29413f21c14605e51d46f9721d309",
+    "tri_scratch": "916f5c40d1d5cf9db43c7d0d4b86dcee388e60b2228234bf28a5f012b2b428ba",
+    "tri_ssl_only": "6e71c277b6a2fa69f077d293cf14451eb5e5dbeb940bc7263311487a5266737b",
+    "tri_adversary_only": "d8b453b62be28544d623696913475897745956f4d645250299964a732658e971",
+    "scratch": "0d86b4fbd12fa6ea479d502c5dba789d8d30b67e6dc29bfd833d0160f6271729",
+    "ssl_only": "d0dc26b4374b138716c0b639e7fd2bf917d25922ac22ac72ae3a22c43c38a9f2",
+    "adversary_only": "80fdd0d88d7e4a16bdb8a252223234eecaf4484081aebde6d00dee48c7b2ef2a"
+  },
+  "cohorts": {
+    "mitdb": "484db7b24ede1a3c054294cf4b9942bf411c7ed8d71f00e6b47a01dd6a686c8b",
+    "svdb": "dd9123c73566f4523a2054fba49da1fd2abcd55403f71e42bd8b3cdf77c5c861",
+    "edb": "6a8db2615c9425bf4da430b3f0c00816d2856b63b0761a9dbe544b3787662de8",
+    "ltdb": "c31d34ca52f460d722a5434dcaeb6f6293239cb3870836a4a1647ca6bc393903",
+    "ltafdb": "4eccdfcacd35daabf71eb573e05a314cd3c264797f8c58c2df0d819788fa62c0"
+  }
+}
