@@ -50,3 +50,27 @@ def decisions(prior, valid, low, residual, scores, rule, fs, groups=None):
     for k in ("full", "erm", "original", "unclustered"):
         out[k] = limit(quality & (scores[k] >= strong), scores[k], groups)
     return out, worst
+
+
+def supported(prior, features, score, masks):
+    """Exploratory local support controls after the primary replay."""
+    from src.frec_policy import margins
+
+    if features.shape != (len(prior), 278):
+        raise ValueError("Invalid feature layout")
+    dense = len(prior) > 0 and (prior == 3).mean() >= 0.01 and (prior == 2).mean() >= 0.05
+    # The existing distance routine uses only the first 102 primary features.
+    margin = margins(features[:, :114], prior, score)
+    local = margin >= 0.20
+    base = masks["robust"]
+    candidates = base | masks["without_208"] | masks["unclustered"]
+    return dict(
+        dense=dense & base,
+        local=local & base,
+        confirmed=(dense | local) & base,
+        strict=dense & local & base,
+        corroborated=limit(candidates & local, score),
+        dense_union=limit(candidates & dense, score),
+        dense_loose=limit((candidates | masks["loose"]) & dense, score),
+        dual_support=limit(candidates & (dense | local), score),
+    )
