@@ -18,7 +18,9 @@ from src.vf_guard import design
 from src.vft_decision import blend
 
 
-def compare(signal, fs, bundle, tree, contrastive=None, gate=None, multirate=None):
+def compare(signal, fs, bundle, tree, contrastive=None, gate=None, multirate=None, adapt=None):
+    if adapt is not None and multirate is None:
+        raise ValueError("Adaptation requires multi-resolution review")
     if multirate is not None and gate is None:
         raise ValueError("Multi-resolution review requires the mixture")
     if gate is not None and contrastive is None:
@@ -92,8 +94,26 @@ def compare(signal, fs, bundle, tree, contrastive=None, gate=None, multirate=Non
     cfg = multirate[0]
     limits = [blend(raw[k], vf[ids], cfg["rule"][2]) for k in ("full", "replicate")]
     combined = dict(zip(ids, zip(*limits, strict=True), strict=True))
-    return [
+    rows = [
         row + ("NSVFX"[revised[cfg["primary"]][i]], *combined.get(i, (None, None)))
+        for i, row in enumerate(rows)
+    ]
+
+    if adapt is None:
+        return rows
+    from src.vf_adapt import arbitrate, infer as review_adapt
+
+    previous = revised[cfg["primary"]]
+    neural = (raw["full"] + raw["replicate"]) * 0.5
+    decisions, selected, stats = review_adapt(
+        b, qrs, vf, previous, pred[primary], labels, neural, fs, adapt
+    )
+    np.testing.assert_array_equal(selected, ids)
+    margins = dict(zip(ids, stats["local"], strict=True)) if stats["ready"] else {}
+    routed, arbitration = arbitrate(previous, pred[primary], ids, stats, fs, adapt[0]["rule"][2])
+    return [
+        row
+        + ("NSVFX"[decisions["adapt"][i]], margins.get(i), "NSVFX"[routed[i]], "NSVFX"[arbitration[i]])
         for i, row in enumerate(rows)
     ]
 
@@ -113,6 +133,11 @@ if __name__ == "__main__":
     parser.add_argument(
         "--multirate", action="store_true", help="Include the mixture and multi-resolution review"
     )
+    parser.add_argument(
+        "--adapt",
+        action="store_true",
+        help="Include V/F prototype recovery, margin and exploratory routing",
+    )
     args = parser.parse_args()
     frame = read_signal_frame(decode_uploaded(args.input.read_bytes()))
     if args.column not in frame:
@@ -122,21 +147,27 @@ if __name__ == "__main__":
     contrastive = None
     gate = None
     multirate = None
-    if args.contrastive or args.moe or args.multirate:
+    if args.contrastive or args.moe or args.multirate or args.adapt:
         from scripts.vfc_evaluate import load as contrast_load
 
         contrastive = contrast_load()
         headers.extend(["contrastive", "F_score_42", "F_score_73"])
-    if args.moe or args.multirate:
+    if args.moe or args.multirate or args.adapt:
         from scripts.vfm_evaluate import load_gate
 
         gate = load_gate()
         headers.extend(["moe", "route", "gate_F_q25", "gate_F_q50", "gate_F_q75"])
-    if args.multirate:
+    if args.multirate or args.adapt:
         from scripts.vfr_evaluate import load as load_multirate
 
         multirate = load_multirate()
         headers.extend(["multirate", "multirate_F_42", "multirate_F_73"])
+    adapt = None
+    if args.adapt:
+        from scripts.vfa_evaluate import load as load_adapt
+
+        adapt = load_adapt()
+        headers.extend(["adapt", "local_F_margin", "exploratory_route", "exploratory_arbitration"])
     rows = compare(
         frame[args.column].to_numpy(dtype=float),
         args.fs,
@@ -145,6 +176,7 @@ if __name__ == "__main__":
         contrastive,
         gate,
         multirate,
+        adapt,
     )
     with args.output.open("x", encoding="utf-8", newline="") as stream:
         writer = csv.writer(stream)
@@ -162,3 +194,5 @@ if __name__ == "__main__":
         print(sum(r[2] != r[9] for r in rows), "mixture changes from five-class labels.")
     if multirate is not None:
         print(sum(r[9] != r[14] for r in rows), "multi-resolution changes from mixture labels.")
+    if adapt is not None:
+        print(sum(r[14] != r[17] for r in rows), "prototype changes from multi-resolution labels.")

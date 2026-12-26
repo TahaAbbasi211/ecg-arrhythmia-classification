@@ -61,3 +61,7 @@ Both secondary tree models met the pooled checks on EDB. RR alone had the highes
 ## Multi-resolution training and domain generalization
 
 [Study and reproduction](../research/vf_multirate.md). Commit `4877130` froze a V/F verifier with two seeds, resolution consistency, class-conditional source alignment and two ablations. The paired error count changed from 28 to 25 on SVDB and 1,633 to 1,551 on long-term ECG. Record 15814 contributed 74 of the latter 82 net corrections. Strict DS2 rose from 70 to 72 and European ST-T remained at 169. The transfer results varied with source and random seed. Keep the operating point frozen and the deployed model unchanged.
+
+## Test-time adaptation and V/F prototype learning
+
+[Results and reproduction](../research/vf_adapt.md). Commit `156930d` froze one-way prototype recovery. Strict DS2 errors rose from 72 to 73 and European ST-T fell from 169 to 159. Exploratory routing with prototype arbitration in `d7499c3` yielded 67 and 153, compared with 66 and 156 for routing alone. The DS2 gain disappeared without subject 213. All guarded rules retained 25 errors on SVDB and 1,551 on long-term ECG. Unguarded recovery increased the latter to 2,645. N and S decisions remained fixed. Evaluate the simple routing comparator on unused patients before considering deployment.

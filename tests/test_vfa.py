@@ -69,3 +69,20 @@ def test_exploratory_routing_requires_opposing_evidence():
     np.testing.assert_array_equal(out, [0, 1, 2, 3, 3, 2, 4])
     for result in arbitrate(base, hybrid, ids, stats, 128, 0.3):
         np.testing.assert_array_equal(result, base)
+
+
+def test_replay_archives_and_lower_rate_fallback():
+    import json
+    from scripts.vfa_report import summarize
+    from scripts.vft_report import NAMES
+    from src.research import REPORT
+
+    cfg = json.loads((REPORT / "vfa-frozen.json").read_text())
+    summary = json.loads((REPORT / "vfa-summary.json").read_text())
+    for db in NAMES:
+        row = summarize(db, cfg)
+        assert row["ready"] <= row["blocks"]
+        for name, result in row["models"].items():
+            assert summary[db]["models"][name]["delta"] == result["delta"]
+            if db in {"svdb", "ltdb", "ltafdb"} and name != "all_rates":
+                assert not result["switches"].any()

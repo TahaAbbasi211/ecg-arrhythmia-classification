@@ -103,3 +103,7 @@ The [follow-up analysis](../research/vf_gate_validation.md) covered 54 subjects.
 ## Multi-resolution V/F training
 
 The [multi-resolution study](../research/vf_multirate.md) completed 28 fits, including both directions of source transfer. The frozen two-model rule reduced errors on SVDB and long-term ECG, lost two correct F on strict DS2 and kept N and S decisions fixed. The research CSV supports `--multirate`. Portable parity covered 9,357 events. All 184 tests passed with one Dash plugin warning. The locked environment passed 173 with 11 optional skips. Ruff and deployed assets passed verification.
+
+## Test-time adaptation and V/F prototype learning
+
+The [prototype study](../research/vf_adapt.md) completed four patient folds, a full metric refit and two five-cohort replays. The new CSV option `--adapt` exposes the research comparisons. Label parity covered 4,930 events. All 190 tests passed with one Dash plugin warning. The locked environment passed 179 with 11 optional skips. The deployed model remains unchanged.
