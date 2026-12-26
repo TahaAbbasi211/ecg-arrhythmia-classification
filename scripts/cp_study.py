@@ -20,7 +20,7 @@ def record(args, y, cm, model):
     return dict(cm=cm.tolist(), calls=[[i, s, int(y[i])] for i, s in calls.items()])
 
 
-def archive(db, model):
+def archive(db, model, build=record):
     groups = {}
     for meta, args, y, cm in inputs(db):
         arm = groups.setdefault(meta["arm"], {})
@@ -30,7 +30,7 @@ def archive(db, model):
         with np.load(OUT / db / meta["file"]) as a:
             before = cm + a["removed"]
         np.testing.assert_array_equal(events(y, args[2], before[:4, 5]), before)
-        arm[key] = record(args, y, before, model)
+        arm[key] = build(args, y, before, model)
     return groups
 
 
@@ -47,7 +47,7 @@ def freeze(model):
     )
 
 
-def leipzig(model):
+def leipzig(model, build=record):
     import wfdb
     from scripts.cp_cache import SOURCE, FILE, CACHE, sha
     from scripts.s_data import references
@@ -84,7 +84,7 @@ def leipzig(model):
                 raise ValueError("Lost reference F")
             args = (a["x"], {name: a[name] for name in NAMES}, a["p"], a["valid"], a["scores"])
             arm = "positive" if row["n_f"] else "controls"
-            groups[arm][k] = dict(record(args, y, cm, model), status=index[k]["status"])
+            groups[arm][k] = dict(build(args, y, cm, model), status=index[k]["status"])
     return groups
 
 
