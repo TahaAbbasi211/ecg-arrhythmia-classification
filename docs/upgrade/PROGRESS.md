@@ -85,3 +85,9 @@ The full suite passed 156 tests with one Dash plugin warning. The locked environ
 The [hybrid study](../research/vf_sequence.md) preserved every five-class N and S decision. Combined errors declined on strict DS2 and European ST-T but increased on SVDB and long-term ECG. Retain the current production assets. Trained checkpoints and the sample CSV remain local.
 
 All 164 tests passed with one Dash plugin warning. The locked environment passed 159 with five optional skips. Ruff and deployed asset verification passed. The portable and cached paths agreed across 16,308 classified events in three recordings.
+
+## Contrastive V/F replay
+
+The [contrastive study](../research/vf_contrast.md) lowered combined V/F errors on both target cohorts while preserving N and S for every unit. The prior hybrid remained ahead on strict DS2 and European ST-T. Keep deployment unchanged. Use the optional `--contrastive` flag in the research CSV tool to compare decisions.
+
+The full suite passed 171 tests with one Dash plugin warning. The locked environment passed 162 with nine optional skips. Ruff and deployed asset verification passed. The sample retained all original columns. Portable checks covered 7,675 events and 1,599 eligible scores per seed.

@@ -45,3 +45,7 @@ Both secondary tree models met the pooled checks on EDB. RR alone had the highes
 ## Patient-held-out 1D CNN and Transformer
 
 [Protocol, comparison and reproduction](../research/vf_sequence.md). Commit `6299e73` froze two Transformer runs, their average and a CNN control after four patient-held-out folds. Hybrid pair errors changed from 82 to 66 on strict DS2, 196 to 156 on European ST-T, 31 to 53 on SVDB and 1,657 to 2,236 on long-term ECG. False F labels rose from 427 to 475 on the AF negative control. The gains were concentrated in patients 213 and e0605. N and S predictions remained identical to the five-class reference. No post-replay tuning or deployment change.
+
+## Contrastive V/F training with hard negatives and patient adaptation
+
+[Protocol and results](../research/vf_contrast.md). Commit `687c686` froze two seeds, three ablations and agreement thresholds after four patient-held-out development folds. Of 54 development patients, 47 supplied training pairs. SVDB errors fell to 28 from 53 for the prior hybrid and 31 for five-class. Long-term ECG errors fell to 1,638 from 2,236 and 1,657 respectively. Both intervals against five-class included zero. Hard-negative mining helped most in the single-seed comparisons. Seed variation on long-term ECG and regressions against the prior hybrid on strict DS2 and European ST-T limit generalization. N and S were unchanged. No post-replay tuning or deployment change.

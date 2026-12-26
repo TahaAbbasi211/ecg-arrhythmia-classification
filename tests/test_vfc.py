@@ -1,3 +1,5 @@
+import json
+
 import numpy as np
 import pytest
 
@@ -74,3 +76,39 @@ def test_no_pair_returns_parent_without_any_scores():
     assert len(ids) == 0
     for p in pred.values():
         np.testing.assert_array_equal(labels, p)
+
+
+def test_archived_replay_reconstructs_both_comparators_and_every_protected_metric():
+    from scripts.vfc_report import summarize, NAMES
+    from src.research import REPORT
+
+    cfg = json.loads((REPORT / "vfc-frozen.json").read_text())
+    assert set(cfg["cohorts"]) == set(NAMES)
+    archived = json.loads((REPORT / "vfc-summary.json").read_text())
+    for db in NAMES:
+        result = summarize(db, cfg)
+        assert result == archived[db]
+        for label in "NS":
+            assert result["reference"][label] == result["agreement"][label] == result["hybrid"][label]
+
+
+def test_training_subjects_disjoint_and_mining_fold_local():
+    from scripts.vfc_freeze import NAMES
+    from src.research import REPORT
+
+    # Seven development patients have no matched V/F centers but still supply test predictions.
+    population = json.loads((REPORT / "vft-sequence.json").read_text())["folds"]
+    for name in NAMES:
+        data = json.loads((REPORT / f"vfc-{name}.json").read_text())
+        eligible = set(data["folds"][-1]["train"])
+        held_out = []
+        for row, split in zip(data["folds"], population, strict=True):
+            assert row["test"] == split["test"]
+            assert set(row["train"]) == eligible.intersection(split["train"])
+            assert set(row["train"]).isdisjoint(row["test"])
+            held_out.extend(row["test"])
+            mined = [i for i, step in enumerate(row["history"]) if "hard" in step]
+            assert mined == ([2, 5, 8] if data["options"]["mining"] else [])
+            for i in mined:
+                assert row["history"][i]["hard"] == row["counts"][2] // 10
+        assert sorted(held_out) == sorted(population[-1]["train"])

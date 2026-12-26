@@ -18,7 +18,7 @@ from src.vf_guard import design
 from src.vft_decision import blend
 
 
-def compare(signal, fs, bundle, tree):
+def compare(signal, fs, bundle, tree, contrastive=None):
     out = analyze_portable(signal, fs, load_model())
     peaks = out["peaks"]
     if not len(peaks):
@@ -28,11 +28,12 @@ def compare(signal, fs, bundle, tree):
     f, _ = recording(x, b)
     z = evidence(x, b)
     vf = batch.predict(tree, design(f, z))[:, :5]
-    pred, ids, scores = infer(vf, b, qrs_features(b, z), bundle)
+    qrs = qrs_features(b, z)
+    pred, ids, scores = infer(vf, b, qrs, bundle)
     primary = bundle[0]["primary"]
     alpha = bundle[0]["rules"][primary][2]
     combined = dict(zip(ids, blend(scores[primary], vf[ids], alpha), strict=True))
-    return [
+    rows = [
         (
             int(t),
             "NSV"[out["pred"][i]],
@@ -43,6 +44,17 @@ def compare(signal, fs, bundle, tree):
         )
         for i, t in enumerate(peaks)
     ]
+    if contrastive is None:
+        return rows
+    from scripts.vfc_evaluate import infer as contrast_infer
+
+    labels, eligible, pair = contrast_infer(vf, b, qrs, contrastive)
+    np.testing.assert_array_equal(eligible, ids)
+    np.testing.assert_array_equal(labels["reference"], pred["reference"])
+    decision = labels[contrastive[0]["primary"]]
+    weight = contrastive[0]["rule"][2]
+    a, c = [dict(zip(ids, blend(pair[k], vf[ids], weight), strict=True)) for k in ("full", "replicate")]
+    return [row + ("NSVFX"[decision[i]], a.get(i), c.get(i)) for i, row in enumerate(rows)]
 
 
 if __name__ == "__main__":
@@ -51,15 +63,27 @@ if __name__ == "__main__":
     parser.add_argument("--column", required=True)
     parser.add_argument("--fs", type=float, required=True)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument(
+        "--contrastive", action="store_true", help="Append agreement label and both F scores"
+    )
     args = parser.parse_args()
     frame = read_signal_frame(decode_uploaded(args.input.read_bytes()))
     if args.column not in frame:
         parser.error("Column not found")
     torch.set_num_threads(1)
-    rows = compare(frame[args.column].to_numpy(dtype=float), args.fs, load(), load_parent()[1])
+    headers = ["peak_360hz", "production", "five_class", "cnn", "hybrid", "hybrid_F_score"]
+    contrastive = None
+    if args.contrastive:
+        from scripts.vfc_evaluate import load as contrast_load
+
+        contrastive = contrast_load()
+        headers.extend(["contrastive", "F_score_42", "F_score_73"])
+    rows = compare(
+        frame[args.column].to_numpy(dtype=float), args.fs, load(), load_parent()[1], contrastive
+    )
     with args.output.open("x", encoding="utf-8", newline="") as stream:
         writer = csv.writer(stream)
-        writer.writerow(["peak_360hz", "production", "five_class", "cnn", "hybrid", "hybrid_F_score"])
+        writer.writerow(headers)
         writer.writerows(rows)
     print(
         len(rows),
@@ -67,3 +91,5 @@ if __name__ == "__main__":
         sum(r[2] != r[4] for r in rows),
         "hybrid changes. Research only.",
     )
+    if args.contrastive:
+        print(sum(r[2] != r[6] for r in rows), "contrastive changes from five-class labels.")
