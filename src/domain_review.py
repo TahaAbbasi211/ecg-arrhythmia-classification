@@ -137,14 +137,24 @@ def qualifies(c, s, r, v, f, rule):
     return (s >= low) & (r >= rank) & (f >= shape) & (v <= ceiling)
 
 
+def candidates(p, decisions, ids, scores, uncertainty, cfg):
+    """Keep every evaluable F and every possible rescue for any selector."""
+    use = (p[ids] == 3) | (scores[:, 3:].max(1) >= cfg["floor"])
+    rows = []
+    for i, sc, u in zip(ids[use], scores[use], uncertainty[use], strict=True):
+        source = 6 if i in decisions and decisions[i][1] == "REVIEW" else p[i]
+        rows.append([int(i), int(p[i]), int(source), float(u), *sc.tolist()])
+    return rows
+
+
 def changes(items, cfg, variant="full"):
-    """Rows hold an event ID, original and parent calls, audit label, spread and scores."""
+    """Use only the detection index, original and parent calls, spread and model outputs."""
     if variant not in VARIANTS:
         raise ValueError("Unknown selector")
     column = MODES.index(variant) if variant in MODES else 0
     queue = {}
     support = sum(row[2] == 3 for row in items)
-    for i, p, src, _, u, r, v, f, *scores in items:
+    for i, p, src, u, r, v, f, *scores in items:
         if (
             p not in (2, 3, 4, 6)
             or src not in ((3, 6) if p == 3 else (p,))

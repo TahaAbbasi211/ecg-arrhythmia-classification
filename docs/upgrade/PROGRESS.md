@@ -182,3 +182,13 @@ while false alarms fell from 103 to 21. Mean eligible patient loss was
 were verified unchanged. Full tests passed 266 with a Dash warning. The
 locked suite passed 246 and skipped 20 optional tests. Ruff and the
 patient-level report replay passed.
+
+## Domain-adaptive fusion scoring
+
+Trained three hierarchical experts and a patient-profile calibrator. The
+[study](../research/domain_review.md) includes full-timeline paired replays,
+exported parameters and the guarded offline CSV option. The initial rule
+lost five correct V calls. The revision maintained N, S and V in every arm
+but did not improve the independent Long-Term ST confirmation. Production
+is unchanged. Full tests passed 278 with one Dash warning. Locked tests
+passed 258 with 20 optional skips. Ruff and release asset checks passed.

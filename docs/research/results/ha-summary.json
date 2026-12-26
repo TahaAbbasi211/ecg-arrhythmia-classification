@@ -1,0 +1,3836 @@
+{
+  "leipzig": {
+    "positive": {
+      "patients": 10,
+      "before": {
+        "N": {
+          "precision": 0.9814028342795833,
+          "recall": 0.9809204647006255,
+          "f1": 0.981161590203133,
+          "support": 22380,
+          "predicted": 22369
+        },
+        "S": {
+          "precision": 0.6324786324786325,
+          "recall": 0.2356687898089172,
+          "f1": 0.3433874709976798,
+          "support": 314,
+          "predicted": 117
+        },
+        "V": {
+          "precision": 0.7465975372650681,
+          "recall": 0.7654485049833887,
+          "f1": 0.7559055118110236,
+          "support": 1505,
+          "predicted": 1543
+        },
+        "F": {
+          "precision": 0.5227272727272727,
+          "recall": 0.14375,
+          "f1": 0.22549019607843138,
+          "support": 160,
+          "predicted": 44
+        },
+        "V_to_F": 2,
+        "F_to_V": 62,
+        "confusions": 64
+      },
+      "methods": {
+        "full": {
+          "after": {
+            "N": {
+              "precision": 0.9814028342795833,
+              "recall": 0.9809204647006255,
+              "f1": 0.981161590203133,
+              "support": 22380,
+              "predicted": 22369
+            },
+            "S": {
+              "precision": 0.6324786324786325,
+              "recall": 0.2356687898089172,
+              "f1": 0.3433874709976798,
+              "support": 314,
+              "predicted": 117
+            },
+            "V": {
+              "precision": 0.7465975372650681,
+              "recall": 0.7654485049833887,
+              "f1": 0.7559055118110236,
+              "support": 1505,
+              "predicted": 1543
+            },
+            "F": {
+              "precision": 0.5227272727272727,
+              "recall": 0.14375,
+              "f1": 0.22549019607843138,
+              "support": 160,
+              "predicted": 44
+            },
+            "V_to_F": 2,
+            "F_to_V": 62,
+            "confusions": 64
+          },
+          "protected": true,
+          "precision": true,
+          "unknown": 0,
+          "correct_V_lost": 0,
+          "recall_gain": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            0.0
+          ],
+          "fewer_errors": 0,
+          "error_interval": [
+            0.0,
+            0.0
+          ],
+          "review_delta": 0,
+          "fp_delta": 0,
+          "success": false
+        },
+        "global": {
+          "after": {
+            "N": {
+              "precision": 0.9814028342795833,
+              "recall": 0.9809204647006255,
+              "f1": 0.981161590203133,
+              "support": 22380,
+              "predicted": 22369
+            },
+            "S": {
+              "precision": 0.6324786324786325,
+              "recall": 0.2356687898089172,
+              "f1": 0.3433874709976798,
+              "support": 314,
+              "predicted": 117
+            },
+            "V": {
+              "precision": 0.7465975372650681,
+              "recall": 0.7654485049833887,
+              "f1": 0.7559055118110236,
+              "support": 1505,
+              "predicted": 1543
+            },
+            "F": {
+              "precision": 0.5333333333333333,
+              "recall": 0.15,
+              "f1": 0.23414634146341465,
+              "support": 160,
+              "predicted": 45
+            },
+            "V_to_F": 2,
+            "F_to_V": 62,
+            "confusions": 64
+          },
+          "protected": true,
+          "precision": true,
+          "unknown": 0,
+          "correct_V_lost": 0,
+          "recall_gain": 1,
+          "beneficiaries": 1,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            3.0
+          ],
+          "fewer_errors": 0,
+          "error_interval": [
+            0.0,
+            0.0
+          ],
+          "review_delta": -1,
+          "fp_delta": 0,
+          "success": false
+        },
+        "no_hierarchy": {
+          "after": {
+            "N": {
+              "precision": 0.9814028342795833,
+              "recall": 0.9809204647006255,
+              "f1": 0.981161590203133,
+              "support": 22380,
+              "predicted": 22369
+            },
+            "S": {
+              "precision": 0.6324786324786325,
+              "recall": 0.2356687898089172,
+              "f1": 0.3433874709976798,
+              "support": 314,
+              "predicted": 117
+            },
+            "V": {
+              "precision": 0.7465975372650681,
+              "recall": 0.7654485049833887,
+              "f1": 0.7559055118110236,
+              "support": 1505,
+              "predicted": 1543
+            },
+            "F": {
+              "precision": 0.5333333333333333,
+              "recall": 0.15,
+              "f1": 0.23414634146341465,
+              "support": 160,
+              "predicted": 45
+            },
+            "V_to_F": 2,
+            "F_to_V": 62,
+            "confusions": 64
+          },
+          "protected": true,
+          "precision": true,
+          "unknown": 0,
+          "correct_V_lost": 0,
+          "recall_gain": 1,
+          "beneficiaries": 1,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            3.0
+          ],
+          "fewer_errors": 0,
+          "error_interval": [
+            0.0,
+            0.0
+          ],
+          "review_delta": -1,
+          "fp_delta": 0,
+          "success": false
+        },
+        "no_uncertainty": {
+          "after": {
+            "N": {
+              "precision": 0.9814028342795833,
+              "recall": 0.9809204647006255,
+              "f1": 0.981161590203133,
+              "support": 22380,
+              "predicted": 22369
+            },
+            "S": {
+              "precision": 0.6324786324786325,
+              "recall": 0.2356687898089172,
+              "f1": 0.3433874709976798,
+              "support": 314,
+              "predicted": 117
+            },
+            "V": {
+              "precision": 0.7465975372650681,
+              "recall": 0.7654485049833887,
+              "f1": 0.7559055118110236,
+              "support": 1505,
+              "predicted": 1543
+            },
+            "F": {
+              "precision": 0.5227272727272727,
+              "recall": 0.14375,
+              "f1": 0.22549019607843138,
+              "support": 160,
+              "predicted": 44
+            },
+            "V_to_F": 2,
+            "F_to_V": 62,
+            "confusions": 64
+          },
+          "protected": true,
+          "precision": true,
+          "unknown": 0,
+          "correct_V_lost": 0,
+          "recall_gain": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            0.0
+          ],
+          "fewer_errors": 0,
+          "error_interval": [
+            0.0,
+            0.0
+          ],
+          "review_delta": 0,
+          "fp_delta": 0,
+          "success": false
+        },
+        "locked_v": {
+          "after": {
+            "N": {
+              "precision": 0.9814028342795833,
+              "recall": 0.9809204647006255,
+              "f1": 0.981161590203133,
+              "support": 22380,
+              "predicted": 22369
+            },
+            "S": {
+              "precision": 0.6324786324786325,
+              "recall": 0.2356687898089172,
+              "f1": 0.3433874709976798,
+              "support": 314,
+              "predicted": 117
+            },
+            "V": {
+              "precision": 0.7465975372650681,
+              "recall": 0.7654485049833887,
+              "f1": 0.7559055118110236,
+              "support": 1505,
+              "predicted": 1543
+            },
+            "F": {
+              "precision": 0.5227272727272727,
+              "recall": 0.14375,
+              "f1": 0.22549019607843138,
+              "support": 160,
+              "predicted": 44
+            },
+            "V_to_F": 2,
+            "F_to_V": 62,
+            "confusions": 64
+          },
+          "protected": true,
+          "precision": true,
+          "unknown": 0,
+          "correct_V_lost": 0,
+          "recall_gain": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            0.0
+          ],
+          "fewer_errors": 0,
+          "error_interval": [
+            0.0,
+            0.0
+          ],
+          "review_delta": 0,
+          "fp_delta": 0,
+          "success": false
+        },
+        "rescue_only": {
+          "after": {
+            "N": {
+              "precision": 0.9814028342795833,
+              "recall": 0.9809204647006255,
+              "f1": 0.981161590203133,
+              "support": 22380,
+              "predicted": 22369
+            },
+            "S": {
+              "precision": 0.6324786324786325,
+              "recall": 0.2356687898089172,
+              "f1": 0.3433874709976798,
+              "support": 314,
+              "predicted": 117
+            },
+            "V": {
+              "precision": 0.7465975372650681,
+              "recall": 0.7654485049833887,
+              "f1": 0.7559055118110236,
+              "support": 1505,
+              "predicted": 1543
+            },
+            "F": {
+              "precision": 0.5227272727272727,
+              "recall": 0.14375,
+              "f1": 0.22549019607843138,
+              "support": 160,
+              "predicted": 44
+            },
+            "V_to_F": 2,
+            "F_to_V": 62,
+            "confusions": 64
+          },
+          "protected": true,
+          "precision": true,
+          "unknown": 0,
+          "correct_V_lost": 0,
+          "recall_gain": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            0.0
+          ],
+          "fewer_errors": 0,
+          "error_interval": [
+            0.0,
+            0.0
+          ],
+          "review_delta": 0,
+          "fp_delta": 0,
+          "success": false
+        },
+        "score_only": {
+          "after": {
+            "N": {
+              "precision": 0.9814028342795833,
+              "recall": 0.9809204647006255,
+              "f1": 0.981161590203133,
+              "support": 22380,
+              "predicted": 22369
+            },
+            "S": {
+              "precision": 0.6324786324786325,
+              "recall": 0.2356687898089172,
+              "f1": 0.3433874709976798,
+              "support": 314,
+              "predicted": 117
+            },
+            "V": {
+              "precision": 0.7478882391163093,
+              "recall": 0.7647840531561462,
+              "f1": 0.7562417871222076,
+              "support": 1505,
+              "predicted": 1539
+            },
+            "F": {
+              "precision": 0.5,
+              "recall": 0.1625,
+              "f1": 0.24528301886792453,
+              "support": 160,
+              "predicted": 52
+            },
+            "V_to_F": 4,
+            "F_to_V": 61,
+            "confusions": 65
+          },
+          "protected": false,
+          "precision": false,
+          "unknown": 0,
+          "correct_V_lost": 1,
+          "recall_gain": 3,
+          "beneficiaries": 2,
+          "hurt": 0,
+          "outside_largest": 1,
+          "gain_interval": [
+            0.0,
+            8.0
+          ],
+          "fewer_errors": -1,
+          "error_interval": [
+            -3.0,
+            0.0
+          ],
+          "review_delta": -4,
+          "fp_delta": 5,
+          "success": false
+        },
+        "guarded": {
+          "after": {
+            "N": {
+              "precision": 0.9814028342795833,
+              "recall": 0.9809204647006255,
+              "f1": 0.981161590203133,
+              "support": 22380,
+              "predicted": 22369
+            },
+            "S": {
+              "precision": 0.6324786324786325,
+              "recall": 0.2356687898089172,
+              "f1": 0.3433874709976798,
+              "support": 314,
+              "predicted": 117
+            },
+            "V": {
+              "precision": 0.7465975372650681,
+              "recall": 0.7654485049833887,
+              "f1": 0.7559055118110236,
+              "support": 1505,
+              "predicted": 1543
+            },
+            "F": {
+              "precision": 0.5333333333333333,
+              "recall": 0.15,
+              "f1": 0.23414634146341465,
+              "support": 160,
+              "predicted": 45
+            },
+            "V_to_F": 2,
+            "F_to_V": 62,
+            "confusions": 64
+          },
+          "protected": true,
+          "precision": true,
+          "unknown": 0,
+          "correct_V_lost": 0,
+          "recall_gain": 1,
+          "beneficiaries": 1,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            3.0
+          ],
+          "fewer_errors": 0,
+          "error_interval": [
+            0.0,
+            0.0
+          ],
+          "review_delta": -1,
+          "fp_delta": 0,
+          "success": false
+        }
+      }
+    },
+    "controls": {
+      "patients": 29,
+      "before": {
+        "N": {
+          "precision": 0.9340974212034384,
+          "recall": 0.9825195901145268,
+          "f1": 0.9576968272620446,
+          "support": 3318,
+          "predicted": 3490
+        },
+        "S": {
+          "precision": 0.8181818181818182,
+          "recall": 0.059602649006622516,
+          "f1": 0.1111111111111111,
+          "support": 151,
+          "predicted": 11
+        },
+        "V": {
+          "precision": 0.25,
+          "recall": 0.7872340425531915,
+          "f1": 0.37948717948717947,
+          "support": 47,
+          "predicted": 148
+        },
+        "F": {
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "support": 0,
+          "predicted": 0
+        },
+        "V_to_F": 0,
+        "F_to_V": 0,
+        "confusions": 0
+      },
+      "methods": {
+        "full": {
+          "after": {
+            "N": {
+              "precision": 0.9340974212034384,
+              "recall": 0.9825195901145268,
+              "f1": 0.9576968272620446,
+              "support": 3318,
+              "predicted": 3490
+            },
+            "S": {
+              "precision": 0.8181818181818182,
+              "recall": 0.059602649006622516,
+              "f1": 0.1111111111111111,
+              "support": 151,
+              "predicted": 11
+            },
+            "V": {
+              "precision": 0.25,
+              "recall": 0.7872340425531915,
+              "f1": 0.37948717948717947,
+              "support": 47,
+              "predicted": 148
+            },
+            "F": {
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "support": 0,
+              "predicted": 0
+            },
+            "V_to_F": 0,
+            "F_to_V": 0,
+            "confusions": 0
+          },
+          "protected": true,
+          "precision": true,
+          "unknown": 1,
+          "correct_V_lost": 0,
+          "recall_gain": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            0.0
+          ],
+          "fewer_errors": 0,
+          "error_interval": [
+            0.0,
+            0.0
+          ],
+          "review_delta": 0,
+          "fp_delta": 0,
+          "success": false
+        },
+        "global": {
+          "after": {
+            "N": {
+              "precision": 0.9340974212034384,
+              "recall": 0.9825195901145268,
+              "f1": 0.9576968272620446,
+              "support": 3318,
+              "predicted": 3490
+            },
+            "S": {
+              "precision": 0.8181818181818182,
+              "recall": 0.059602649006622516,
+              "f1": 0.1111111111111111,
+              "support": 151,
+              "predicted": 11
+            },
+            "V": {
+              "precision": 0.25,
+              "recall": 0.7872340425531915,
+              "f1": 0.37948717948717947,
+              "support": 47,
+              "predicted": 148
+            },
+            "F": {
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "support": 0,
+              "predicted": 0
+            },
+            "V_to_F": 0,
+            "F_to_V": 0,
+            "confusions": 0
+          },
+          "protected": true,
+          "precision": true,
+          "unknown": 1,
+          "correct_V_lost": 0,
+          "recall_gain": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            0.0
+          ],
+          "fewer_errors": 0,
+          "error_interval": [
+            0.0,
+            0.0
+          ],
+          "review_delta": 0,
+          "fp_delta": 0,
+          "success": false
+        },
+        "no_hierarchy": {
+          "after": {
+            "N": {
+              "precision": 0.9340974212034384,
+              "recall": 0.9825195901145268,
+              "f1": 0.9576968272620446,
+              "support": 3318,
+              "predicted": 3490
+            },
+            "S": {
+              "precision": 0.8181818181818182,
+              "recall": 0.059602649006622516,
+              "f1": 0.1111111111111111,
+              "support": 151,
+              "predicted": 11
+            },
+            "V": {
+              "precision": 0.25,
+              "recall": 0.7872340425531915,
+              "f1": 0.37948717948717947,
+              "support": 47,
+              "predicted": 148
+            },
+            "F": {
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "support": 0,
+              "predicted": 0
+            },
+            "V_to_F": 0,
+            "F_to_V": 0,
+            "confusions": 0
+          },
+          "protected": true,
+          "precision": true,
+          "unknown": 1,
+          "correct_V_lost": 0,
+          "recall_gain": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            0.0
+          ],
+          "fewer_errors": 0,
+          "error_interval": [
+            0.0,
+            0.0
+          ],
+          "review_delta": 0,
+          "fp_delta": 0,
+          "success": false
+        },
+        "no_uncertainty": {
+          "after": {
+            "N": {
+              "precision": 0.9340974212034384,
+              "recall": 0.9825195901145268,
+              "f1": 0.9576968272620446,
+              "support": 3318,
+              "predicted": 3490
+            },
+            "S": {
+              "precision": 0.8181818181818182,
+              "recall": 0.059602649006622516,
+              "f1": 0.1111111111111111,
+              "support": 151,
+              "predicted": 11
+            },
+            "V": {
+              "precision": 0.25,
+              "recall": 0.7872340425531915,
+              "f1": 0.37948717948717947,
+              "support": 47,
+              "predicted": 148
+            },
+            "F": {
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "support": 0,
+              "predicted": 0
+            },
+            "V_to_F": 0,
+            "F_to_V": 0,
+            "confusions": 0
+          },
+          "protected": true,
+          "precision": true,
+          "unknown": 1,
+          "correct_V_lost": 0,
+          "recall_gain": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            0.0
+          ],
+          "fewer_errors": 0,
+          "error_interval": [
+            0.0,
+            0.0
+          ],
+          "review_delta": 0,
+          "fp_delta": 0,
+          "success": false
+        },
+        "locked_v": {
+          "after": {
+            "N": {
+              "precision": 0.9340974212034384,
+              "recall": 0.9825195901145268,
+              "f1": 0.9576968272620446,
+              "support": 3318,
+              "predicted": 3490
+            },
+            "S": {
+              "precision": 0.8181818181818182,
+              "recall": 0.059602649006622516,
+              "f1": 0.1111111111111111,
+              "support": 151,
+              "predicted": 11
+            },
+            "V": {
+              "precision": 0.25,
+              "recall": 0.7872340425531915,
+              "f1": 0.37948717948717947,
+              "support": 47,
+              "predicted": 148
+            },
+            "F": {
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "support": 0,
+              "predicted": 0
+            },
+            "V_to_F": 0,
+            "F_to_V": 0,
+            "confusions": 0
+          },
+          "protected": true,
+          "precision": true,
+          "unknown": 1,
+          "correct_V_lost": 0,
+          "recall_gain": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            0.0
+          ],
+          "fewer_errors": 0,
+          "error_interval": [
+            0.0,
+            0.0
+          ],
+          "review_delta": 0,
+          "fp_delta": 0,
+          "success": false
+        },
+        "rescue_only": {
+          "after": {
+            "N": {
+              "precision": 0.9340974212034384,
+              "recall": 0.9825195901145268,
+              "f1": 0.9576968272620446,
+              "support": 3318,
+              "predicted": 3490
+            },
+            "S": {
+              "precision": 0.8181818181818182,
+              "recall": 0.059602649006622516,
+              "f1": 0.1111111111111111,
+              "support": 151,
+              "predicted": 11
+            },
+            "V": {
+              "precision": 0.25,
+              "recall": 0.7872340425531915,
+              "f1": 0.37948717948717947,
+              "support": 47,
+              "predicted": 148
+            },
+            "F": {
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "support": 0,
+              "predicted": 0
+            },
+            "V_to_F": 0,
+            "F_to_V": 0,
+            "confusions": 0
+          },
+          "protected": true,
+          "precision": true,
+          "unknown": 1,
+          "correct_V_lost": 0,
+          "recall_gain": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            0.0
+          ],
+          "fewer_errors": 0,
+          "error_interval": [
+            0.0,
+            0.0
+          ],
+          "review_delta": 0,
+          "fp_delta": 0,
+          "success": false
+        },
+        "score_only": {
+          "after": {
+            "N": {
+              "precision": 0.9340974212034384,
+              "recall": 0.9825195901145268,
+              "f1": 0.9576968272620446,
+              "support": 3318,
+              "predicted": 3490
+            },
+            "S": {
+              "precision": 0.8181818181818182,
+              "recall": 0.059602649006622516,
+              "f1": 0.1111111111111111,
+              "support": 151,
+              "predicted": 11
+            },
+            "V": {
+              "precision": 0.25170068027210885,
+              "recall": 0.7872340425531915,
+              "f1": 0.38144329896907214,
+              "support": 47,
+              "predicted": 147
+            },
+            "F": {
+              "precision": 0.0,
+              "recall": null,
+              "f1": 0.0,
+              "support": 0,
+              "predicted": 1
+            },
+            "V_to_F": 0,
+            "F_to_V": 0,
+            "confusions": 0
+          },
+          "protected": true,
+          "precision": true,
+          "unknown": 8,
+          "correct_V_lost": 0,
+          "recall_gain": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            0.0
+          ],
+          "fewer_errors": 0,
+          "error_interval": [
+            0.0,
+            0.0
+          ],
+          "review_delta": 0,
+          "fp_delta": 1,
+          "success": false
+        },
+        "guarded": {
+          "after": {
+            "N": {
+              "precision": 0.9340974212034384,
+              "recall": 0.9825195901145268,
+              "f1": 0.9576968272620446,
+              "support": 3318,
+              "predicted": 3490
+            },
+            "S": {
+              "precision": 0.8181818181818182,
+              "recall": 0.059602649006622516,
+              "f1": 0.1111111111111111,
+              "support": 151,
+              "predicted": 11
+            },
+            "V": {
+              "precision": 0.25,
+              "recall": 0.7872340425531915,
+              "f1": 0.37948717948717947,
+              "support": 47,
+              "predicted": 148
+            },
+            "F": {
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "support": 0,
+              "predicted": 0
+            },
+            "V_to_F": 0,
+            "F_to_V": 0,
+            "confusions": 0
+          },
+          "protected": true,
+          "precision": true,
+          "unknown": 0,
+          "correct_V_lost": 0,
+          "recall_gain": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            0.0
+          ],
+          "fewer_errors": 0,
+          "error_interval": [
+            0.0,
+            0.0
+          ],
+          "review_delta": 0,
+          "fp_delta": 0,
+          "success": false
+        }
+      }
+    }
+  },
+  "mitdb": {
+    "full": {
+      "patients": 21,
+      "before": {
+        "N": {
+          "precision": 0.959827701379771,
+          "recall": 0.9874638608464856,
+          "f1": 0.9734496735232622,
+          "support": 42198,
+          "predicted": 43413
+        },
+        "S": {
+          "precision": 0.4056603773584906,
+          "recall": 0.12065095398428732,
+          "f1": 0.18598615916955016,
+          "support": 1782,
+          "predicted": 530
+        },
+        "V": {
+          "precision": 0.9485766758494031,
+          "recall": 0.9678326046221112,
+          "f1": 0.9581078992116246,
+          "support": 3202,
+          "predicted": 3267
+        },
+        "F": {
+          "precision": 0.8770491803278688,
+          "recall": 0.27648578811369506,
+          "f1": 0.4204322200392927,
+          "support": 387,
+          "predicted": 122
+        },
+        "V_to_F": 13,
+        "F_to_V": 32,
+        "confusions": 45
+      },
+      "methods": {
+        "full": {
+          "after": {
+            "N": {
+              "precision": 0.959827701379771,
+              "recall": 0.9874638608464856,
+              "f1": 0.9734496735232622,
+              "support": 42198,
+              "predicted": 43413
+            },
+            "S": {
+              "precision": 0.4056603773584906,
+              "recall": 0.12065095398428732,
+              "f1": 0.18598615916955016,
+              "support": 1782,
+              "predicted": 530
+            },
+            "V": {
+              "precision": 0.9485766758494031,
+              "recall": 0.9678326046221112,
+              "f1": 0.9581078992116246,
+              "support": 3202,
+              "predicted": 3267
+            },
+            "F": {
+              "precision": 0.8780487804878049,
+              "recall": 0.27906976744186046,
+              "f1": 0.4235294117647059,
+              "support": 387,
+              "predicted": 123
+            },
+            "V_to_F": 13,
+            "F_to_V": 32,
+            "confusions": 45
+          },
+          "protected": true,
+          "precision": true,
+          "unknown": 0,
+          "correct_V_lost": 0,
+          "recall_gain": 1,
+          "beneficiaries": 1,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            3.0
+          ],
+          "fewer_errors": 0,
+          "error_interval": [
+            0.0,
+            0.0
+          ],
+          "review_delta": -1,
+          "fp_delta": 0,
+          "success": false
+        },
+        "global": {
+          "after": {
+            "N": {
+              "precision": 0.959827701379771,
+              "recall": 0.9874638608464856,
+              "f1": 0.9734496735232622,
+              "support": 42198,
+              "predicted": 43413
+            },
+            "S": {
+              "precision": 0.4056603773584906,
+              "recall": 0.12065095398428732,
+              "f1": 0.18598615916955016,
+              "support": 1782,
+              "predicted": 530
+            },
+            "V": {
+              "precision": 0.9485766758494031,
+              "recall": 0.9678326046221112,
+              "f1": 0.9581078992116246,
+              "support": 3202,
+              "predicted": 3267
+            },
+            "F": {
+              "precision": 0.8780487804878049,
+              "recall": 0.27906976744186046,
+              "f1": 0.4235294117647059,
+              "support": 387,
+              "predicted": 123
+            },
+            "V_to_F": 13,
+            "F_to_V": 32,
+            "confusions": 45
+          },
+          "protected": true,
+          "precision": true,
+          "unknown": 0,
+          "correct_V_lost": 0,
+          "recall_gain": 1,
+          "beneficiaries": 1,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            3.0
+          ],
+          "fewer_errors": 0,
+          "error_interval": [
+            0.0,
+            0.0
+          ],
+          "review_delta": -1,
+          "fp_delta": 0,
+          "success": false
+        },
+        "no_hierarchy": {
+          "after": {
+            "N": {
+              "precision": 0.959827701379771,
+              "recall": 0.9874638608464856,
+              "f1": 0.9734496735232622,
+              "support": 42198,
+              "predicted": 43413
+            },
+            "S": {
+              "precision": 0.4056603773584906,
+              "recall": 0.12065095398428732,
+              "f1": 0.18598615916955016,
+              "support": 1782,
+              "predicted": 530
+            },
+            "V": {
+              "precision": 0.9485766758494031,
+              "recall": 0.9678326046221112,
+              "f1": 0.9581078992116246,
+              "support": 3202,
+              "predicted": 3267
+            },
+            "F": {
+              "precision": 0.8780487804878049,
+              "recall": 0.27906976744186046,
+              "f1": 0.4235294117647059,
+              "support": 387,
+              "predicted": 123
+            },
+            "V_to_F": 13,
+            "F_to_V": 32,
+            "confusions": 45
+          },
+          "protected": true,
+          "precision": true,
+          "unknown": 0,
+          "correct_V_lost": 0,
+          "recall_gain": 1,
+          "beneficiaries": 1,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            3.0
+          ],
+          "fewer_errors": 0,
+          "error_interval": [
+            0.0,
+            0.0
+          ],
+          "review_delta": -1,
+          "fp_delta": 0,
+          "success": false
+        },
+        "no_uncertainty": {
+          "after": {
+            "N": {
+              "precision": 0.959827701379771,
+              "recall": 0.9874638608464856,
+              "f1": 0.9734496735232622,
+              "support": 42198,
+              "predicted": 43413
+            },
+            "S": {
+              "precision": 0.4056603773584906,
+              "recall": 0.12065095398428732,
+              "f1": 0.18598615916955016,
+              "support": 1782,
+              "predicted": 530
+            },
+            "V": {
+              "precision": 0.9485766758494031,
+              "recall": 0.9678326046221112,
+              "f1": 0.9581078992116246,
+              "support": 3202,
+              "predicted": 3267
+            },
+            "F": {
+              "precision": 0.8780487804878049,
+              "recall": 0.27906976744186046,
+              "f1": 0.4235294117647059,
+              "support": 387,
+              "predicted": 123
+            },
+            "V_to_F": 13,
+            "F_to_V": 32,
+            "confusions": 45
+          },
+          "protected": true,
+          "precision": true,
+          "unknown": 0,
+          "correct_V_lost": 0,
+          "recall_gain": 1,
+          "beneficiaries": 1,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            3.0
+          ],
+          "fewer_errors": 0,
+          "error_interval": [
+            0.0,
+            0.0
+          ],
+          "review_delta": -1,
+          "fp_delta": 0,
+          "success": false
+        },
+        "locked_v": {
+          "after": {
+            "N": {
+              "precision": 0.959827701379771,
+              "recall": 0.9874638608464856,
+              "f1": 0.9734496735232622,
+              "support": 42198,
+              "predicted": 43413
+            },
+            "S": {
+              "precision": 0.4056603773584906,
+              "recall": 0.12065095398428732,
+              "f1": 0.18598615916955016,
+              "support": 1782,
+              "predicted": 530
+            },
+            "V": {
+              "precision": 0.9485766758494031,
+              "recall": 0.9678326046221112,
+              "f1": 0.9581078992116246,
+              "support": 3202,
+              "predicted": 3267
+            },
+            "F": {
+              "precision": 0.8780487804878049,
+              "recall": 0.27906976744186046,
+              "f1": 0.4235294117647059,
+              "support": 387,
+              "predicted": 123
+            },
+            "V_to_F": 13,
+            "F_to_V": 32,
+            "confusions": 45
+          },
+          "protected": true,
+          "precision": true,
+          "unknown": 0,
+          "correct_V_lost": 0,
+          "recall_gain": 1,
+          "beneficiaries": 1,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            3.0
+          ],
+          "fewer_errors": 0,
+          "error_interval": [
+            0.0,
+            0.0
+          ],
+          "review_delta": -1,
+          "fp_delta": 0,
+          "success": false
+        },
+        "rescue_only": {
+          "after": {
+            "N": {
+              "precision": 0.959827701379771,
+              "recall": 0.9874638608464856,
+              "f1": 0.9734496735232622,
+              "support": 42198,
+              "predicted": 43413
+            },
+            "S": {
+              "precision": 0.4056603773584906,
+              "recall": 0.12065095398428732,
+              "f1": 0.18598615916955016,
+              "support": 1782,
+              "predicted": 530
+            },
+            "V": {
+              "precision": 0.9485766758494031,
+              "recall": 0.9678326046221112,
+              "f1": 0.9581078992116246,
+              "support": 3202,
+              "predicted": 3267
+            },
+            "F": {
+              "precision": 0.8780487804878049,
+              "recall": 0.27906976744186046,
+              "f1": 0.4235294117647059,
+              "support": 387,
+              "predicted": 123
+            },
+            "V_to_F": 13,
+            "F_to_V": 32,
+            "confusions": 45
+          },
+          "protected": true,
+          "precision": true,
+          "unknown": 0,
+          "correct_V_lost": 0,
+          "recall_gain": 1,
+          "beneficiaries": 1,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            3.0
+          ],
+          "fewer_errors": 0,
+          "error_interval": [
+            0.0,
+            0.0
+          ],
+          "review_delta": -1,
+          "fp_delta": 0,
+          "success": false
+        },
+        "score_only": {
+          "after": {
+            "N": {
+              "precision": 0.959827701379771,
+              "recall": 0.9874638608464856,
+              "f1": 0.9734496735232622,
+              "support": 42198,
+              "predicted": 43413
+            },
+            "S": {
+              "precision": 0.4056603773584906,
+              "recall": 0.12065095398428732,
+              "f1": 0.18598615916955016,
+              "support": 1782,
+              "predicted": 530
+            },
+            "V": {
+              "precision": 0.9485136377566656,
+              "recall": 0.9665833853841349,
+              "f1": 0.9574632637277649,
+              "support": 3202,
+              "predicted": 3263
+            },
+            "F": {
+              "precision": 0.8409090909090909,
+              "recall": 0.2868217054263566,
+              "f1": 0.4277456647398844,
+              "support": 387,
+              "predicted": 132
+            },
+            "V_to_F": 19,
+            "F_to_V": 32,
+            "confusions": 51
+          },
+          "protected": false,
+          "precision": false,
+          "unknown": 0,
+          "correct_V_lost": 4,
+          "recall_gain": 4,
+          "beneficiaries": 2,
+          "hurt": 0,
+          "outside_largest": 1,
+          "gain_interval": [
+            0.0,
+            11.0
+          ],
+          "fewer_errors": -6,
+          "error_interval": [
+            -17.0,
+            0.0
+          ],
+          "review_delta": -6,
+          "fp_delta": 6,
+          "success": false
+        },
+        "guarded": {
+          "after": {
+            "N": {
+              "precision": 0.959827701379771,
+              "recall": 0.9874638608464856,
+              "f1": 0.9734496735232622,
+              "support": 42198,
+              "predicted": 43413
+            },
+            "S": {
+              "precision": 0.4056603773584906,
+              "recall": 0.12065095398428732,
+              "f1": 0.18598615916955016,
+              "support": 1782,
+              "predicted": 530
+            },
+            "V": {
+              "precision": 0.9485766758494031,
+              "recall": 0.9678326046221112,
+              "f1": 0.9581078992116246,
+              "support": 3202,
+              "predicted": 3267
+            },
+            "F": {
+              "precision": 0.8780487804878049,
+              "recall": 0.27906976744186046,
+              "f1": 0.4235294117647059,
+              "support": 387,
+              "predicted": 123
+            },
+            "V_to_F": 13,
+            "F_to_V": 32,
+            "confusions": 45
+          },
+          "protected": true,
+          "precision": true,
+          "unknown": 0,
+          "correct_V_lost": 0,
+          "recall_gain": 1,
+          "beneficiaries": 1,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            3.0
+          ],
+          "fewer_errors": 0,
+          "error_interval": [
+            0.0,
+            0.0
+          ],
+          "review_delta": -1,
+          "fp_delta": 0,
+          "success": false
+        }
+      }
+    }
+  },
+  "svdb": {
+    "full": {
+      "patients": 78,
+      "before": {
+        "N": {
+          "precision": 0.9607926712131399,
+          "recall": 0.9858690764388102,
+          "f1": 0.9731693598650107,
+          "support": 162339,
+          "predicted": 166576
+        },
+        "S": {
+          "precision": 0.743844320889595,
+          "recall": 0.4606492867683227,
+          "f1": 0.568955042527339,
+          "support": 12198,
+          "predicted": 7554
+        },
+        "V": {
+          "precision": 0.8437013189323918,
+          "recall": 0.8170572261892789,
+          "f1": 0.8301655426118946,
+          "support": 9943,
+          "predicted": 9629
+        },
+        "F": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 23,
+          "predicted": 17
+        },
+        "V_to_F": 8,
+        "F_to_V": 3,
+        "confusions": 11
+      },
+      "methods": {
+        "full": {
+          "after": {
+            "N": {
+              "precision": 0.9607926712131399,
+              "recall": 0.9858690764388102,
+              "f1": 0.9731693598650107,
+              "support": 162339,
+              "predicted": 166576
+            },
+            "S": {
+              "precision": 0.743844320889595,
+              "recall": 0.4606492867683227,
+              "f1": 0.568955042527339,
+              "support": 12198,
+              "predicted": 7554
+            },
+            "V": {
+              "precision": 0.8436850851682592,
+              "recall": 0.8169566529216534,
+              "f1": 0.8301057687394614,
+              "support": 9943,
+              "predicted": 9628
+            },
+            "F": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 23,
+              "predicted": 18
+            },
+            "V_to_F": 9,
+            "F_to_V": 3,
+            "confusions": 12
+          },
+          "protected": false,
+          "precision": true,
+          "unknown": 0,
+          "correct_V_lost": 1,
+          "recall_gain": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            0.0
+          ],
+          "fewer_errors": -1,
+          "error_interval": [
+            -3.0,
+            0.0
+          ],
+          "review_delta": 0,
+          "fp_delta": 1,
+          "success": false
+        },
+        "global": {
+          "after": {
+            "N": {
+              "precision": 0.9607926712131399,
+              "recall": 0.9858690764388102,
+              "f1": 0.9731693598650107,
+              "support": 162339,
+              "predicted": 166576
+            },
+            "S": {
+              "precision": 0.743844320889595,
+              "recall": 0.4606492867683227,
+              "f1": 0.568955042527339,
+              "support": 12198,
+              "predicted": 7554
+            },
+            "V": {
+              "precision": 0.8436850851682592,
+              "recall": 0.8169566529216534,
+              "f1": 0.8301057687394614,
+              "support": 9943,
+              "predicted": 9628
+            },
+            "F": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 23,
+              "predicted": 18
+            },
+            "V_to_F": 9,
+            "F_to_V": 3,
+            "confusions": 12
+          },
+          "protected": false,
+          "precision": true,
+          "unknown": 0,
+          "correct_V_lost": 1,
+          "recall_gain": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            0.0
+          ],
+          "fewer_errors": -1,
+          "error_interval": [
+            -3.0,
+            0.0
+          ],
+          "review_delta": 0,
+          "fp_delta": 1,
+          "success": false
+        },
+        "no_hierarchy": {
+          "after": {
+            "N": {
+              "precision": 0.9607926712131399,
+              "recall": 0.9858690764388102,
+              "f1": 0.9731693598650107,
+              "support": 162339,
+              "predicted": 166576
+            },
+            "S": {
+              "precision": 0.743844320889595,
+              "recall": 0.4606492867683227,
+              "f1": 0.568955042527339,
+              "support": 12198,
+              "predicted": 7554
+            },
+            "V": {
+              "precision": 0.8436850851682592,
+              "recall": 0.8169566529216534,
+              "f1": 0.8301057687394614,
+              "support": 9943,
+              "predicted": 9628
+            },
+            "F": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 23,
+              "predicted": 18
+            },
+            "V_to_F": 9,
+            "F_to_V": 3,
+            "confusions": 12
+          },
+          "protected": false,
+          "precision": true,
+          "unknown": 0,
+          "correct_V_lost": 1,
+          "recall_gain": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            0.0
+          ],
+          "fewer_errors": -1,
+          "error_interval": [
+            -3.0,
+            0.0
+          ],
+          "review_delta": 0,
+          "fp_delta": 1,
+          "success": false
+        },
+        "no_uncertainty": {
+          "after": {
+            "N": {
+              "precision": 0.9607926712131399,
+              "recall": 0.9858690764388102,
+              "f1": 0.9731693598650107,
+              "support": 162339,
+              "predicted": 166576
+            },
+            "S": {
+              "precision": 0.743844320889595,
+              "recall": 0.4606492867683227,
+              "f1": 0.568955042527339,
+              "support": 12198,
+              "predicted": 7554
+            },
+            "V": {
+              "precision": 0.8436850851682592,
+              "recall": 0.8169566529216534,
+              "f1": 0.8301057687394614,
+              "support": 9943,
+              "predicted": 9628
+            },
+            "F": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 23,
+              "predicted": 18
+            },
+            "V_to_F": 9,
+            "F_to_V": 3,
+            "confusions": 12
+          },
+          "protected": false,
+          "precision": true,
+          "unknown": 0,
+          "correct_V_lost": 1,
+          "recall_gain": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            0.0
+          ],
+          "fewer_errors": -1,
+          "error_interval": [
+            -3.0,
+            0.0
+          ],
+          "review_delta": 0,
+          "fp_delta": 1,
+          "success": false
+        },
+        "locked_v": {
+          "after": {
+            "N": {
+              "precision": 0.9607926712131399,
+              "recall": 0.9858690764388102,
+              "f1": 0.9731693598650107,
+              "support": 162339,
+              "predicted": 166576
+            },
+            "S": {
+              "precision": 0.743844320889595,
+              "recall": 0.4606492867683227,
+              "f1": 0.568955042527339,
+              "support": 12198,
+              "predicted": 7554
+            },
+            "V": {
+              "precision": 0.8437013189323918,
+              "recall": 0.8170572261892789,
+              "f1": 0.8301655426118946,
+              "support": 9943,
+              "predicted": 9629
+            },
+            "F": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 23,
+              "predicted": 17
+            },
+            "V_to_F": 8,
+            "F_to_V": 3,
+            "confusions": 11
+          },
+          "protected": true,
+          "precision": true,
+          "unknown": 0,
+          "correct_V_lost": 0,
+          "recall_gain": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            0.0
+          ],
+          "fewer_errors": 0,
+          "error_interval": [
+            0.0,
+            0.0
+          ],
+          "review_delta": 0,
+          "fp_delta": 0,
+          "success": false
+        },
+        "rescue_only": {
+          "after": {
+            "N": {
+              "precision": 0.9607926712131399,
+              "recall": 0.9858690764388102,
+              "f1": 0.9731693598650107,
+              "support": 162339,
+              "predicted": 166576
+            },
+            "S": {
+              "precision": 0.743844320889595,
+              "recall": 0.4606492867683227,
+              "f1": 0.568955042527339,
+              "support": 12198,
+              "predicted": 7554
+            },
+            "V": {
+              "precision": 0.8437013189323918,
+              "recall": 0.8170572261892789,
+              "f1": 0.8301655426118946,
+              "support": 9943,
+              "predicted": 9629
+            },
+            "F": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 23,
+              "predicted": 17
+            },
+            "V_to_F": 8,
+            "F_to_V": 3,
+            "confusions": 11
+          },
+          "protected": true,
+          "precision": true,
+          "unknown": 0,
+          "correct_V_lost": 0,
+          "recall_gain": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            0.0
+          ],
+          "fewer_errors": 0,
+          "error_interval": [
+            0.0,
+            0.0
+          ],
+          "review_delta": 0,
+          "fp_delta": 0,
+          "success": false
+        },
+        "score_only": {
+          "after": {
+            "N": {
+              "precision": 0.9607926712131399,
+              "recall": 0.9858690764388102,
+              "f1": 0.9731693598650107,
+              "support": 162339,
+              "predicted": 166576
+            },
+            "S": {
+              "precision": 0.743844320889595,
+              "recall": 0.4606492867683227,
+              "f1": 0.568955042527339,
+              "support": 12198,
+              "predicted": 7554
+            },
+            "V": {
+              "precision": 0.8436850851682592,
+              "recall": 0.8169566529216534,
+              "f1": 0.8301057687394614,
+              "support": 9943,
+              "predicted": 9628
+            },
+            "F": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 23,
+              "predicted": 18
+            },
+            "V_to_F": 9,
+            "F_to_V": 3,
+            "confusions": 12
+          },
+          "protected": false,
+          "precision": true,
+          "unknown": 0,
+          "correct_V_lost": 1,
+          "recall_gain": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            0.0
+          ],
+          "fewer_errors": -1,
+          "error_interval": [
+            -3.0,
+            0.0
+          ],
+          "review_delta": 0,
+          "fp_delta": 1,
+          "success": false
+        },
+        "guarded": {
+          "after": {
+            "N": {
+              "precision": 0.9607926712131399,
+              "recall": 0.9858690764388102,
+              "f1": 0.9731693598650107,
+              "support": 162339,
+              "predicted": 166576
+            },
+            "S": {
+              "precision": 0.743844320889595,
+              "recall": 0.4606492867683227,
+              "f1": 0.568955042527339,
+              "support": 12198,
+              "predicted": 7554
+            },
+            "V": {
+              "precision": 0.8437013189323918,
+              "recall": 0.8170572261892789,
+              "f1": 0.8301655426118946,
+              "support": 9943,
+              "predicted": 9629
+            },
+            "F": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 23,
+              "predicted": 17
+            },
+            "V_to_F": 8,
+            "F_to_V": 3,
+            "confusions": 11
+          },
+          "protected": true,
+          "precision": true,
+          "unknown": 0,
+          "correct_V_lost": 0,
+          "recall_gain": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            0.0
+          ],
+          "fewer_errors": 0,
+          "error_interval": [
+            0.0,
+            0.0
+          ],
+          "review_delta": 0,
+          "fp_delta": 0,
+          "success": false
+        }
+      }
+    }
+  },
+  "ltdb": {
+    "full": {
+      "patients": 7,
+      "before": {
+        "N": {
+          "precision": 0.9910727132192774,
+          "recall": 0.9869217236002079,
+          "f1": 0.9889928628072958,
+          "support": 600232,
+          "predicted": 597718
+        },
+        "S": {
+          "precision": 0.2505800464037123,
+          "recall": 0.792,
+          "f1": 0.38070821983656467,
+          "support": 1500,
+          "predicted": 4741
+        },
+        "V": {
+          "precision": 0.9235159079151578,
+          "recall": 0.891255168109837,
+          "f1": 0.9070987923875158,
+          "support": 64095,
+          "predicted": 61856
+        },
+        "F": {
+          "precision": 0.570771001150748,
+          "recall": 0.17056396148555708,
+          "f1": 0.2626423087106169,
+          "support": 2908,
+          "predicted": 869
+        },
+        "V_to_F": 153,
+        "F_to_V": 250,
+        "confusions": 403
+      },
+      "methods": {
+        "full": {
+          "after": {
+            "N": {
+              "precision": 0.9910727132192774,
+              "recall": 0.9869217236002079,
+              "f1": 0.9889928628072958,
+              "support": 600232,
+              "predicted": 597718
+            },
+            "S": {
+              "precision": 0.2505800464037123,
+              "recall": 0.792,
+              "f1": 0.38070821983656467,
+              "support": 1500,
+              "predicted": 4741
+            },
+            "V": {
+              "precision": 0.9235706894321563,
+              "recall": 0.891192760745768,
+              "f1": 0.9070928912285716,
+              "support": 64095,
+              "predicted": 61848
+            },
+            "F": {
+              "precision": 0.5696489241223103,
+              "recall": 0.17297111416781294,
+              "f1": 0.26536533896069636,
+              "support": 2908,
+              "predicted": 883
+            },
+            "V_to_F": 159,
+            "F_to_V": 246,
+            "confusions": 405
+          },
+          "protected": false,
+          "precision": false,
+          "unknown": 0,
+          "correct_V_lost": 4,
+          "recall_gain": 7,
+          "beneficiaries": 2,
+          "hurt": 0,
+          "outside_largest": 2,
+          "gain_interval": [
+            0.0,
+            17.0
+          ],
+          "fewer_errors": -2,
+          "error_interval": [
+            -11.0,
+            6.0
+          ],
+          "review_delta": -6,
+          "fp_delta": 7,
+          "success": false
+        },
+        "global": {
+          "after": {
+            "N": {
+              "precision": 0.9910727132192774,
+              "recall": 0.9869217236002079,
+              "f1": 0.9889928628072958,
+              "support": 600232,
+              "predicted": 597718
+            },
+            "S": {
+              "precision": 0.2505800464037123,
+              "recall": 0.792,
+              "f1": 0.38070821983656467,
+              "support": 1500,
+              "predicted": 4741
+            },
+            "V": {
+              "precision": 0.9235706894321563,
+              "recall": 0.891192760745768,
+              "f1": 0.9070928912285716,
+              "support": 64095,
+              "predicted": 61848
+            },
+            "F": {
+              "precision": 0.5696489241223103,
+              "recall": 0.17297111416781294,
+              "f1": 0.26536533896069636,
+              "support": 2908,
+              "predicted": 883
+            },
+            "V_to_F": 159,
+            "F_to_V": 246,
+            "confusions": 405
+          },
+          "protected": false,
+          "precision": false,
+          "unknown": 0,
+          "correct_V_lost": 4,
+          "recall_gain": 7,
+          "beneficiaries": 2,
+          "hurt": 0,
+          "outside_largest": 2,
+          "gain_interval": [
+            0.0,
+            17.0
+          ],
+          "fewer_errors": -2,
+          "error_interval": [
+            -11.0,
+            6.0
+          ],
+          "review_delta": -6,
+          "fp_delta": 7,
+          "success": false
+        },
+        "no_hierarchy": {
+          "after": {
+            "N": {
+              "precision": 0.9910727132192774,
+              "recall": 0.9869217236002079,
+              "f1": 0.9889928628072958,
+              "support": 600232,
+              "predicted": 597718
+            },
+            "S": {
+              "precision": 0.2505800464037123,
+              "recall": 0.792,
+              "f1": 0.38070821983656467,
+              "support": 1500,
+              "predicted": 4741
+            },
+            "V": {
+              "precision": 0.9235420607589206,
+              "recall": 0.8912083625867853,
+              "f1": 0.9070871643402728,
+              "support": 64095,
+              "predicted": 61851
+            },
+            "F": {
+              "precision": 0.564625850340136,
+              "recall": 0.17125171939477304,
+              "f1": 0.26279683377308705,
+              "support": 2908,
+              "predicted": 882
+            },
+            "V_to_F": 160,
+            "F_to_V": 248,
+            "confusions": 408
+          },
+          "protected": false,
+          "precision": false,
+          "unknown": 0,
+          "correct_V_lost": 3,
+          "recall_gain": 2,
+          "beneficiaries": 1,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            6.0
+          ],
+          "fewer_errors": -5,
+          "error_interval": [
+            -15.0,
+            4.0
+          ],
+          "review_delta": -8,
+          "fp_delta": 11,
+          "success": false
+        },
+        "no_uncertainty": {
+          "after": {
+            "N": {
+              "precision": 0.9910727132192774,
+              "recall": 0.9869217236002079,
+              "f1": 0.9889928628072958,
+              "support": 600232,
+              "predicted": 597718
+            },
+            "S": {
+              "precision": 0.2505800464037123,
+              "recall": 0.792,
+              "f1": 0.38070821983656467,
+              "support": 1500,
+              "predicted": 4741
+            },
+            "V": {
+              "precision": 0.9235706894321563,
+              "recall": 0.891192760745768,
+              "f1": 0.9070928912285716,
+              "support": 64095,
+              "predicted": 61848
+            },
+            "F": {
+              "precision": 0.5696489241223103,
+              "recall": 0.17297111416781294,
+              "f1": 0.26536533896069636,
+              "support": 2908,
+              "predicted": 883
+            },
+            "V_to_F": 159,
+            "F_to_V": 246,
+            "confusions": 405
+          },
+          "protected": false,
+          "precision": false,
+          "unknown": 0,
+          "correct_V_lost": 4,
+          "recall_gain": 7,
+          "beneficiaries": 2,
+          "hurt": 0,
+          "outside_largest": 2,
+          "gain_interval": [
+            0.0,
+            17.0
+          ],
+          "fewer_errors": -2,
+          "error_interval": [
+            -11.0,
+            6.0
+          ],
+          "review_delta": -6,
+          "fp_delta": 7,
+          "success": false
+        },
+        "locked_v": {
+          "after": {
+            "N": {
+              "precision": 0.9910727132192774,
+              "recall": 0.9869217236002079,
+              "f1": 0.9889928628072958,
+              "support": 600232,
+              "predicted": 597718
+            },
+            "S": {
+              "precision": 0.2505800464037123,
+              "recall": 0.792,
+              "f1": 0.38070821983656467,
+              "support": 1500,
+              "predicted": 4741
+            },
+            "V": {
+              "precision": 0.9235159079151578,
+              "recall": 0.891255168109837,
+              "f1": 0.9070987923875158,
+              "support": 64095,
+              "predicted": 61856
+            },
+            "F": {
+              "precision": 0.5702857142857143,
+              "recall": 0.171595598349381,
+              "f1": 0.26381178958498547,
+              "support": 2908,
+              "predicted": 875
+            },
+            "V_to_F": 155,
+            "F_to_V": 250,
+            "confusions": 405
+          },
+          "protected": true,
+          "precision": false,
+          "unknown": 0,
+          "correct_V_lost": 0,
+          "recall_gain": 3,
+          "beneficiaries": 1,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            9.0
+          ],
+          "fewer_errors": -2,
+          "error_interval": [
+            -6.0,
+            0.0
+          ],
+          "review_delta": -6,
+          "fp_delta": 3,
+          "success": false
+        },
+        "rescue_only": {
+          "after": {
+            "N": {
+              "precision": 0.9910727132192774,
+              "recall": 0.9869217236002079,
+              "f1": 0.9889928628072958,
+              "support": 600232,
+              "predicted": 597718
+            },
+            "S": {
+              "precision": 0.2505800464037123,
+              "recall": 0.792,
+              "f1": 0.38070821983656467,
+              "support": 1500,
+              "predicted": 4741
+            },
+            "V": {
+              "precision": 0.9235159079151578,
+              "recall": 0.891255168109837,
+              "f1": 0.9070987923875158,
+              "support": 64095,
+              "predicted": 61856
+            },
+            "F": {
+              "precision": 0.5702857142857143,
+              "recall": 0.171595598349381,
+              "f1": 0.26381178958498547,
+              "support": 2908,
+              "predicted": 875
+            },
+            "V_to_F": 155,
+            "F_to_V": 250,
+            "confusions": 405
+          },
+          "protected": true,
+          "precision": false,
+          "unknown": 0,
+          "correct_V_lost": 0,
+          "recall_gain": 3,
+          "beneficiaries": 1,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            9.0
+          ],
+          "fewer_errors": -2,
+          "error_interval": [
+            -6.0,
+            0.0
+          ],
+          "review_delta": -6,
+          "fp_delta": 3,
+          "success": false
+        },
+        "score_only": {
+          "after": {
+            "N": {
+              "precision": 0.9910727132192774,
+              "recall": 0.9869217236002079,
+              "f1": 0.9889928628072958,
+              "support": 600232,
+              "predicted": 597718
+            },
+            "S": {
+              "precision": 0.2505800464037123,
+              "recall": 0.792,
+              "f1": 0.38070821983656467,
+              "support": 1500,
+              "predicted": 4741
+            },
+            "V": {
+              "precision": 0.9235383520889924,
+              "recall": 0.8911615570637336,
+              "f1": 0.9070611308290258,
+              "support": 64095,
+              "predicted": 61848
+            },
+            "F": {
+              "precision": 0.5701254275940707,
+              "recall": 0.171939477303989,
+              "f1": 0.26420079260237783,
+              "support": 2908,
+              "predicted": 877
+            },
+            "V_to_F": 163,
+            "F_to_V": 248,
+            "confusions": 411
+          },
+          "protected": false,
+          "precision": false,
+          "unknown": 0,
+          "correct_V_lost": 6,
+          "recall_gain": 4,
+          "beneficiaries": 2,
+          "hurt": 0,
+          "outside_largest": 1,
+          "gain_interval": [
+            0.0,
+            10.0
+          ],
+          "fewer_errors": -8,
+          "error_interval": [
+            -20.0,
+            0.0
+          ],
+          "review_delta": 0,
+          "fp_delta": 4,
+          "success": false
+        },
+        "guarded": {
+          "after": {
+            "N": {
+              "precision": 0.9910727132192774,
+              "recall": 0.9869217236002079,
+              "f1": 0.9889928628072958,
+              "support": 600232,
+              "predicted": 597718
+            },
+            "S": {
+              "precision": 0.2505800464037123,
+              "recall": 0.792,
+              "f1": 0.38070821983656467,
+              "support": 1500,
+              "predicted": 4741
+            },
+            "V": {
+              "precision": 0.9235457690690982,
+              "recall": 0.891255168109837,
+              "f1": 0.9071131966113268,
+              "support": 64095,
+              "predicted": 61854
+            },
+            "F": {
+              "precision": 0.5725714285714286,
+              "recall": 0.17228335625859698,
+              "f1": 0.2648691514670896,
+              "support": 2908,
+              "predicted": 875
+            },
+            "V_to_F": 154,
+            "F_to_V": 248,
+            "confusions": 402
+          },
+          "protected": true,
+          "precision": true,
+          "unknown": 0,
+          "correct_V_lost": 0,
+          "recall_gain": 5,
+          "beneficiaries": 2,
+          "hurt": 0,
+          "outside_largest": 2,
+          "gain_interval": [
+            0.0,
+            11.0
+          ],
+          "fewer_errors": 1,
+          "error_interval": [
+            -3.0,
+            6.0
+          ],
+          "review_delta": -4,
+          "fp_delta": 1,
+          "success": true
+        }
+      }
+    }
+  },
+  "ltstdb": {
+    "enriched": {
+      "patients": 32,
+      "before": {
+        "N": {
+          "precision": 0.962603620683246,
+          "recall": 0.9856876403638993,
+          "f1": 0.9740088768524787,
+          "support": 26271,
+          "predicted": 26901
+        },
+        "S": {
+          "precision": 0.8710462287104623,
+          "recall": 0.5180897250361794,
+          "f1": 0.6497277676950998,
+          "support": 691,
+          "predicted": 411
+        },
+        "V": {
+          "precision": 0.9297365119196989,
+          "recall": 0.9724409448818898,
+          "f1": 0.9506093649775497,
+          "support": 762,
+          "predicted": 797
+        },
+        "F": {
+          "precision": 0.9,
+          "recall": 0.1267605633802817,
+          "f1": 0.2222222222222222,
+          "support": 71,
+          "predicted": 10
+        },
+        "V_to_F": 1,
+        "F_to_V": 24,
+        "confusions": 25
+      },
+      "methods": {
+        "full": {
+          "after": {
+            "N": {
+              "precision": 0.962603620683246,
+              "recall": 0.9856876403638993,
+              "f1": 0.9740088768524787,
+              "support": 26271,
+              "predicted": 26901
+            },
+            "S": {
+              "precision": 0.8710462287104623,
+              "recall": 0.5180897250361794,
+              "f1": 0.6497277676950998,
+              "support": 691,
+              "predicted": 411
+            },
+            "V": {
+              "precision": 0.9297365119196989,
+              "recall": 0.9724409448818898,
+              "f1": 0.9506093649775497,
+              "support": 762,
+              "predicted": 797
+            },
+            "F": {
+              "precision": 0.9,
+              "recall": 0.1267605633802817,
+              "f1": 0.2222222222222222,
+              "support": 71,
+              "predicted": 10
+            },
+            "V_to_F": 1,
+            "F_to_V": 24,
+            "confusions": 25
+          },
+          "protected": true,
+          "precision": true,
+          "unknown": 0,
+          "correct_V_lost": 0,
+          "recall_gain": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            0.0
+          ],
+          "fewer_errors": 0,
+          "error_interval": [
+            0.0,
+            0.0
+          ],
+          "review_delta": 0,
+          "fp_delta": 0,
+          "success": false
+        },
+        "global": {
+          "after": {
+            "N": {
+              "precision": 0.962603620683246,
+              "recall": 0.9856876403638993,
+              "f1": 0.9740088768524787,
+              "support": 26271,
+              "predicted": 26901
+            },
+            "S": {
+              "precision": 0.8710462287104623,
+              "recall": 0.5180897250361794,
+              "f1": 0.6497277676950998,
+              "support": 691,
+              "predicted": 411
+            },
+            "V": {
+              "precision": 0.9297365119196989,
+              "recall": 0.9724409448818898,
+              "f1": 0.9506093649775497,
+              "support": 762,
+              "predicted": 797
+            },
+            "F": {
+              "precision": 0.9,
+              "recall": 0.1267605633802817,
+              "f1": 0.2222222222222222,
+              "support": 71,
+              "predicted": 10
+            },
+            "V_to_F": 1,
+            "F_to_V": 24,
+            "confusions": 25
+          },
+          "protected": true,
+          "precision": true,
+          "unknown": 0,
+          "correct_V_lost": 0,
+          "recall_gain": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            0.0
+          ],
+          "fewer_errors": 0,
+          "error_interval": [
+            0.0,
+            0.0
+          ],
+          "review_delta": 0,
+          "fp_delta": 0,
+          "success": false
+        },
+        "no_hierarchy": {
+          "after": {
+            "N": {
+              "precision": 0.962603620683246,
+              "recall": 0.9856876403638993,
+              "f1": 0.9740088768524787,
+              "support": 26271,
+              "predicted": 26901
+            },
+            "S": {
+              "precision": 0.8710462287104623,
+              "recall": 0.5180897250361794,
+              "f1": 0.6497277676950998,
+              "support": 691,
+              "predicted": 411
+            },
+            "V": {
+              "precision": 0.9297365119196989,
+              "recall": 0.9724409448818898,
+              "f1": 0.9506093649775497,
+              "support": 762,
+              "predicted": 797
+            },
+            "F": {
+              "precision": 0.9,
+              "recall": 0.1267605633802817,
+              "f1": 0.2222222222222222,
+              "support": 71,
+              "predicted": 10
+            },
+            "V_to_F": 1,
+            "F_to_V": 24,
+            "confusions": 25
+          },
+          "protected": true,
+          "precision": true,
+          "unknown": 0,
+          "correct_V_lost": 0,
+          "recall_gain": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            0.0
+          ],
+          "fewer_errors": 0,
+          "error_interval": [
+            0.0,
+            0.0
+          ],
+          "review_delta": 0,
+          "fp_delta": 0,
+          "success": false
+        },
+        "no_uncertainty": {
+          "after": {
+            "N": {
+              "precision": 0.962603620683246,
+              "recall": 0.9856876403638993,
+              "f1": 0.9740088768524787,
+              "support": 26271,
+              "predicted": 26901
+            },
+            "S": {
+              "precision": 0.8710462287104623,
+              "recall": 0.5180897250361794,
+              "f1": 0.6497277676950998,
+              "support": 691,
+              "predicted": 411
+            },
+            "V": {
+              "precision": 0.9297365119196989,
+              "recall": 0.9724409448818898,
+              "f1": 0.9506093649775497,
+              "support": 762,
+              "predicted": 797
+            },
+            "F": {
+              "precision": 0.9,
+              "recall": 0.1267605633802817,
+              "f1": 0.2222222222222222,
+              "support": 71,
+              "predicted": 10
+            },
+            "V_to_F": 1,
+            "F_to_V": 24,
+            "confusions": 25
+          },
+          "protected": true,
+          "precision": true,
+          "unknown": 0,
+          "correct_V_lost": 0,
+          "recall_gain": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            0.0
+          ],
+          "fewer_errors": 0,
+          "error_interval": [
+            0.0,
+            0.0
+          ],
+          "review_delta": 0,
+          "fp_delta": 0,
+          "success": false
+        },
+        "locked_v": {
+          "after": {
+            "N": {
+              "precision": 0.962603620683246,
+              "recall": 0.9856876403638993,
+              "f1": 0.9740088768524787,
+              "support": 26271,
+              "predicted": 26901
+            },
+            "S": {
+              "precision": 0.8710462287104623,
+              "recall": 0.5180897250361794,
+              "f1": 0.6497277676950998,
+              "support": 691,
+              "predicted": 411
+            },
+            "V": {
+              "precision": 0.9297365119196989,
+              "recall": 0.9724409448818898,
+              "f1": 0.9506093649775497,
+              "support": 762,
+              "predicted": 797
+            },
+            "F": {
+              "precision": 0.9,
+              "recall": 0.1267605633802817,
+              "f1": 0.2222222222222222,
+              "support": 71,
+              "predicted": 10
+            },
+            "V_to_F": 1,
+            "F_to_V": 24,
+            "confusions": 25
+          },
+          "protected": true,
+          "precision": true,
+          "unknown": 0,
+          "correct_V_lost": 0,
+          "recall_gain": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            0.0
+          ],
+          "fewer_errors": 0,
+          "error_interval": [
+            0.0,
+            0.0
+          ],
+          "review_delta": 0,
+          "fp_delta": 0,
+          "success": false
+        },
+        "rescue_only": {
+          "after": {
+            "N": {
+              "precision": 0.962603620683246,
+              "recall": 0.9856876403638993,
+              "f1": 0.9740088768524787,
+              "support": 26271,
+              "predicted": 26901
+            },
+            "S": {
+              "precision": 0.8710462287104623,
+              "recall": 0.5180897250361794,
+              "f1": 0.6497277676950998,
+              "support": 691,
+              "predicted": 411
+            },
+            "V": {
+              "precision": 0.9297365119196989,
+              "recall": 0.9724409448818898,
+              "f1": 0.9506093649775497,
+              "support": 762,
+              "predicted": 797
+            },
+            "F": {
+              "precision": 0.9,
+              "recall": 0.1267605633802817,
+              "f1": 0.2222222222222222,
+              "support": 71,
+              "predicted": 10
+            },
+            "V_to_F": 1,
+            "F_to_V": 24,
+            "confusions": 25
+          },
+          "protected": true,
+          "precision": true,
+          "unknown": 0,
+          "correct_V_lost": 0,
+          "recall_gain": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            0.0
+          ],
+          "fewer_errors": 0,
+          "error_interval": [
+            0.0,
+            0.0
+          ],
+          "review_delta": 0,
+          "fp_delta": 0,
+          "success": false
+        },
+        "score_only": {
+          "after": {
+            "N": {
+              "precision": 0.962603620683246,
+              "recall": 0.9856876403638993,
+              "f1": 0.9740088768524787,
+              "support": 26271,
+              "predicted": 26901
+            },
+            "S": {
+              "precision": 0.8710462287104623,
+              "recall": 0.5180897250361794,
+              "f1": 0.6497277676950998,
+              "support": 691,
+              "predicted": 411
+            },
+            "V": {
+              "precision": 0.9297365119196989,
+              "recall": 0.9724409448818898,
+              "f1": 0.9506093649775497,
+              "support": 762,
+              "predicted": 797
+            },
+            "F": {
+              "precision": 0.9090909090909091,
+              "recall": 0.14084507042253522,
+              "f1": 0.24390243902439024,
+              "support": 71,
+              "predicted": 11
+            },
+            "V_to_F": 1,
+            "F_to_V": 24,
+            "confusions": 25
+          },
+          "protected": true,
+          "precision": true,
+          "unknown": 0,
+          "correct_V_lost": 0,
+          "recall_gain": 1,
+          "beneficiaries": 1,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            3.0
+          ],
+          "fewer_errors": 0,
+          "error_interval": [
+            0.0,
+            0.0
+          ],
+          "review_delta": -1,
+          "fp_delta": 0,
+          "success": false
+        },
+        "guarded": {
+          "after": {
+            "N": {
+              "precision": 0.962603620683246,
+              "recall": 0.9856876403638993,
+              "f1": 0.9740088768524787,
+              "support": 26271,
+              "predicted": 26901
+            },
+            "S": {
+              "precision": 0.8710462287104623,
+              "recall": 0.5180897250361794,
+              "f1": 0.6497277676950998,
+              "support": 691,
+              "predicted": 411
+            },
+            "V": {
+              "precision": 0.9297365119196989,
+              "recall": 0.9724409448818898,
+              "f1": 0.9506093649775497,
+              "support": 762,
+              "predicted": 797
+            },
+            "F": {
+              "precision": 0.9,
+              "recall": 0.1267605633802817,
+              "f1": 0.2222222222222222,
+              "support": 71,
+              "predicted": 10
+            },
+            "V_to_F": 1,
+            "F_to_V": 24,
+            "confusions": 25
+          },
+          "protected": true,
+          "precision": true,
+          "unknown": 0,
+          "correct_V_lost": 0,
+          "recall_gain": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            0.0
+          ],
+          "fewer_errors": 0,
+          "error_interval": [
+            0.0,
+            0.0
+          ],
+          "review_delta": 0,
+          "fp_delta": 0,
+          "success": false
+        }
+      }
+    },
+    "first": {
+      "patients": 80,
+      "before": {
+        "N": {
+          "precision": 0.9849380106862731,
+          "recall": 0.9906736526946108,
+          "f1": 0.9877975057653986,
+          "support": 66800,
+          "predicted": 67189
+        },
+        "S": {
+          "precision": 0.6614583333333334,
+          "recall": 0.7154929577464789,
+          "f1": 0.6874154262516915,
+          "support": 355,
+          "predicted": 384
+        },
+        "V": {
+          "precision": 0.3774124374553252,
+          "recall": 0.9530685920577617,
+          "f1": 0.5407066052227343,
+          "support": 554,
+          "predicted": 1399
+        },
+        "F": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 5,
+          "predicted": 2
+        },
+        "V_to_F": 0,
+        "F_to_V": 0,
+        "confusions": 0
+      },
+      "methods": {
+        "full": {
+          "after": {
+            "N": {
+              "precision": 0.9849380106862731,
+              "recall": 0.9906736526946108,
+              "f1": 0.9877975057653986,
+              "support": 66800,
+              "predicted": 67189
+            },
+            "S": {
+              "precision": 0.6614583333333334,
+              "recall": 0.7154929577464789,
+              "f1": 0.6874154262516915,
+              "support": 355,
+              "predicted": 384
+            },
+            "V": {
+              "precision": 0.3774124374553252,
+              "recall": 0.9530685920577617,
+              "f1": 0.5407066052227343,
+              "support": 554,
+              "predicted": 1399
+            },
+            "F": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 5,
+              "predicted": 2
+            },
+            "V_to_F": 0,
+            "F_to_V": 0,
+            "confusions": 0
+          },
+          "protected": true,
+          "precision": true,
+          "unknown": 0,
+          "correct_V_lost": 0,
+          "recall_gain": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            0.0
+          ],
+          "fewer_errors": 0,
+          "error_interval": [
+            0.0,
+            0.0
+          ],
+          "review_delta": 0,
+          "fp_delta": 0,
+          "success": false
+        },
+        "global": {
+          "after": {
+            "N": {
+              "precision": 0.9849380106862731,
+              "recall": 0.9906736526946108,
+              "f1": 0.9877975057653986,
+              "support": 66800,
+              "predicted": 67189
+            },
+            "S": {
+              "precision": 0.6614583333333334,
+              "recall": 0.7154929577464789,
+              "f1": 0.6874154262516915,
+              "support": 355,
+              "predicted": 384
+            },
+            "V": {
+              "precision": 0.3774124374553252,
+              "recall": 0.9530685920577617,
+              "f1": 0.5407066052227343,
+              "support": 554,
+              "predicted": 1399
+            },
+            "F": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 5,
+              "predicted": 2
+            },
+            "V_to_F": 0,
+            "F_to_V": 0,
+            "confusions": 0
+          },
+          "protected": true,
+          "precision": true,
+          "unknown": 0,
+          "correct_V_lost": 0,
+          "recall_gain": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            0.0
+          ],
+          "fewer_errors": 0,
+          "error_interval": [
+            0.0,
+            0.0
+          ],
+          "review_delta": 0,
+          "fp_delta": 0,
+          "success": false
+        },
+        "no_hierarchy": {
+          "after": {
+            "N": {
+              "precision": 0.9849380106862731,
+              "recall": 0.9906736526946108,
+              "f1": 0.9877975057653986,
+              "support": 66800,
+              "predicted": 67189
+            },
+            "S": {
+              "precision": 0.6614583333333334,
+              "recall": 0.7154929577464789,
+              "f1": 0.6874154262516915,
+              "support": 355,
+              "predicted": 384
+            },
+            "V": {
+              "precision": 0.3774124374553252,
+              "recall": 0.9530685920577617,
+              "f1": 0.5407066052227343,
+              "support": 554,
+              "predicted": 1399
+            },
+            "F": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 5,
+              "predicted": 2
+            },
+            "V_to_F": 0,
+            "F_to_V": 0,
+            "confusions": 0
+          },
+          "protected": true,
+          "precision": true,
+          "unknown": 0,
+          "correct_V_lost": 0,
+          "recall_gain": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            0.0
+          ],
+          "fewer_errors": 0,
+          "error_interval": [
+            0.0,
+            0.0
+          ],
+          "review_delta": 0,
+          "fp_delta": 0,
+          "success": false
+        },
+        "no_uncertainty": {
+          "after": {
+            "N": {
+              "precision": 0.9849380106862731,
+              "recall": 0.9906736526946108,
+              "f1": 0.9877975057653986,
+              "support": 66800,
+              "predicted": 67189
+            },
+            "S": {
+              "precision": 0.6614583333333334,
+              "recall": 0.7154929577464789,
+              "f1": 0.6874154262516915,
+              "support": 355,
+              "predicted": 384
+            },
+            "V": {
+              "precision": 0.3774124374553252,
+              "recall": 0.9530685920577617,
+              "f1": 0.5407066052227343,
+              "support": 554,
+              "predicted": 1399
+            },
+            "F": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 5,
+              "predicted": 2
+            },
+            "V_to_F": 0,
+            "F_to_V": 0,
+            "confusions": 0
+          },
+          "protected": true,
+          "precision": true,
+          "unknown": 0,
+          "correct_V_lost": 0,
+          "recall_gain": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            0.0
+          ],
+          "fewer_errors": 0,
+          "error_interval": [
+            0.0,
+            0.0
+          ],
+          "review_delta": 0,
+          "fp_delta": 0,
+          "success": false
+        },
+        "locked_v": {
+          "after": {
+            "N": {
+              "precision": 0.9849380106862731,
+              "recall": 0.9906736526946108,
+              "f1": 0.9877975057653986,
+              "support": 66800,
+              "predicted": 67189
+            },
+            "S": {
+              "precision": 0.6614583333333334,
+              "recall": 0.7154929577464789,
+              "f1": 0.6874154262516915,
+              "support": 355,
+              "predicted": 384
+            },
+            "V": {
+              "precision": 0.3774124374553252,
+              "recall": 0.9530685920577617,
+              "f1": 0.5407066052227343,
+              "support": 554,
+              "predicted": 1399
+            },
+            "F": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 5,
+              "predicted": 2
+            },
+            "V_to_F": 0,
+            "F_to_V": 0,
+            "confusions": 0
+          },
+          "protected": true,
+          "precision": true,
+          "unknown": 0,
+          "correct_V_lost": 0,
+          "recall_gain": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            0.0
+          ],
+          "fewer_errors": 0,
+          "error_interval": [
+            0.0,
+            0.0
+          ],
+          "review_delta": 0,
+          "fp_delta": 0,
+          "success": false
+        },
+        "rescue_only": {
+          "after": {
+            "N": {
+              "precision": 0.9849380106862731,
+              "recall": 0.9906736526946108,
+              "f1": 0.9877975057653986,
+              "support": 66800,
+              "predicted": 67189
+            },
+            "S": {
+              "precision": 0.6614583333333334,
+              "recall": 0.7154929577464789,
+              "f1": 0.6874154262516915,
+              "support": 355,
+              "predicted": 384
+            },
+            "V": {
+              "precision": 0.3774124374553252,
+              "recall": 0.9530685920577617,
+              "f1": 0.5407066052227343,
+              "support": 554,
+              "predicted": 1399
+            },
+            "F": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 5,
+              "predicted": 2
+            },
+            "V_to_F": 0,
+            "F_to_V": 0,
+            "confusions": 0
+          },
+          "protected": true,
+          "precision": true,
+          "unknown": 0,
+          "correct_V_lost": 0,
+          "recall_gain": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            0.0
+          ],
+          "fewer_errors": 0,
+          "error_interval": [
+            0.0,
+            0.0
+          ],
+          "review_delta": 0,
+          "fp_delta": 0,
+          "success": false
+        },
+        "score_only": {
+          "after": {
+            "N": {
+              "precision": 0.9849380106862731,
+              "recall": 0.9906736526946108,
+              "f1": 0.9877975057653986,
+              "support": 66800,
+              "predicted": 67189
+            },
+            "S": {
+              "precision": 0.6614583333333334,
+              "recall": 0.7154929577464789,
+              "f1": 0.6874154262516915,
+              "support": 355,
+              "predicted": 384
+            },
+            "V": {
+              "precision": 0.3774124374553252,
+              "recall": 0.9530685920577617,
+              "f1": 0.5407066052227343,
+              "support": 554,
+              "predicted": 1399
+            },
+            "F": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 5,
+              "predicted": 2
+            },
+            "V_to_F": 0,
+            "F_to_V": 0,
+            "confusions": 0
+          },
+          "protected": true,
+          "precision": true,
+          "unknown": 0,
+          "correct_V_lost": 0,
+          "recall_gain": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            0.0
+          ],
+          "fewer_errors": 0,
+          "error_interval": [
+            0.0,
+            0.0
+          ],
+          "review_delta": 0,
+          "fp_delta": 0,
+          "success": false
+        },
+        "guarded": {
+          "after": {
+            "N": {
+              "precision": 0.9849380106862731,
+              "recall": 0.9906736526946108,
+              "f1": 0.9877975057653986,
+              "support": 66800,
+              "predicted": 67189
+            },
+            "S": {
+              "precision": 0.6614583333333334,
+              "recall": 0.7154929577464789,
+              "f1": 0.6874154262516915,
+              "support": 355,
+              "predicted": 384
+            },
+            "V": {
+              "precision": 0.3774124374553252,
+              "recall": 0.9530685920577617,
+              "f1": 0.5407066052227343,
+              "support": 554,
+              "predicted": 1399
+            },
+            "F": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 5,
+              "predicted": 2
+            },
+            "V_to_F": 0,
+            "F_to_V": 0,
+            "confusions": 0
+          },
+          "protected": true,
+          "precision": true,
+          "unknown": 0,
+          "correct_V_lost": 0,
+          "recall_gain": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            0.0
+          ],
+          "fewer_errors": 0,
+          "error_interval": [
+            0.0,
+            0.0
+          ],
+          "review_delta": 0,
+          "fp_delta": 0,
+          "success": false
+        }
+      }
+    },
+    "remaining": {
+      "patients": 19,
+      "before": {
+        "N": {
+          "precision": 0.9984995172359803,
+          "recall": 0.9928127554131368,
+          "f1": 0.9956480162369977,
+          "support": 154162,
+          "predicted": 153284
+        },
+        "S": {
+          "precision": 0.5079872204472844,
+          "recall": 0.8390501319261213,
+          "f1": 0.6328358208955224,
+          "support": 379,
+          "predicted": 626
+        },
+        "V": {
+          "precision": 0.9671876732069615,
+          "recall": 0.9700911718923727,
+          "f1": 0.9686372467388288,
+          "support": 8994,
+          "predicted": 9021
+        },
+        "F": {
+          "precision": 0.5925925925925926,
+          "recall": 0.21497120921305182,
+          "f1": 0.3154929577464789,
+          "support": 521,
+          "predicted": 189
+        },
+        "V_to_F": 60,
+        "F_to_V": 111,
+        "confusions": 171
+      },
+      "methods": {
+        "full": {
+          "after": {
+            "N": {
+              "precision": 0.9984995172359803,
+              "recall": 0.9928127554131368,
+              "f1": 0.9956480162369977,
+              "support": 154162,
+              "predicted": 153284
+            },
+            "S": {
+              "precision": 0.5079872204472844,
+              "recall": 0.8390501319261213,
+              "f1": 0.6328358208955224,
+              "support": 379,
+              "predicted": 626
+            },
+            "V": {
+              "precision": 0.9674021510145249,
+              "recall": 0.9700911718923727,
+              "f1": 0.968744795425526,
+              "support": 8994,
+              "predicted": 9019
+            },
+            "F": {
+              "precision": 0.5968586387434555,
+              "recall": 0.21880998080614203,
+              "f1": 0.3202247191011236,
+              "support": 521,
+              "predicted": 191
+            },
+            "V_to_F": 60,
+            "F_to_V": 109,
+            "confusions": 169
+          },
+          "protected": true,
+          "precision": true,
+          "unknown": 0,
+          "correct_V_lost": 0,
+          "recall_gain": 2,
+          "beneficiaries": 1,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            6.0
+          ],
+          "fewer_errors": 2,
+          "error_interval": [
+            0.0,
+            6.0
+          ],
+          "review_delta": 0,
+          "fp_delta": 0,
+          "success": true
+        },
+        "global": {
+          "after": {
+            "N": {
+              "precision": 0.9984995172359803,
+              "recall": 0.9928127554131368,
+              "f1": 0.9956480162369977,
+              "support": 154162,
+              "predicted": 153284
+            },
+            "S": {
+              "precision": 0.5079872204472844,
+              "recall": 0.8390501319261213,
+              "f1": 0.6328358208955224,
+              "support": 379,
+              "predicted": 626
+            },
+            "V": {
+              "precision": 0.9675094255932579,
+              "recall": 0.9700911718923727,
+              "f1": 0.9687985787252943,
+              "support": 8994,
+              "predicted": 9018
+            },
+            "F": {
+              "precision": 0.5989583333333334,
+              "recall": 0.22072936660268713,
+              "f1": 0.3225806451612903,
+              "support": 521,
+              "predicted": 192
+            },
+            "V_to_F": 60,
+            "F_to_V": 108,
+            "confusions": 168
+          },
+          "protected": true,
+          "precision": true,
+          "unknown": 0,
+          "correct_V_lost": 0,
+          "recall_gain": 3,
+          "beneficiaries": 2,
+          "hurt": 0,
+          "outside_largest": 1,
+          "gain_interval": [
+            0.0,
+            8.0
+          ],
+          "fewer_errors": 3,
+          "error_interval": [
+            0.0,
+            8.0
+          ],
+          "review_delta": 0,
+          "fp_delta": 0,
+          "success": true
+        },
+        "no_hierarchy": {
+          "after": {
+            "N": {
+              "precision": 0.9984995172359803,
+              "recall": 0.9928127554131368,
+              "f1": 0.9956480162369977,
+              "support": 154162,
+              "predicted": 153284
+            },
+            "S": {
+              "precision": 0.5079872204472844,
+              "recall": 0.8390501319261213,
+              "f1": 0.6328358208955224,
+              "support": 379,
+              "predicted": 626
+            },
+            "V": {
+              "precision": 0.9671876732069615,
+              "recall": 0.9700911718923727,
+              "f1": 0.9686372467388288,
+              "support": 8994,
+              "predicted": 9021
+            },
+            "F": {
+              "precision": 0.5925925925925926,
+              "recall": 0.21497120921305182,
+              "f1": 0.3154929577464789,
+              "support": 521,
+              "predicted": 189
+            },
+            "V_to_F": 60,
+            "F_to_V": 111,
+            "confusions": 171
+          },
+          "protected": true,
+          "precision": true,
+          "unknown": 0,
+          "correct_V_lost": 0,
+          "recall_gain": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            0.0
+          ],
+          "fewer_errors": 0,
+          "error_interval": [
+            0.0,
+            0.0
+          ],
+          "review_delta": 0,
+          "fp_delta": 0,
+          "success": false
+        },
+        "no_uncertainty": {
+          "after": {
+            "N": {
+              "precision": 0.9984995172359803,
+              "recall": 0.9928127554131368,
+              "f1": 0.9956480162369977,
+              "support": 154162,
+              "predicted": 153284
+            },
+            "S": {
+              "precision": 0.5079872204472844,
+              "recall": 0.8390501319261213,
+              "f1": 0.6328358208955224,
+              "support": 379,
+              "predicted": 626
+            },
+            "V": {
+              "precision": 0.9674021510145249,
+              "recall": 0.9700911718923727,
+              "f1": 0.968744795425526,
+              "support": 8994,
+              "predicted": 9019
+            },
+            "F": {
+              "precision": 0.5968586387434555,
+              "recall": 0.21880998080614203,
+              "f1": 0.3202247191011236,
+              "support": 521,
+              "predicted": 191
+            },
+            "V_to_F": 60,
+            "F_to_V": 109,
+            "confusions": 169
+          },
+          "protected": true,
+          "precision": true,
+          "unknown": 0,
+          "correct_V_lost": 0,
+          "recall_gain": 2,
+          "beneficiaries": 1,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            6.0
+          ],
+          "fewer_errors": 2,
+          "error_interval": [
+            0.0,
+            6.0
+          ],
+          "review_delta": 0,
+          "fp_delta": 0,
+          "success": true
+        },
+        "locked_v": {
+          "after": {
+            "N": {
+              "precision": 0.9984995172359803,
+              "recall": 0.9928127554131368,
+              "f1": 0.9956480162369977,
+              "support": 154162,
+              "predicted": 153284
+            },
+            "S": {
+              "precision": 0.5079872204472844,
+              "recall": 0.8390501319261213,
+              "f1": 0.6328358208955224,
+              "support": 379,
+              "predicted": 626
+            },
+            "V": {
+              "precision": 0.9671876732069615,
+              "recall": 0.9700911718923727,
+              "f1": 0.9686372467388288,
+              "support": 8994,
+              "predicted": 9021
+            },
+            "F": {
+              "precision": 0.5925925925925926,
+              "recall": 0.21497120921305182,
+              "f1": 0.3154929577464789,
+              "support": 521,
+              "predicted": 189
+            },
+            "V_to_F": 60,
+            "F_to_V": 111,
+            "confusions": 171
+          },
+          "protected": true,
+          "precision": true,
+          "unknown": 0,
+          "correct_V_lost": 0,
+          "recall_gain": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            0.0
+          ],
+          "fewer_errors": 0,
+          "error_interval": [
+            0.0,
+            0.0
+          ],
+          "review_delta": 0,
+          "fp_delta": 0,
+          "success": false
+        },
+        "rescue_only": {
+          "after": {
+            "N": {
+              "precision": 0.9984995172359803,
+              "recall": 0.9928127554131368,
+              "f1": 0.9956480162369977,
+              "support": 154162,
+              "predicted": 153284
+            },
+            "S": {
+              "precision": 0.5079872204472844,
+              "recall": 0.8390501319261213,
+              "f1": 0.6328358208955224,
+              "support": 379,
+              "predicted": 626
+            },
+            "V": {
+              "precision": 0.9671876732069615,
+              "recall": 0.9700911718923727,
+              "f1": 0.9686372467388288,
+              "support": 8994,
+              "predicted": 9021
+            },
+            "F": {
+              "precision": 0.5925925925925926,
+              "recall": 0.21497120921305182,
+              "f1": 0.3154929577464789,
+              "support": 521,
+              "predicted": 189
+            },
+            "V_to_F": 60,
+            "F_to_V": 111,
+            "confusions": 171
+          },
+          "protected": true,
+          "precision": true,
+          "unknown": 0,
+          "correct_V_lost": 0,
+          "recall_gain": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            0.0
+          ],
+          "fewer_errors": 0,
+          "error_interval": [
+            0.0,
+            0.0
+          ],
+          "review_delta": 0,
+          "fp_delta": 0,
+          "success": false
+        },
+        "score_only": {
+          "after": {
+            "N": {
+              "precision": 0.9984995172359803,
+              "recall": 0.9928127554131368,
+              "f1": 0.9956480162369977,
+              "support": 154162,
+              "predicted": 153284
+            },
+            "S": {
+              "precision": 0.5079872204472844,
+              "recall": 0.8390501319261213,
+              "f1": 0.6328358208955224,
+              "support": 379,
+              "predicted": 626
+            },
+            "V": {
+              "precision": 0.9673985362608117,
+              "recall": 0.9699799866577719,
+              "f1": 0.9686875416389074,
+              "support": 8994,
+              "predicted": 9018
+            },
+            "F": {
+              "precision": 0.5948717948717949,
+              "recall": 0.22264875239923224,
+              "f1": 0.3240223463687151,
+              "support": 521,
+              "predicted": 195
+            },
+            "V_to_F": 62,
+            "F_to_V": 109,
+            "confusions": 171
+          },
+          "protected": false,
+          "precision": true,
+          "unknown": 0,
+          "correct_V_lost": 1,
+          "recall_gain": 4,
+          "beneficiaries": 1,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            12.0
+          ],
+          "fewer_errors": 0,
+          "error_interval": [
+            0.0,
+            0.0
+          ],
+          "review_delta": -3,
+          "fp_delta": 2,
+          "success": false
+        },
+        "guarded": {
+          "after": {
+            "N": {
+              "precision": 0.9984995172359803,
+              "recall": 0.9928127554131368,
+              "f1": 0.9956480162369977,
+              "support": 154162,
+              "predicted": 153284
+            },
+            "S": {
+              "precision": 0.5079872204472844,
+              "recall": 0.8390501319261213,
+              "f1": 0.6328358208955224,
+              "support": 379,
+              "predicted": 626
+            },
+            "V": {
+              "precision": 0.9671876732069615,
+              "recall": 0.9700911718923727,
+              "f1": 0.9686372467388288,
+              "support": 8994,
+              "predicted": 9021
+            },
+            "F": {
+              "precision": 0.5925925925925926,
+              "recall": 0.21497120921305182,
+              "f1": 0.3154929577464789,
+              "support": 521,
+              "predicted": 189
+            },
+            "V_to_F": 60,
+            "F_to_V": 111,
+            "confusions": 171
+          },
+          "protected": true,
+          "precision": true,
+          "unknown": 0,
+          "correct_V_lost": 0,
+          "recall_gain": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "gain_interval": [
+            0.0,
+            0.0
+          ],
+          "fewer_errors": 0,
+          "error_interval": [
+            0.0,
+            0.0
+          ],
+          "review_delta": 0,
+          "fp_delta": 0,
+          "success": false
+        }
+      }
+    }
+  }
+}

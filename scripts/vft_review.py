@@ -39,8 +39,11 @@ def compare(
     temporal_review=False,
     conformal_review=False,
     conformal_cap=False,
+    domain_review=False,
 ):
-    conformal_review = conformal_review or conformal_cap
+    if domain_review and conformal_cap:
+        raise ValueError("Domain review requires the uncapped comparator")
+    conformal_review = conformal_review or conformal_cap or domain_review
     if conformal_review and (group_dro is None or few_shot is not None or export_inputs):
         raise ValueError("Conformal review requires the standalone two-lead comparator")
     if temporal_review:
@@ -274,14 +277,29 @@ def compare(
         parent = recovered(previous, local["confirmed"])
         policy = frozen()["primary"]
         z = {k: embed(*model, features) for k, model in load_shots()[1].items()}
-        calls = proposals(
-            features, z, parent, usable, rank(features, rankers()), load_temporal()["models"]["full"]
-        )
+        ranks = rank(features, rankers())
+        calls = proposals(features, z, parent, usable, ranks, load_temporal()["models"]["full"])
         decisions = select_calls(calls, policy, "capped" if conformal_cap else "combined")
         output = []
         for i, row in enumerate(rows):
             labels, action = decisions.get(i, ("", row[36]))
             output.append(row + (calls.get(i), labels, int(i in calls and action == "REVIEW"), action))
+        if domain_review:
+            from scripts.ha_study import load as load_domain
+            from src.domain_review import inference, candidates, changes as domain_changes
+
+            domain, models = load_domain()
+            ids, scores, uncertainty = inference(features, parent, usable, ranks, models, domain)
+            items = candidates(parent, decisions, ids, scores, uncertainty, domain)
+            updates = domain_changes(items, domain, "guarded")
+            details = {
+                i: (float(s[3]), float(u)) for i, s, u in zip(ids, scores, uncertainty, strict=True)
+            }
+            labels_by_id = {3: "F", 6: "REVIEW"}
+            return [
+                r + details.get(i, (None, None)) + (labels_by_id[updates[i]] if i in updates else r[-1],)
+                for i, r in enumerate(output)
+            ]
         return output
     if few_shot is None:
         return rows
@@ -448,8 +466,15 @@ if __name__ == "__main__":
         action="store_true",
         help="Also cap automated F calls at 10 percent of scorable proposals",
     )
+    parser.add_argument(
+        "--domain-review",
+        action="store_true",
+        help="Append exploratory domain-calibrated hierarchical F review",
+    )
     args = parser.parse_args()
-    args.conformal_review = args.conformal_review or args.conformal_cap
+    if args.domain_review and args.conformal_cap:
+        parser.error("--domain-review cannot be combined with --conformal-cap")
+    args.conformal_review = args.conformal_review or args.conformal_cap or args.domain_review
     if args.temporal_review:
         args.adaptive_budget = True
     if args.adaptive_budget and (args.active_budget is not None or args.active_consensus):
@@ -544,6 +569,8 @@ if __name__ == "__main__":
         )
     if args.conformal_review:
         headers.extend(["conformal_F_score", "conformal_set", "refer_F", "conformal_decision"])
+    if args.domain_review:
+        headers.extend(["domain_F_score", "expert_F_std", "domain_decision"])
     few_shot = None
     if args.few_shot:
         from scripts.shot_study import load as load_shots
@@ -584,6 +611,7 @@ if __name__ == "__main__":
         temporal_review=args.temporal_review,
         conformal_review=args.conformal_review,
         conformal_cap=args.conformal_cap,
+        domain_review=args.domain_review,
     )
     with args.output.open("x", encoding="utf-8", newline="") as stream:
         writer = csv.writer(stream)
@@ -608,4 +636,9 @@ if __name__ == "__main__":
     if recovery is not None:
         print(sum(r[21] != r[26] for r in rows), "N-to-F changes by the frozen model.")
     if args.conformal_review:
-        print(sum(r[-2] for r in rows), "additional F calls referred by conformal review.")
+        print(
+            sum(r[headers.index("refer_F")] for r in rows),
+            "additional F calls referred by conformal review.",
+        )
+    if args.domain_review:
+        print(sum(r[-1] != r[-4] for r in rows), "changes from conformal review. Exploratory only.")

@@ -142,3 +142,13 @@ threshold dominated the risk cutoff. The later exploratory recording cap
 retained only three true positives. Historical SVDB lost both automatic true
 positives. All N, S and V columns were unchanged. See the [full analysis](../research/conformal_review.md)
 for patient concentration, negative controls and reproducible commands.
+
+## Hierarchical ensemble and patient-profile calibration
+
+Commit e0ef575 fixed the original selector. After V regressions, d6db930
+locked a revision requiring template separation and low disagreement.
+Exploratory replays gained one F in Leipzig, one in strict MIT-BIH and five
+in Long-Term ECG. One new false F came from review. SVDB was unchanged.
+Only the original rule recovered two F in Long-Term ST, both from one patient.
+The revision did not transfer to that archive. See the [paired analysis](../research/domain_review.md)
+and [per-arm results](../research/results/ha-summary.json).

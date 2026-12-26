@@ -6,23 +6,34 @@ from scripts.cp_report import DATABASES, patient, frozen, read
 from scripts.verify_assets import digest
 from scripts.vft_metrics import summary
 from src.domain_review import VARIANTS, changes
+from src.conformal_review import decide
 from src.research import CFG, REPORT, save
 
 
-def replay(row, base, parent, cfg, variant):
+def audit(row, parent, policy):
     calls = {i: (score, y) for i, score, y in parent["calls"]}
     seen = set()
     for i, p, src, y, *_ in row["items"]:
         if i in seen or y not in range(6) or i < 0:
             raise ValueError("Invalid detection")
         if p == 3:
-            if i not in calls or y != calls[i][1] or calls[i][0] is None:
+            if (
+                i not in calls
+                or y != calls[i][1]
+                or calls[i][0] is None
+                or src != (3 if decide(calls[i][0], policy)[1] == "F" else 6)
+            ):
                 raise ValueError("Changed proposal")
         elif i in calls or p != src:
             raise ValueError("Changed source")
         seen.add(i)
+    if len(seen) > row["n"] or any(i not in seen and s is not None for i, (s, _) in calls.items()):
+        raise ValueError("Incomplete proposals")
+
+
+def replay(row, base, cfg, variant):
     after = base.copy()
-    actions = changes(row["items"], cfg, variant)
+    actions = changes([r[:3] + r[4:] for r in row["items"]], cfg, variant)
     unknown = 0
     for i, _, src, y, *_ in row["items"]:
         if i not in actions:
@@ -85,7 +96,10 @@ def report(db):
         or cfg["parent"] != digest(REPORT / "cp-frozen.json")
     ):
         raise ValueError("Changed replay inputs")
-    parent = read("cp-" + db)["groups"]
+    reference = read("cp-" + db)
+    if reference["frozen"] != cfg["parent"]:
+        raise ValueError("Changed comparator")
+    parent = reference["groups"]
     policy = frozen()["primary"]
     if data["groups"].keys() != parent.keys():
         raise ValueError("Different arms")
@@ -94,12 +108,12 @@ def report(db):
         old = parent[arm]
         if rows.keys() != old.keys():
             raise ValueError("Different cohort")
+        for key, row in rows.items():
+            audit(row, old[key], policy)
         base = np.stack([patient(old[k], policy, "combined")[0] for k in rows])
         methods = {}
         for variant in VARIANTS:
-            pairs = [
-                replay(row, base[i], old[k], cfg, variant) for i, (k, row) in enumerate(rows.items())
-            ]
+            pairs = [replay(row, base[i], cfg, variant) for i, row in enumerate(rows.values())]
             methods[variant] = metrics(base, np.stack([a for a, _ in pairs]), sum(n for _, n in pairs))
         results[arm] = dict(patients=len(rows), before=summary(base.sum(0)), methods=methods)
     return results

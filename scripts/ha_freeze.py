@@ -5,6 +5,7 @@ import json
 import numpy as np
 from src.domain_review import qualifies
 from src.research import REPORT, RUN, save
+from scripts.verify_assets import digest
 
 
 def search(c, a, p, s, y, groups):
@@ -66,12 +67,16 @@ def search(c, a, p, s, y, groups):
 
 def main():
     cfg = json.loads((RUN / "ha-training.json").read_text())
+    model = RUN / "ha-models.json"
+    if digest(model) != cfg["models"]:
+        raise ValueError("Expert checkpoint changed")
     with np.load(RUN / "ha-cache.npz") as data:
         a, p, y, g = [data[k] for k in ("a", "p", "y", "patient")]
     scores = np.load(RUN / "ha-full.npy")
     rules, selection = {}, {}
     for c in ("veto", "ventricular", "rescue"):
         rules[c], selection[c] = search(c, a, p, scores, y, g)
+    (REPORT / "ha-models.json").write_bytes(model.read_bytes())
     save(REPORT / "ha-frozen.json", dict(cfg, rules=rules, selection=selection, floor=0.05, cap=3))
 
 

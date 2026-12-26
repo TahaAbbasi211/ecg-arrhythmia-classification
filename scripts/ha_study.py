@@ -7,14 +7,14 @@ from threadpoolctl import threadpool_limits
 from scripts.cp_study import archive, leipzig
 from scripts.cp_report import DATABASES, frozen, read
 from scripts.verify_assets import digest
-from src.domain_review import inference
+from src.domain_review import inference, candidates
 from src.conformal_review import select
-from src.research import REPORT, RUN
+from src.research import REPORT
 
 
 def load():
     cfg = read("ha-frozen")
-    file = RUN / "ha-models.json"
+    file = REPORT / "ha-models.json"
     if cfg["models"] != digest(file) or cfg["parent"] != digest(REPORT / "cp-frozen.json"):
         raise ValueError("Changed parent or expert")
     return cfg, json.loads(file.read_text())
@@ -28,12 +28,8 @@ def record(args, y, cm, bundle):
     decisions = select({i: s for i, s, _ in reference["calls"]}, policy)
     x, _, p, valid, ranks = args
     ids, scores, uncertainty = inference(x, p, valid, ranks, models, cfg)
-    # All original F calls plus every possible rescue in any ablation.
-    use = (p[ids] == 3) | (scores[:, 3:].max(1) >= cfg["floor"])
-    items = []
-    for i, sc, u in zip(ids[use], scores[use], uncertainty[use], strict=True):
-        prior = 6 if i in decisions and decisions[i][1] == "REVIEW" else p[i]
-        items.append([int(i), int(p[i]), int(prior), int(y[i]), float(u), *sc.tolist()])
+    rows = candidates(p, decisions, ids, scores, uncertainty, cfg)
+    items = [row[:3] + [int(y[row[0]])] + row[3:] for row in rows]
     return dict(reference=reference, items=items, n=len(ids))
 
 
