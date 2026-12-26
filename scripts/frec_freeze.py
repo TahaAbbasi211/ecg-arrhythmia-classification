@@ -11,7 +11,7 @@ from scripts.vfs_metrics import reviewed
 from scripts.frec_metrics import measure
 from src.research import REPORT, RUN, save
 from src.vfs_policy import MODELS, flag, revise
-from src.frec_policy import NAMES, signals, variants
+from src.frec_policy import NAMES, signals, variants, combine
 
 GRID = (
     (0.1, 0.25, 0.5, 0.75, 0.9),
@@ -74,7 +74,15 @@ def main():
     rule, num = select(data, y, d["id"])
     print("Selected", rule, num)
     result = variants(data, 360, rule)
+    followup = {}
+    for rec in np.unique(d["rec"]):
+        j = d["rec"] == rec
+        for k, v in combine(previous[j], {k: m[j] for k, m in result.items()}).items():
+            if k not in followup:
+                followup[k] = np.zeros(len(y), bool)
+            followup[k][j] = v
     scenarios = {}
+    extra = {}
     for key, records in dict(
         pooled=np.ones(len(d["subjects"]), bool),
         without_208=d["subjects"] != "mitdb-208",
@@ -90,11 +98,16 @@ def main():
             for k, change in result.items()
         }
         scenarios[key] = dict(reference=summary(before), models=stats)
+        extra[key] = {
+            k: measure(before, np.bincount(y[m & change & (y != 4)], minlength=6))
+            for k, change in followup.items()
+        }
         print(key, stats["recovery"]["by_truth"], stats["recovery"]["F"])
     save(
         REPORT / "frec-development.json",
         dict(scenarios=scenarios, patients=np.unique(d["id"][result["recovery"]])),
     )
+    save(REPORT / "frec-combo-development.json", extra)
     parent = REPORT / "vfs-frozen.json"
     cfg = dict(
         primary="recovery",

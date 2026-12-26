@@ -75,3 +75,16 @@ def revise(previous, change):
     if change.shape != previous.shape or change.dtype != bool or (previous[change] != 0).any():
         raise ValueError("Only N predictions can change")
     return np.where(change, 3, previous)
+
+
+def combine(previous, masks):
+    """Exploratory fallback to strict when prior F and V support are sparse."""
+    dense = (np.mean(previous == 3) >= 0.01) and (np.mean(previous == 2) >= 0.05)
+    strict = masks["strict"]
+    single = masks["single"]
+    multi = masks["loose"]
+    return dict(
+        combined=strict | (dense & (single | masks["recovery"])),
+        corroborated=strict | (dense & single & multi),
+        union=single | masks["recovery"],
+    )

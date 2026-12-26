@@ -18,7 +18,7 @@ from src.datasets import spec
 from src.research import REPORT, RUN, save
 from src.f_recall import inputs, predict, restore
 from src.vfs_policy import route, revise
-from src.frec_policy import NAMES, signals, variants
+from src.frec_policy import NAMES, signals, variants, combine
 
 
 def load():
@@ -50,7 +50,7 @@ def infer(beats, features, previous, fs, bundle):
     return variants(data, fs, cfg["rule"]), data
 
 
-def evaluate(db, bundle, prior_ssl):
+def evaluate(db, bundle, prior_ssl, exploratory=False):
     cfg, _ = bundle
     directory = RUN / "vfa-cache" / db
     index = json.loads((directory / "index.json").read_text())
@@ -70,7 +70,8 @@ def evaluate(db, bundle, prior_ssl):
         raise ValueError("Invalid cohort")
     before = np.zeros((len(keys), 6, 6), int)
     referrals = np.zeros((len(keys), 6), int)
-    counts = {k: np.zeros((len(keys), 6), int) for k in cfg["variants"]}
+    names = ("combined", "corroborated", "union") if exploratory else cfg["variants"]
+    counts = {k: np.zeros((len(keys), 6), int) for k in names}
     for row in index["blocks"]:
         group = keys.index(row["group"])
         file = Path(original["root"]) / row["file"]
@@ -83,7 +84,12 @@ def evaluate(db, bundle, prior_ssl):
             beats, features = b["beats"], b["features"]
             _, flags, _ = vfs_evaluate.infer(beats, features, base, fs, prior_ssl)
             previous = revise(base, flags["review"])
-            masks, _ = infer(beats, features, previous, fs, bundle)
+            if exploratory and (fs < 180 or (previous == 3).sum() < 3):
+                masks = {k: np.zeros(len(base), bool) for k in names}
+            else:
+                masks, _ = infer(beats, features, previous, fs, bundle)
+                if exploratory:
+                    masks = combine(previous, masks)
             y, missed = b["y"], b["missed"]
         before[group] += matrix(y, base, missed)
         referrals[group] += np.bincount(y[previous == 6], minlength=6)
@@ -98,7 +104,7 @@ def evaluate(db, bundle, prior_ssl):
     results = dict(
         keys=keys,
         fs=fs,
-        primary=cfg["primary"],
+        primary="combined" if exploratory else cfg["primary"],
         reference=summary(before.sum(0)),
         reference_cm=before,
         models={},
@@ -110,17 +116,20 @@ def evaluate(db, bundle, prior_ssl):
         row.update(ignored_Q=ignored, by_unit=refs, paired=paired(before, refs))
         results["models"][name] = row
         print(db, name, row["by_truth"], row["F"]["recall"], flush=True)
-    save(REPORT / f"frec-{db}.json", results)
+    prefix = "frec-combo" if exploratory else "frec"
+    save(REPORT / f"{prefix}-{db}.json", results)
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("datasets", nargs="+")
+    parser.add_argument("--exploratory", action="store_true")
+    args = parser.parse_args()
     torch.set_num_threads(1)
     with threadpool_limits(1):
         bundle = load()
         prior_ssl = vfs_evaluate.load()
-        for db in parser.parse_args().datasets:
+        for db in args.datasets:
             if db not in bundle[0]["cohorts"]:
                 parser.error("Unknown cohort")
-            evaluate(db, bundle, prior_ssl)
+            evaluate(db, bundle, prior_ssl, args.exploratory)
