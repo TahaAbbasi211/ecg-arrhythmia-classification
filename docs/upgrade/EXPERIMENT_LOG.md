@@ -57,3 +57,7 @@ Both secondary tree models met the pooled checks on EDB. RR alone had the highes
 ## Parent F threshold sensitivity
 
 [Patient-separated gate analysis](../research/vf_gate_validation.md). Restricting gate training to other subjects in the held-out expert fold gave 427 V/F errors with the original floor and 440 without. MIT-BIH 223 accounted for all 13 extra errors. Previously examined external data suggested a gain from removing the floor, driven by 213 and e0605. Keep the 0.10 threshold and avoid selecting on the archived cohorts.
+
+## Multi-resolution training and domain generalization
+
+[Study and reproduction](../research/vf_multirate.md). Commit `4877130` froze a V/F verifier with two seeds, resolution consistency, class-conditional source alignment and two ablations. The paired error count changed from 28 to 25 on SVDB and 1,633 to 1,551 on long-term ECG. Record 15814 contributed 74 of the latter 82 net corrections. Strict DS2 rose from 70 to 72 and European ST-T remained at 169. The transfer results varied with source and random seed. Keep the operating point frozen and the deployed model unchanged.

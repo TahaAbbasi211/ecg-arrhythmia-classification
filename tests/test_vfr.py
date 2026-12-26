@@ -62,3 +62,37 @@ def test_development_subjects_are_separate_for_every_fit():
                 assert all(k.startswith(r["fold"] + "-") for k in r["test"])
                 assert not any(k.startswith(r["fold"] + "-") for k in r["train"])
         assert len(set(k for r in rows[:4] for k in r["test"])) == sum(len(r["test"]) for r in rows[:4])
+
+
+def test_selection_checks_all_resolutions_and_retains_unchanged_fallback():
+    from scripts.vfr_freeze import select
+    from scripts.vft_metrics import matrix
+
+    labels = np.array([3, 3, 2, 2])
+    truth = np.array([3, 2, 2, 3])
+    vf = np.eye(5)[labels] * 0.6 + 0.08
+    cm = matrix(truth, labels, np.zeros(4, int))
+
+    def task(p):
+        return labels, dict(full=p, replicate=p), cm
+
+    # A confident correction at one rate would remove a true F at another.
+    tasks = [task(np.array([0.5, 0.00001, 0.5, 0.5])), task(np.array([0.00001, 0.5, 0.5, 0.5]))]
+    rule, _ = select(vf, truth, tasks)
+    for _, scores, _ in tasks:
+        np.testing.assert_array_equal(
+            correct(labels, vf, scores["full"], scores["replicate"], rule), labels
+        )
+
+
+def test_all_replayed_matrices_and_protected_metrics():
+    from scripts.vfr_report import summarize
+
+    cfg = json.loads((REPORT / "vfr-frozen.json").read_text())
+    report = json.loads((REPORT / "vfr-summary.json").read_text())
+    assert set(report) == set(cfg["cohorts"])
+    for db in report:
+        assert summarize(db, cfg) == report[db]
+        assert not any(report[db]["switches_by_truth"][0])
+        for label in "NS":
+            assert report[db]["reference"][label] == report[db]["primary"][label]

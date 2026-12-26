@@ -99,3 +99,7 @@ The [V/F mixture](../research/vf_moe.md) produced 70, 169, 28 and 1,633 pair err
 ## Patient-separated gate check
 
 The [follow-up analysis](../research/vf_gate_validation.md) covered 54 subjects. Of 88 labeled V/F disputes, separate gate fits covered 59 and the original Transformer fallback covered 29. The full suite passed 178 tests with one Dash plugin warning. The locked environment passed 169 with nine optional skips. Ruff and asset checks passed. Repeating training and validation reproduced all three JSON files byte for byte.
+
+## Multi-resolution V/F training
+
+The [multi-resolution study](../research/vf_multirate.md) completed 28 fits, including both directions of source transfer. The frozen two-model rule reduced errors on SVDB and long-term ECG, lost two correct F on strict DS2 and kept N and S decisions fixed. The research CSV supports `--multirate`. Portable parity covered 9,357 events. All 184 tests passed with one Dash plugin warning. The locked environment passed 173 with 11 optional skips. Ruff and deployed assets passed verification.

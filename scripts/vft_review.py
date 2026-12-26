@@ -18,7 +18,9 @@ from src.vf_guard import design
 from src.vft_decision import blend
 
 
-def compare(signal, fs, bundle, tree, contrastive=None, gate=None):
+def compare(signal, fs, bundle, tree, contrastive=None, gate=None, multirate=None):
+    if multirate is not None and gate is None:
+        raise ValueError("Multi-resolution review requires the mixture")
     if gate is not None and contrastive is None:
         raise ValueError("Both experts are required")
     out = analyze_portable(signal, fs, load_model())
@@ -77,8 +79,21 @@ def compare(signal, fs, bundle, tree, contrastive=None, gate=None):
             strict=True,
         )
     )
-    return [
+    rows = [
         row + ("NSVFX"[labels[i]], sources.get(i, "fixed"), *quartiles.get(i, (None, None, None)))
+        for i, row in enumerate(rows)
+    ]
+    if multirate is None:
+        return rows
+    from scripts.vfr_evaluate import infer as review_multirate
+
+    revised, eligible, raw = review_multirate(vf, labels, b, qrs, multirate)
+    np.testing.assert_array_equal(eligible, ids)
+    cfg = multirate[0]
+    limits = [blend(raw[k], vf[ids], cfg["rule"][2]) for k in ("full", "replicate")]
+    combined = dict(zip(ids, zip(*limits, strict=True), strict=True))
+    return [
+        row + ("NSVFX"[revised[cfg["primary"]][i]], *combined.get(i, (None, None)))
         for i, row in enumerate(rows)
     ]
 
@@ -95,6 +110,9 @@ if __name__ == "__main__":
     parser.add_argument(
         "--moe", action="store_true", help="Include both experts, routing and F support quartiles"
     )
+    parser.add_argument(
+        "--multirate", action="store_true", help="Include the mixture and multi-resolution review"
+    )
     args = parser.parse_args()
     frame = read_signal_frame(decode_uploaded(args.input.read_bytes()))
     if args.column not in frame:
@@ -103,18 +121,30 @@ if __name__ == "__main__":
     headers = ["peak_360hz", "production", "five_class", "cnn", "hybrid", "hybrid_F_score"]
     contrastive = None
     gate = None
-    if args.contrastive or args.moe:
+    multirate = None
+    if args.contrastive or args.moe or args.multirate:
         from scripts.vfc_evaluate import load as contrast_load
 
         contrastive = contrast_load()
         headers.extend(["contrastive", "F_score_42", "F_score_73"])
-    if args.moe:
+    if args.moe or args.multirate:
         from scripts.vfm_evaluate import load_gate
 
         gate = load_gate()
         headers.extend(["moe", "route", "gate_F_q25", "gate_F_q50", "gate_F_q75"])
+    if args.multirate:
+        from scripts.vfr_evaluate import load as load_multirate
+
+        multirate = load_multirate()
+        headers.extend(["multirate", "multirate_F_42", "multirate_F_73"])
     rows = compare(
-        frame[args.column].to_numpy(dtype=float), args.fs, load(), load_parent()[1], contrastive, gate
+        frame[args.column].to_numpy(dtype=float),
+        args.fs,
+        load(),
+        load_parent()[1],
+        contrastive,
+        gate,
+        multirate,
     )
     with args.output.open("x", encoding="utf-8", newline="") as stream:
         writer = csv.writer(stream)
@@ -130,3 +160,5 @@ if __name__ == "__main__":
         print(sum(r[2] != r[6] for r in rows), "contrastive changes from five-class labels.")
     if gate is not None:
         print(sum(r[2] != r[9] for r in rows), "mixture changes from five-class labels.")
+    if multirate is not None:
+        print(sum(r[9] != r[14] for r in rows), "multi-resolution changes from mixture labels.")
