@@ -1,0 +1,38 @@
+{
+  "primary": "hybrid",
+  "parent": "4f9f5fc774254dae453348cfb049753e8d22b29e7bcdf43ee8da5e95a3c2eeee",
+  "rules": {
+    "cnn": [
+      0.65,
+      0.9,
+      0.5
+    ],
+    "sequence": [
+      0.005,
+      0.8,
+      1.0
+    ],
+    "replicate": [
+      0.8,
+      0.95,
+      0.25
+    ],
+    "hybrid": [
+      0.2,
+      0.8,
+      1.0
+    ]
+  },
+  "checkpoints": {
+    "cnn": "ba5a909989ff413f6be4ca82092692f6827b4ce95306b3b345309a7de69bdea5",
+    "sequence": "1af09c4df039bc2e22961470c53e001ec59f7a64e52ab4d9f0ae2b383811c25f",
+    "replicate": "273f6fdd7fd9a0f26804f2a60fdabd1f8af36dca830e378d12636ef41d99dbbb"
+  },
+  "retrospective": [
+    "mitdb",
+    "svdb",
+    "edb",
+    "ltdb",
+    "ltafdb"
+  ]
+}
