@@ -1,0 +1,59 @@
+{
+  "primary": "fusion",
+  "rule": [
+    0.975,
+    0.9,
+    0.1,
+    0.1
+  ],
+  "cap": 3,
+  "grid": [
+    [
+      0.9,
+      0.925,
+      0.95,
+      0.975,
+      0.99
+    ],
+    [
+      0.5,
+      0.75,
+      0.9,
+      0.95
+    ],
+    [
+      0.08,
+      0.1,
+      0.15,
+      0.2
+    ],
+    [
+      0,
+      0.05,
+      0.1
+    ]
+  ],
+  "eligible": 22,
+  "variants": [
+    "fusion",
+    "uncapped",
+    "attention_only",
+    "no_density",
+    "loose",
+    "cross",
+    "replicate",
+    "pooled",
+    "mono"
+  ],
+  "parent": "74f26e2dee9990313f49be23177b1da1bf3cced6e0cab18117d5d87537f051af",
+  "checkpoints": {
+    "cross": "fb81a015d855e1e4854ab20ffd595ffcd510bd0052ae9d6e7b87ff2b07673c0c",
+    "replicate": "a01abf18a71ba438526443b5f3db5785e92e487c9fe92ed41fd448f45370c81b",
+    "pooled": "b1ddf3bd05b793227871068f1409ba46d5ee6bd172efc039f468e875843f2bc2",
+    "mono": "1b8faa95305bfacdb26b3d4b1a1996650dd226c22496649d4abadc71348c0a33"
+  },
+  "manifests": {
+    "ltstdb": "79f898220d9620a5a891527d070e1d8fb6304d96eb6bf13773ff3fd397552048",
+    "sddb": "6c0a5d98f928d97f2567df649988d29a0680646193c1a15326333420e8796084"
+  }
+}

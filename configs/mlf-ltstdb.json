@@ -1,0 +1,1618 @@
+{
+  "s20011": {
+    "patient": "s2001",
+    "files": {
+      "s20011.hea": "7cd9aff29135953a6361b8d7e36bda589db4062b8ae55923a1ce9fa8891ace47",
+      "s20011.atr": "80d0188460cd110d303a1d10acfcee5355a69f10052adce790a6c8a742c89cd4"
+    },
+    "leads": [
+      "ML2",
+      "MV2"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "63c11a36e510e09fea1f08718644caed3b6dfe500cc80d2d32f93f9fa19ad459"
+      }
+    }
+  },
+  "s20021": {
+    "patient": "s2002",
+    "files": {
+      "s20021.hea": "ffa4afc3cd383e80a3695bfbd3d0e22e5ec247a5e9d440285e63e9250d4dab33",
+      "s20021.atr": "c9803dd2c05d1834b9b0d3c49805472b74c4972e2a0af37e1ec5e20a99560951"
+    },
+    "leads": [
+      "MLIII",
+      "V4"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "8864316085d6a446eacbd15caf4d560e61b45936e87c89e4e6579534413e0300"
+      },
+      "enriched": {
+        "start": 7800000,
+        "sha256": "6b6a5a714bc1b208f7ad5616313d4858102323bb731180de15557b3c312c7629"
+      }
+    }
+  },
+  "s20031": {
+    "patient": "s2003",
+    "files": {
+      "s20031.hea": "90303bb755b15379c3ebfaf0c80a96f43e6ff8861c9f9e3e9c8f3b0f94272a66",
+      "s20031.atr": "8cc42f7bf3b6e5d0e921e012e607b2bf741f261ac8f72b39dfd47d60999870cf"
+    },
+    "leads": [
+      "ECG",
+      "ECG"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "f005c42477b4b7bc86f9cea11416553e5280d51cdc810a4b309b587b37f78aaa"
+      }
+    }
+  },
+  "s20041": {
+    "patient": "s2004",
+    "files": {
+      "s20041.hea": "c8d2a09692f8110b6b4ab2c577aa91862b8e52499507e41cee2c42d7b4dc6482",
+      "s20041.atr": "e5b2f955a663d48f6326d8058997a6e17415c571e84e0cc170db9571e56b9685"
+    },
+    "leads": [
+      "ECG",
+      "ECG"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "2a74756118d144fb771e38d83c3eef33bb30e4e0e30135e88f5000510e7e67de"
+      },
+      "enriched": {
+        "start": 3900000,
+        "sha256": "aaa391dc5686913707bfcfbc090d05106e4a96e2bc8fd5d7ba1ffd0361d3a5b4"
+      }
+    }
+  },
+  "s20051": {
+    "patient": "s2005",
+    "files": {
+      "s20051.hea": "8ce8e2b57c634b4ea9eb37a91a1db5ad33ec18ecc5c7c0b2708f8ee6a6009c08",
+      "s20051.atr": "f28c956a055cced0452d35b2d704257bdb3ba7863842353770253d961f1d2a17"
+    },
+    "leads": [
+      "ML2",
+      "MV2"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "b99b8c8b347629e4f7d38f523603dc9dcac8a243b6bdd5554eac50f66a5f087a"
+      },
+      "enriched": {
+        "start": 13800000,
+        "sha256": "6c0a3375b23d5c08bfa16879a37442bad8c5229a1d3911d90b69270fab56aedf"
+      }
+    }
+  },
+  "s20061": {
+    "patient": "s2006",
+    "files": {
+      "s20061.hea": "f2d91f782e3d2973ba5c7a340f2715f34a03a0d578e110b8d806cb9bcae9c238",
+      "s20061.atr": "64c97c0a1fc04b61f4a0d5b8f0e974ece084578dbcd5b0a884177d03d2741044"
+    },
+    "leads": [
+      "ML2",
+      "MV2"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "b78c434afa187c8c09b43bd4ccaae188632db90caf5c02ad7dc78160f8f7a15d"
+      }
+    }
+  },
+  "s20071": {
+    "patient": "s2007",
+    "files": {
+      "s20071.hea": "99cf50c64c421923c897638da6fb3efba77bf689cecf5c78d5b16e2cf4f9cdb8",
+      "s20071.atr": "5afa07d1eeaf3c6cf17afb3782e0363576a6ca38791908a6e4f4b71acbddb5d3"
+    },
+    "leads": [
+      "ML2",
+      "MV2"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "12b714d714c01720205716ba53f1c341911c3464376d0155520950e068edd3a2"
+      }
+    }
+  },
+  "s20081": {
+    "patient": "s2008",
+    "files": {
+      "s20081.hea": "982f44a7a80c58c51ae68340857583c0562b31b731aec3ce95c7d2f1bb5b5732",
+      "s20081.atr": "dce8b27388bcd127a99657d5c477c72b082e0e98b376827c935dff9ff3a59a36"
+    },
+    "leads": [
+      "ML2",
+      "MV2"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "1b2ea0e77b6516a3fac00b5a4db32095028bbd2634a152a74063a46c23d29c7e"
+      },
+      "enriched": {
+        "start": 19800000,
+        "sha256": "b234be721a708867ea9442ab0619890dda48dbf6f3be29339b57b06c6020c29b"
+      }
+    }
+  },
+  "s20091": {
+    "patient": "s2009",
+    "files": {
+      "s20091.hea": "05ade28a1365144c0e0f2410adbcc9819b721dd9006ac8fe4816f57d3324adc5",
+      "s20091.atr": "6a833b53c2e2a3b6ca159fec8779660900d84ed6735503d87b9b408e2c51e9f2"
+    },
+    "leads": [
+      "ML2",
+      "MV2"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "30e2d72275e047c4b769d9d89f6d94ae7404ee54d8b8149203ff88c31235f3a3"
+      }
+    }
+  },
+  "s20101": {
+    "patient": "s2010",
+    "files": {
+      "s20101.hea": "42dd327462eb6e456102e8ce7577a3cdab783cd4862879022020dac0fdb46a85",
+      "s20101.atr": "ee6b4789a240828cc24a502be72cccd4d5e9b0c03e5dc58bb9b1468f1570cc01"
+    },
+    "leads": [
+      "ML2",
+      "MV2"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "22ee78a24be0cfc36bc01e5e1ad133435a37b60a735d5ea3b610222eec680c78"
+      },
+      "enriched": {
+        "start": 5100000,
+        "sha256": "90bad363898fcf84682cd39901ba6b275bc8f8fc795b86a709b25c875ed47fa5"
+      }
+    }
+  },
+  "s20111": {
+    "patient": "s2011",
+    "files": {
+      "s20111.hea": "d2d819443c3d2c8e2b6d1b3a033b3d396194ddffef55a20722e59cf8650928c1",
+      "s20111.atr": "2b84ae7ad5b11da7926517f8de1134122547490c1924b7182b302be4fc067850"
+    },
+    "leads": [
+      "ML2",
+      "MV2"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "929d384834cf73e45bc7da6b41c0c79b76dbf7262d6af17b1badc3d69e27c0a5"
+      }
+    }
+  },
+  "s20121": {
+    "patient": "s2012",
+    "files": {
+      "s20121.hea": "199e3080e3dfe3b99811df8b494acff4cf9c7435b3d379622404aa40274d5a31",
+      "s20121.atr": "6aab807a7b45a42e89e7c19ab4c89d3202f11f2869495493ab1c8d9c18b49c47"
+    },
+    "leads": [
+      "ML2",
+      "MV2"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "22b0130588a5cdfe21600920cd8d66e6f45b93c408c045ae2bf6c826e188f835"
+      }
+    }
+  },
+  "s20131": {
+    "patient": "s2013",
+    "files": {
+      "s20131.hea": "a4d97a594680c6f29b2ea2ae3d51b2fb5c64da85af46f2be62f066fa183c2001",
+      "s20131.atr": "1739ac1465c4b0dc2a2bc7325f048960fd4796591b1ede2f15ea77d39f9e06b0"
+    },
+    "leads": [
+      "ML2",
+      "MV2"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "d8e597c559fd5c05a7edd5c5bfd3183d8568ee17d6f8606391e5bc28319ba64e"
+      },
+      "enriched": {
+        "start": 2700000,
+        "sha256": "b2d26d6b350e54fb7f5a5b5e541f196d572f5cb8fad1899372b340d581473f48"
+      }
+    }
+  },
+  "s20141": {
+    "patient": "s2014",
+    "files": {
+      "s20141.hea": "caf96ce157b75240ad3c537a60852a8e332680e5a4d5999b3309d52f4a3f0d6b",
+      "s20141.atr": "6895af82d535009d1aae4fd87f41cc5f1a23d97e9d602784ca51fcc63274a550"
+    },
+    "leads": [
+      "ML2",
+      "MV2"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "3e34452b102a000e3722d47ee18666da1f04953b9517b46842b99fb834f03025"
+      }
+    }
+  },
+  "s20151": {
+    "patient": "s2015",
+    "files": {
+      "s20151.hea": "9ec2111bbb26a17c6e23a241c6fd3bf833e6eef957911374796f3f42231b633a",
+      "s20151.atr": "63bc76debeec94511dae175c81a6ebd62189dc248cbc8cdbacb83947f2961d2c"
+    },
+    "leads": [
+      "V4",
+      "MLIII"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "c2c4f0c69ba89f722b9ae06931e0f7519c4d0827ee3eeda5524747db2d1062e3"
+      },
+      "enriched": {
+        "start": 2850000,
+        "sha256": "a0d5d770af4278ed59bef1a3070fdb2d385b9b4c5b40be229e2081c375ef97a9"
+      }
+    }
+  },
+  "s20161": {
+    "patient": "s2016",
+    "files": {
+      "s20161.hea": "20a263ea1f79fb1768d6ce726c476280091c1f2cd565fb40bf1f6bd5f0c82543",
+      "s20161.atr": "631fd19bd4437826216b325b013f015ba20a3102a5a4ab44a88213895151e094"
+    },
+    "leads": [
+      "MLIII",
+      "V4"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "c91bd8bae8aeefd6edb4b100857b3485972e7a0ecf2fb691f6c1e33fc3fad210"
+      }
+    }
+  },
+  "s20171": {
+    "patient": "s2017",
+    "files": {
+      "s20171.hea": "639751ba32da8ca621bfcad591fd2dd0cdd223cd74389e4f1a20726a76101083",
+      "s20171.atr": "c28d999ebf659ef22abb81706d1a25bfacc644934c21930414d1ac6d488e894b"
+    },
+    "leads": [
+      "V4",
+      "MLIII"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "6c1f0deb4fe96038f22e1adece241c3afda5b562e3f55ee67b639938a9186119"
+      }
+    }
+  },
+  "s20181": {
+    "patient": "s2018",
+    "files": {
+      "s20181.hea": "f5a06af9ceac21151c01d9faa4660bde7d2ffc5df217963317a7c3856662adde",
+      "s20181.atr": "33ec1a47dbcb582c250a79a25abb0d4f3cc43e4cf11a029651ca9c16f6571031"
+    },
+    "leads": [
+      "MLIII",
+      "V4"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "32c451dd02f3d230a15f6a5457eb1cc6f4d013ef68106c09d9456760153987a0"
+      },
+      "enriched": {
+        "start": 17850000,
+        "sha256": "6fef6bd4a1f87b5460d42ed6d3a7fd6f0fa3df99df09b8aa9203ca9b12f7eecc"
+      }
+    }
+  },
+  "s20191": {
+    "patient": "s2019",
+    "files": {
+      "s20191.hea": "923a8392a4f887e3bb036725cfc6e39b6dfd90928c987e9d8aea927bae948494",
+      "s20191.atr": "38cc3448794006aab9d62af4234dd545bd9ded1afae43ba1581a24807c9bb8ce"
+    },
+    "leads": [
+      "MLIII",
+      "V4"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "8b7955bf3a231b1a37ae7e69e1c489cf2fe9fe56a375be65abc0e69892995612"
+      }
+    }
+  },
+  "s20201": {
+    "patient": "s2020",
+    "files": {
+      "s20201.hea": "655e65b4d1c880b38121d40e07153be95252ae29598e29296a645520c34e7264",
+      "s20201.atr": "4ddec43d40d7e6d25c4f4561cc8d7ea57c1584f15cbc2393fbe0d69fbd0c579d"
+    },
+    "leads": [
+      "ML2",
+      "MV2"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "ca1d1c61aaedbd9712c5bf6b87ae1814a9dd2d68279e21940a4caa9216a3e8cf"
+      }
+    }
+  },
+  "s20211": {
+    "patient": "s2021",
+    "files": {
+      "s20211.hea": "64d67035a6aff4f16785361fd2a626785d975835119e2ed84d2de881826b6531",
+      "s20211.atr": "be55f1c08438706c0f5cef0cc2134b03b30ac1730d91b81180393ba893c6a5be"
+    },
+    "leads": [
+      "ML2",
+      "MV2"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "bf6f147584076f2abe28eca2324901fcc3c05be635faf69737d6393a1bab3611"
+      },
+      "enriched": {
+        "start": 4500000,
+        "sha256": "5598a2991762e2f679a5452fec3e04ff1b7f05115ef9761b26098cfb0d6fc699"
+      }
+    }
+  },
+  "s20221": {
+    "patient": "s2022",
+    "files": {
+      "s20221.hea": "85ea87fbbc3c9c76704ea9de5ec040ad29ba3d1af39fe8fcc5ded9920ed49ce5",
+      "s20221.atr": "ebf70b5ea5987dff44067ade77819f4166e4b5bba406110c59a2423835aa7c90"
+    },
+    "leads": [
+      "ML2",
+      "MV2"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "6cb93630d8e279ad9d16af9f4003e81654299131dfa198e3204cf91a62f769f0"
+      }
+    }
+  },
+  "s20231": {
+    "patient": "s2023",
+    "files": {
+      "s20231.hea": "73c62ab2260ea35c38b70daace34849d632d1ffe931f7cd4f4bf0243791ef36f",
+      "s20231.atr": "855b2c928de4203b9c1e5c2176e7962f712dd5b278b6a5351abde892913ec715"
+    },
+    "leads": [
+      "ML2",
+      "MV2"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "2d458a26515364d42dca67e9b87390037f4fd245638f02f57bbfef8e60efd54f"
+      },
+      "enriched": {
+        "start": 20400000,
+        "sha256": "854af7074db26dd4d12680e772f55011db1a49afd658bc487ea57431512a229a"
+      }
+    }
+  },
+  "s20241": {
+    "patient": "s2024",
+    "files": {
+      "s20241.hea": "44d04bd44ebce3bbf3849438a0bad2bf0034163fef01cd32d6379a185c462617",
+      "s20241.atr": "cbbccc4f5e8aa202df8169b09b56be353ee7fbaf06bcd9bee2851482e3225d00"
+    },
+    "leads": [
+      "ML2",
+      "MV2"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "69625e0afd7377a0329cbaa5efada5f3adad3390d09fdb03b0a3bc498138f910"
+      }
+    }
+  },
+  "s20251": {
+    "patient": "s2025",
+    "files": {
+      "s20251.hea": "069b6a83651d1388b295360780ce408febae5a0293f9fd3016211a94e5fcc9ac",
+      "s20251.atr": "cb2b906766300e60bdb181c689e48105d2b3fc2d3045ce4747ccedc532be3bd6"
+    },
+    "leads": [
+      "ECG",
+      "ECG"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "46ff7b99876112ed3d3f091d7ab777df2102efcc41f9312eb484320fa08be187"
+      }
+    }
+  },
+  "s20261": {
+    "patient": "s2026",
+    "files": {
+      "s20261.hea": "3325b970f0721c50c17c45b75c8d6c55dfe7bba417fdaaf21cd9db442e0b32b9",
+      "s20261.atr": "016ce5fc275c005e8ba5f8daf70561b46df9b2d55172d857ae04d0418b335475"
+    },
+    "leads": [
+      "ECG",
+      "ECG"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "57de45234f619ca738d3fd9b94a8aec1acb67d45c959c6abcbedfced7e734813"
+      },
+      "enriched": {
+        "start": 6600000,
+        "sha256": "cb8544cc02881d7afc38300fbc987b3298db07205f2ca205ea42695c6b6d0c41"
+      }
+    }
+  },
+  "s20271": {
+    "patient": "s2027",
+    "files": {
+      "s20271.hea": "8e21a1a6349683bc9989f4cb474cb16ec01add8df3710b94e30cfdede9f9c158",
+      "s20271.atr": "f75f351696abfe1c1436e0dcd9e8fb80fbe91244b3a67073559ed2e669f658d1"
+    },
+    "leads": [
+      "ECG",
+      "ECG"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "42d6b53af9fa2f4d6311d4ef1c649e3f488601cf2ca7f2c914a53b88e7687820"
+      }
+    }
+  },
+  "s20272": {
+    "patient": "s2027",
+    "files": {
+      "s20272.hea": "e925a7f264cf96eedff312f64b968da8fce0d3da8adf894bbf335ebe2c29d0a1",
+      "s20272.atr": "c2aa1a2121befa048a00be4e05f18714df86425eb2549d4b28dd6f7344345425"
+    },
+    "leads": [
+      "ECG",
+      "ECG"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "106207ff0ffdb64818e63f4e82066fa76ba882f28c5029e0ebb37b438db2770f"
+      }
+    }
+  },
+  "s20273": {
+    "patient": "s2027",
+    "files": {
+      "s20273.hea": "935c2de97ac65306789a09fd09a4c00bcd31a63c4bc4d7e64343c41d5fee25d6",
+      "s20273.atr": "46c698e116c4d5f6c4db6d94c255ac75bb296ea17df386704b3c06fb4f228fe1"
+    },
+    "leads": [
+      "ECG",
+      "ECG"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "fd2a035b278a85b13aa9b9c16df6a0371487f70697b2c2c28ccaec8cbbbbb5d1"
+      }
+    }
+  },
+  "s20274": {
+    "patient": "s2027",
+    "files": {
+      "s20274.hea": "6ba3bbdd6ae71f783c6d6eab50b76df1fa9f0472796fb0df5a2458db606681c1",
+      "s20274.atr": "1b8e649ee16b715c9935ea5d0e8a189c372cdebb722b24323b3e6bf84c9a3278"
+    },
+    "leads": [
+      "ECG",
+      "ECG"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "02ef6e425dcc3196c2c431185052304e63805f4d80ed27f77ef0dcd0a783c865"
+      },
+      "enriched": {
+        "start": 1350000,
+        "sha256": "0487130fd0c68610bee94c2c3d8defd3fea3e7ed6990b8275bb9d4f5b20d8bc8"
+      }
+    }
+  },
+  "s20281": {
+    "patient": "s2028",
+    "files": {
+      "s20281.hea": "86cae6c8f61bfc909f6241d26debe206164cef1a50e01a5782309a6de5cd783e",
+      "s20281.atr": "ff654babf412d4c7422fc3873f99add2c9ea6b52521e6e414cd91e811faf0fcd"
+    },
+    "leads": [
+      "ECG",
+      "ECG"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "d278dc77a0396c12eae300ce0fdbd5a09fd00989b6d574b6f9b3d86a9aa78453"
+      }
+    }
+  },
+  "s20291": {
+    "patient": "s2029",
+    "files": {
+      "s20291.hea": "7d1d73789180eb8c5bc16da41f7ec183c2e1a4c63e9ae9dfc495f2a521f79f14",
+      "s20291.atr": "0a1ebf4786ed923bc971578ebb1309e1833f4b2e1fa022da3f182e93d32ca031"
+    },
+    "leads": [
+      "MLIII",
+      "V4"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "8e01ad1760e133bf2bd90bf6015bf6ee649993e76b790ff0099c655bf57160aa"
+      }
+    }
+  },
+  "s20301": {
+    "patient": "s2030",
+    "files": {
+      "s20301.hea": "9dbeed70ecddeecd6a892b5fbacfee17b42042d3d6301a9ef07bbb9060b38b0a",
+      "s20301.atr": "e13fdc270183556c50fd5fec265e93ce9881a5c8b629dd61aaa49067ad5f45e4"
+    },
+    "leads": [
+      "V4",
+      "MLIII"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "0bee6b7c1c25c652c5c731fda318067fea4800fb1e196a16063f33f27e878512"
+      }
+    }
+  },
+  "s20311": {
+    "patient": "s2031",
+    "files": {
+      "s20311.hea": "aa8ddb448b815f4053e16d88d47c08bac68d483058c4663b57b9f0cbad56fd8e",
+      "s20311.atr": "4e342eba7e7793570ef670066705d0f872c6c34f933e938a8f4ef66b6944ed2a"
+    },
+    "leads": [
+      "MLIII",
+      "V3"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "bd373773666225bb3b872f4cf6fa8038410d352f91e77e8d9cc176f11a61502f"
+      }
+    }
+  },
+  "s20321": {
+    "patient": "s2032",
+    "files": {
+      "s20321.hea": "bc611422d10a15503ce9502a76a9f67f873899dec5cfbf5eabf1da033c9e0b99",
+      "s20321.atr": "59a662629295fcc5e33e5e1149ebff84e1f604c8f1c762cc6bd6bf29db53aac8"
+    },
+    "leads": [
+      "V4",
+      "MLIII"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "564949b0a16e2d443a580339af95caad47a8ecde4d981c4b8455d216e72e082b"
+      }
+    }
+  },
+  "s20331": {
+    "patient": "s2033",
+    "files": {
+      "s20331.hea": "24f0261eab9069aeb8294d086490b1a2c12b8d30dc1833f7a0b86cb82d296b92",
+      "s20331.atr": "8e5263edc8ff4c8e37272ff68d7ab431d118c7a5253fe5521962a0d357cd26c5"
+    },
+    "leads": [
+      "V4",
+      "MLIII"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "f46cbc6a848ccc0fbfd57f81d2500a388f49bbbe23b88a31524ad69b00ae7d75"
+      },
+      "enriched": {
+        "start": 750000,
+        "sha256": "c71cb56c42d45065ec5679efc13092075e1e4c7f94e247ca698063948f7c1f34"
+      }
+    }
+  },
+  "s20341": {
+    "patient": "s2034",
+    "files": {
+      "s20341.hea": "6028caa415cb2c3ebec9c9697e0a57cce9e424fff35aadaef0a0e1d3b650496c",
+      "s20341.atr": "b3746e9fa95abe62d2bebf02833d400b612f9983aca637b97e79dc25968f6056"
+    },
+    "leads": [
+      "ECG",
+      "ECG"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "5b9eeed6898ba40e7132f1b0ddb8b75537944086020c0fe54c0b0e030e58b032"
+      }
+    }
+  },
+  "s20351": {
+    "patient": "s2035",
+    "files": {
+      "s20351.hea": "9d53645b4348c947cdc11173092557a086f4fb76ec797ab7c4eb479f4f05e519",
+      "s20351.atr": "796d7407ed3f2787a92ed65f78387ef08064801e50dfb276cea125b7ea78663b"
+    },
+    "leads": [
+      "ECG",
+      "ECG"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "fcdc07a6aa88d7ee763e8b26ec322c2d71f98dcf3bdf9c08a7688fe861d54327"
+      }
+    }
+  },
+  "s20361": {
+    "patient": "s2036",
+    "files": {
+      "s20361.hea": "fa75adb4d37cd411eab2cdfbda1430a06602cb3aa3e65eb74de354efb6a1fba0",
+      "s20361.atr": "b22e676d16c7ea5d6f4708faa9bb58bdfdaa1d51f32df7e0a674810a00d11eef"
+    },
+    "leads": [
+      "ECG",
+      "ECG"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "c04f292554c086251a6ac5e1a22853653c24de71d5f00be24541b885c6dfe7d8"
+      },
+      "enriched": {
+        "start": 2700000,
+        "sha256": "d4c7d3136beb9fc6c7b22ec0e31be71396be4d17563ff72861e418878c0b4295"
+      }
+    }
+  },
+  "s20371": {
+    "patient": "s2037",
+    "files": {
+      "s20371.hea": "2a6f8487701fbabb1e77d98da87a0a610de9ba387223dd052cfc380a6fe23f14",
+      "s20371.atr": "2b6020d6abf8ef9392859cc35299695d250d5cea357b47e8e035b1e579b7c677"
+    },
+    "leads": [
+      "ECG",
+      "ECG"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "eff3b51ab06d7b9984b8397c1db4fa4103215131fc9f51719657e7576b01fb2f"
+      }
+    }
+  },
+  "s20381": {
+    "patient": "s2038",
+    "files": {
+      "s20381.hea": "2681a7dd53e4363540a105c3af29173f60eef9dc230ec227fd8631de436259d4",
+      "s20381.atr": "28fc63006795925f5e9b99fb1beff65225451d64dc404e639458a24950a311ef"
+    },
+    "leads": [
+      "ECG",
+      "ECG"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "c6af23b04a548607c858fa6ef53128ab8752e7a93e6101d9f41503b047e06a59"
+      }
+    }
+  },
+  "s20391": {
+    "patient": "s2039",
+    "files": {
+      "s20391.hea": "6337151d7485f18d2cff62244fa45d06bc8a332452c4d2b1672fbd6a8a369c8a",
+      "s20391.atr": "8c4cee76d1680799fdcaf1a955c6ecb3586b480f45a399154cc3eb9c111c23aa"
+    },
+    "leads": [
+      "ECG",
+      "ECG"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "a3bb65bebf8f3b576a92aaa2938aacb8a491af56adde26a2217a499eeda7f04b"
+      },
+      "enriched": {
+        "start": 5250000,
+        "sha256": "c79aae25a5ae9fffc679c904f00f53cacce770afec72c833409a7237c2650226"
+      }
+    }
+  },
+  "s20401": {
+    "patient": "s2040",
+    "files": {
+      "s20401.hea": "9d5e77df2f6507eef64fad04996025db239ae4ae9485c3173e9d4705b17621e0",
+      "s20401.atr": "5c11fc1328031b3118fea40f7b3fc6d57dbe62ff56a02e099d33453ac12da4df"
+    },
+    "leads": [
+      "ECG",
+      "ECG"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "8bb3eb2cfc79c3907e33ae3897a0c40ea50e969d00ba55a9fbaa512d2617ea23"
+      }
+    }
+  },
+  "s20411": {
+    "patient": "s2041",
+    "files": {
+      "s20411.hea": "2a9bf619954495788afa4cb214698e85ac283ccd69f9787602edc3925080810c",
+      "s20411.atr": "f345c1492824d9570c0e5f2b8c4754696411bf412a79b558cc211ffa0cb7ec4a"
+    },
+    "leads": [
+      "ECG",
+      "ECG"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "6ea771a86eb521069e76486b9bf9ff9eb81e45ffe51abea9beacef0897a3ebcd"
+      }
+    }
+  },
+  "s20421": {
+    "patient": "s2042",
+    "files": {
+      "s20421.hea": "d96e20cb9b2e3555b78c7781d61c9406822f231d563968e0a93f56ee2403489a",
+      "s20421.atr": "bd1c470d9ec9fe7793450b17b1f97c30fd7519ba35556c1d0789c336a64a53b0"
+    },
+    "leads": [
+      "ECG",
+      "ECG"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "4d81dbc7163694a47c801dcb0cec5cc6701f16afc04c24044caaf613f44196c8"
+      },
+      "enriched": {
+        "start": 1950000,
+        "sha256": "c3536959d51b231efd8f7936229b7adb1f9454b60dd3c36cc37d719d9f2be62f"
+      }
+    }
+  },
+  "s20431": {
+    "patient": "s2043",
+    "files": {
+      "s20431.hea": "496f709903eb2f57b52b35cd2ace6a47ecbe8467a7fee51b91db5788f8bd7109",
+      "s20431.atr": "d680ea5b90236a6df026baddf6ec3fdd931d44fde75c2a96de977bc0ed25ff6f"
+    },
+    "leads": [
+      "ECG",
+      "ECG"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "db4ef9703e4ac12fab0b918dd737912bf9deae1539cfa08651859b5ef7d55599"
+      }
+    }
+  },
+  "s20441": {
+    "patient": "s2044",
+    "files": {
+      "s20441.hea": "42e344bbd483b8777d6e6d51bda3b1152a13a4d92900f203f707d3bfc479f04d",
+      "s20441.atr": "3b7cce3e823b2631794eb3b62f0372e4f0ec926dff4ce9f88c51435a4fdd5253"
+    },
+    "leads": [
+      "ECG",
+      "ECG"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "6990ee9d0d578a1cc05c3c4e58d06dca896ddd73a1c5a11d759344ef588aa195"
+      }
+    }
+  },
+  "s20451": {
+    "patient": "s2045",
+    "files": {
+      "s20451.hea": "c2f8670aec4083d6797f240bd550ae2e8508034969742f7618d961a54a8f7f71",
+      "s20451.atr": "5d28c59180729db063fc025e83a0a1f6a47e63f3232468b58e4e362d343b3532"
+    },
+    "leads": [
+      "ECG",
+      "ECG"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "97466bb6fd054e32e4100ca669dffde5e086f6bb6f445c0ee9299ba487b3f8d8"
+      }
+    }
+  },
+  "s20461": {
+    "patient": "s2046",
+    "files": {
+      "s20461.hea": "b615f777aec7980a0c2324e4a86387a740fb49bf9829d07a798379b92e7affcd",
+      "s20461.atr": "fb8e7f5ff42a4039072604f852e2694a42c9fe9b7b418a829090b07dec004172"
+    },
+    "leads": [
+      "ECG",
+      "ECG"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "63d97a482dcacbacfb99783d03812d1fda5c148cc3ee1be894efa998ad0210b4"
+      }
+    }
+  },
+  "s20471": {
+    "patient": "s2047",
+    "files": {
+      "s20471.hea": "95f832b76f1ff2dcd4a5d6f03a7c676ff93c7a4c9dfb28f9444cccb69d76990b",
+      "s20471.atr": "306497ec12fcff0d1a948edb9efc8cfabb44ab32f7a81c0c9ab5595d386c9b71"
+    },
+    "leads": [
+      "V4",
+      "MLIII"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "6b4c13233f08c52efd3014619c3be0c5fc2ab66e39ef76a6b6a1b2f4406c8e51"
+      },
+      "enriched": {
+        "start": 9300000,
+        "sha256": "fe6372869cf0e3dfe8dbe6a2ee002fe9f537594dac58c31071c476282691499e"
+      }
+    }
+  },
+  "s20481": {
+    "patient": "s2048",
+    "files": {
+      "s20481.hea": "ba14905b07620dca7178f4c02ecd98b92e90c836f0df5e23a96eb16e4aab3462",
+      "s20481.atr": "63ec61f1448720bcfebf2b340db96461e296a61346ff7be858a31ad5ac8bd3c5"
+    },
+    "leads": [
+      "V4",
+      "MLIII"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "e668cb8e8a07017208172cf0e6abcd7366d3d802ed29882279198c68d449601d"
+      }
+    }
+  },
+  "s20491": {
+    "patient": "s2049",
+    "files": {
+      "s20491.hea": "2878010bf7c8005f9abae2e85e69a1829c8606ddbad9ea23d8ea71c4d161b718",
+      "s20491.atr": "762748798ec934662c8750ee31df671dc157851c25dc30bbfc11cc67ca31c160"
+    },
+    "leads": [
+      "V4",
+      "MLIII"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "36928f6af381eea2907d6514a01c5bfa41a937d5df03fd2674c6e93f0a36468f"
+      }
+    }
+  },
+  "s20501": {
+    "patient": "s2050",
+    "files": {
+      "s20501.hea": "83b5afe5eb0e99e27f268d74ec31ad4fcf13ea3f15b27f5450b5b70e55f1b129",
+      "s20501.atr": "f388b0daa6e15e5e132e250ef8947fa16d74214811818c39b3a87ea82f8b13b6"
+    },
+    "leads": [
+      "V4",
+      "MLIII"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "13f32735ae59c5eb298b729a063223f79fd43fb8599c2a0a51fd5275d6e127e9"
+      },
+      "enriched": {
+        "start": 600000,
+        "sha256": "3815c98f45c45848d8b5198251811d27e92d10bde5e71814720d9b579bc25b7d"
+      }
+    }
+  },
+  "s20511": {
+    "patient": "s2051",
+    "files": {
+      "s20511.hea": "ca5f4aff98e664c70283dc5de2e5b115a2476747f112860392945f1be3452c91",
+      "s20511.atr": "9e0ee72aeed055f19786587cd459aa48cfc86b1cf68732f054d48e14cd224aa6"
+    },
+    "leads": [
+      "V4",
+      "MLIII"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "895ff3a9225e0e71fa9c2547bc288a39364a33368156385842e5fe373734606e"
+      },
+      "enriched": {
+        "start": 3150000,
+        "sha256": "fb2a7d20464e96c055aa6080f118d1d83320bfc15004af75243faee439a184ba"
+      }
+    }
+  },
+  "s20521": {
+    "patient": "s2052",
+    "files": {
+      "s20521.hea": "41803c206feeba15d566b2f36755c4726ea62b4b5ce88ef5a43bd50558e57d8e",
+      "s20521.atr": "752253dec1282ba394001d51510f4bee47b3d4cc120a6b801f39b18d251e57e0"
+    },
+    "leads": [
+      "V4",
+      "MLIII"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "945bc606d8eac5b3bc30feb36bb25f01bf38992328982ad8b3c7b5d2afaac49a"
+      }
+    }
+  },
+  "s20531": {
+    "patient": "s2053",
+    "files": {
+      "s20531.hea": "158ec39e01394ef314db32e354a93f1786768e5283946f45cd5f846fca48effc",
+      "s20531.atr": "8b70bdd992ad598c9c697fe56e9d2172450cc947018cb8bfb05d58d7dc037703"
+    },
+    "leads": [
+      "V4",
+      "MLIII"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "3b8ddbdf31c6e1e452a08d1504dbe548e4bedbc9b02f80e2d06ddfb43a65f040"
+      },
+      "enriched": {
+        "start": 11550000,
+        "sha256": "ab16c719ab42a5c10cca1f1fc627309e4777cfc3a0593b8030f3cfe9a758d72e"
+      }
+    }
+  },
+  "s20541": {
+    "patient": "s2054",
+    "files": {
+      "s20541.hea": "d586169531ab3479e4efc7dc4c6888025c7ba84c66658c34bf18e41d76850c4c",
+      "s20541.atr": "18e0b7aef1d119cf1daa7d7b5b8b1e27f4a32cbd839eff2c916e690169fb07e4"
+    },
+    "leads": [
+      "V4",
+      "MLIII"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "7287fad7eb50ad6d7a06e0c74c6ffc6cf703250df8bcd7ffbd94de3b9693b319"
+      },
+      "enriched": {
+        "start": 3000000,
+        "sha256": "f2f5ff236239bdc604c94aa7e97bbfafc39b5ebfbc869b97ee437a4f368b5fa3"
+      }
+    }
+  },
+  "s20551": {
+    "patient": "s2055",
+    "files": {
+      "s20551.hea": "065c75da7ff9ab7b74e5588af4d8d8a974d0f38ee96842e681f70221ce70c2f4",
+      "s20551.atr": "a77c8c8917917bd4da7aa3316e4a0e59bd8f876e4d024b3b05ed1fdc65afa69b"
+    },
+    "leads": [
+      "MLIII",
+      "V4"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "d554a719c3cbd78e84495fd1be8f4f606d79c1a48c0aae9d0740e7567378fca0"
+      },
+      "enriched": {
+        "start": 2250000,
+        "sha256": "1c7fa4e96ce9ed3e5f5924157cf8d5d6ca9c29de29cb7f835b71b3dff6cde35e"
+      }
+    }
+  },
+  "s20561": {
+    "patient": "s2056",
+    "files": {
+      "s20561.hea": "14495b6eb753c28b53c11a8e9ba9ac5158ee741167e6bef55048627a01016782",
+      "s20561.atr": "a1ebb75be8bb886dd7d06ea7227642b684c675ba9f16f3bb70536e3348318e00"
+    },
+    "leads": [
+      "V4",
+      "MLIII"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "0bb96900a7a434791fbc9a19236ce38275dc19d9b6dcfa229bca38802d28698c"
+      },
+      "enriched": {
+        "start": 12750000,
+        "sha256": "44a2cbb31aeea361a7b55b31c1c6df0cfb1dba4a437112abf1855f69f8c9c412"
+      }
+    }
+  },
+  "s20571": {
+    "patient": "s2057",
+    "files": {
+      "s20571.hea": "60128daf29350fc69cf60fb9c16d58459c82ede76e37d474bd82aea7a663e465",
+      "s20571.atr": "8c76061697668172bcc0c99f612e57a0c927120bf1a2439727375bccd3845627"
+    },
+    "leads": [
+      "V5",
+      "MLIII"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "8f31f04b7928b86ea009c011594a6fcf9043f74e518067fb898b3770c08de595"
+      },
+      "enriched": {
+        "start": 1350000,
+        "sha256": "c9af266fc66abfe9c64d0c7a7aa6e06d68d5a8c1c3412b07b34e1a0ea11779ac"
+      }
+    }
+  },
+  "s20581": {
+    "patient": "s2058",
+    "files": {
+      "s20581.hea": "9722cc73b5d93c490fbb3507901735037f032ba525b3df8439ff59ac93fa5ad8",
+      "s20581.atr": "86d30e3ad3c68e0d83d528de5eead8283a3d4b6b56c8a30a9173d6ba5f0e3846"
+    },
+    "leads": [
+      "V5",
+      "V2"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "a3188e401271c1b099067766208d2512c6f109f9e43540c6791aa7fca42e04d7"
+      }
+    }
+  },
+  "s20591": {
+    "patient": "s2059",
+    "files": {
+      "s20591.hea": "6cf1dff347fc8b2e3db5f944a71247fd3f8e062271c2e699e13e4e4e16e6a358",
+      "s20591.atr": "437c855e5e952b5b84fda312045b3b727b5c46dc9d03f6068e6121660e289e96"
+    },
+    "leads": [
+      "V2",
+      "MLIII"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "254b0acbcbad6f250a45bc0874413af1deaa2d8f2b5b7a5777574759723d475d"
+      }
+    }
+  },
+  "s20601": {
+    "patient": "s2060",
+    "files": {
+      "s20601.hea": "9231676a8ac4eac5f3684e13d0b36270324f73ca25db96bad538103f3190d851",
+      "s20601.atr": "262f0611513429eb9fb93d6b4660ab7171dd0c7f9601adb680485dd3c9f6fcbd"
+    },
+    "leads": [
+      "V4",
+      "MLIII"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "1d93d07f4e177004d229d53b88763b8abba058faedc4ac6f33464f5384e811ee"
+      }
+    }
+  },
+  "s20611": {
+    "patient": "s2061",
+    "files": {
+      "s20611.hea": "e957b7cb4fcd7517d3391bc1deef8e3887daa3a9a967db4aef00bc960ad36456",
+      "s20611.atr": "572ce6f73512304ae778f4f173b4a409e884c26ea21bc558b1508bfb76833a27"
+    },
+    "leads": [
+      "V4",
+      "MLIII"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "32711c15c494089aed7bec7608584e1058e445bd6ecba1125a3f1dcf7bf71319"
+      }
+    }
+  },
+  "s20621": {
+    "patient": "s2062",
+    "files": {
+      "s20621.hea": "9bf8b01b5316ac337f563255230b15e396b9b1d32284cfa0a0028f4f9fd3e6bb",
+      "s20621.atr": "bf6528095751504034d2b58e32f4381d73fca55331fa549810bb0f7300622dd1"
+    },
+    "leads": [
+      "V4",
+      "MLIII"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "750b9888ce0fd83d493dd4c8059f9c402bb58c31ecd48568163c4f330d997381"
+      }
+    }
+  },
+  "s20631": {
+    "patient": "s2063",
+    "files": {
+      "s20631.hea": "c49919f9039c177382f5fb925f8884eb994e970d955b408dc7407c279c2114b6",
+      "s20631.atr": "adca35bdc383961bbd64dbae16ed9fdc664a0ba14284e6de4912ce5d876be484"
+    },
+    "leads": [
+      "V4",
+      "MLIII"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "e3dbe3fb6cf2365361cfe2ecde9725de039ce477289a1de3ddc4f0304e7531b8"
+      }
+    }
+  },
+  "s20641": {
+    "patient": "s2064",
+    "files": {
+      "s20641.hea": "34966e3559fabe737ae52455985326189a0353d570d0878174a9c7c00a3a147e",
+      "s20641.atr": "62d1998a19196a83eaee86fb14c1cb3a1d6a7817d80af776f7678b482ab1085c"
+    },
+    "leads": [
+      "V4",
+      "MLIII"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "d4c3904ed17512875d534484a064314fd4f072bc4a9f5d7e9002297e57aec8d2"
+      }
+    }
+  },
+  "s20651": {
+    "patient": "s2065",
+    "files": {
+      "s20651.hea": "07ad079b1472ca4a5f98cb05925f919ccf5d2631f2467a72d6069f012af07342",
+      "s20651.atr": "dcc5f39f2f176430b4938c3a97663ceab7a6465ed783ba17efe772137243f72d"
+    },
+    "leads": [
+      "V4",
+      "MLIII"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "977c9358fa12df792889d1a99f156bf183badda37aa878287041eabd3c5c401d"
+      }
+    }
+  },
+  "s30661": {
+    "patient": "s3066",
+    "files": {
+      "s30661.hea": "2fde25dfcd0381e6ce12e34c2b263488f46885418fb28db669ad407d75dd8aa1",
+      "s30661.atr": "d182ff757730b1d381d8ea0d423c5fc5d3ab57fad8539aa00709605531b9f0c9"
+    },
+    "leads": [
+      "V4",
+      "V3",
+      "II"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "0554ebebf7f557acda07635d025ed11f26383685fd00e1d1899d831392f7f986"
+      },
+      "enriched": {
+        "start": 2100000,
+        "sha256": "a7758ff248f2f8c3b69bee0c6c07f558f06cd844fb8bcf469a26657e16f09df1"
+      }
+    }
+  },
+  "s30671": {
+    "patient": "s3067",
+    "files": {
+      "s30671.hea": "2152b656a856b4f40313942ec706f79ef9d774986d4d5d7bc3ccb66623154d75",
+      "s30671.atr": "8f039b0e30a19a71b1bef051159e263cc083e8b7485c0e516d528295ab454396"
+    },
+    "leads": [
+      "V6",
+      "V5",
+      "aVF"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "1ea389c47dfb084008d1b0bd26217232b347c200f138de98f2032626471cea24"
+      },
+      "enriched": {
+        "start": 17250000,
+        "sha256": "acf644eefd82a2bb4563551d4f6a19dcc5167088466ab0620af8d43fcd7ad3a9"
+      }
+    }
+  },
+  "s30681": {
+    "patient": "s3068",
+    "files": {
+      "s30681.hea": "909af09548ed0b60189d7343f70c1d77e2f05e659ff492b53246512f644981cd",
+      "s30681.atr": "fc073fa8790d4e6aba8716632870bb4f8b749aeb876dee9a68027080e46300ff"
+    },
+    "leads": [
+      "V6",
+      "II",
+      "V5"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "be3a85ea92c44eba7407baba45faa22379056dda441c7247fd9de81e29a32e62"
+      }
+    }
+  },
+  "s30691": {
+    "patient": "s3069",
+    "files": {
+      "s30691.hea": "28204a35a8038886b3a4027f0f5f1eba394a4f9a992d91b6eda8be5aa5ecaea7",
+      "s30691.atr": "d8fd360bb404229a81370c9f0ffba23b0b8095a2bde8ce3fbd9327076cc51cdc"
+    },
+    "leads": [
+      "E-S",
+      "A-S",
+      "A-I"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "07c7c7a22ea2c11e5665f60f9fbe31a118efa127472ac882c3d67b710a3776ab"
+      }
+    }
+  },
+  "s30701": {
+    "patient": "s3070",
+    "files": {
+      "s30701.hea": "5753cb975029ee9240dce925a144c8e5bacebb55b2333ee5075c9ac439934b72",
+      "s30701.atr": "5983a243559a40bc3dbce898aeecf1deb219f62c1d25150a2a9e62e6395e3962"
+    },
+    "leads": [
+      "E-S",
+      "A-S",
+      "A-I"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "2f1f22dc998d2afa878108cd5ce273c0ee1df2d73701848201905985c73f0a08"
+      }
+    }
+  },
+  "s30711": {
+    "patient": "s3071",
+    "files": {
+      "s30711.hea": "78365bfce6c81124b6c432f6302b436b6d41749d63b003a2133a964b6ee050ff",
+      "s30711.atr": "4054e007f85872b45617081636eb0047085b4d2f6ac2b2e1691a2aa3c2187b0a"
+    },
+    "leads": [
+      "E-S",
+      "A-S",
+      "A-I"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "a6b98d8b333e484321fe1ef31539af5d62e28f031b8f4b7ebab0744d8cbc569f"
+      },
+      "enriched": {
+        "start": 7950000,
+        "sha256": "7e05d8106fc020405bee2320c1305e10a0dad39c4d1354347681b9bec5c27b4a"
+      }
+    }
+  },
+  "s30721": {
+    "patient": "s3072",
+    "files": {
+      "s30721.hea": "3a5ff5a77305bf4e38c91ac5a4892df4fefde6a3536b6a8de7e81c36b6e3b2a1",
+      "s30721.atr": "0c2f79754f0c95e0452607a064b28e462010f3c42e4b769fde40469eab4cf6d6"
+    },
+    "leads": [
+      "E-S",
+      "A-S",
+      "A-I"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "ca40231f74502df3ecd9c9f2f5a7641c226a60b7007790ba079f83ee0e5aad62"
+      }
+    }
+  },
+  "s30731": {
+    "patient": "s3073",
+    "files": {
+      "s30731.hea": "3a90eaf3ad0a7c7a5ae4782dd71ec2d1b5fe7a9f5123b7a2017e3769bc6d1af2",
+      "s30731.atr": "d9d3cdc40ee41662ffbe2d98a423bc3eeac9742f7fdaa566d84738ee4b75cef0"
+    },
+    "leads": [
+      "E-S",
+      "A-S",
+      "A-I"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "de788594d7e6f952a5dcdad2d9928b125f00d4f1b0ca6af0a3fc0450d749ccfc"
+      },
+      "enriched": {
+        "start": 20850000,
+        "sha256": "2ff6456c5fd8ccccda45bce24ca9a3d8a0e66eff149e5e5ba6afbd53a373a266"
+      }
+    }
+  },
+  "s30732": {
+    "patient": "s3073",
+    "files": {
+      "s30732.hea": "04ec0e2bb6ae2c911bd81813dba1a4ffe9904c0d9e2a86dc4454d5f17bfa9b6d",
+      "s30732.atr": "c613b963cafcdf9171f3ff342f79e2b6be742e266f31b08fb4030a7e91602f37"
+    },
+    "leads": [
+      "E-S",
+      "A-S",
+      "A-I"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "a96b4ad3b7087a476fdd404e133f09ea5cbb515faaff36b83b091053e09f5531"
+      },
+      "enriched": {
+        "start": 3750000,
+        "sha256": "09afa2f044a2f469404e171a1fd0d518912ce1a19848250c5e0905a5f9c11a37"
+      }
+    }
+  },
+  "s30741": {
+    "patient": "s3074",
+    "files": {
+      "s30741.hea": "817d70d926b855c1ff94f4878abb9c26dff1550a638b14252b497681c724c45b",
+      "s30741.atr": "1e0f39a6ced0a783e567bf275f51b68a3498f375db34bc13e41c2fad8d9ba41b"
+    },
+    "leads": [
+      "E-S",
+      "A-S",
+      "A-I"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "d26b802d65a2f842bff432517ef1c68d37dfaa8b8c19f4d2ca864568f6889b1f"
+      }
+    }
+  },
+  "s30742": {
+    "patient": "s3074",
+    "files": {
+      "s30742.hea": "70619ea9e7379a51aebbb833b182ef5609f3897bb24bf25b699312179348010f",
+      "s30742.atr": "9ad4ca51510dbed89fc27c7aab2172e001a52c8c54119081695937be56a0f893"
+    },
+    "leads": [
+      "E-S",
+      "A-S",
+      "A-I"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "6afd5d3e49890e853a1c0beed132a50c844da21cab3c5439e8fc7451a9e15b56"
+      }
+    }
+  },
+  "s30751": {
+    "patient": "s3075",
+    "files": {
+      "s30751.hea": "f73f32ac338f73599d1b5e3bd2e36fdcc6e20e7a9bdc01ed76026d23903c06d4",
+      "s30751.atr": "bf0eb18c291f15d88f23e2316ddaf01931fe684ac988d1418aa37d9242aadecb"
+    },
+    "leads": [
+      "E-S",
+      "A-S",
+      "A-I"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "7262b4bccc1f74d456198efc3a525d608e436fb17b96e90e8e065f0a15e4729f"
+      },
+      "enriched": {
+        "start": 17850000,
+        "sha256": "730a355aae34b463fa8aa462f3ed7781dc92039bdd50e50de7e41acea148da42"
+      }
+    }
+  },
+  "s30752": {
+    "patient": "s3075",
+    "files": {
+      "s30752.hea": "b9617920f427e38e8174e4682fcec2524ed390405d8d18ba3adf4b413e676b6e",
+      "s30752.atr": "fe9c369d3491c0ae00d8e6418d52f964fa91b096de5492986b8d9a8cb8ceed70"
+    },
+    "leads": [
+      "E-S",
+      "A-S",
+      "A-I"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "78901149a503201fc795e96679fc9d669104761583a0c37cb9832429540d0ba9"
+      },
+      "enriched": {
+        "start": 1350000,
+        "sha256": "515d7589506af012267cd9e516a49ec96939e6b437b6de5469df12aa4a392c8c"
+      }
+    }
+  },
+  "s30761": {
+    "patient": "s3076",
+    "files": {
+      "s30761.hea": "d98ca2890fd63c8306b280b70bf07525dc6a7ad1fc7ebda9e23c36adbc8e6175",
+      "s30761.atr": "10335b8e6b0130d347d8074b2cbe0c3c57a737eb23e25448276ca5938b63b528"
+    },
+    "leads": [
+      "E-S",
+      "A-S",
+      "A-I"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "6d4de18a431e8e041851c09882770c33c363cd7d753aafd9e14947719d6eddcd"
+      },
+      "enriched": {
+        "start": 5700000,
+        "sha256": "8e3e5125dbc81cf6850da16e92ebd7b647d5ed54afdc85426ea654e2c01fc6cd"
+      }
+    }
+  },
+  "s30771": {
+    "patient": "s3077",
+    "files": {
+      "s30771.hea": "9e2be85e20a1af49197025ef0732bd5e8bb9d9ce0d3774d22600d62882dcfdbb",
+      "s30771.atr": "7881b7592d0a4fbafe017377513f55ae78544127570053d3e756e6edd269002b"
+    },
+    "leads": [
+      "E-S",
+      "A-S",
+      "A-I"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "fd073263f6063610d2120eed2479a36e7498f8508ddf388c080c8f64dbd31e2c"
+      }
+    }
+  },
+  "s30781": {
+    "patient": "s3078",
+    "files": {
+      "s30781.hea": "4dcc46790f24b024da2f294fc7d2c9f1fc820ec262d03c3314ac6ffc50614bcb",
+      "s30781.atr": "6ba0c8f5a481639c05e974e2e01b0efc2b2ff54c7682354a3bc8d97661b56c98"
+    },
+    "leads": [
+      "E-S",
+      "A-S",
+      "A-I"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "4800b5fd4b09778eacf99d3ec8de43bf23bdf55740994c46118cb963abb89aaf"
+      },
+      "enriched": {
+        "start": 6150000,
+        "sha256": "310b9a1a9085bba1d91b80f47273fea4bd259096dd1fa40060a95de85fdbd44e"
+      }
+    }
+  },
+  "s30791": {
+    "patient": "s3079",
+    "files": {
+      "s30791.hea": "e4b42455cf6a32ffdb3faee48da51e1c352dcc088ac59c124bcc12792aabd859",
+      "s30791.atr": "ed14cb541c6b4c9382f1b64e9035303a243096eba522cef5b8b7e0fb78fbb3fb"
+    },
+    "leads": [
+      "E-S",
+      "A-S",
+      "A-I"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "6f265e4ed8c46881e1febf4baac09a5cb2b533816d761281786fb773355c66f7"
+      },
+      "enriched": {
+        "start": 13650000,
+        "sha256": "00958210fae15d41a4b7afad0ed80df43b4b95019375f35a335dcfc97ceaafb5"
+      }
+    }
+  },
+  "s30801": {
+    "patient": "s3080",
+    "files": {
+      "s30801.hea": "50f01368247f5e357cd8c1d0e50a5bfbd36be936f4ef738087c2bc9cec47de01",
+      "s30801.atr": "310d30549885d0bcc3f368bf6a35cb893e394781810d98f7f1a5cb3d83fa0cd4"
+    },
+    "leads": [
+      "E-S",
+      "A-S",
+      "A-I"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "85d023b7d938a600c9d67d3748e551d2f75579aaa2fcf53a0c558169e2a6e838"
+      }
+    }
+  }
+}

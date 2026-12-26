@@ -1,0 +1,250 @@
+{
+  "30": {
+    "patient": "30",
+    "files": {
+      "30.hea": "50ef129ea3a37a001386ba9b214481bff8b87c7d1801495535c2a98e1c12a044",
+      "30.atr": "df8638cd129ebef7a9c57918ff53ea5e81e842901dc2fc40f2f9653e637211aa"
+    },
+    "leads": [
+      "ECG",
+      "ECG"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "ac651ec3c8a742c18af9527c63d8f09165813abcd9d466b868a75f955e5d1529"
+      },
+      "enriched": {
+        "start": 20400000,
+        "sha256": "fbd1eb423c6aec098332c9fd13b26fde8c1e9316ba81e77a1d402f8f2418d2d1"
+      }
+    }
+  },
+  "31": {
+    "patient": "31",
+    "files": {
+      "31.hea": "6d76e7bc60012c04daf36f0af610a680b0373acd76c5eeffd6e60c49c302b788",
+      "31.atr": "d9fbdbddbb63e1d46469eec7fc433cce669d7981691a94f04b27bd1fedba8146"
+    },
+    "leads": [
+      "ECG",
+      "ECG"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "3bc1e78e23e631f68f54c98321398f377b1025ba9bc431f75fc56632911ad371"
+      },
+      "enriched": {
+        "start": 9150000,
+        "sha256": "981fc0dc8336e5a29699496b0f102d4cd695cfd66d8936c95f9c53b05dd32743"
+      }
+    }
+  },
+  "32": {
+    "patient": "32",
+    "files": {
+      "32.hea": "cb9b3d191e4ebd03e2e8701a0c6c757aa5b8718cee047d7cbe2a121b493731ca",
+      "32.atr": "86f8c7d424ad0a68a54848d902cdea287ff3c45e46131f4e560cb3ee56c52da4"
+    },
+    "leads": [
+      "ECG",
+      "ECG"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "69cdac88f573283464bdc7e4f8c973b31a85235eaf2037d21ca8ad7ac57c24a4"
+      },
+      "enriched": {
+        "start": 15150000,
+        "sha256": "ce018e509c480f4bfacb81b6c8c121b8e88779125bd02cd3da38d80905e647e4"
+      }
+    }
+  },
+  "34": {
+    "patient": "34",
+    "files": {
+      "34.hea": "befcfa0b3ec62ebc5c9882361660b65f9203324ddf582798212205f0883abfa9",
+      "34.atr": "5e1901f6d15de7f72ca9fac0379c4d5af79212a91d401cc86725941e686a81dc"
+    },
+    "leads": [
+      "ECG",
+      "ECG"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "ea5a31aea9da26e8ddc7cc564d14b4dc694a7e3c930ef9e758b2a02eb9e6b5af"
+      },
+      "enriched": {
+        "start": 5700000,
+        "sha256": "0f56e2f5da9944318a51ec5b4da6b7b9ae40f49888e4a836dab201f9ed83f9ee"
+      }
+    }
+  },
+  "35": {
+    "patient": "35",
+    "files": {
+      "35.hea": "0a2f986f90340a68f7f8fff3ae46ff01c7273f3bd671910bb62c7092da2da513",
+      "35.atr": "db03b2ad5163d116989ba53d45e9faae3f33756edaf576895a3ab6fd0da5016b"
+    },
+    "leads": [
+      "ECG",
+      "ECG"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "22b666d576f1b964c8221608a3c118337cd3945433f075311088971b5f0eb1af"
+      }
+    }
+  },
+  "36": {
+    "patient": "36",
+    "files": {
+      "36.hea": "f2f869729652d9eff971b6e29e1424d7ad85b076108f94c67d0ffe51280ac5eb",
+      "36.atr": "e13ad6d592e079ef314a5710ab0ad83b6ef0780c6b8bd3d0aeada967a99d0dbb"
+    },
+    "leads": [
+      "ECG",
+      "ECG"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "22c01ce2b64716659b270c5fc718188752fdb6b51c30793d467a524ea2381625"
+      },
+      "enriched": {
+        "start": 17400000,
+        "sha256": "1dc68b2055a1978ca28c094cf89b0ff976bb33190a40cb5deebf707983cc514a"
+      }
+    }
+  },
+  "41": {
+    "patient": "41",
+    "files": {
+      "41.hea": "13a1958bb015d666ef8ee5988fb9af26e2e609d20a4bf39bdc95d41a302dd4bb",
+      "41.atr": "85eb371fdc7c0986480c52c295c73deb736186e87b57b9e42d2687e1ee144089"
+    },
+    "leads": [
+      "ECG",
+      "ECG"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "6731fb18d2bb009aff93bf79561e8ac3fc510df0a24dfbab177f1668fe7553e0"
+      },
+      "enriched": {
+        "start": 2700000,
+        "sha256": "296db667a7089e1fa070b09a0bcb991af17b9c3d876676048f5ac35c58b0bbb1"
+      }
+    }
+  },
+  "45": {
+    "patient": "45",
+    "files": {
+      "45.hea": "725da870badb03e02c2726e7f7f6ef029724486bd835c46453a14f3390ecb023",
+      "45.atr": "b64c044680fe4f79f9723ad0d89f11f47db531cb1098d8dae4286386a0e41ae2"
+    },
+    "leads": [
+      "ECG",
+      "ECG"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "bc0cd719c431ce991ca10f03a1af3c754165552c34c12da53cfd04d23b402d1c"
+      },
+      "enriched": {
+        "start": 16350000,
+        "sha256": "fcf004a043f2d413e4c7c8e8891dbc628cc46fc0ad5ee5dde1a77b182c2e6089"
+      }
+    }
+  },
+  "46": {
+    "patient": "46",
+    "files": {
+      "46.hea": "57ae9185fa7929725aa85072a5a49073ddbeeaa98bcba1346d3cd0de7d328432",
+      "46.atr": "0fbe25f2b7e827a829969df851449c0291695ad198e3ebf9d01e0326c14aee7f"
+    },
+    "leads": [
+      "ECG",
+      "ECG"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "e3265adc25f860ce04bdb6fdf9c9430f5d0187889c1e92307cab7db9997b8e38"
+      },
+      "enriched": {
+        "start": 1950000,
+        "sha256": "334fbae16c81c7bd9811c4aa67dfb5ec1b78d0c4616eb7796f4c6370ea776a60"
+      }
+    }
+  },
+  "49": {
+    "patient": "49",
+    "files": {
+      "49.hea": "374109cce54ac0505ca311b4c1b2dd439d9aa6f2e38db1dfc12c28871bf79239",
+      "49.atr": "3c6e14e0b0e100f64b0707207ef64b80b0b40b2f32092ce3c128d85acc7b039e"
+    },
+    "leads": [
+      "ECG",
+      "ECG"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "44b2ac96e3d658397a2ccd89b865750d946defd7daa1a4cc7ced7f2dfc05b5e2"
+      },
+      "enriched": {
+        "start": 17550000,
+        "sha256": "898ebe194f8a0595ed40fc03bf7cfa950e691943c34152c128890ffa6b4ee2bd"
+      }
+    }
+  },
+  "51": {
+    "patient": "51",
+    "files": {
+      "51.hea": "c4c73c71a9530bc545cff5ee01d31a54332a54ea8ce7efdbfcb452c2cfcecf72",
+      "51.atr": "ed101466e1779d67446313e3a0d046f739b13bcc7d1c8b7429fd01e22fd98bd8"
+    },
+    "leads": [
+      "ECG",
+      "ECG"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "5c643767eaad22e5e8e54a489656afea6d2a340c624491d36250b86a195f07ae"
+      },
+      "enriched": {
+        "start": 8100000,
+        "sha256": "7c099c46452147c92d857fd2af9c7e9d966bbc1d8769703dd594accfd67e4ad4"
+      }
+    }
+  },
+  "52": {
+    "patient": "52",
+    "files": {
+      "52.hea": "daeeacb4b88384ff2ef66719a7e528ac1fa62395ba1df4f95c171a747ed79565",
+      "52.atr": "a470a995586c18a6cbdcd65f0f7c2699f9093533430f32cb3e2238fa1a0a2817"
+    },
+    "leads": [
+      "ECG",
+      "ECG"
+    ],
+    "blocks": {
+      "first": {
+        "start": 0,
+        "sha256": "0b9ebcf743bccec31c3036e5f3750f6bd0f88e74720c199a172777aa63c1a9b4"
+      },
+      "enriched": {
+        "start": 2250000,
+        "sha256": "dd2faf5ec54a5ea779d6c097cf7304451535db056422f91368994938f0dd2328"
+      }
+    }
+  }
+}
