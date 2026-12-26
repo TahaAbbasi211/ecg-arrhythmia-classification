@@ -1,0 +1,573 @@
+{
+  "torch": "2.15.0+cpu",
+  "folds": [
+    {
+      "fold": 0,
+      "train": [
+        "incartdb-10",
+        "incartdb-12",
+        "incartdb-13",
+        "incartdb-14",
+        "incartdb-18",
+        "incartdb-2",
+        "incartdb-20",
+        "incartdb-21",
+        "incartdb-23",
+        "incartdb-25",
+        "incartdb-26",
+        "incartdb-27",
+        "incartdb-28",
+        "incartdb-29",
+        "incartdb-3",
+        "incartdb-32",
+        "incartdb-4",
+        "incartdb-5",
+        "incartdb-6",
+        "incartdb-7",
+        "incartdb-9",
+        "mitdb-108",
+        "mitdb-109",
+        "mitdb-118",
+        "mitdb-119",
+        "mitdb-201",
+        "mitdb-203",
+        "mitdb-205",
+        "mitdb-207",
+        "mitdb-208",
+        "mitdb-209",
+        "mitdb-223",
+        "mitdb-230"
+      ],
+      "test": [
+        "incartdb-1",
+        "incartdb-11",
+        "incartdb-15",
+        "incartdb-16",
+        "incartdb-17",
+        "incartdb-19",
+        "incartdb-22",
+        "incartdb-24",
+        "incartdb-31",
+        "incartdb-8",
+        "mitdb-106",
+        "mitdb-114",
+        "mitdb-116",
+        "mitdb-124",
+        "mitdb-215",
+        "mitdb-220"
+      ],
+      "counts": [
+        0,
+        0,
+        16642,
+        576
+      ],
+      "history": [
+        {
+          "bce": 0.3038879628293216,
+          "contrastive": 4.827806442975998
+        },
+        {
+          "bce": 0.09807435993570834,
+          "contrastive": 4.470739930868149
+        },
+        {
+          "hard": 1664,
+          "subjects": 29,
+          "threshold": 0.08327341079711914,
+          "bce": 0.1702551308553666,
+          "contrastive": 4.555436804890633
+        },
+        {
+          "bce": 0.11307901423424482,
+          "contrastive": 4.4135535806417465
+        },
+        {
+          "bce": 0.09964591288007796,
+          "contrastive": 4.403615847229958
+        },
+        {
+          "hard": 1664,
+          "subjects": 29,
+          "threshold": 0.007074190303683281,
+          "bce": 0.08242382388561964,
+          "contrastive": 4.34786419570446
+        },
+        {
+          "bce": 0.08891034300904721,
+          "contrastive": 4.372177451848984
+        },
+        {
+          "bce": 0.07404700224287808,
+          "contrastive": 4.354376628994942
+        },
+        {
+          "hard": 1664,
+          "subjects": 30,
+          "threshold": 0.0008945469744503498,
+          "bce": 0.06389266299083829,
+          "contrastive": 4.33547779917717
+        },
+        {
+          "bce": 0.06431835319381207,
+          "contrastive": 4.335574492812157
+        }
+      ]
+    },
+    {
+      "fold": 1,
+      "train": [
+        "incartdb-1",
+        "incartdb-10",
+        "incartdb-11",
+        "incartdb-12",
+        "incartdb-14",
+        "incartdb-16",
+        "incartdb-17",
+        "incartdb-19",
+        "incartdb-2",
+        "incartdb-21",
+        "incartdb-22",
+        "incartdb-23",
+        "incartdb-24",
+        "incartdb-25",
+        "incartdb-26",
+        "incartdb-28",
+        "incartdb-29",
+        "incartdb-3",
+        "incartdb-31",
+        "incartdb-7",
+        "incartdb-8",
+        "incartdb-9",
+        "mitdb-106",
+        "mitdb-108",
+        "mitdb-109",
+        "mitdb-114",
+        "mitdb-116",
+        "mitdb-124",
+        "mitdb-203",
+        "mitdb-207",
+        "mitdb-208",
+        "mitdb-209",
+        "mitdb-215",
+        "mitdb-223",
+        "mitdb-230"
+      ],
+      "test": [
+        "incartdb-13",
+        "incartdb-18",
+        "incartdb-20",
+        "incartdb-27",
+        "incartdb-30",
+        "incartdb-32",
+        "incartdb-4",
+        "incartdb-5",
+        "incartdb-6",
+        "mitdb-101",
+        "mitdb-118",
+        "mitdb-119",
+        "mitdb-122",
+        "mitdb-201",
+        "mitdb-205"
+      ],
+      "counts": [
+        0,
+        0,
+        17814,
+        534
+      ],
+      "history": [
+        {
+          "bce": 0.3020763306412846,
+          "contrastive": 4.814156234264374
+        },
+        {
+          "bce": 0.10925728140864521,
+          "contrastive": 4.500388026237488
+        },
+        {
+          "hard": 1781,
+          "subjects": 30,
+          "threshold": 0.07230722159147263,
+          "bce": 0.1723943871911615,
+          "contrastive": 4.557358980178833
+        },
+        {
+          "bce": 0.1355869248509407,
+          "contrastive": 4.4499834179878235
+        },
+        {
+          "bce": 0.11449509765952826,
+          "contrastive": 4.419313386082649
+        },
+        {
+          "hard": 1781,
+          "subjects": 30,
+          "threshold": 0.002885588677600026,
+          "bce": 0.09810793807264417,
+          "contrastive": 4.390758901834488
+        },
+        {
+          "bce": 0.08896582294255495,
+          "contrastive": 4.372439280152321
+        },
+        {
+          "bce": 0.07658226694911718,
+          "contrastive": 4.356431543827057
+        },
+        {
+          "hard": 1781,
+          "subjects": 31,
+          "threshold": 0.0010471645509824157,
+          "bce": 0.07085999404080212,
+          "contrastive": 4.3480564802885056
+        },
+        {
+          "bce": 0.06343195540830493,
+          "contrastive": 4.326366364955902
+        }
+      ]
+    },
+    {
+      "fold": 2,
+      "train": [
+        "incartdb-1",
+        "incartdb-11",
+        "incartdb-13",
+        "incartdb-14",
+        "incartdb-16",
+        "incartdb-17",
+        "incartdb-18",
+        "incartdb-19",
+        "incartdb-2",
+        "incartdb-20",
+        "incartdb-21",
+        "incartdb-22",
+        "incartdb-24",
+        "incartdb-26",
+        "incartdb-27",
+        "incartdb-3",
+        "incartdb-31",
+        "incartdb-32",
+        "incartdb-4",
+        "incartdb-5",
+        "incartdb-6",
+        "incartdb-7",
+        "incartdb-8",
+        "mitdb-106",
+        "mitdb-108",
+        "mitdb-114",
+        "mitdb-116",
+        "mitdb-118",
+        "mitdb-119",
+        "mitdb-124",
+        "mitdb-201",
+        "mitdb-203",
+        "mitdb-205",
+        "mitdb-208",
+        "mitdb-209",
+        "mitdb-215"
+      ],
+      "test": [
+        "incartdb-10",
+        "incartdb-12",
+        "incartdb-23",
+        "incartdb-25",
+        "incartdb-28",
+        "incartdb-29",
+        "incartdb-9",
+        "mitdb-109",
+        "mitdb-112",
+        "mitdb-207",
+        "mitdb-223",
+        "mitdb-230"
+      ],
+      "counts": [
+        0,
+        0,
+        17925,
+        544
+      ],
+      "history": [
+        {
+          "bce": 0.27282143919728696,
+          "contrastive": 4.722360238432884
+        },
+        {
+          "bce": 0.08401327137835324,
+          "contrastive": 4.482261031866074
+        },
+        {
+          "hard": 1792,
+          "subjects": 31,
+          "threshold": 0.033686019480228424,
+          "bce": 0.13729318301193416,
+          "contrastive": 4.523749068379402
+        },
+        {
+          "bce": 0.11071082612033933,
+          "contrastive": 4.432836636900902
+        },
+        {
+          "bce": 0.09396858722902834,
+          "contrastive": 4.387362316250801
+        },
+        {
+          "hard": 1792,
+          "subjects": 32,
+          "threshold": 0.002435695379972458,
+          "bce": 0.0856079236837104,
+          "contrastive": 4.363964214920998
+        },
+        {
+          "bce": 0.07266476145014167,
+          "contrastive": 4.364570066332817
+        },
+        {
+          "bce": 0.07222800346789882,
+          "contrastive": 4.350075855851173
+        },
+        {
+          "hard": 1792,
+          "subjects": 30,
+          "threshold": 0.0006430436042137444,
+          "bce": 0.05569782335078344,
+          "contrastive": 4.323151484131813
+        },
+        {
+          "bce": 0.04696442454587668,
+          "contrastive": 4.296223223209381
+        }
+      ]
+    },
+    {
+      "fold": 3,
+      "train": [
+        "incartdb-1",
+        "incartdb-10",
+        "incartdb-11",
+        "incartdb-12",
+        "incartdb-13",
+        "incartdb-16",
+        "incartdb-17",
+        "incartdb-18",
+        "incartdb-19",
+        "incartdb-20",
+        "incartdb-22",
+        "incartdb-23",
+        "incartdb-24",
+        "incartdb-25",
+        "incartdb-27",
+        "incartdb-28",
+        "incartdb-29",
+        "incartdb-31",
+        "incartdb-32",
+        "incartdb-4",
+        "incartdb-5",
+        "incartdb-6",
+        "incartdb-8",
+        "incartdb-9",
+        "mitdb-106",
+        "mitdb-109",
+        "mitdb-114",
+        "mitdb-116",
+        "mitdb-118",
+        "mitdb-119",
+        "mitdb-124",
+        "mitdb-201",
+        "mitdb-205",
+        "mitdb-207",
+        "mitdb-215",
+        "mitdb-223",
+        "mitdb-230"
+      ],
+      "test": [
+        "incartdb-14",
+        "incartdb-2",
+        "incartdb-21",
+        "incartdb-26",
+        "incartdb-3",
+        "incartdb-7",
+        "mitdb-108",
+        "mitdb-115",
+        "mitdb-203",
+        "mitdb-208",
+        "mitdb-209"
+      ],
+      "counts": [
+        0,
+        0,
+        18263,
+        227
+      ],
+      "history": [
+        {
+          "bce": 0.29172898456454277,
+          "contrastive": 4.796542048454285
+        },
+        {
+          "bce": 0.08085704618133605,
+          "contrastive": 4.449669629335403
+        },
+        {
+          "hard": 1826,
+          "subjects": 34,
+          "threshold": 0.020140664651989937,
+          "bce": 0.12452607066370547,
+          "contrastive": 4.521293595433235
+        },
+        {
+          "bce": 0.10907861345913261,
+          "contrastive": 4.443971440196037
+        },
+        {
+          "bce": 0.08598290209192783,
+          "contrastive": 4.4020178616046906
+        },
+        {
+          "hard": 1826,
+          "subjects": 34,
+          "threshold": 0.0018699452048167586,
+          "bce": 0.08975334744900465,
+          "contrastive": 4.397175550460815
+        },
+        {
+          "bce": 0.08489389845635742,
+          "contrastive": 4.400429651141167
+        },
+        {
+          "bce": 0.06762091378914192,
+          "contrastive": 4.3629079312086105
+        },
+        {
+          "hard": 1826,
+          "subjects": 33,
+          "threshold": 0.00047207664465531707,
+          "bce": 0.0818818993284367,
+          "contrastive": 4.389243811368942
+        },
+        {
+          "bce": 0.06867361324839294,
+          "contrastive": 4.358802020549774
+        }
+      ]
+    },
+    {
+      "fold": null,
+      "train": [
+        "incartdb-1",
+        "incartdb-10",
+        "incartdb-11",
+        "incartdb-12",
+        "incartdb-13",
+        "incartdb-14",
+        "incartdb-16",
+        "incartdb-17",
+        "incartdb-18",
+        "incartdb-19",
+        "incartdb-2",
+        "incartdb-20",
+        "incartdb-21",
+        "incartdb-22",
+        "incartdb-23",
+        "incartdb-24",
+        "incartdb-25",
+        "incartdb-26",
+        "incartdb-27",
+        "incartdb-28",
+        "incartdb-29",
+        "incartdb-3",
+        "incartdb-31",
+        "incartdb-32",
+        "incartdb-4",
+        "incartdb-5",
+        "incartdb-6",
+        "incartdb-7",
+        "incartdb-8",
+        "incartdb-9",
+        "mitdb-106",
+        "mitdb-108",
+        "mitdb-109",
+        "mitdb-114",
+        "mitdb-116",
+        "mitdb-118",
+        "mitdb-119",
+        "mitdb-124",
+        "mitdb-201",
+        "mitdb-203",
+        "mitdb-205",
+        "mitdb-207",
+        "mitdb-208",
+        "mitdb-209",
+        "mitdb-215",
+        "mitdb-223",
+        "mitdb-230"
+      ],
+      "test": [],
+      "counts": [
+        0,
+        0,
+        23548,
+        627
+      ],
+      "history": [
+        {
+          "bce": 0.3095990386791527,
+          "contrastive": 4.832335576415062
+        },
+        {
+          "bce": 0.1053697281749919,
+          "contrastive": 4.491630554199219
+        },
+        {
+          "hard": 2354,
+          "subjects": 41,
+          "threshold": 0.11210299283266068,
+          "bce": 0.1955737778916955,
+          "contrastive": 4.605681747198105
+        },
+        {
+          "bce": 0.13797562778927386,
+          "contrastive": 4.480319485068321
+        },
+        {
+          "bce": 0.12690740381367505,
+          "contrastive": 4.464766964316368
+        },
+        {
+          "hard": 2354,
+          "subjects": 42,
+          "threshold": 0.01072483230382204,
+          "bce": 0.10245654184836894,
+          "contrastive": 4.416848331689835
+        },
+        {
+          "bce": 0.09200363978743553,
+          "contrastive": 4.3859924376010895
+        },
+        {
+          "bce": 0.08328481775242835,
+          "contrastive": 4.394288778305054
+        },
+        {
+          "hard": 2354,
+          "subjects": 39,
+          "threshold": 0.0007690027123317122,
+          "bce": 0.08940424909815192,
+          "contrastive": 4.400038942694664
+        },
+        {
+          "bce": 0.07621786976233125,
+          "contrastive": 4.368989959359169
+        }
+      ]
+    }
+  ],
+  "parameters": 15837,
+  "options": {
+    "seed": 73,
+    "adaptive": true,
+    "contrast": true,
+    "mining": true
+  }
+}

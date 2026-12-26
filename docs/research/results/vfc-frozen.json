@@ -1,0 +1,52 @@
+{
+  "primary": "agreement",
+  "rule": [
+    0.025,
+    0.85,
+    1
+  ],
+  "eligible": 9,
+  "low_grid": [
+    0,
+    0.001,
+    0.005,
+    0.01,
+    0.025,
+    0.05,
+    0.1
+  ],
+  "high_grid": [
+    0.8,
+    0.85,
+    0.9,
+    0.95,
+    0.975,
+    0.99,
+    1
+  ],
+  "variants": [
+    "full",
+    "replicate",
+    "global_only",
+    "random_only",
+    "bce_only",
+    "agreement",
+    "v_only",
+    "cautious"
+  ],
+  "parent": "4f9f5fc774254dae453348cfb049753e8d22b29e7bcdf43ee8da5e95a3c2eeee",
+  "checkpoints": {
+    "full": "317aa053d7760f6d5a68227eed5aae7f5f96709710801dc5e8e09404ece148c7",
+    "replicate": "2ac8bbac4db51307143f3b50e2eb179cb8276d230dd417fc43ef103bb10b8dd0",
+    "global_only": "4ecefd36f793f75ac043bee42639fd608f65fc03a76ca367f49b0c730de7de00",
+    "random_only": "4c62b91a110a4cdd06a4c2631cfa81085b1fc7b6db9dee116aed0ae5dc9ef40b",
+    "bce_only": "89acca6fce7f22648a5cfc3e82c5e44dbed832d5e73122014e94c562a0ed3d7d"
+  },
+  "cohorts": {
+    "mitdb": "4586eb69f8a2d315e63fa0d90b4cf4aee27dc932de890b499f8571d4603e19a3",
+    "svdb": "6b21afd29eced224970e6b4a98075c231b75ac99b35c899106a5d297b81d5ac9",
+    "edb": "9a05d949e9316a0fb75bd899c18eef05b7a1a986b2163e28455477ad3a1d3d91",
+    "ltdb": "d5cb837152db5b278bbc5af3c988a800ce3994dc151765b2ab1c8c5d6af968be",
+    "ltafdb": "10cebb0b55b21b2195bfdc5442069f44fcd001f06d3c84dc5770017d20e38dc3"
+  }
+}
