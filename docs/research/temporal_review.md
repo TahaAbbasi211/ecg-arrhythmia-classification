@@ -68,3 +68,23 @@ primary configuration is final_full. Archive all controls, including failures.
 Require no loss of F true positives or N, S and V precision, recall and F1.
 Report the effect after removing the largest contributor and 2,000 paired
 bootstrap draws of record or patient counts. No production change.
+
+## Revised policy and second holdout
+
+The full calibration rule in commit `6b4bfe2` made zero changes across
+40 new recordings. In contrast, the matched raw-score control removed two
+false F on ST Change and four on Long Term AF. The fitted N calibration
+slope of 0.134 compressed the N scores. We therefore kept the raw target
+ranking and now use calibrated F risk only as an additional veto. Both
+raw and calibrated F scores must be at most 0.40. No refitting or threshold
+search was performed. The revised method is `final_risk`. Its results on
+these first 40 recordings are exploratory.
+
+The next 16 previously unused Long Term AF identifiers in lexical order
+form a separate [confirmation sample](../../configs/temporal-confirmation.json).
+Use the same first-hour window and paired protocol. The
+[annotation tables](https://physionet.org/content/ltafdb/1.0.0/tables.shtml)
+list N, V, A and Q. They provide no reference F class. This tests reduction
+of F alarms against those annotations and any loss in protected metrics.
+It cannot estimate F sensitivity or establish that a clinician would agree
+with every reassignment. Report outcomes even if the primary result is null.

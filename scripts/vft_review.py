@@ -36,7 +36,10 @@ def compare(
     active_consensus=False,
     adaptive_budget=False,
     export_inputs=False,
+    temporal_review=False,
 ):
+    if temporal_review:
+        adaptive_budget = True
     if export_inputs and group_dro is None:
         raise ValueError("Two-lead inputs require the complete research comparator")
     if adaptive_budget and (few_shot is None or active_budget is not None or active_consensus):
@@ -274,17 +277,26 @@ def compare(
 
         _, models = load_rankers()
         z = {k: embed(*model, features) for k, model in encoders.items()}
+        ranks = rank(features, models)
         pending, changed, cutoff = replay(
             features,
             z,
             parent,
             usable,
-            rank(features, models),
+            ranks,
             peaks,
             reviewed,
             corroborate=True,
             **load_budget()["policies"]["adaptive"],
         )
+        if temporal_review and pending is None:
+            from scripts.tcp_study import load as load_temporal
+            from src.temporal_review import refine
+
+            path = [(int(np.searchsorted(peaks, t)), "NSVFQX".index(label)) for t, label in reviewed]
+            changed.update(
+                refine(features, z, parent, usable, ranks, cutoff, changed, path, load_temporal())
+            )
         requested = set() if pending is None else {pending}
 
     elif active_budget is not None:
@@ -396,7 +408,14 @@ if __name__ == "__main__":
         action="store_true",
         help="Exploratory Bayesian review with ranker confirmation and up to 15 requests",
     )
+    parser.add_argument(
+        "--temporal-review",
+        action="store_true",
+        help="Add calibrated temporal checks to adaptive two-lead review",
+    )
     args = parser.parse_args()
+    if args.temporal_review:
+        args.adaptive_budget = True
     if args.adaptive_budget and (args.active_budget is not None or args.active_consensus):
         parser.error("--adaptive-budget cannot be combined with fixed active review")
     if args.active_consensus and args.active_budget is None:
@@ -502,6 +521,8 @@ if __name__ == "__main__":
             decision = "active_consensus"
         if args.adaptive_budget:
             decision = "adaptive_decision"
+        if args.temporal_review:
+            decision = "temporal_decision"
         headers.extend(["shot_partition", "request_review", decision])
     rows = compare(
         frame[args.column].to_numpy(dtype=float),
@@ -520,6 +541,7 @@ if __name__ == "__main__":
         args.active_budget,
         args.active_consensus,
         args.adaptive_budget,
+        temporal_review=args.temporal_review,
     )
     with args.output.open("x", encoding="utf-8", newline="") as stream:
         writer = csv.writer(stream)

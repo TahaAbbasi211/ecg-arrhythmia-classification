@@ -128,10 +128,20 @@ def select(ev, probs, rule, cap=10, guard=None):
     return {int(ev["ids"][i]): TARGETS[group[i]] for i in chosen}
 
 
+def fusion_risk(raw, calibrated):
+    """Keep class ranking on the native scale. Use calibrated F risk as an additional veto."""
+    out = raw.copy()
+    out[:, 2] = np.maximum(raw[:, 2], calibrated[:, 2])
+    return out
+
+
 def refine(x, z, p, valid, scores, begin, prior_changes, path, cfg):
     """Keep earlier review decisions and return temporally corroborated changes."""
     ev = evidence(x, z, p, valid, scores, begin, prior_changes)
     ev["verified"] = verified(x, z, valid, ev["ids"], path, begin)
-    probs = predict(cfg["models"]["full"], design(ev, "full"))
+    matrix = design(ev, "full")
+    probs = fusion_risk(
+        predict(cfg["models"]["full"], matrix, False), predict(cfg["models"]["full"], matrix)
+    )
     updates = select(ev, probs, cfg["rule"], CAP, CONFIRM)
     return {i: "NSV"[c] for i, c in updates.items()}

@@ -17,7 +17,7 @@ from scripts import (
     shot_study,
 )
 from scripts.mlf_data import ROOT
-from scripts.tcp_fetch import DATABASES, FILE
+from scripts.tcp_fetch import DATABASES, FILE, EXTRA, CONFIRMATION
 from scripts.al_study import rank, rankers
 from scripts.dro_data import sha
 from src.portable import SignalError
@@ -47,18 +47,24 @@ def models():
     )
 
 
+def source(db):
+    if db == CONFIRMATION:
+        return "ltafdb", json.loads(EXTRA.read_text())["ltafdb"]
+    return db, json.loads(FILE.read_text())[db]
+
+
 def prepare(db, bundle):
     parents, dual, group, nets, rank_models = bundle
     directory = CACHE / db
     directory.mkdir(exist_ok=True, parents=True)
-    records = json.loads(FILE.read_text())[db]
+    original, records = source(db)
     index = {}
     for key, hashes in records.items():
-        path = ROOT / db / key
+        path = ROOT / original / key
         if any(sha(path.with_suffix("." + ext)) != hashes[ext] for ext in ("hea", "dat")):
             raise ValueError("Source changed")
         h = wfdb.rdheader(str(path))
-        end = min(h.sig_len, DURATION[db] * h.fs)
+        end = min(h.sig_len, DURATION[original] * h.fs)
         file = directory / f"{key}.npz"
         outcome = "ok"
         try:
@@ -85,7 +91,7 @@ def prepare(db, bundle):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("sources", nargs="+", choices=DATABASES)
+    parser.add_argument("sources", nargs="+", choices=(*DATABASES, CONFIRMATION))
     torch.set_num_threads(1)
     with threadpool_limits(1):
         bundle = models()

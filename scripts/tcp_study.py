@@ -5,11 +5,11 @@ import numpy as np
 from threadpoolctl import threadpool_limits
 
 from scripts.dro_report import read
-from scripts.tcp_fetch import DATABASES, FILE
+from scripts.tcp_fetch import DATABASES, FILE, CONFIRMATION
 from scripts.verify_assets import digest
 from scripts.vft_metrics import summary
 from src.research import CFG, REPORT, save
-from src.temporal_review import design, predict, select, CONFIRM, CAP
+from src.temporal_review import design, predict, select, CONFIRM, CAP, fusion_risk
 
 OLD = ("mitdb", "edb", "svdb", "ltdb", "ltstdb")
 GUARDS = {"conservative": (0.55, 0.25, 0.95, 0.85, 0.05), "strict": (0.65, 0.20, 0.98, 0.90, 0.10)}
@@ -83,10 +83,10 @@ def evaluate(rows, cfg, outputs=None):
         models={},
     )
     y = np.concatenate([r["y"] for r in rows])
-    controls = ("full", "no_context", "no_proto", "static", "raw", "drop_largest", "unweighted")
+    controls = ("full", "no_context", "no_proto", "static", "raw", "drop_largest", "unweighted", "risk")
     for name in (*cfg["models"], "raw", *GUARDS, *CHECKS, *("final_" + k for k in controls)):
         base = name.removeprefix("final_")
-        mode = "full" if base in GUARDS or base == "raw" or base in CHECKS else base
+        mode = "full" if base in GUARDS or base in ("raw", "risk") or base in CHECKS else base
         rule = GUARDS.get(name, cfg["rule"])
         changes = []
         probabilities = []
@@ -96,6 +96,13 @@ def evaluate(rows, cfg, outputs=None):
                 proba = predict(cfg["models"][mode], design(ev, mode), base != "raw")
             else:
                 proba = outputs["raw" if base == "raw" else mode][i]
+            if base == "risk":
+                raw = (
+                    predict(cfg["models"]["full"], design(ev, "full"), False)
+                    if outputs is None
+                    else outputs["raw"][i]
+                )
+                proba = fusion_risk(raw, proba)
             probabilities.append(proba)
             if name.startswith("final_"):
                 picks = select(dict(ev, verified=r["data"]["verified"]), proba, rule, CAP, CONFIRM)
@@ -131,7 +138,7 @@ def run(db):
     from scripts.tcp_data import archive, external
 
     cfg = load()
-    groups = external(db) if db in DATABASES else archive(db)
+    groups = external(db) if db in (*DATABASES, CONFIRMATION) else archive(db)
     out = {}
     for arm, rows in groups.items():
         print(db, arm, flush=True)
@@ -141,7 +148,7 @@ def run(db):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("sources", nargs="+", choices=(*OLD, *DATABASES))
+    parser.add_argument("sources", nargs="+", choices=(*OLD, *DATABASES, CONFIRMATION))
     with threadpool_limits(1):
         for db in parser.parse_args().sources:
             run(db)

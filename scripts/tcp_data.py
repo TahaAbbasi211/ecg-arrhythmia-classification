@@ -9,7 +9,7 @@ from scripts.frec_metrics import update
 from scripts.mlf_data import ROOT
 from scripts.mlf_freeze import events
 from scripts.s_data import match_peaks_1to1
-from scripts.tcp_external import CACHE, DURATION, FILE
+from scripts.tcp_external import CACHE, DURATION, source
 from scripts.vft_metrics import summary
 from src.bayesian_review import schedule, decide, ventricular_matches
 from src.pipeline import AAMI_MAP
@@ -84,7 +84,7 @@ def align(peaks, sample, labels):
 
 def external(db):
     cfg = protocol()
-    manifest = json.loads(FILE.read_text())[db]
+    original, manifest = source(db)
     folder = CACHE / db
     index = json.loads((folder / "index.json").read_text())
     if list(index) != list(manifest):
@@ -92,11 +92,11 @@ def external(db):
     rows = []
     for key, meta in index.items():
         file = folder / f"{key}.npz"
-        path = ROOT / db / key
+        path = ROOT / original / key
         if sha(file) != meta["sha256"] or sha(path.with_suffix(".atr")) != manifest[key]["atr"]:
             raise ValueError("External inputs changed")
         h = wfdb.rdheader(str(path))
-        assert meta["end"] == min(h.sig_len, DURATION[db] * h.fs)
+        assert meta["end"] == min(h.sig_len, DURATION[original] * h.fs)
         ann = wfdb.rdann(str(path), "atr", sampto=meta["end"])
         keep = [i for i, c in enumerate(ann.symbol) if c in AAMI_MAP]
         labels = np.array(["NSVFQ".index(AAMI_MAP[ann.symbol[i]]) for i in keep], int)
