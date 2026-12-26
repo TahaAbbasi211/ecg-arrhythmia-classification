@@ -69,7 +69,7 @@ def simulate(x, z, p, valid, scores, ask):
     return results, traces
 
 
-def collect(db):
+def collect(db, simulator=simulate):
     models = rankers() if db != "development" else None
     if models is None:
         oof = np.column_stack([np.load(RUN / f"al-{k}.npy") for k in RANKERS])
@@ -86,7 +86,7 @@ def collect(db):
             if stop != len(p) // 5 or meta["begin"] != min(len(p), stop + 3):
                 raise ValueError("Changed split")
             scores = rank(x[:stop], models) if models is not None else oof[a["index"][:stop]]
-            results, traces = simulate(x, z, p, valid, scores, y[:stop].__getitem__)
+            results, traces = simulator(x, z, p, valid, scores, y[:stop].__getitem__)
             rows.setdefault(meta["arm"], []).append((meta["patient"], a["cm"], results, traces, y, p))
     return rows
 

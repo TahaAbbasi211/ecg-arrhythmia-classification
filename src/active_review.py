@@ -1,7 +1,7 @@
 """Sequential, label-budgeted review of the early recording, with patient-local self-training."""
 
 import numpy as np
-from src.shot_policy import unit, NAMES
+from src.shot_policy import unit, NAMES, annotations
 
 BUDGETS = (5, 10, 15)
 STRATEGIES = ("active", "greedy", "uncertain", "uniform")
@@ -130,7 +130,20 @@ class Review:
         return out
 
 
-def features(review, x, z, prior, valid, begin, semi=True):
+def review_sequence(pool, peaks, reviewed, budget):
+    """Replay ordered answers and return the next candidate, or None when complete."""
+    if budget not in BUDGETS or len(reviewed) > budget or pool.history:
+        raise ValueError("Invalid active review budget or state")
+    labels = annotations(peaks, reviewed, pool.valid)
+    for peak, _ in reviewed:
+        i = pool.next()
+        if i is None or peaks[i] != peak:
+            raise ValueError("Answer does not match the next requested peak")
+        pool.observe(i, labels[i])
+    return pool.next() if len(reviewed) < budget else None
+
+
+def features(review, x, z, prior, valid, begin, semi=True, exemplar=False):
     """Build query scores without query labels. Pseudo-labels can move but never create anchors."""
     n = len(prior)
     if begin != min(n, len(review.labels) + 3) or x.shape != (n, 278) or valid.shape != (n,):
@@ -144,9 +157,20 @@ def features(review, x, z, prior, valid, begin, semi=True):
         index = index[:0]
     out = dict(index=index, propagated=[len(pseudo.get(c, [])) for c in (0, 3)])
     if not len(index):
-        for key in ("similarity", "margin", "shape", "contrast", "vote"):
+        for key in ("similarity", "margin", "shape", "contrast"):
             out[key] = np.empty(0)
         return out
+    w = waveform(x[index])
+
+    def match(c):
+        return np.einsum("qld,nld->qnl", w, review.w[ids[c]]).min(2)
+
+    matches = match(3)
+    best = matches.argmax(1)
+    out["shape"] = matches.max(1)
+    out["contrast"] = out["shape"] - match(0).max(1)
+    if exemplar and len(ids[2]):
+        out["contrast"] = np.minimum(out["contrast"], out["shape"] - match(2).max(1))
     sims = []
     for name in ENCODERS:
         v = z[name]
@@ -155,25 +179,21 @@ def features(review, x, z, prior, valid, begin, semi=True):
             if not len(ids[c]):
                 centers.append(np.zeros(v.shape[1], v.dtype))
                 continue
-            center = v[ids[c]].mean(0)
+            center = v[ids[c]] if exemplar and c == 3 else v[ids[c]].mean(0)
             if len(pseudo.get(c, [])):
                 center = 0.75 * center + 0.25 * v[pseudo[c]].mean(0)
-            centers.append(unit(center))
+            centers.extend(np.atleast_2d(unit(center)))
         sim = v[index] @ np.stack(centers).T
+        if exemplar:
+            sim[:, 2] = sim[np.arange(len(index)), best + 2]
+            sim = sim[:, :3]
         if not len(ids[2]):
             sim[:, 1] = -1
         sims.append(sim)
     sims = np.stack(sims)
     f = sims[:, :, 2]
     margin = f - sims[:, :, :2].max(2)
-    out.update(similarity=f.min(0), margin=margin.min(0), vote=(margin > 0).sum(0))
-    w = waveform(x[index])
-
-    def match(c):
-        return np.einsum("qld,nld->qnl", w, review.w[ids[c]]).min(2).max(1)
-
-    out["shape"] = match(3)
-    out["contrast"] = out["shape"] - match(0)
+    out.update(similarity=f.min(0), margin=margin.min(0))
     return out
 
 
