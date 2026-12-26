@@ -1,0 +1,3108 @@
+{
+  "arms": {
+    "remaining": {
+      "keys": [
+        "30",
+        "31",
+        "32",
+        "34",
+        "36",
+        "45",
+        "46",
+        "49",
+        "52"
+      ],
+      "reference_cm": [
+        [
+          [
+            30868,
+            14,
+            166,
+            24,
+            7,
+            131,
+            2
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            6,
+            9,
+            499,
+            2,
+            5,
+            27,
+            0
+          ],
+          [
+            10,
+            0,
+            36,
+            10,
+            0,
+            9,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            18,
+            0,
+            38,
+            0,
+            118,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            36968,
+            127,
+            463,
+            64,
+            7,
+            142,
+            19
+          ],
+          [
+            1053,
+            12,
+            107,
+            3,
+            0,
+            1,
+            1
+          ],
+          [
+            252,
+            796,
+            1636,
+            20,
+            0,
+            175,
+            5
+          ],
+          [
+            48,
+            3,
+            36,
+            19,
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            59,
+            23,
+            120,
+            2,
+            878,
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            1710,
+            0,
+            4,
+            2,
+            5,
+            12,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            10,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            21,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            361,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            4,
+            0,
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            451,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            490,
+            8,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            16,
+            0,
+            50,
+            0,
+            12,
+            7,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            6,
+            1,
+            6,
+            0,
+            7,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1336,
+            5,
+            0,
+            0,
+            0,
+            4,
+            0
+          ],
+          [
+            0,
+            12,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            37,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1847,
+            8,
+            2,
+            1,
+            0,
+            7,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            3,
+            401,
+            1,
+            0,
+            2,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            23445,
+            4,
+            4,
+            19,
+            0,
+            89,
+            3
+          ],
+          [
+            0,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            43,
+            726,
+            11,
+            1,
+            243,
+            0
+          ],
+          [
+            3,
+            1,
+            9,
+            19,
+            0,
+            38,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            0,
+            0,
+            150,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            3349,
+            2,
+            14,
+            0,
+            1,
+            1016,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            884,
+            0,
+            29,
+            7,
+            0
+          ],
+          [
+            1,
+            0,
+            2,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            7,
+            0,
+            3,
+            0,
+            0
+          ]
+        ]
+      ],
+      "reference": {
+        "N": {
+          "precision": 0.985372653734391,
+          "recall": 0.9768568981625662,
+          "f1": 0.9810962974547445,
+          "support": 102752,
+          "predicted": 101864
+        },
+        "S": {
+          "precision": 0.0287569573283859,
+          "recall": 0.02585487906588824,
+          "f1": 0.027228809837505488,
+          "support": 1199,
+          "predicted": 1078
+        },
+        "V": {
+          "precision": 0.80664767331434,
+          "recall": 0.716068116675097,
+          "f1": 0.7586638085030368,
+          "support": 5931,
+          "predicted": 5265
+        },
+        "F": {
+          "precision": 0.2537313432835821,
+          "recall": 0.19767441860465115,
+          "f1": 0.2222222222222222,
+          "support": 258,
+          "predicted": 201
+        },
+        "V_to_F": 34,
+        "F_to_V": 85,
+        "confusions": 119
+      },
+      "models": {
+        "fusion": {
+          "N": {
+            "precision": 0.985372653734391,
+            "recall": 0.9768568981625662,
+            "f1": 0.9810962974547445,
+            "support": 102752,
+            "predicted": 101864
+          },
+          "F": {
+            "precision": 0.2537313432835821,
+            "recall": 0.19767441860465115,
+            "f1": 0.2222222222222222,
+            "support": 258,
+            "predicted": 201
+          },
+          "by_truth": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "recovered": 0,
+          "lost_N": 0,
+          "extra_false_F": 0,
+          "by_unit": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "benefit": 0,
+          "harmed_N": 0,
+          "outside_largest": 0
+        },
+        "uncapped": {
+          "N": {
+            "precision": 0.985372653734391,
+            "recall": 0.9768568981625662,
+            "f1": 0.9810962974547445,
+            "support": 102752,
+            "predicted": 101864
+          },
+          "F": {
+            "precision": 0.2537313432835821,
+            "recall": 0.19767441860465115,
+            "f1": 0.2222222222222222,
+            "support": 258,
+            "predicted": 201
+          },
+          "by_truth": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "recovered": 0,
+          "lost_N": 0,
+          "extra_false_F": 0,
+          "by_unit": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "benefit": 0,
+          "harmed_N": 0,
+          "outside_largest": 0
+        },
+        "attention_only": {
+          "N": {
+            "precision": 0.985372653734391,
+            "recall": 0.9768568981625662,
+            "f1": 0.9810962974547445,
+            "support": 102752,
+            "predicted": 101864
+          },
+          "F": {
+            "precision": 0.2537313432835821,
+            "recall": 0.19767441860465115,
+            "f1": 0.2222222222222222,
+            "support": 258,
+            "predicted": 201
+          },
+          "by_truth": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "recovered": 0,
+          "lost_N": 0,
+          "extra_false_F": 0,
+          "by_unit": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "benefit": 0,
+          "harmed_N": 0,
+          "outside_largest": 0
+        },
+        "no_density": {
+          "N": {
+            "precision": 0.9853823272434544,
+            "recall": 0.9768568981625662,
+            "f1": 0.9811010922952863,
+            "support": 102752,
+            "predicted": 101863
+          },
+          "F": {
+            "precision": 0.25742574257425743,
+            "recall": 0.20155038759689922,
+            "f1": 0.22608695652173913,
+            "support": 258,
+            "predicted": 202
+          },
+          "by_truth": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "recovered": 1,
+          "lost_N": 0,
+          "extra_false_F": 0,
+          "by_unit": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "benefit": 1,
+          "harmed_N": 0,
+          "outside_largest": 0
+        },
+        "loose": {
+          "N": {
+            "precision": 0.9854286948666588,
+            "recall": 0.9767206477732794,
+            "f1": 0.9810553481006471,
+            "support": 102752,
+            "predicted": 101844
+          },
+          "F": {
+            "precision": 0.24434389140271492,
+            "recall": 0.20930232558139536,
+            "f1": 0.2254697286012526,
+            "support": 258,
+            "predicted": 221
+          },
+          "by_truth": [
+            14,
+            1,
+            2,
+            3,
+            0,
+            0
+          ],
+          "recovered": 3,
+          "lost_N": 14,
+          "extra_false_F": 17,
+          "by_unit": [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              9,
+              1,
+              2,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "benefit": 2,
+          "harmed_N": 5,
+          "outside_largest": 1
+        },
+        "cross": {
+          "N": {
+            "precision": 0.985372653734391,
+            "recall": 0.9768568981625662,
+            "f1": 0.9810962974547445,
+            "support": 102752,
+            "predicted": 101864
+          },
+          "F": {
+            "precision": 0.2537313432835821,
+            "recall": 0.19767441860465115,
+            "f1": 0.2222222222222222,
+            "support": 258,
+            "predicted": 201
+          },
+          "by_truth": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "recovered": 0,
+          "lost_N": 0,
+          "extra_false_F": 0,
+          "by_unit": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "benefit": 0,
+          "harmed_N": 0,
+          "outside_largest": 0
+        },
+        "replicate": {
+          "N": {
+            "precision": 0.9853716484875855,
+            "recall": 0.9767887729679228,
+            "f1": 0.9810614391351309,
+            "support": 102752,
+            "predicted": 101857
+          },
+          "F": {
+            "precision": 0.24519230769230768,
+            "recall": 0.19767441860465115,
+            "f1": 0.21888412017167383,
+            "support": 258,
+            "predicted": 208
+          },
+          "by_truth": [
+            7,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "recovered": 0,
+          "lost_N": 7,
+          "extra_false_F": 7,
+          "by_unit": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "benefit": 0,
+          "harmed_N": 3,
+          "outside_largest": 0
+        },
+        "pooled": {
+          "N": {
+            "precision": 0.9853725101361632,
+            "recall": 0.9768471659919028,
+            "f1": 0.981091317840823,
+            "support": 102752,
+            "predicted": 101863
+          },
+          "F": {
+            "precision": 0.2524752475247525,
+            "recall": 0.19767441860465115,
+            "f1": 0.2217391304347826,
+            "support": 258,
+            "predicted": 202
+          },
+          "by_truth": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "recovered": 0,
+          "lost_N": 1,
+          "extra_false_F": 1,
+          "by_unit": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "benefit": 0,
+          "harmed_N": 1,
+          "outside_largest": 0
+        },
+        "mono": {
+          "N": {
+            "precision": 0.9853818967209896,
+            "recall": 0.9768277016505762,
+            "f1": 0.9810861533047915,
+            "support": 102752,
+            "predicted": 101860
+          },
+          "F": {
+            "precision": 0.24878048780487805,
+            "recall": 0.19767441860465115,
+            "f1": 0.2203023758099352,
+            "support": 258,
+            "predicted": 205
+          },
+          "by_truth": [
+            3,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "recovered": 0,
+          "lost_N": 3,
+          "extra_false_F": 4,
+          "by_unit": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              3,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "benefit": 0,
+          "harmed_N": 1,
+          "outside_largest": 0
+        },
+        "ranking_only": {
+          "N": {
+            "precision": 0.9858916089086948,
+            "recall": 0.9731976019931485,
+            "f1": 0.979503479755707,
+            "support": 102752,
+            "predicted": 101429
+          },
+          "F": {
+            "precision": 0.10849056603773585,
+            "recall": 0.26744186046511625,
+            "f1": 0.15436241610738255,
+            "support": 258,
+            "predicted": 636
+          },
+          "by_truth": [
+            376,
+            7,
+            29,
+            18,
+            0,
+            5
+          ],
+          "recovered": 18,
+          "lost_N": 376,
+          "extra_false_F": 417,
+          "by_unit": [
+            [
+              102,
+              0,
+              2,
+              3,
+              0,
+              1
+            ],
+            [
+              123,
+              7,
+              19,
+              12,
+              0,
+              4
+            ],
+            [
+              5,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              6,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              8,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              117,
+              0,
+              4,
+              2,
+              0,
+              0
+            ],
+            [
+              12,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "benefit": 4,
+          "harmed_N": 8,
+          "outside_largest": 6
+        }
+      },
+      "paired": {
+        "N": {
+          "recall": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "precision": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "f1": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "F": {
+          "recall": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "precision": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "f1": {
+            "valid": 2000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    }
+  },
+  "audit": [
+    {
+      "key": "30",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 832,
+      "references": 812,
+      "start": 1200000,
+      "valid_N": 788,
+      "ignored_Q": 0
+    },
+    {
+      "key": "30",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 646,
+      "references": 649,
+      "start": 1500000,
+      "valid_N": 646,
+      "ignored_Q": 0
+    },
+    {
+      "key": "30",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 596,
+      "references": 599,
+      "start": 2400000,
+      "valid_N": 593,
+      "ignored_Q": 0
+    },
+    {
+      "key": "30",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 971,
+      "references": 917,
+      "start": 3300000,
+      "valid_N": 862,
+      "ignored_Q": 0
+    },
+    {
+      "key": "30",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 842,
+      "references": 836,
+      "start": 4050000,
+      "valid_N": 816,
+      "ignored_Q": 0
+    },
+    {
+      "key": "30",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 778,
+      "references": 780,
+      "start": 4800000,
+      "valid_N": 770,
+      "ignored_Q": 0
+    },
+    {
+      "key": "30",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 705,
+      "references": 707,
+      "start": 5250000,
+      "valid_N": 680,
+      "ignored_Q": 0
+    },
+    {
+      "key": "30",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 661,
+      "references": 663,
+      "start": 5400000,
+      "valid_N": 604,
+      "ignored_Q": 0
+    },
+    {
+      "key": "30",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 639,
+      "references": 641,
+      "start": 5550000,
+      "valid_N": 589,
+      "ignored_Q": 0
+    },
+    {
+      "key": "30",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 674,
+      "references": 676,
+      "start": 5700000,
+      "valid_N": 647,
+      "ignored_Q": 0
+    },
+    {
+      "key": "30",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 712,
+      "references": 714,
+      "start": 6000000,
+      "valid_N": 709,
+      "ignored_Q": 0
+    },
+    {
+      "key": "30",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 708,
+      "references": 710,
+      "start": 6450000,
+      "valid_N": 691,
+      "ignored_Q": 0
+    },
+    {
+      "key": "30",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 677,
+      "references": 679,
+      "start": 6750000,
+      "valid_N": 632,
+      "ignored_Q": 0
+    },
+    {
+      "key": "30",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 670,
+      "references": 672,
+      "start": 6900000,
+      "valid_N": 667,
+      "ignored_Q": 0
+    },
+    {
+      "key": "30",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 922,
+      "references": 924,
+      "start": 7500000,
+      "valid_N": 891,
+      "ignored_Q": 0
+    },
+    {
+      "key": "30",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 861,
+      "references": 862,
+      "start": 7650000,
+      "valid_N": 849,
+      "ignored_Q": 0
+    },
+    {
+      "key": "30",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 810,
+      "references": 815,
+      "start": 7950000,
+      "valid_N": 799,
+      "ignored_Q": 0
+    },
+    {
+      "key": "30",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 1020,
+      "references": 1028,
+      "start": 9000000,
+      "valid_N": 807,
+      "ignored_Q": 0
+    },
+    {
+      "key": "30",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 1054,
+      "references": 1058,
+      "start": 9450000,
+      "valid_N": 1040,
+      "ignored_Q": 0
+    },
+    {
+      "key": "30",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 1013,
+      "references": 1015,
+      "start": 9900000,
+      "valid_N": 999,
+      "ignored_Q": 0
+    },
+    {
+      "key": "30",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 1005,
+      "references": 1007,
+      "start": 10050000,
+      "valid_N": 995,
+      "ignored_Q": 0
+    },
+    {
+      "key": "30",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 968,
+      "references": 970,
+      "start": 10500000,
+      "valid_N": 965,
+      "ignored_Q": 0
+    },
+    {
+      "key": "30",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 947,
+      "references": 949,
+      "start": 10650000,
+      "valid_N": 908,
+      "ignored_Q": 0
+    },
+    {
+      "key": "30",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 950,
+      "references": 952,
+      "start": 10950000,
+      "valid_N": 945,
+      "ignored_Q": 0
+    },
+    {
+      "key": "30",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 967,
+      "references": 969,
+      "start": 11100000,
+      "valid_N": 961,
+      "ignored_Q": 0
+    },
+    {
+      "key": "30",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 971,
+      "references": 973,
+      "start": 11250000,
+      "valid_N": 968,
+      "ignored_Q": 0
+    },
+    {
+      "key": "30",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 987,
+      "references": 989,
+      "start": 11400000,
+      "valid_N": 977,
+      "ignored_Q": 0
+    },
+    {
+      "key": "30",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 1011,
+      "references": 1013,
+      "start": 11550000,
+      "valid_N": 956,
+      "ignored_Q": 0
+    },
+    {
+      "key": "30",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 1097,
+      "references": 1099,
+      "start": 12450000,
+      "valid_N": 1094,
+      "ignored_Q": 0
+    },
+    {
+      "key": "30",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 1140,
+      "references": 1142,
+      "start": 12750000,
+      "valid_N": 1136,
+      "ignored_Q": 0
+    },
+    {
+      "key": "30",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 1051,
+      "references": 1050,
+      "start": 15150000,
+      "valid_N": 1047,
+      "ignored_Q": 0
+    },
+    {
+      "key": "30",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 1034,
+      "references": 1037,
+      "start": 15900000,
+      "valid_N": 1034,
+      "ignored_Q": 0
+    },
+    {
+      "key": "30",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 1021,
+      "references": 1020,
+      "start": 16050000,
+      "valid_N": 1018,
+      "ignored_Q": 0
+    },
+    {
+      "key": "30",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 1018,
+      "references": 1020,
+      "start": 16200000,
+      "valid_N": 977,
+      "ignored_Q": 0
+    },
+    {
+      "key": "30",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 1020,
+      "references": 1021,
+      "start": 16350000,
+      "valid_N": 988,
+      "ignored_Q": 0
+    },
+    {
+      "key": "30",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 855,
+      "references": 858,
+      "start": 19800000,
+      "valid_N": 854,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 692,
+      "references": 692,
+      "start": 1050000,
+      "valid_N": 642,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 798,
+      "references": 741,
+      "start": 1350000,
+      "valid_N": 704,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 738,
+      "references": 740,
+      "start": 1650000,
+      "valid_N": 700,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 760,
+      "references": 762,
+      "start": 1800000,
+      "valid_N": 663,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 785,
+      "references": 768,
+      "start": 1950000,
+      "valid_N": 720,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 779,
+      "references": 761,
+      "start": 2100000,
+      "valid_N": 679,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 746,
+      "references": 749,
+      "start": 2250000,
+      "valid_N": 674,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 753,
+      "references": 748,
+      "start": 2400000,
+      "valid_N": 677,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 758,
+      "references": 755,
+      "start": 2550000,
+      "valid_N": 673,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 777,
+      "references": 776,
+      "start": 2700000,
+      "valid_N": 676,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 772,
+      "references": 774,
+      "start": 3300000,
+      "valid_N": 683,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 771,
+      "references": 773,
+      "start": 3450000,
+      "valid_N": 682,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 728,
+      "references": 730,
+      "start": 3600000,
+      "valid_N": 664,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 708,
+      "references": 710,
+      "start": 3750000,
+      "valid_N": 602,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 715,
+      "references": 719,
+      "start": 4050000,
+      "valid_N": 654,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 700,
+      "references": 702,
+      "start": 4200000,
+      "valid_N": 682,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 927,
+      "references": 742,
+      "start": 4800000,
+      "valid_N": 722,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 776,
+      "references": 745,
+      "start": 4950000,
+      "valid_N": 703,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 786,
+      "references": 747,
+      "start": 5100000,
+      "valid_N": 683,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 784,
+      "references": 786,
+      "start": 5700000,
+      "valid_N": 717,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 790,
+      "references": 792,
+      "start": 5850000,
+      "valid_N": 726,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 781,
+      "references": 783,
+      "start": 6000000,
+      "valid_N": 707,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 843,
+      "references": 834,
+      "start": 6300000,
+      "valid_N": 737,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 869,
+      "references": 844,
+      "start": 6450000,
+      "valid_N": 782,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 900,
+      "references": 878,
+      "start": 6600000,
+      "valid_N": 794,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 833,
+      "references": 835,
+      "start": 6750000,
+      "valid_N": 741,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 819,
+      "references": 821,
+      "start": 6900000,
+      "valid_N": 733,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 812,
+      "references": 814,
+      "start": 7050000,
+      "valid_N": 733,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 779,
+      "references": 781,
+      "start": 7350000,
+      "valid_N": 698,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 758,
+      "references": 761,
+      "start": 7500000,
+      "valid_N": 690,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 744,
+      "references": 745,
+      "start": 7650000,
+      "valid_N": 690,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 746,
+      "references": 747,
+      "start": 7800000,
+      "valid_N": 638,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 916,
+      "references": 857,
+      "start": 7950000,
+      "valid_N": 792,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 869,
+      "references": 836,
+      "start": 8400000,
+      "valid_N": 742,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 763,
+      "references": 765,
+      "start": 8700000,
+      "valid_N": 717,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 742,
+      "references": 744,
+      "start": 8850000,
+      "valid_N": 694,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 813,
+      "references": 761,
+      "start": 9000000,
+      "valid_N": 654,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 719,
+      "references": 720,
+      "start": 9300000,
+      "valid_N": 679,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 787,
+      "references": 755,
+      "start": 9450000,
+      "valid_N": 687,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 744,
+      "references": 747,
+      "start": 9600000,
+      "valid_N": 716,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 782,
+      "references": 736,
+      "start": 9750000,
+      "valid_N": 660,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 824,
+      "references": 809,
+      "start": 10050000,
+      "valid_N": 740,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 820,
+      "references": 774,
+      "start": 10200000,
+      "valid_N": 729,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 830,
+      "references": 768,
+      "start": 10350000,
+      "valid_N": 708,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 789,
+      "references": 754,
+      "start": 10500000,
+      "valid_N": 713,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 758,
+      "references": 754,
+      "start": 10650000,
+      "valid_N": 717,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 752,
+      "references": 753,
+      "start": 10800000,
+      "valid_N": 730,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 748,
+      "references": 751,
+      "start": 11100000,
+      "valid_N": 683,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 733,
+      "references": 735,
+      "start": 11250000,
+      "valid_N": 679,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 736,
+      "references": 738,
+      "start": 11400000,
+      "valid_N": 680,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 769,
+      "references": 734,
+      "start": 11550000,
+      "valid_N": 707,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 721,
+      "references": 723,
+      "start": 11700000,
+      "valid_N": 675,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 729,
+      "references": 732,
+      "start": 11850000,
+      "valid_N": 661,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 722,
+      "references": 724,
+      "start": 12000000,
+      "valid_N": 668,
+      "ignored_Q": 0
+    },
+    {
+      "key": "31",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 733,
+      "references": 735,
+      "start": 12150000,
+      "valid_N": 680,
+      "ignored_Q": 0
+    },
+    {
+      "key": "32",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 868,
+      "references": 870,
+      "start": 3900000,
+      "valid_N": 853,
+      "ignored_Q": 0
+    },
+    {
+      "key": "32",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 887,
+      "references": 875,
+      "start": 6000000,
+      "valid_N": 858,
+      "ignored_Q": 0
+    },
+    {
+      "key": "34",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 873,
+      "references": 452,
+      "start": 5850000,
+      "valid_N": 361,
+      "ignored_Q": 0
+    },
+    {
+      "key": "36",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 597,
+      "references": 585,
+      "start": 17700000,
+      "valid_N": 513,
+      "ignored_Q": 0
+    },
+    {
+      "key": "45",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 718,
+      "references": 720,
+      "start": 1050000,
+      "valid_N": 663,
+      "ignored_Q": 0
+    },
+    {
+      "key": "45",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 675,
+      "references": 677,
+      "start": 9000000,
+      "valid_N": 674,
+      "ignored_Q": 0
+    },
+    {
+      "key": "46",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 861,
+      "references": 866,
+      "start": 150000,
+      "valid_N": 500,
+      "ignored_Q": 0
+    },
+    {
+      "key": "46",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 808,
+      "references": 810,
+      "start": 1050000,
+      "valid_N": 796,
+      "ignored_Q": 0
+    },
+    {
+      "key": "46",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 602,
+      "references": 604,
+      "start": 2700000,
+      "valid_N": 557,
+      "ignored_Q": 0
+    },
+    {
+      "key": "49",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 664,
+      "references": 682,
+      "start": 1350000,
+      "valid_N": 637,
+      "ignored_Q": 0
+    },
+    {
+      "key": "49",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 761,
+      "references": 776,
+      "start": 1500000,
+      "valid_N": 753,
+      "ignored_Q": 0
+    },
+    {
+      "key": "49",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 598,
+      "references": 607,
+      "start": 2250000,
+      "valid_N": 593,
+      "ignored_Q": 0
+    },
+    {
+      "key": "49",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 587,
+      "references": 599,
+      "start": 2700000,
+      "valid_N": 572,
+      "ignored_Q": 0
+    },
+    {
+      "key": "49",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 620,
+      "references": 629,
+      "start": 2850000,
+      "valid_N": 595,
+      "ignored_Q": 0
+    },
+    {
+      "key": "49",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 628,
+      "references": 638,
+      "start": 3300000,
+      "valid_N": 596,
+      "ignored_Q": 0
+    },
+    {
+      "key": "49",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 635,
+      "references": 651,
+      "start": 3600000,
+      "valid_N": 584,
+      "ignored_Q": 0
+    },
+    {
+      "key": "49",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 559,
+      "references": 566,
+      "start": 4350000,
+      "valid_N": 552,
+      "ignored_Q": 0
+    },
+    {
+      "key": "49",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 654,
+      "references": 659,
+      "start": 7650000,
+      "valid_N": 642,
+      "ignored_Q": 0
+    },
+    {
+      "key": "49",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 623,
+      "references": 628,
+      "start": 8550000,
+      "valid_N": 600,
+      "ignored_Q": 0
+    },
+    {
+      "key": "49",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 630,
+      "references": 637,
+      "start": 8850000,
+      "valid_N": 592,
+      "ignored_Q": 0
+    },
+    {
+      "key": "49",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 665,
+      "references": 670,
+      "start": 9000000,
+      "valid_N": 650,
+      "ignored_Q": 0
+    },
+    {
+      "key": "49",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 684,
+      "references": 686,
+      "start": 9600000,
+      "valid_N": 674,
+      "ignored_Q": 0
+    },
+    {
+      "key": "49",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 489,
+      "references": 493,
+      "start": 11100000,
+      "valid_N": 485,
+      "ignored_Q": 0
+    },
+    {
+      "key": "49",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 495,
+      "references": 502,
+      "start": 11400000,
+      "valid_N": 493,
+      "ignored_Q": 0
+    },
+    {
+      "key": "49",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 514,
+      "references": 520,
+      "start": 12150000,
+      "valid_N": 498,
+      "ignored_Q": 0
+    },
+    {
+      "key": "49",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 507,
+      "references": 518,
+      "start": 12300000,
+      "valid_N": 501,
+      "ignored_Q": 0
+    },
+    {
+      "key": "49",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 544,
+      "references": 549,
+      "start": 12450000,
+      "valid_N": 536,
+      "ignored_Q": 0
+    },
+    {
+      "key": "49",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 638,
+      "references": 645,
+      "start": 13050000,
+      "valid_N": 614,
+      "ignored_Q": 0
+    },
+    {
+      "key": "49",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 631,
+      "references": 636,
+      "start": 13200000,
+      "valid_N": 611,
+      "ignored_Q": 0
+    },
+    {
+      "key": "49",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 532,
+      "references": 538,
+      "start": 14100000,
+      "valid_N": 524,
+      "ignored_Q": 0
+    },
+    {
+      "key": "49",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 548,
+      "references": 550,
+      "start": 14250000,
+      "valid_N": 542,
+      "ignored_Q": 0
+    },
+    {
+      "key": "49",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 531,
+      "references": 534,
+      "start": 14550000,
+      "valid_N": 518,
+      "ignored_Q": 0
+    },
+    {
+      "key": "49",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 504,
+      "references": 509,
+      "start": 14700000,
+      "valid_N": 499,
+      "ignored_Q": 0
+    },
+    {
+      "key": "49",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 498,
+      "references": 505,
+      "start": 15000000,
+      "valid_N": 491,
+      "ignored_Q": 0
+    },
+    {
+      "key": "49",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 522,
+      "references": 530,
+      "start": 15300000,
+      "valid_N": 514,
+      "ignored_Q": 0
+    },
+    {
+      "key": "49",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 524,
+      "references": 529,
+      "start": 15450000,
+      "valid_N": 517,
+      "ignored_Q": 0
+    },
+    {
+      "key": "49",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 726,
+      "references": 736,
+      "start": 16050000,
+      "valid_N": 688,
+      "ignored_Q": 0
+    },
+    {
+      "key": "49",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 616,
+      "references": 621,
+      "start": 16350000,
+      "valid_N": 591,
+      "ignored_Q": 0
+    },
+    {
+      "key": "49",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 576,
+      "references": 590,
+      "start": 16500000,
+      "valid_N": 559,
+      "ignored_Q": 0
+    },
+    {
+      "key": "49",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 602,
+      "references": 617,
+      "start": 16650000,
+      "valid_N": 575,
+      "ignored_Q": 0
+    },
+    {
+      "key": "49",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 644,
+      "references": 652,
+      "start": 16950000,
+      "valid_N": 601,
+      "ignored_Q": 0
+    },
+    {
+      "key": "49",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 662,
+      "references": 664,
+      "start": 17250000,
+      "valid_N": 642,
+      "ignored_Q": 0
+    },
+    {
+      "key": "49",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 733,
+      "references": 758,
+      "start": 17400000,
+      "valid_N": 659,
+      "ignored_Q": 0
+    },
+    {
+      "key": "49",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 605,
+      "references": 618,
+      "start": 17850000,
+      "valid_N": 556,
+      "ignored_Q": 0
+    },
+    {
+      "key": "49",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 591,
+      "references": 624,
+      "start": 19650000,
+      "valid_N": 551,
+      "ignored_Q": 0
+    },
+    {
+      "key": "49",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 570,
+      "references": 576,
+      "start": 19950000,
+      "valid_N": 552,
+      "ignored_Q": 0
+    },
+    {
+      "key": "49",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 581,
+      "references": 595,
+      "start": 20400000,
+      "valid_N": 555,
+      "ignored_Q": 0
+    },
+    {
+      "key": "49",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 564,
+      "references": 570,
+      "start": 20550000,
+      "valid_N": 538,
+      "ignored_Q": 0
+    },
+    {
+      "key": "49",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 547,
+      "references": 556,
+      "start": 20850000,
+      "valid_N": 520,
+      "ignored_Q": 0
+    },
+    {
+      "key": "49",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 649,
+      "references": 503,
+      "start": 21000000,
+      "valid_N": 487,
+      "ignored_Q": 0
+    },
+    {
+      "key": "52",
+      "arm": "remaining",
+      "status": "primary_gap",
+      "detected": 0,
+      "references": 1001,
+      "start": 1350000,
+      "valid_N": 0,
+      "ignored_Q": 0
+    },
+    {
+      "key": "52",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 1114,
+      "references": 1117,
+      "start": 2400000,
+      "valid_N": 1110,
+      "ignored_Q": 0
+    },
+    {
+      "key": "52",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 1117,
+      "references": 1120,
+      "start": 3450000,
+      "valid_N": 672,
+      "ignored_Q": 0
+    },
+    {
+      "key": "52",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 1027,
+      "references": 1034,
+      "start": 5850000,
+      "valid_N": 792,
+      "ignored_Q": 0
+    },
+    {
+      "key": "52",
+      "arm": "remaining",
+      "status": "ok",
+      "detected": 1037,
+      "references": 1039,
+      "start": 6000000,
+      "valid_N": 776,
+      "ignored_Q": 0
+    }
+  ]
+}

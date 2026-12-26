@@ -73,3 +73,11 @@ Both secondary tree models met the pooled checks on EDB. RR alone had the highes
 ## Multi-task learning and F recall
 
 [Results and reproduction](../research/f_recall.md). Commit `7eab0e6` fixed a multi-task attention model with asymmetric costs. It recovered nine F on European ST-T but lost one correct N, failing the preservation criterion. Exploratory combination `b02ffaf` recovered 19 F on strict DS2 and two on European ST-T without losing N or changing S or V. The DS2 gains came from the single-task path. Only patients 213 and e0605 benefited. All 128 Hz decisions were protected. Confirm on unused patients before considering deployment.
+
+## Multi-lead fusion and cross-lead attention
+
+[Results and reproduction](../research/multilead.md). Commit `6e240a3` fixed a two-lead rule.
+It gained five F in development. Excluding patient 208 from fitting erased the remaining gains.
+Equal F sampling per patient lost one N. The primary rule preserved N, S and V but gained no F
+in external replay. The seed 42 control gained one F in SDDB 49 and one in LTSTDB s2010, both in
+F-enriched samples. Both intervals include zero. Patient dependence remains unresolved.

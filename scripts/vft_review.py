@@ -29,7 +29,10 @@ def compare(
     adapt=None,
     ssl=None,
     recovery=None,
+    multilead=None,
 ):
+    if multilead is not None and recovery is None:
+        raise ValueError("Two-lead comparison requires the recovery model")
     if recovery is not None and ssl is None:
         raise ValueError("Recovery requires the previous F review")
     if ssl is not None and adapt is None:
@@ -164,7 +167,7 @@ def compare(
 
     masks, data = recover(b, qrs, outcome, fs, recovery)
     followup = combine(outcome, masks)
-    return [
+    rows = [
         row
         + tuple(
             "F" if m[i] else row[21]
@@ -177,6 +180,32 @@ def compare(
             )
         )
         + (float(data["consensus"][i]) if outcome[i] == 0 else None,)
+        for i, row in enumerate(rows)
+    ]
+
+    if multilead is None:
+        return rows
+    from scripts.mlf_prepare import secondary
+    from scripts.mlf_evaluate import infer as dual
+    from src.frec_policy import revise as recovered
+    from src.portable import SignalError
+
+    other, models = multilead
+    if np.shape(other) != np.shape(signal):
+        raise ValueError("Provide two synchronized ECG channels")
+    prior = recovered(outcome, followup["combined"])
+    try:
+        second = secondary(other, fs, peaks)
+    except SignalError:
+        second = None
+    changes, low, valid = dual(b, second, qrs, prior, fs, models)
+    return [
+        row
+        + (
+            "F" if changes["fusion"][i] else row[29],
+            float(low[i]) if valid[i] else None,
+            "F" if changes["cross"][i] else row[29],
+        )
         for i, row in enumerate(rows)
     ]
 
@@ -207,7 +236,12 @@ if __name__ == "__main__":
     parser.add_argument(
         "--recover-f", action="store_true", help="Include N-to-F recovery and exploratory controls"
     )
+    parser.add_argument(
+        "--second-column", help="Synchronized auxiliary ECG in mV for dual-lead F review"
+    )
     args = parser.parse_args()
+    if args.second_column is not None:
+        args.recover_f = True
     if args.recover_f:
         args.ssl = True
     if args.ssl:
@@ -262,6 +296,14 @@ if __name__ == "__main__":
                 "recovery_score",
             ]
         )
+    multilead = None
+    if args.second_column is not None:
+        from scripts.mlf_evaluate import load as load_dual
+
+        if args.second_column not in frame or args.second_column == args.column:
+            parser.error("Choose a distinct synchronized second ECG column")
+        multilead = frame[args.second_column].to_numpy(dtype=float), load_dual()
+        headers.extend(["multilead", "cross_lead_F_score", "exploratory_cross_42"])
     rows = compare(
         frame[args.column].to_numpy(dtype=float),
         args.fs,
@@ -273,6 +315,7 @@ if __name__ == "__main__":
         adapt,
         ssl,
         recovery,
+        multilead,
     )
     with args.output.open("x", encoding="utf-8", newline="") as stream:
         writer = csv.writer(stream)

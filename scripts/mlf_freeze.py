@@ -73,7 +73,7 @@ def report(units, cm, switch):
     )
 
 
-def main():
+def development():
     d, _, prev = baseline()
     y = d["y"]
     rec = d["rec"]
@@ -103,6 +103,14 @@ def main():
                 raise ValueError("Patient leakage")
         scores[k] = np.load(RUN / f"mlf-{k}.npy")
     args = (prior, quality, x[:, 55], density, scores)
+    return d, args
+
+
+def main():
+    d, args = development()
+    prior = args[0]
+    rec, y = d["rec"], d["y"]
+    parent = REPORT / "frec-frozen.json"
     rule, n = select(*args, rec, y, d["id"])
     changes, _ = decisions(*args, rule, 360, rec)
     units = np.unique(d["id"])

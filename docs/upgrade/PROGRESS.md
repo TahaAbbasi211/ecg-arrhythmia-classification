@@ -115,3 +115,12 @@ The [self-supervised study](../research/vf_ssl.md) completed 84 fits and audited
 ## Multi-task learning and F recall
 
 The [N-to-F recovery study](../research/f_recall.md) completed 25 fits and two five-cohort replays. The offline CSV includes `--recover-f`. Portable parity covered 4,930 events and 4,480 scores. All 200 tests passed with one Dash plugin warning. The locked environment passed 186 with 14 optional skips. Ruff and deployed assets passed verification. The production classifier remains unchanged.
+
+## Multi-lead fusion and cross-lead attention
+
+The [two-lead study](../research/multilead.md) completed 20 original fits and 24 sensitivity fits.
+The offline CSV supports `--second-column`. The external replay covered LTSTDB, audited SDDB
+and strict MIT-BIH DS2. The primary rule left all external labels unchanged. A single-seed
+control recovered two additional F in selected windows. All 206 tests passed with one Dash
+plugin warning. The locked environment passed 190 with 16 optional skips. Deployed assets
+were verified and remain unchanged.

@@ -105,7 +105,18 @@ def predict(model, state, w, x):
     )
 
 
-def train(w, x, y, patients, *, seed=42, mode="cross", epochs=9):
+def balance_f(base, labels, patients):
+    """Allocate the same total F sampling mass to each patient with a fusion beat."""
+    result = base.copy()
+    m = labels == 3
+    keys, index, n = np.unique(patients[m], return_inverse=True, return_counts=True)
+    if not len(keys):
+        raise ValueError("No patients with F")
+    result[m] = base[m].sum() / (len(keys) * n[index])
+    return result
+
+
+def train(w, x, y, patients, *, seed=42, mode="cross", epochs=9, equal_f=False):
     if (
         w.shape != (len(y), 2, 8, 24)
         or x.shape != (len(y), 150)
@@ -120,6 +131,8 @@ def train(w, x, y, patients, *, seed=42, mode="cross", epochs=9):
     x = ((x - mean) / std).clamp(-6, 6)
     labels = np.where(y == 5, 4, y)
     base = weights(labels, patients)
+    if equal_f:
+        base = balance_f(base, labels, patients)
     sampling = base
     normal = np.flatnonzero(labels == 0)
     target = torch.as_tensor(labels, dtype=torch.long)

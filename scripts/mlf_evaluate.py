@@ -95,7 +95,7 @@ def classify(signal, fs, parents, bundle):
     )
 
 
-def evaluate(db, parents, bundle):
+def evaluate(db, parents, bundle, remaining=False):
     cfg = bundle[0]
     if db in SOURCES:
         path = Path(f"configs/mlf-{db}.json")
@@ -106,6 +106,17 @@ def evaluate(db, parents, bundle):
     else:
         folder = Path(spec(db)["path"])
         records = {k: dict(patient=k, blocks={"full": dict(start=0)}) for k in protocols()}
+    if remaining:
+        if db not in SOURCES:
+            raise ValueError("No supplemental windows")
+        more = json.loads(Path(f"configs/mlf-more-{db}.json").read_text())
+        records = {
+            key: dict(
+                records[key],
+                blocks={start: dict(start=int(start), sha256=sha) for start, sha in intervals.items()},
+            )
+            for key, intervals in more.items()
+        }
     groups = {}
     audit = []
     for key, row in records.items():
@@ -114,7 +125,10 @@ def evaluate(db, parents, bundle):
             for file, value in row["files"].items():
                 if hashlib.sha256((folder / file).read_bytes()).hexdigest() != value:
                     raise ValueError("Changed metadata")
+        ann = None
         for arm, block in row["blocks"].items():
+            if remaining:
+                arm = "remaining"
             start = block["start"]
             if db in SOURCES:
                 h = wfdb.rdheader(path)
@@ -123,10 +137,13 @@ def evaluate(db, parents, bundle):
             else:
                 signal, fs = leads(db, key)
             centers, prior, res, status = classify(signal, fs, parents, bundle)
-            ann = wfdb.rdann(path, "atr")
+            if ann is None:
+                ann = wfdb.rdann(path, "atr")
             ix = np.flatnonzero((ann.sample >= start) & (ann.sample < start + len(signal)))
             ids = np.array([i for i in ix if ann.symbol[i] in pipeline.AAMI_MAP], int)
             info = dict(key=key, arm=arm, status=status, detected=len(centers), references=len(ids))
+            if remaining:
+                info["start"] = start
             audit.append(info)
             if not len(ids):
                 info["status"] = "unannotated"
@@ -167,15 +184,18 @@ def evaluate(db, parents, bundle):
             )
         results[arm] = report(units, cm, switch)
         print(arm, results[arm]["reference"]["F"], switch["fusion"].sum(0))
-    save(REPORT / f"mlf-{db}.json", dict(arms=results, audit=audit))
+    prefix = "mlf-more" if remaining else "mlf"
+    save(REPORT / f"{prefix}-{db}.json", dict(arms=results, audit=audit))
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("sources", nargs="+", choices=(*SOURCES, "mitdb"))
+    parser.add_argument("--remaining", action="store_true")
+    args = parser.parse_args()
     torch.set_num_threads(1)
     with threadpool_limits(1):
         bundle = load()
         parents = vft_evaluate.load(), vf_policy.load()[1], vfs_evaluate.load(), frec_evaluate.load()
-        for db in parser.parse_args().sources:
-            evaluate(db, parents, bundle)
+        for db in args.sources:
+            evaluate(db, parents, bundle, args.remaining)
