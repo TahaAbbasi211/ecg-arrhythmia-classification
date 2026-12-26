@@ -39,7 +39,8 @@ def assess(before, group, cfg, variant):
     if (after < 0).any():
         raise ValueError("Broken event accounting")
     np.testing.assert_array_equal(before.sum(2), after.sum(2))
-    np.testing.assert_array_equal(before[:, :, [0, 1, 4, 5, 6]], after[:, :, [0, 1, 4, 5, 6]])
+    stable = [0, 1, 4, 5] if variant in ("triage", "sparse") else [0, 1, 4, 5, 6]
+    np.testing.assert_array_equal(before[:, :, stable], after[:, :, stable])
     a, b = summary(before.sum(0)), summary(after.sum(0))
 
     def maintained(c, m):
@@ -55,6 +56,8 @@ def assess(before, group, cfg, variant):
     return dict(
         after=b,
         corrected=corrected,
+        referred=int((after[:, :, 6] - before[:, :, 6]).sum()),
+        referred_V=int((after[:, 2, 6] - before[:, 2, 6]).sum()),
         lost_V=int(lost[2]),
         lost_F=int(lost[3]),
         unknown=unknown,
@@ -65,7 +68,7 @@ def assess(before, group, cfg, variant):
         interval=np.quantile(sample.sum(1), [0.025, 0.975]).tolist(),
         protected=safe,
         precision=precision,
-        success=bool(safe and precision and gain.sum() > 0 and not lost[2:].any()),
+        success=bool(safe and precision and corrected > 0 and gain.sum() > 0 and not lost[2:].any()),
     )
 
 

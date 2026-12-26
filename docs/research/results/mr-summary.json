@@ -47,7 +47,9 @@
           "no_replay": 0.43205669669049557,
           "no_balance": 0.6317832509274359,
           "no_shape": 0.5057902571475997,
-          "ce_only": 0.48015023585245853
+          "ce_only": 0.48015023585245853,
+          "blind42": 0.45739214669027844,
+          "blind73": 0.5319064915723658
         },
         "auc": {
           "domain": 0.8460944973812621,
@@ -57,7 +59,9 @@
           "no_replay": 0.8442414363370245,
           "no_balance": 0.9302272968817087,
           "no_shape": 0.837030497876086,
-          "ce_only": 0.8632329551079551
+          "ce_only": 0.8632329551079551,
+          "blind42": 0.8409303952318657,
+          "blind73": 0.836688739960799
         }
       },
       "methods": {
@@ -96,6 +100,8 @@
             "confusions": 64
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -146,6 +152,8 @@
             "confusions": 64
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -196,6 +204,8 @@
             "confusions": 64
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -246,6 +256,8 @@
             "confusions": 64
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -296,6 +308,8 @@
             "confusions": 64
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -346,6 +360,8 @@
             "confusions": 64
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -396,6 +412,112 @@
             "confusions": 64
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
+          "lost_V": 0,
+          "lost_F": 0,
+          "unknown": 0,
+          "fewer_errors": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "protected": true,
+          "precision": true,
+          "success": false
+        },
+        "blind42": {
+          "after": {
+            "N": {
+              "precision": 0.9814028342795833,
+              "recall": 0.9809204647006255,
+              "f1": 0.981161590203133,
+              "support": 22380,
+              "predicted": 22369
+            },
+            "S": {
+              "precision": 0.6324786324786325,
+              "recall": 0.2356687898089172,
+              "f1": 0.3433874709976798,
+              "support": 314,
+              "predicted": 117
+            },
+            "V": {
+              "precision": 0.7465975372650681,
+              "recall": 0.7654485049833887,
+              "f1": 0.7559055118110236,
+              "support": 1505,
+              "predicted": 1543
+            },
+            "F": {
+              "precision": 0.5333333333333333,
+              "recall": 0.15,
+              "f1": 0.23414634146341465,
+              "support": 160,
+              "predicted": 45
+            },
+            "V_to_F": 2,
+            "F_to_V": 62,
+            "confusions": 64
+          },
+          "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
+          "lost_V": 0,
+          "lost_F": 0,
+          "unknown": 0,
+          "fewer_errors": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "protected": true,
+          "precision": true,
+          "success": false
+        },
+        "blind73": {
+          "after": {
+            "N": {
+              "precision": 0.9814028342795833,
+              "recall": 0.9809204647006255,
+              "f1": 0.981161590203133,
+              "support": 22380,
+              "predicted": 22369
+            },
+            "S": {
+              "precision": 0.6324786324786325,
+              "recall": 0.2356687898089172,
+              "f1": 0.3433874709976798,
+              "support": 314,
+              "predicted": 117
+            },
+            "V": {
+              "precision": 0.7465975372650681,
+              "recall": 0.7654485049833887,
+              "f1": 0.7559055118110236,
+              "support": 1505,
+              "predicted": 1543
+            },
+            "F": {
+              "precision": 0.5333333333333333,
+              "recall": 0.15,
+              "f1": 0.23414634146341465,
+              "support": 160,
+              "predicted": 45
+            },
+            "V_to_F": 2,
+            "F_to_V": 62,
+            "confusions": 64
+          },
+          "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -446,6 +568,8 @@
             "confusions": 64
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -496,6 +620,8 @@
             "confusions": 64
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -546,6 +672,8 @@
             "confusions": 64
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -596,6 +724,164 @@
             "confusions": 64
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
+          "lost_V": 0,
+          "lost_F": 0,
+          "unknown": 0,
+          "fewer_errors": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "protected": true,
+          "precision": true,
+          "success": false
+        },
+        "corroborated": {
+          "after": {
+            "N": {
+              "precision": 0.9814028342795833,
+              "recall": 0.9809204647006255,
+              "f1": 0.981161590203133,
+              "support": 22380,
+              "predicted": 22369
+            },
+            "S": {
+              "precision": 0.6324786324786325,
+              "recall": 0.2356687898089172,
+              "f1": 0.3433874709976798,
+              "support": 314,
+              "predicted": 117
+            },
+            "V": {
+              "precision": 0.7465975372650681,
+              "recall": 0.7654485049833887,
+              "f1": 0.7559055118110236,
+              "support": 1505,
+              "predicted": 1543
+            },
+            "F": {
+              "precision": 0.5333333333333333,
+              "recall": 0.15,
+              "f1": 0.23414634146341465,
+              "support": 160,
+              "predicted": 45
+            },
+            "V_to_F": 2,
+            "F_to_V": 62,
+            "confusions": 64
+          },
+          "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
+          "lost_V": 0,
+          "lost_F": 0,
+          "unknown": 0,
+          "fewer_errors": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "protected": true,
+          "precision": true,
+          "success": false
+        },
+        "triage": {
+          "after": {
+            "N": {
+              "precision": 0.9814028342795833,
+              "recall": 0.9809204647006255,
+              "f1": 0.981161590203133,
+              "support": 22380,
+              "predicted": 22369
+            },
+            "S": {
+              "precision": 0.6324786324786325,
+              "recall": 0.2356687898089172,
+              "f1": 0.3433874709976798,
+              "support": 314,
+              "predicted": 117
+            },
+            "V": {
+              "precision": 0.7465975372650681,
+              "recall": 0.7654485049833887,
+              "f1": 0.7559055118110236,
+              "support": 1505,
+              "predicted": 1543
+            },
+            "F": {
+              "precision": 0.5333333333333333,
+              "recall": 0.15,
+              "f1": 0.23414634146341465,
+              "support": 160,
+              "predicted": 45
+            },
+            "V_to_F": 2,
+            "F_to_V": 62,
+            "confusions": 64
+          },
+          "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
+          "lost_V": 0,
+          "lost_F": 0,
+          "unknown": 0,
+          "fewer_errors": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "protected": true,
+          "precision": true,
+          "success": false
+        },
+        "agreement": {
+          "after": {
+            "N": {
+              "precision": 0.9814028342795833,
+              "recall": 0.9809204647006255,
+              "f1": 0.981161590203133,
+              "support": 22380,
+              "predicted": 22369
+            },
+            "S": {
+              "precision": 0.6324786324786325,
+              "recall": 0.2356687898089172,
+              "f1": 0.3433874709976798,
+              "support": 314,
+              "predicted": 117
+            },
+            "V": {
+              "precision": 0.7465975372650681,
+              "recall": 0.7654485049833887,
+              "f1": 0.7559055118110236,
+              "support": 1505,
+              "predicted": 1543
+            },
+            "F": {
+              "precision": 0.5333333333333333,
+              "recall": 0.15,
+              "f1": 0.23414634146341465,
+              "support": 160,
+              "predicted": 45
+            },
+            "V_to_F": 2,
+            "F_to_V": 62,
+            "confusions": 64
+          },
+          "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -691,6 +977,8 @@
             "confusions": 0
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -741,6 +1029,8 @@
             "confusions": 0
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -791,6 +1081,8 @@
             "confusions": 0
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -841,6 +1133,8 @@
             "confusions": 0
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -891,6 +1185,8 @@
             "confusions": 0
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -941,6 +1237,8 @@
             "confusions": 0
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -991,6 +1289,112 @@
             "confusions": 0
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
+          "lost_V": 0,
+          "lost_F": 0,
+          "unknown": 0,
+          "fewer_errors": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "protected": true,
+          "precision": true,
+          "success": false
+        },
+        "blind42": {
+          "after": {
+            "N": {
+              "precision": 0.9340974212034384,
+              "recall": 0.9825195901145268,
+              "f1": 0.9576968272620446,
+              "support": 3318,
+              "predicted": 3490
+            },
+            "S": {
+              "precision": 0.8181818181818182,
+              "recall": 0.059602649006622516,
+              "f1": 0.1111111111111111,
+              "support": 151,
+              "predicted": 11
+            },
+            "V": {
+              "precision": 0.25,
+              "recall": 0.7872340425531915,
+              "f1": 0.37948717948717947,
+              "support": 47,
+              "predicted": 148
+            },
+            "F": {
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "support": 0,
+              "predicted": 0
+            },
+            "V_to_F": 0,
+            "F_to_V": 0,
+            "confusions": 0
+          },
+          "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
+          "lost_V": 0,
+          "lost_F": 0,
+          "unknown": 0,
+          "fewer_errors": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "protected": true,
+          "precision": true,
+          "success": false
+        },
+        "blind73": {
+          "after": {
+            "N": {
+              "precision": 0.9340974212034384,
+              "recall": 0.9825195901145268,
+              "f1": 0.9576968272620446,
+              "support": 3318,
+              "predicted": 3490
+            },
+            "S": {
+              "precision": 0.8181818181818182,
+              "recall": 0.059602649006622516,
+              "f1": 0.1111111111111111,
+              "support": 151,
+              "predicted": 11
+            },
+            "V": {
+              "precision": 0.25,
+              "recall": 0.7872340425531915,
+              "f1": 0.37948717948717947,
+              "support": 47,
+              "predicted": 148
+            },
+            "F": {
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "support": 0,
+              "predicted": 0
+            },
+            "V_to_F": 0,
+            "F_to_V": 0,
+            "confusions": 0
+          },
+          "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -1041,6 +1445,8 @@
             "confusions": 0
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -1091,6 +1497,8 @@
             "confusions": 0
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -1141,6 +1549,8 @@
             "confusions": 0
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -1191,6 +1601,164 @@
             "confusions": 0
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
+          "lost_V": 0,
+          "lost_F": 0,
+          "unknown": 0,
+          "fewer_errors": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "protected": true,
+          "precision": true,
+          "success": false
+        },
+        "corroborated": {
+          "after": {
+            "N": {
+              "precision": 0.9340974212034384,
+              "recall": 0.9825195901145268,
+              "f1": 0.9576968272620446,
+              "support": 3318,
+              "predicted": 3490
+            },
+            "S": {
+              "precision": 0.8181818181818182,
+              "recall": 0.059602649006622516,
+              "f1": 0.1111111111111111,
+              "support": 151,
+              "predicted": 11
+            },
+            "V": {
+              "precision": 0.25,
+              "recall": 0.7872340425531915,
+              "f1": 0.37948717948717947,
+              "support": 47,
+              "predicted": 148
+            },
+            "F": {
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "support": 0,
+              "predicted": 0
+            },
+            "V_to_F": 0,
+            "F_to_V": 0,
+            "confusions": 0
+          },
+          "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
+          "lost_V": 0,
+          "lost_F": 0,
+          "unknown": 0,
+          "fewer_errors": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "protected": true,
+          "precision": true,
+          "success": false
+        },
+        "triage": {
+          "after": {
+            "N": {
+              "precision": 0.9340974212034384,
+              "recall": 0.9825195901145268,
+              "f1": 0.9576968272620446,
+              "support": 3318,
+              "predicted": 3490
+            },
+            "S": {
+              "precision": 0.8181818181818182,
+              "recall": 0.059602649006622516,
+              "f1": 0.1111111111111111,
+              "support": 151,
+              "predicted": 11
+            },
+            "V": {
+              "precision": 0.25,
+              "recall": 0.7872340425531915,
+              "f1": 0.37948717948717947,
+              "support": 47,
+              "predicted": 148
+            },
+            "F": {
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "support": 0,
+              "predicted": 0
+            },
+            "V_to_F": 0,
+            "F_to_V": 0,
+            "confusions": 0
+          },
+          "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
+          "lost_V": 0,
+          "lost_F": 0,
+          "unknown": 0,
+          "fewer_errors": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "protected": true,
+          "precision": true,
+          "success": false
+        },
+        "agreement": {
+          "after": {
+            "N": {
+              "precision": 0.9340974212034384,
+              "recall": 0.9825195901145268,
+              "f1": 0.9576968272620446,
+              "support": 3318,
+              "predicted": 3490
+            },
+            "S": {
+              "precision": 0.8181818181818182,
+              "recall": 0.059602649006622516,
+              "f1": 0.1111111111111111,
+              "support": 151,
+              "predicted": 11
+            },
+            "V": {
+              "precision": 0.25,
+              "recall": 0.7872340425531915,
+              "f1": 0.37948717948717947,
+              "support": 47,
+              "predicted": 148
+            },
+            "F": {
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "support": 0,
+              "predicted": 0
+            },
+            "V_to_F": 0,
+            "F_to_V": 0,
+            "confusions": 0
+          },
+          "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -1257,7 +1825,9 @@
           "no_replay": 0.5624803189748576,
           "no_balance": 0.5708546301083958,
           "no_shape": 0.761321943452781,
-          "ce_only": 0.7743499532226349
+          "ce_only": 0.7743499532226349,
+          "blind42": 0.5594861520746429,
+          "blind73": 0.3459085994142286
         },
         "auc": {
           "domain": 0.9498512166125218,
@@ -1267,7 +1837,9 @@
           "no_replay": 0.969406500682796,
           "no_balance": 0.9733899945644922,
           "no_shape": 0.9630769601760215,
-          "ce_only": 0.9751276928275369
+          "ce_only": 0.9751276928275369,
+          "blind42": 0.9683989002695054,
+          "blind73": 0.9216895179750809
         }
       },
       "methods": {
@@ -1306,6 +1878,8 @@
             "confusions": 45
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -1356,6 +1930,8 @@
             "confusions": 45
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -1406,6 +1982,8 @@
             "confusions": 45
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -1456,6 +2034,8 @@
             "confusions": 45
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -1506,6 +2086,8 @@
             "confusions": 45
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -1556,6 +2138,8 @@
             "confusions": 45
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -1606,6 +2190,112 @@
             "confusions": 45
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
+          "lost_V": 0,
+          "lost_F": 0,
+          "unknown": 0,
+          "fewer_errors": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "protected": true,
+          "precision": true,
+          "success": false
+        },
+        "blind42": {
+          "after": {
+            "N": {
+              "precision": 0.959827701379771,
+              "recall": 0.9874638608464856,
+              "f1": 0.9734496735232622,
+              "support": 42198,
+              "predicted": 43413
+            },
+            "S": {
+              "precision": 0.4056603773584906,
+              "recall": 0.12065095398428732,
+              "f1": 0.18598615916955016,
+              "support": 1782,
+              "predicted": 530
+            },
+            "V": {
+              "precision": 0.9485766758494031,
+              "recall": 0.9678326046221112,
+              "f1": 0.9581078992116246,
+              "support": 3202,
+              "predicted": 3267
+            },
+            "F": {
+              "precision": 0.8780487804878049,
+              "recall": 0.27906976744186046,
+              "f1": 0.4235294117647059,
+              "support": 387,
+              "predicted": 123
+            },
+            "V_to_F": 13,
+            "F_to_V": 32,
+            "confusions": 45
+          },
+          "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
+          "lost_V": 0,
+          "lost_F": 0,
+          "unknown": 0,
+          "fewer_errors": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "protected": true,
+          "precision": true,
+          "success": false
+        },
+        "blind73": {
+          "after": {
+            "N": {
+              "precision": 0.959827701379771,
+              "recall": 0.9874638608464856,
+              "f1": 0.9734496735232622,
+              "support": 42198,
+              "predicted": 43413
+            },
+            "S": {
+              "precision": 0.4056603773584906,
+              "recall": 0.12065095398428732,
+              "f1": 0.18598615916955016,
+              "support": 1782,
+              "predicted": 530
+            },
+            "V": {
+              "precision": 0.9485766758494031,
+              "recall": 0.9678326046221112,
+              "f1": 0.9581078992116246,
+              "support": 3202,
+              "predicted": 3267
+            },
+            "F": {
+              "precision": 0.8780487804878049,
+              "recall": 0.27906976744186046,
+              "f1": 0.4235294117647059,
+              "support": 387,
+              "predicted": 123
+            },
+            "V_to_F": 13,
+            "F_to_V": 32,
+            "confusions": 45
+          },
+          "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -1656,6 +2346,8 @@
             "confusions": 45
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -1706,6 +2398,8 @@
             "confusions": 45
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -1756,6 +2450,8 @@
             "confusions": 45
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -1806,6 +2502,8 @@
             "confusions": 44
           },
           "corrected": 2,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 1,
           "lost_F": 0,
           "unknown": 0,
@@ -1819,6 +2517,162 @@
           ],
           "protected": false,
           "precision": false,
+          "success": false
+        },
+        "corroborated": {
+          "after": {
+            "N": {
+              "precision": 0.959827701379771,
+              "recall": 0.9874638608464856,
+              "f1": 0.9734496735232622,
+              "support": 42198,
+              "predicted": 43413
+            },
+            "S": {
+              "precision": 0.4056603773584906,
+              "recall": 0.12065095398428732,
+              "f1": 0.18598615916955016,
+              "support": 1782,
+              "predicted": 530
+            },
+            "V": {
+              "precision": 0.9485766758494031,
+              "recall": 0.9678326046221112,
+              "f1": 0.9581078992116246,
+              "support": 3202,
+              "predicted": 3267
+            },
+            "F": {
+              "precision": 0.8780487804878049,
+              "recall": 0.27906976744186046,
+              "f1": 0.4235294117647059,
+              "support": 387,
+              "predicted": 123
+            },
+            "V_to_F": 13,
+            "F_to_V": 32,
+            "confusions": 45
+          },
+          "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
+          "lost_V": 0,
+          "lost_F": 0,
+          "unknown": 0,
+          "fewer_errors": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "protected": true,
+          "precision": true,
+          "success": false
+        },
+        "triage": {
+          "after": {
+            "N": {
+              "precision": 0.959827701379771,
+              "recall": 0.9874638608464856,
+              "f1": 0.9734496735232622,
+              "support": 42198,
+              "predicted": 43413
+            },
+            "S": {
+              "precision": 0.4056603773584906,
+              "recall": 0.12065095398428732,
+              "f1": 0.18598615916955016,
+              "support": 1782,
+              "predicted": 530
+            },
+            "V": {
+              "precision": 0.9485766758494031,
+              "recall": 0.9678326046221112,
+              "f1": 0.9581078992116246,
+              "support": 3202,
+              "predicted": 3267
+            },
+            "F": {
+              "precision": 0.8780487804878049,
+              "recall": 0.27906976744186046,
+              "f1": 0.4235294117647059,
+              "support": 387,
+              "predicted": 123
+            },
+            "V_to_F": 13,
+            "F_to_V": 32,
+            "confusions": 45
+          },
+          "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
+          "lost_V": 0,
+          "lost_F": 0,
+          "unknown": 0,
+          "fewer_errors": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "protected": true,
+          "precision": true,
+          "success": false
+        },
+        "agreement": {
+          "after": {
+            "N": {
+              "precision": 0.959827701379771,
+              "recall": 0.9874638608464856,
+              "f1": 0.9734496735232622,
+              "support": 42198,
+              "predicted": 43413
+            },
+            "S": {
+              "precision": 0.4056603773584906,
+              "recall": 0.12065095398428732,
+              "f1": 0.18598615916955016,
+              "support": 1782,
+              "predicted": 530
+            },
+            "V": {
+              "precision": 0.9485766758494031,
+              "recall": 0.9678326046221112,
+              "f1": 0.9581078992116246,
+              "support": 3202,
+              "predicted": 3267
+            },
+            "F": {
+              "precision": 0.8780487804878049,
+              "recall": 0.27906976744186046,
+              "f1": 0.4235294117647059,
+              "support": 387,
+              "predicted": 123
+            },
+            "V_to_F": 13,
+            "F_to_V": 32,
+            "confusions": 45
+          },
+          "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
+          "lost_V": 0,
+          "lost_F": 0,
+          "unknown": 0,
+          "fewer_errors": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "protected": true,
+          "precision": true,
           "success": false
         }
       }
@@ -1872,7 +2726,9 @@
           "no_replay": 1.0,
           "no_balance": 0.7777777777777777,
           "no_shape": 0.6666666666666666,
-          "ce_only": 0.8333333333333334
+          "ce_only": 0.8333333333333334,
+          "blind42": 0.75,
+          "blind73": 0.8333333333333334
         },
         "auc": {
           "domain": 0.888888888888889,
@@ -1882,7 +2738,9 @@
           "no_replay": 1.0,
           "no_balance": 0.888888888888889,
           "no_shape": 0.9421134421134422,
-          "ce_only": 0.9976689976689976
+          "ce_only": 0.9976689976689976,
+          "blind42": 0.8333333333333334,
+          "blind73": 0.9444444444444445
         }
       },
       "methods": {
@@ -1921,6 +2779,8 @@
             "confusions": 11
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -1971,6 +2831,8 @@
             "confusions": 11
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -2021,6 +2883,8 @@
             "confusions": 11
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -2071,6 +2935,8 @@
             "confusions": 11
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -2121,6 +2987,8 @@
             "confusions": 11
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -2171,6 +3039,8 @@
             "confusions": 11
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -2221,6 +3091,8 @@
             "confusions": 11
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -2233,6 +3105,110 @@
             0.0
           ],
           "protected": true,
+          "precision": true,
+          "success": false
+        },
+        "blind42": {
+          "after": {
+            "N": {
+              "precision": 0.9607926712131399,
+              "recall": 0.9858690764388102,
+              "f1": 0.9731693598650107,
+              "support": 162339,
+              "predicted": 166576
+            },
+            "S": {
+              "precision": 0.743844320889595,
+              "recall": 0.4606492867683227,
+              "f1": 0.568955042527339,
+              "support": 12198,
+              "predicted": 7554
+            },
+            "V": {
+              "precision": 0.8437013189323918,
+              "recall": 0.8170572261892789,
+              "f1": 0.8301655426118946,
+              "support": 9943,
+              "predicted": 9629
+            },
+            "F": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 23,
+              "predicted": 17
+            },
+            "V_to_F": 8,
+            "F_to_V": 3,
+            "confusions": 11
+          },
+          "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
+          "lost_V": 0,
+          "lost_F": 0,
+          "unknown": 0,
+          "fewer_errors": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "protected": true,
+          "precision": true,
+          "success": false
+        },
+        "blind73": {
+          "after": {
+            "N": {
+              "precision": 0.9607926712131399,
+              "recall": 0.9858690764388102,
+              "f1": 0.9731693598650107,
+              "support": 162339,
+              "predicted": 166576
+            },
+            "S": {
+              "precision": 0.743844320889595,
+              "recall": 0.4606492867683227,
+              "f1": 0.568955042527339,
+              "support": 12198,
+              "predicted": 7554
+            },
+            "V": {
+              "precision": 0.8436526075212964,
+              "recall": 0.8167555063864025,
+              "f1": 0.8299862026674842,
+              "support": 9943,
+              "predicted": 9626
+            },
+            "F": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 23,
+              "predicted": 20
+            },
+            "V_to_F": 11,
+            "F_to_V": 3,
+            "confusions": 14
+          },
+          "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
+          "lost_V": 3,
+          "lost_F": 0,
+          "unknown": 0,
+          "fewer_errors": -3,
+          "beneficiaries": 0,
+          "hurt": 1,
+          "outside_largest": -3,
+          "interval": [
+            -9.0,
+            0.0
+          ],
+          "protected": false,
           "precision": true,
           "success": false
         },
@@ -2271,6 +3247,8 @@
             "confusions": 11
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -2321,6 +3299,8 @@
             "confusions": 11
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -2371,6 +3351,8 @@
             "confusions": 11
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -2421,6 +3403,8 @@
             "confusions": 13
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 2,
           "lost_F": 0,
           "unknown": 0,
@@ -2433,6 +3417,162 @@
             0.0
           ],
           "protected": false,
+          "precision": true,
+          "success": false
+        },
+        "corroborated": {
+          "after": {
+            "N": {
+              "precision": 0.9607926712131399,
+              "recall": 0.9858690764388102,
+              "f1": 0.9731693598650107,
+              "support": 162339,
+              "predicted": 166576
+            },
+            "S": {
+              "precision": 0.743844320889595,
+              "recall": 0.4606492867683227,
+              "f1": 0.568955042527339,
+              "support": 12198,
+              "predicted": 7554
+            },
+            "V": {
+              "precision": 0.8437013189323918,
+              "recall": 0.8170572261892789,
+              "f1": 0.8301655426118946,
+              "support": 9943,
+              "predicted": 9629
+            },
+            "F": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 23,
+              "predicted": 17
+            },
+            "V_to_F": 8,
+            "F_to_V": 3,
+            "confusions": 11
+          },
+          "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
+          "lost_V": 0,
+          "lost_F": 0,
+          "unknown": 0,
+          "fewer_errors": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "protected": true,
+          "precision": true,
+          "success": false
+        },
+        "triage": {
+          "after": {
+            "N": {
+              "precision": 0.9607926712131399,
+              "recall": 0.9858690764388102,
+              "f1": 0.9731693598650107,
+              "support": 162339,
+              "predicted": 166576
+            },
+            "S": {
+              "precision": 0.743844320889595,
+              "recall": 0.4606492867683227,
+              "f1": 0.568955042527339,
+              "support": 12198,
+              "predicted": 7554
+            },
+            "V": {
+              "precision": 0.8437013189323918,
+              "recall": 0.8170572261892789,
+              "f1": 0.8301655426118946,
+              "support": 9943,
+              "predicted": 9629
+            },
+            "F": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 23,
+              "predicted": 15
+            },
+            "V_to_F": 6,
+            "F_to_V": 3,
+            "confusions": 9
+          },
+          "corrected": 0,
+          "referred": 2,
+          "referred_V": 2,
+          "lost_V": 0,
+          "lost_F": 0,
+          "unknown": 0,
+          "fewer_errors": 2,
+          "beneficiaries": 2,
+          "hurt": 0,
+          "outside_largest": 1,
+          "interval": [
+            0.0,
+            5.0
+          ],
+          "protected": true,
+          "precision": true,
+          "success": false
+        },
+        "agreement": {
+          "after": {
+            "N": {
+              "precision": 0.9607926712131399,
+              "recall": 0.9858690764388102,
+              "f1": 0.9731693598650107,
+              "support": 162339,
+              "predicted": 166576
+            },
+            "S": {
+              "precision": 0.743844320889595,
+              "recall": 0.4606492867683227,
+              "f1": 0.568955042527339,
+              "support": 12198,
+              "predicted": 7554
+            },
+            "V": {
+              "precision": 0.8437013189323918,
+              "recall": 0.8170572261892789,
+              "f1": 0.8301655426118946,
+              "support": 9943,
+              "predicted": 9629
+            },
+            "F": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 23,
+              "predicted": 17
+            },
+            "V_to_F": 8,
+            "F_to_V": 3,
+            "confusions": 11
+          },
+          "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
+          "lost_V": 0,
+          "lost_F": 0,
+          "unknown": 0,
+          "fewer_errors": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "protected": true,
           "precision": true,
           "success": false
         }
@@ -2487,7 +3627,9 @@
           "no_replay": 0.3494857737998797,
           "no_balance": 0.3660430809579991,
           "no_shape": 0.38913772403746094,
-          "ce_only": 0.42339715127290045
+          "ce_only": 0.42339715127290045,
+          "blind42": 0.19003702552969862,
+          "blind73": 0.18898184758915118
         },
         "auc": {
           "domain": 0.9617153533845055,
@@ -2497,7 +3639,9 @@
           "no_replay": 0.9702225073434451,
           "no_balance": 0.960000726527762,
           "no_shape": 0.9738985316617964,
-          "ce_only": 0.9707723423605903
+          "ce_only": 0.9707723423605903,
+          "blind42": 0.8812761336504833,
+          "blind73": 0.8877217923858183
         }
       },
       "methods": {
@@ -2536,6 +3680,8 @@
             "confusions": 401
           },
           "corrected": 2,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 1,
           "lost_F": 0,
           "unknown": 0,
@@ -2586,6 +3732,8 @@
             "confusions": 400
           },
           "corrected": 3,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 1,
           "lost_F": 0,
           "unknown": 0,
@@ -2636,6 +3784,8 @@
             "confusions": 401
           },
           "corrected": 5,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 4,
           "lost_F": 0,
           "unknown": 0,
@@ -2686,6 +3836,8 @@
             "confusions": 402
           },
           "corrected": 5,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 5,
           "lost_F": 0,
           "unknown": 0,
@@ -2736,6 +3888,8 @@
             "confusions": 403
           },
           "corrected": 4,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 5,
           "lost_F": 0,
           "unknown": 0,
@@ -2786,6 +3940,8 @@
             "confusions": 401
           },
           "corrected": 3,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 2,
           "lost_F": 0,
           "unknown": 0,
@@ -2836,6 +3992,8 @@
             "confusions": 401
           },
           "corrected": 5,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 4,
           "lost_F": 0,
           "unknown": 0,
@@ -2850,6 +4008,110 @@
           "protected": false,
           "precision": false,
           "success": false
+        },
+        "blind42": {
+          "after": {
+            "N": {
+              "precision": 0.9910727132192774,
+              "recall": 0.9869217236002079,
+              "f1": 0.9889928628072958,
+              "support": 600232,
+              "predicted": 597718
+            },
+            "S": {
+              "precision": 0.2505800464037123,
+              "recall": 0.792,
+              "f1": 0.38070821983656467,
+              "support": 1500,
+              "predicted": 4741
+            },
+            "V": {
+              "precision": 0.92357933877617,
+              "recall": 0.8913019736328887,
+              "f1": 0.9071536323938071,
+              "support": 64095,
+              "predicted": 61855
+            },
+            "F": {
+              "precision": 0.5755148741418764,
+              "recall": 0.17297111416781294,
+              "f1": 0.2659968270756214,
+              "support": 2908,
+              "predicted": 874
+            },
+            "V_to_F": 151,
+            "F_to_V": 246,
+            "confusions": 397
+          },
+          "corrected": 6,
+          "referred": 0,
+          "referred_V": 0,
+          "lost_V": 0,
+          "lost_F": 1,
+          "unknown": 0,
+          "fewer_errors": 5,
+          "beneficiaries": 2,
+          "hurt": 0,
+          "outside_largest": 2,
+          "interval": [
+            0.0,
+            11.0
+          ],
+          "protected": true,
+          "precision": true,
+          "success": false
+        },
+        "blind73": {
+          "after": {
+            "N": {
+              "precision": 0.9910727132192774,
+              "recall": 0.9869217236002079,
+              "f1": 0.9889928628072958,
+              "support": 600232,
+              "predicted": 597718
+            },
+            "S": {
+              "precision": 0.2505800464037123,
+              "recall": 0.792,
+              "f1": 0.38070821983656467,
+              "support": 1500,
+              "predicted": 4741
+            },
+            "V": {
+              "precision": 0.9235917997801203,
+              "recall": 0.8912707699508542,
+              "f1": 0.9071434809880347,
+              "support": 64095,
+              "predicted": 61852
+            },
+            "F": {
+              "precision": 0.5746864310148233,
+              "recall": 0.1733149931224209,
+              "f1": 0.2663143989431968,
+              "support": 2908,
+              "predicted": 877
+            },
+            "V_to_F": 153,
+            "F_to_V": 245,
+            "confusions": 398
+          },
+          "corrected": 4,
+          "referred": 0,
+          "referred_V": 0,
+          "lost_V": 0,
+          "lost_F": 0,
+          "unknown": 0,
+          "fewer_errors": 4,
+          "beneficiaries": 2,
+          "hurt": 0,
+          "outside_largest": 1,
+          "interval": [
+            0.0,
+            10.0
+          ],
+          "protected": true,
+          "precision": true,
+          "success": true
         },
         "v_only": {
           "after": {
@@ -2886,6 +4148,8 @@
             "confusions": 402
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -2936,6 +4200,8 @@
             "confusions": 401
           },
           "corrected": 2,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 1,
           "lost_F": 0,
           "unknown": 0,
@@ -2986,6 +4252,8 @@
             "confusions": 402
           },
           "corrected": 1,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 1,
           "lost_F": 0,
           "unknown": 0,
@@ -3036,6 +4304,8 @@
             "confusions": 408
           },
           "corrected": 3,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 9,
           "lost_F": 0,
           "unknown": 0,
@@ -3046,6 +4316,162 @@
           "interval": [
             -12.0,
             -2.0
+          ],
+          "protected": false,
+          "precision": false,
+          "success": false
+        },
+        "corroborated": {
+          "after": {
+            "N": {
+              "precision": 0.9910727132192774,
+              "recall": 0.9869217236002079,
+              "f1": 0.9889928628072958,
+              "support": 600232,
+              "predicted": 597718
+            },
+            "S": {
+              "precision": 0.2505800464037123,
+              "recall": 0.792,
+              "f1": 0.38070821983656467,
+              "support": 1500,
+              "predicted": 4741
+            },
+            "V": {
+              "precision": 0.9235582286462628,
+              "recall": 0.8912239644278025,
+              "f1": 0.9071030441617837,
+              "support": 64095,
+              "predicted": 61851
+            },
+            "F": {
+              "precision": 0.571753986332574,
+              "recall": 0.17262723521320494,
+              "f1": 0.2651875330163761,
+              "support": 2908,
+              "predicted": 878
+            },
+            "V_to_F": 156,
+            "F_to_V": 247,
+            "confusions": 403
+          },
+          "corrected": 1,
+          "referred": 0,
+          "referred_V": 0,
+          "lost_V": 2,
+          "lost_F": 0,
+          "unknown": 0,
+          "fewer_errors": -1,
+          "beneficiaries": 1,
+          "hurt": 1,
+          "outside_largest": -2,
+          "interval": [
+            -6.0,
+            3.0
+          ],
+          "protected": false,
+          "precision": false,
+          "success": false
+        },
+        "triage": {
+          "after": {
+            "N": {
+              "precision": 0.9910727132192774,
+              "recall": 0.9869217236002079,
+              "f1": 0.9889928628072958,
+              "support": 600232,
+              "predicted": 597718
+            },
+            "S": {
+              "precision": 0.2505800464037123,
+              "recall": 0.792,
+              "f1": 0.38070821983656467,
+              "support": 1500,
+              "predicted": 4741
+            },
+            "V": {
+              "precision": 0.9235582286462628,
+              "recall": 0.8912239644278025,
+              "f1": 0.9071030441617837,
+              "support": 64095,
+              "predicted": 61851
+            },
+            "F": {
+              "precision": 0.5712656784492588,
+              "recall": 0.17228335625859698,
+              "f1": 0.26472919418758256,
+              "support": 2908,
+              "predicted": 877
+            },
+            "V_to_F": 156,
+            "F_to_V": 247,
+            "confusions": 403
+          },
+          "corrected": 1,
+          "referred": 1,
+          "referred_V": 0,
+          "lost_V": 2,
+          "lost_F": 1,
+          "unknown": 0,
+          "fewer_errors": -1,
+          "beneficiaries": 1,
+          "hurt": 1,
+          "outside_largest": -2,
+          "interval": [
+            -6.0,
+            3.0
+          ],
+          "protected": false,
+          "precision": false,
+          "success": false
+        },
+        "agreement": {
+          "after": {
+            "N": {
+              "precision": 0.9910727132192774,
+              "recall": 0.9869217236002079,
+              "f1": 0.9889928628072958,
+              "support": 600232,
+              "predicted": 597718
+            },
+            "S": {
+              "precision": 0.2505800464037123,
+              "recall": 0.792,
+              "f1": 0.38070821983656467,
+              "support": 1500,
+              "predicted": 4741
+            },
+            "V": {
+              "precision": 0.9235432969022829,
+              "recall": 0.8912239644278025,
+              "f1": 0.9070958419017523,
+              "support": 64095,
+              "predicted": 61852
+            },
+            "F": {
+              "precision": 0.5712656784492588,
+              "recall": 0.17228335625859698,
+              "f1": 0.26472919418758256,
+              "support": 2908,
+              "predicted": 877
+            },
+            "V_to_F": 156,
+            "F_to_V": 248,
+            "confusions": 404
+          },
+          "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
+          "lost_V": 2,
+          "lost_F": 0,
+          "unknown": 0,
+          "fewer_errors": -2,
+          "beneficiaries": 0,
+          "hurt": 1,
+          "outside_largest": -2,
+          "interval": [
+            -6.0,
+            0.0
           ],
           "protected": false,
           "precision": false,
@@ -3102,7 +4528,9 @@
           "no_replay": 0.8082443482443483,
           "no_balance": 0.8314233222494092,
           "no_shape": 0.8562463256907702,
-          "ce_only": 0.8689395414177847
+          "ce_only": 0.8689395414177847,
+          "blind42": 0.7965895627006738,
+          "blind73": 0.8716094229110103
         },
         "auc": {
           "domain": 0.9317058313477751,
@@ -3112,7 +4540,9 @@
           "no_replay": 0.8461188087275043,
           "no_balance": 0.8642886600942867,
           "no_shape": 0.8765581713919309,
-          "ce_only": 0.9067430286867627
+          "ce_only": 0.9067430286867627,
+          "blind42": 0.927895934997833,
+          "blind73": 0.8782570806100217
         }
       },
       "methods": {
@@ -3151,6 +4581,8 @@
             "confusions": 25
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -3201,6 +4633,8 @@
             "confusions": 25
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -3251,6 +4685,8 @@
             "confusions": 25
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -3301,6 +4737,8 @@
             "confusions": 25
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -3351,6 +4789,8 @@
             "confusions": 25
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -3401,6 +4841,8 @@
             "confusions": 25
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -3451,6 +4893,112 @@
             "confusions": 25
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
+          "lost_V": 0,
+          "lost_F": 0,
+          "unknown": 0,
+          "fewer_errors": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "protected": true,
+          "precision": true,
+          "success": false
+        },
+        "blind42": {
+          "after": {
+            "N": {
+              "precision": 0.962603620683246,
+              "recall": 0.9856876403638993,
+              "f1": 0.9740088768524787,
+              "support": 26271,
+              "predicted": 26901
+            },
+            "S": {
+              "precision": 0.8710462287104623,
+              "recall": 0.5180897250361794,
+              "f1": 0.6497277676950998,
+              "support": 691,
+              "predicted": 411
+            },
+            "V": {
+              "precision": 0.9297365119196989,
+              "recall": 0.9724409448818898,
+              "f1": 0.9506093649775497,
+              "support": 762,
+              "predicted": 797
+            },
+            "F": {
+              "precision": 0.9,
+              "recall": 0.1267605633802817,
+              "f1": 0.2222222222222222,
+              "support": 71,
+              "predicted": 10
+            },
+            "V_to_F": 1,
+            "F_to_V": 24,
+            "confusions": 25
+          },
+          "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
+          "lost_V": 0,
+          "lost_F": 0,
+          "unknown": 0,
+          "fewer_errors": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "protected": true,
+          "precision": true,
+          "success": false
+        },
+        "blind73": {
+          "after": {
+            "N": {
+              "precision": 0.962603620683246,
+              "recall": 0.9856876403638993,
+              "f1": 0.9740088768524787,
+              "support": 26271,
+              "predicted": 26901
+            },
+            "S": {
+              "precision": 0.8710462287104623,
+              "recall": 0.5180897250361794,
+              "f1": 0.6497277676950998,
+              "support": 691,
+              "predicted": 411
+            },
+            "V": {
+              "precision": 0.9297365119196989,
+              "recall": 0.9724409448818898,
+              "f1": 0.9506093649775497,
+              "support": 762,
+              "predicted": 797
+            },
+            "F": {
+              "precision": 0.9,
+              "recall": 0.1267605633802817,
+              "f1": 0.2222222222222222,
+              "support": 71,
+              "predicted": 10
+            },
+            "V_to_F": 1,
+            "F_to_V": 24,
+            "confusions": 25
+          },
+          "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -3501,6 +5049,8 @@
             "confusions": 25
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -3551,6 +5101,8 @@
             "confusions": 25
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -3601,6 +5153,8 @@
             "confusions": 25
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -3651,6 +5205,164 @@
             "confusions": 25
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
+          "lost_V": 0,
+          "lost_F": 0,
+          "unknown": 0,
+          "fewer_errors": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "protected": true,
+          "precision": true,
+          "success": false
+        },
+        "corroborated": {
+          "after": {
+            "N": {
+              "precision": 0.962603620683246,
+              "recall": 0.9856876403638993,
+              "f1": 0.9740088768524787,
+              "support": 26271,
+              "predicted": 26901
+            },
+            "S": {
+              "precision": 0.8710462287104623,
+              "recall": 0.5180897250361794,
+              "f1": 0.6497277676950998,
+              "support": 691,
+              "predicted": 411
+            },
+            "V": {
+              "precision": 0.9297365119196989,
+              "recall": 0.9724409448818898,
+              "f1": 0.9506093649775497,
+              "support": 762,
+              "predicted": 797
+            },
+            "F": {
+              "precision": 0.9,
+              "recall": 0.1267605633802817,
+              "f1": 0.2222222222222222,
+              "support": 71,
+              "predicted": 10
+            },
+            "V_to_F": 1,
+            "F_to_V": 24,
+            "confusions": 25
+          },
+          "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
+          "lost_V": 0,
+          "lost_F": 0,
+          "unknown": 0,
+          "fewer_errors": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "protected": true,
+          "precision": true,
+          "success": false
+        },
+        "triage": {
+          "after": {
+            "N": {
+              "precision": 0.962603620683246,
+              "recall": 0.9856876403638993,
+              "f1": 0.9740088768524787,
+              "support": 26271,
+              "predicted": 26901
+            },
+            "S": {
+              "precision": 0.8710462287104623,
+              "recall": 0.5180897250361794,
+              "f1": 0.6497277676950998,
+              "support": 691,
+              "predicted": 411
+            },
+            "V": {
+              "precision": 0.9297365119196989,
+              "recall": 0.9724409448818898,
+              "f1": 0.9506093649775497,
+              "support": 762,
+              "predicted": 797
+            },
+            "F": {
+              "precision": 0.9,
+              "recall": 0.1267605633802817,
+              "f1": 0.2222222222222222,
+              "support": 71,
+              "predicted": 10
+            },
+            "V_to_F": 1,
+            "F_to_V": 24,
+            "confusions": 25
+          },
+          "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
+          "lost_V": 0,
+          "lost_F": 0,
+          "unknown": 0,
+          "fewer_errors": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "protected": true,
+          "precision": true,
+          "success": false
+        },
+        "agreement": {
+          "after": {
+            "N": {
+              "precision": 0.962603620683246,
+              "recall": 0.9856876403638993,
+              "f1": 0.9740088768524787,
+              "support": 26271,
+              "predicted": 26901
+            },
+            "S": {
+              "precision": 0.8710462287104623,
+              "recall": 0.5180897250361794,
+              "f1": 0.6497277676950998,
+              "support": 691,
+              "predicted": 411
+            },
+            "V": {
+              "precision": 0.9297365119196989,
+              "recall": 0.9724409448818898,
+              "f1": 0.9506093649775497,
+              "support": 762,
+              "predicted": 797
+            },
+            "F": {
+              "precision": 0.9,
+              "recall": 0.1267605633802817,
+              "f1": 0.2222222222222222,
+              "support": 71,
+              "predicted": 10
+            },
+            "V_to_F": 1,
+            "F_to_V": 24,
+            "confusions": 25
+          },
+          "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -3746,6 +5458,8 @@
             "confusions": 0
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -3796,6 +5510,8 @@
             "confusions": 0
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -3846,6 +5562,8 @@
             "confusions": 0
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -3896,6 +5614,8 @@
             "confusions": 0
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -3946,6 +5666,8 @@
             "confusions": 0
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -3996,6 +5718,8 @@
             "confusions": 0
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -4046,6 +5770,112 @@
             "confusions": 0
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
+          "lost_V": 0,
+          "lost_F": 0,
+          "unknown": 0,
+          "fewer_errors": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "protected": true,
+          "precision": true,
+          "success": false
+        },
+        "blind42": {
+          "after": {
+            "N": {
+              "precision": 0.9849380106862731,
+              "recall": 0.9906736526946108,
+              "f1": 0.9877975057653986,
+              "support": 66800,
+              "predicted": 67189
+            },
+            "S": {
+              "precision": 0.6614583333333334,
+              "recall": 0.7154929577464789,
+              "f1": 0.6874154262516915,
+              "support": 355,
+              "predicted": 384
+            },
+            "V": {
+              "precision": 0.3774124374553252,
+              "recall": 0.9530685920577617,
+              "f1": 0.5407066052227343,
+              "support": 554,
+              "predicted": 1399
+            },
+            "F": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 5,
+              "predicted": 2
+            },
+            "V_to_F": 0,
+            "F_to_V": 0,
+            "confusions": 0
+          },
+          "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
+          "lost_V": 0,
+          "lost_F": 0,
+          "unknown": 0,
+          "fewer_errors": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "protected": true,
+          "precision": true,
+          "success": false
+        },
+        "blind73": {
+          "after": {
+            "N": {
+              "precision": 0.9849380106862731,
+              "recall": 0.9906736526946108,
+              "f1": 0.9877975057653986,
+              "support": 66800,
+              "predicted": 67189
+            },
+            "S": {
+              "precision": 0.6614583333333334,
+              "recall": 0.7154929577464789,
+              "f1": 0.6874154262516915,
+              "support": 355,
+              "predicted": 384
+            },
+            "V": {
+              "precision": 0.3774124374553252,
+              "recall": 0.9530685920577617,
+              "f1": 0.5407066052227343,
+              "support": 554,
+              "predicted": 1399
+            },
+            "F": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 5,
+              "predicted": 2
+            },
+            "V_to_F": 0,
+            "F_to_V": 0,
+            "confusions": 0
+          },
+          "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -4096,6 +5926,8 @@
             "confusions": 0
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -4146,6 +5978,8 @@
             "confusions": 0
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -4196,6 +6030,8 @@
             "confusions": 0
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -4246,6 +6082,164 @@
             "confusions": 0
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
+          "lost_V": 0,
+          "lost_F": 0,
+          "unknown": 0,
+          "fewer_errors": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "protected": true,
+          "precision": true,
+          "success": false
+        },
+        "corroborated": {
+          "after": {
+            "N": {
+              "precision": 0.9849380106862731,
+              "recall": 0.9906736526946108,
+              "f1": 0.9877975057653986,
+              "support": 66800,
+              "predicted": 67189
+            },
+            "S": {
+              "precision": 0.6614583333333334,
+              "recall": 0.7154929577464789,
+              "f1": 0.6874154262516915,
+              "support": 355,
+              "predicted": 384
+            },
+            "V": {
+              "precision": 0.3774124374553252,
+              "recall": 0.9530685920577617,
+              "f1": 0.5407066052227343,
+              "support": 554,
+              "predicted": 1399
+            },
+            "F": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 5,
+              "predicted": 2
+            },
+            "V_to_F": 0,
+            "F_to_V": 0,
+            "confusions": 0
+          },
+          "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
+          "lost_V": 0,
+          "lost_F": 0,
+          "unknown": 0,
+          "fewer_errors": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "protected": true,
+          "precision": true,
+          "success": false
+        },
+        "triage": {
+          "after": {
+            "N": {
+              "precision": 0.9849380106862731,
+              "recall": 0.9906736526946108,
+              "f1": 0.9877975057653986,
+              "support": 66800,
+              "predicted": 67189
+            },
+            "S": {
+              "precision": 0.6614583333333334,
+              "recall": 0.7154929577464789,
+              "f1": 0.6874154262516915,
+              "support": 355,
+              "predicted": 384
+            },
+            "V": {
+              "precision": 0.3774124374553252,
+              "recall": 0.9530685920577617,
+              "f1": 0.5407066052227343,
+              "support": 554,
+              "predicted": 1399
+            },
+            "F": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 5,
+              "predicted": 2
+            },
+            "V_to_F": 0,
+            "F_to_V": 0,
+            "confusions": 0
+          },
+          "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
+          "lost_V": 0,
+          "lost_F": 0,
+          "unknown": 0,
+          "fewer_errors": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "protected": true,
+          "precision": true,
+          "success": false
+        },
+        "agreement": {
+          "after": {
+            "N": {
+              "precision": 0.9849380106862731,
+              "recall": 0.9906736526946108,
+              "f1": 0.9877975057653986,
+              "support": 66800,
+              "predicted": 67189
+            },
+            "S": {
+              "precision": 0.6614583333333334,
+              "recall": 0.7154929577464789,
+              "f1": 0.6874154262516915,
+              "support": 355,
+              "predicted": 384
+            },
+            "V": {
+              "precision": 0.3774124374553252,
+              "recall": 0.9530685920577617,
+              "f1": 0.5407066052227343,
+              "support": 554,
+              "predicted": 1399
+            },
+            "F": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 5,
+              "predicted": 2
+            },
+            "V_to_F": 0,
+            "F_to_V": 0,
+            "confusions": 0
+          },
+          "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -4310,7 +6304,9 @@
           "no_replay": 0.7333640745722074,
           "no_balance": 0.5918962401992591,
           "no_shape": 0.5939012252328705,
-          "ce_only": 0.7066321929875101
+          "ce_only": 0.7066321929875101,
+          "blind42": 0.5878908610077316,
+          "blind73": 0.5682760217094064
         },
         "auc": {
           "domain": 0.9647146211982345,
@@ -4320,7 +6316,9 @@
           "no_replay": 0.9754487419118052,
           "no_balance": 0.8508502158677264,
           "no_shape": 0.8143843454395308,
-          "ce_only": 0.9574520826612236
+          "ce_only": 0.9574520826612236,
+          "blind42": 0.8666327637084135,
+          "blind73": 0.8950793332508851
         }
       },
       "methods": {
@@ -4359,6 +6357,8 @@
             "confusions": 171
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -4409,6 +6409,8 @@
             "confusions": 171
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -4459,6 +6461,8 @@
             "confusions": 171
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -4509,6 +6513,8 @@
             "confusions": 172
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 1,
           "lost_F": 0,
           "unknown": 0,
@@ -4559,6 +6565,8 @@
             "confusions": 172
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 1,
           "lost_F": 0,
           "unknown": 0,
@@ -4609,6 +6617,8 @@
             "confusions": 171
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -4659,6 +6669,8 @@
             "confusions": 172
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 1,
           "lost_F": 0,
           "unknown": 0,
@@ -4673,6 +6685,110 @@
           "protected": false,
           "precision": false,
           "success": false
+        },
+        "blind42": {
+          "after": {
+            "N": {
+              "precision": 0.9984995172359803,
+              "recall": 0.9928127554131368,
+              "f1": 0.9956480162369977,
+              "support": 154162,
+              "predicted": 153284
+            },
+            "S": {
+              "precision": 0.5079872204472844,
+              "recall": 0.8390501319261213,
+              "f1": 0.6328358208955224,
+              "support": 379,
+              "predicted": 626
+            },
+            "V": {
+              "precision": 0.9670804699623143,
+              "recall": 0.9700911718923727,
+              "f1": 0.9685834813499112,
+              "support": 8994,
+              "predicted": 9022
+            },
+            "F": {
+              "precision": 0.5904255319148937,
+              "recall": 0.21305182341650672,
+              "f1": 0.3131170662905501,
+              "support": 521,
+              "predicted": 188
+            },
+            "V_to_F": 60,
+            "F_to_V": 112,
+            "confusions": 172
+          },
+          "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
+          "lost_V": 0,
+          "lost_F": 1,
+          "unknown": 0,
+          "fewer_errors": -1,
+          "beneficiaries": 0,
+          "hurt": 1,
+          "outside_largest": -1,
+          "interval": [
+            -3.0,
+            0.0
+          ],
+          "protected": false,
+          "precision": false,
+          "success": false
+        },
+        "blind73": {
+          "after": {
+            "N": {
+              "precision": 0.9984995172359803,
+              "recall": 0.9928127554131368,
+              "f1": 0.9956480162369977,
+              "support": 154162,
+              "predicted": 153284
+            },
+            "S": {
+              "precision": 0.5079872204472844,
+              "recall": 0.8390501319261213,
+              "f1": 0.6328358208955224,
+              "support": 379,
+              "predicted": 626
+            },
+            "V": {
+              "precision": 0.9671913101307914,
+              "recall": 0.9702023571269736,
+              "f1": 0.9686944937833037,
+              "support": 8994,
+              "predicted": 9022
+            },
+            "F": {
+              "precision": 0.5957446808510638,
+              "recall": 0.21497120921305182,
+              "f1": 0.3159379407616361,
+              "support": 521,
+              "predicted": 188
+            },
+            "V_to_F": 59,
+            "F_to_V": 111,
+            "confusions": 170
+          },
+          "corrected": 1,
+          "referred": 0,
+          "referred_V": 0,
+          "lost_V": 0,
+          "lost_F": 0,
+          "unknown": 0,
+          "fewer_errors": 1,
+          "beneficiaries": 1,
+          "hurt": 0,
+          "outside_largest": 0,
+          "interval": [
+            0.0,
+            3.0
+          ],
+          "protected": true,
+          "precision": true,
+          "success": true
         },
         "v_only": {
           "after": {
@@ -4709,6 +6825,8 @@
             "confusions": 171
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -4759,6 +6877,8 @@
             "confusions": 171
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -4809,6 +6929,8 @@
             "confusions": 171
           },
           "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -4859,6 +6981,8 @@
             "confusions": 170
           },
           "corrected": 1,
+          "referred": 0,
+          "referred_V": 0,
           "lost_V": 0,
           "lost_F": 0,
           "unknown": 0,
@@ -4873,6 +6997,162 @@
           "protected": true,
           "precision": true,
           "success": true
+        },
+        "corroborated": {
+          "after": {
+            "N": {
+              "precision": 0.9984995172359803,
+              "recall": 0.9928127554131368,
+              "f1": 0.9956480162369977,
+              "support": 154162,
+              "predicted": 153284
+            },
+            "S": {
+              "precision": 0.5079872204472844,
+              "recall": 0.8390501319261213,
+              "f1": 0.6328358208955224,
+              "support": 379,
+              "predicted": 626
+            },
+            "V": {
+              "precision": 0.9672949002217295,
+              "recall": 0.9700911718923727,
+              "f1": 0.9686910180970356,
+              "support": 8994,
+              "predicted": 9020
+            },
+            "F": {
+              "precision": 0.5947368421052631,
+              "recall": 0.21689059500959693,
+              "f1": 0.3178621659634318,
+              "support": 521,
+              "predicted": 190
+            },
+            "V_to_F": 60,
+            "F_to_V": 110,
+            "confusions": 170
+          },
+          "corrected": 1,
+          "referred": 0,
+          "referred_V": 0,
+          "lost_V": 0,
+          "lost_F": 0,
+          "unknown": 0,
+          "fewer_errors": 1,
+          "beneficiaries": 1,
+          "hurt": 0,
+          "outside_largest": 0,
+          "interval": [
+            0.0,
+            3.0
+          ],
+          "protected": true,
+          "precision": true,
+          "success": true
+        },
+        "triage": {
+          "after": {
+            "N": {
+              "precision": 0.9984995172359803,
+              "recall": 0.9928127554131368,
+              "f1": 0.9956480162369977,
+              "support": 154162,
+              "predicted": 153284
+            },
+            "S": {
+              "precision": 0.5079872204472844,
+              "recall": 0.8390501319261213,
+              "f1": 0.6328358208955224,
+              "support": 379,
+              "predicted": 626
+            },
+            "V": {
+              "precision": 0.9672949002217295,
+              "recall": 0.9700911718923727,
+              "f1": 0.9686910180970356,
+              "support": 8994,
+              "predicted": 9020
+            },
+            "F": {
+              "precision": 0.5947368421052631,
+              "recall": 0.21689059500959693,
+              "f1": 0.3178621659634318,
+              "support": 521,
+              "predicted": 190
+            },
+            "V_to_F": 60,
+            "F_to_V": 110,
+            "confusions": 170
+          },
+          "corrected": 1,
+          "referred": 0,
+          "referred_V": 0,
+          "lost_V": 0,
+          "lost_F": 0,
+          "unknown": 0,
+          "fewer_errors": 1,
+          "beneficiaries": 1,
+          "hurt": 0,
+          "outside_largest": 0,
+          "interval": [
+            0.0,
+            3.0
+          ],
+          "protected": true,
+          "precision": true,
+          "success": true
+        },
+        "agreement": {
+          "after": {
+            "N": {
+              "precision": 0.9984995172359803,
+              "recall": 0.9928127554131368,
+              "f1": 0.9956480162369977,
+              "support": 154162,
+              "predicted": 153284
+            },
+            "S": {
+              "precision": 0.5079872204472844,
+              "recall": 0.8390501319261213,
+              "f1": 0.6328358208955224,
+              "support": 379,
+              "predicted": 626
+            },
+            "V": {
+              "precision": 0.9671876732069615,
+              "recall": 0.9700911718923727,
+              "f1": 0.9686372467388288,
+              "support": 8994,
+              "predicted": 9021
+            },
+            "F": {
+              "precision": 0.5925925925925926,
+              "recall": 0.21497120921305182,
+              "f1": 0.3154929577464789,
+              "support": 521,
+              "predicted": 189
+            },
+            "V_to_F": 60,
+            "F_to_V": 111,
+            "confusions": 171
+          },
+          "corrected": 0,
+          "referred": 0,
+          "referred_V": 0,
+          "lost_V": 0,
+          "lost_F": 0,
+          "unknown": 0,
+          "fewer_errors": 0,
+          "beneficiaries": 0,
+          "hurt": 0,
+          "outside_largest": 0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "protected": true,
+          "precision": true,
+          "success": false
         }
       }
     }

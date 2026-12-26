@@ -67,7 +67,7 @@ def fit(a, y, g, mode, seed, steps=200):
     rng = np.random.default_rng(seed)
     torch.manual_seed(seed)
     w = torch.from_numpy(morphology(a))
-    x = design(a)
+    x = design(a, mode.startswith("blind"))
     mu = x.mean(0)
     sd = x.std(0).clip(min=0.02)
     x = torch.from_numpy(((x - mu) / sd).clip(-5, 5))
@@ -111,7 +111,7 @@ def fit(a, y, g, mode, seed, steps=200):
     )
     with torch.no_grad():
         z, logits = net(x[:512])
-    zz, s = forward(design(a[:512]), state)
+    zz, s = forward(design(a[:512], mode.startswith("blind")), state)
     np.testing.assert_allclose(z.numpy(), zz, atol=2e-6)
     np.testing.assert_allclose(logits.softmax(1).numpy(), s, atol=3e-6)
     return state, replayed
@@ -124,7 +124,7 @@ def train(mode, data):
     folds = read("ha-frozen")["folds"]
     if set(keys) != set(folds) or any(f[i] != folds[k] for i, k in enumerate(patients)):
         raise ValueError("Fold drift")
-    seed = 73 if mode == "replicate" else 42
+    seed = 73 if mode in ("replicate", "blind73") else 42
     oof = np.empty((len(y), 3))
     emb = np.empty((len(y), 24), np.float32)
     logs = []
@@ -143,7 +143,7 @@ def train(mode, data):
         )
         if part is None:
             break
-        emb[test], oof[test] = forward(design(a[test]), state)
+        emb[test], oof[test] = forward(design(a[test], mode.startswith("blind")), state)
         print(mode, part, flush=True)
     fv = y != 0
     ap = average_precision_score(y[fv] == 2, oof[fv, 2] / oof[fv, 1:].sum(1))

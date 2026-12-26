@@ -4,7 +4,7 @@ import hashlib
 import numpy as np
 from scipy.special import softmax
 
-MODES = ("full", "replicate", "no_replay", "no_balance", "no_shape", "ce_only")
+MODES = ("full", "replicate", "no_replay", "no_balance", "no_shape", "ce_only", "blind42", "blind73")
 
 
 def unit(x):
@@ -19,10 +19,11 @@ def morphology(a):
     return unit(q - q.mean(axis=2, keepdims=True))
 
 
-def design(a):
+def design(a, blind=False):
     w = morphology(a)
+    start = 29 if blind else 0
     return np.column_stack(
-        [a[:, :179], w.reshape(len(a), 64), np.diff(w, axis=2).reshape(len(a), 62)]
+        [a[:, start:179], w.reshape(len(a), 64), np.diff(w, axis=2).reshape(len(a), 62)]
     ).astype(np.float32)
 
 
@@ -60,7 +61,11 @@ def score(inputs, p, valid, ranks, base, models):
     if not len(ids):
         return ids, np.empty((0, 3 + 2 * len(MODES))), np.empty((0, len(MODES)))
     x = design(a)
-    encoded = [forward(x, model) for model in models]
+    blind = design(a, True)
+    encoded = [
+        forward(blind if name.startswith("blind") else x, model)
+        for name, model in zip(MODES, models, strict=True)
+    ]
     ev = evidence(a, p[ids], encoded)
     rel = np.column_stack([s[:, 2] / s[:, 1:].sum(1) for _, s in encoded])
     keep = np.isin(p[ids], [2, 3]) & (p[ids] == base[ids])
@@ -100,7 +105,18 @@ def eligible(a, rule):
     )
 
 
-VARIANTS = ("paired", *MODES, "v_only", "f_only", "strict", "loose")
+VARIANTS = (
+    "paired",
+    *MODES,
+    "v_only",
+    "f_only",
+    "strict",
+    "loose",
+    "corroborated",
+    "triage",
+    "agreement",
+    "sparse",
+)
 
 
 def decide(ids, p, ev, cfg, variant="paired"):
@@ -114,6 +130,13 @@ def decide(ids, p, ev, cfg, variant="paired"):
         or not np.isin(p, [2, 3]).all()
     ):
         raise ValueError("Invalid metric evidence")
+    # Complement the existing domain review, which requires at least five
+    # parent F anchors. Avoid overriding recurrent V/F clusters.
+    sparse = variant == "sparse"
+    if sparse and not 1 <= np.count_nonzero(p == 3) <= cfg["cap"]:
+        return {}
+    if sparse:
+        variant = "triage"
     if variant in MODES:
         offset = 3 + 2 * MODES.index(variant)
         stats = ev[:, offset : offset + 2]
@@ -131,7 +154,23 @@ def decide(ids, p, ev, cfg, variant="paired"):
             )
         elif variant == "loose":
             rule = [0.7, 0.5, 0.9, 0, 0.5] if target == 3 else [0.7, 0.5, 0.8, -2, 0.45]
-        keep = np.flatnonzero((p == source) & eligible(a, rule))
+        if variant in ("corroborated", "triage", "agreement"):
+            # Exploratory follow-up. Blind scores cannot use the upstream labels or ranks.
+            blind = np.minimum(ev[:, -4:-2], ev[:, -2:])
+            if target == 3:
+                # Require separation from V even if both embeddings agree.
+                allowed = eligible(a, [0.7, 0.6, 0.925, 0.05, 0.8]) & (a[:, 1] - a[:, 2] < 0.9)
+                if variant == "agreement":
+                    allowed &= blind[:, 0] >= 0.5
+            else:
+                morphology = (a[:, 1] >= 0.9) & (a[:, 2] >= 0.2) & (a[:, 0] >= 0.45)
+                allowed = morphology & (blind[:, 0] >= 0.5) & (blind[:, 1] >= 0.75)
+                if variant == "triage":
+                    for j in np.flatnonzero((p == 3) & morphology & ~allowed)[: cfg["cap"]]:
+                        updates[int(ids[j])] = 6
+        else:
+            allowed = eligible(a, rule)
+        keep = np.flatnonzero((p == source) & allowed)
         order = np.lexsort((ids[keep], -a[keep, 4], -a[keep, 3]))
         for i in keep[order[: cfg["cap"]]]:
             updates[int(ids[i])] = target
