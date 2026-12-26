@@ -1,0 +1,63 @@
+{
+  "primary": "recovery",
+  "rule": [
+    0.25,
+    0.2,
+    0.08
+  ],
+  "grid": [
+    [
+      0.1,
+      0.25,
+      0.5,
+      0.75,
+      0.9
+    ],
+    [
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4
+    ],
+    [
+      0.0,
+      0.05,
+      0.075,
+      0.08,
+      0.1,
+      0.15
+    ]
+  ],
+  "eligible": 110,
+  "variants": [
+    "full",
+    "replicate",
+    "uniform",
+    "single",
+    "unit",
+    "recovery",
+    "no_neighbors",
+    "no_residual",
+    "loose",
+    "strict",
+    "all_rates"
+  ],
+  "parent": "b8b4c2f8a1181b3823dc4254d888d2e276277e04cfb88798d4189e3df65b5946",
+  "checkpoints": {
+    "full": "49d1e26367e9e3f766d9819ca041cadda75fb2e4b2d1db769e6f893e7d8383e6",
+    "replicate": "923991c50d9325d2f75d984401dbdab0cc9906ff69b8c9f0b28e5ae08af10ac7",
+    "uniform": "e5c941c664e6cc9c6d4936808285bc25425ebcf50920143fe7a34a5c2f2a43e9",
+    "single": "d50892c97eef868c0d5167929cc28e6194cc73b30ec302394a6026b65f7b7a90",
+    "unit": "562d58a6510f75c1960edccff64c4931e6546fe1c8eae4f2c416ab50528dc784"
+  },
+  "cohorts": {
+    "mitdb": "335c22ad1a75c6184688e8eadf19692c68f8e6ffd8ab3a7783e3669c3fa44f3d",
+    "svdb": "e86c76a805351b871e1ca520ab4312da85c3d746b5aba9585ea231c95e433325",
+    "edb": "3b1cf17ee7b88f07c2611a5064a93d4b34b563bab9a421976bb81cb5354b3000",
+    "ltdb": "8452c1b93985affe0f5262730442c8fd5727b678ef65f63a46e0ab29e88d264d",
+    "ltafdb": "fe17ecd7c7942511a74c143c9c52f7de47a26e236fb2e3f978ad884bc790631e"
+  }
+}
