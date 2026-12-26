@@ -160,3 +160,14 @@ The patient audit and a full SVDB 873 review replay passed. All 249 tests
 passed with one Dash plugin warning. The locked environment passed 230 and
 skipped 19 optional tests. Ruff and deployed asset verification passed.
 Production remains unchanged.
+
+## Temporal context and calibration
+
+The [temporal review study](../research/temporal_review.md) adds a research-only
+`--temporal-review` flag. The first 40 newly evaluated records informed a
+revised confidence check. In a separate 16-record confirmation sample,
+the 33 F alarms remained unchanged. No F reference was available in these
+new arms. The historical replays preserved N, S and V under the revised rule.
+The patient audit and ST Change 327 CSV parity check passed. All 257 tests
+passed with one Dash plugin warning. The locked environment passed 237 and
+skipped 20 optional tests. Ruff and asset verification passed.

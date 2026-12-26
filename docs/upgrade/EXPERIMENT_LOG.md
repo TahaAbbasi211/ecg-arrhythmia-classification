@@ -121,3 +121,13 @@ against verified V examples corrected 24 false F in five Long-Term ECG patients.
 The final replay used 63 answers there versus 105 for the previous 15-review
 control. It recovered six F versus seven. These post hoc checks require validation
 on previously unused patients.
+
+## Temporal review of residual F calls
+
+[Study and replication](../research/temporal_review.md). Full sigmoid calibration
+compressed N scores and yielded no changes on 40 unused records. The revised
+F veto corrected 14 false F across six historical Long-Term ECG patients,
+with 11 corrections outside the largest contributor. It corrected another 13
+in European ST-T. The separate 16-record confirmation study showed no change
+in false alarms and no protected-class decline. These negative-control cohorts
+cannot establish F recall. Preserve the existing production model.
