@@ -40,6 +40,19 @@ def record(args, y, cm, bundle):
 def run(db, bundle):
     cfg = bundle[0]
     groups = leipzig(bundle, record) if db == "leipzig" else archive(db, bundle, record)
+    if db == "ltstdb":
+        # The previous conformal study did not include this archive.
+        baseline = {
+            arm: {k: row["reference"] for k, row in rows.items()} for arm, rows in groups.items()
+        }
+        (REPORT / "cp-ltstdb.json").write_text(
+            json.dumps(
+                dict(groups=baseline, frozen=digest(REPORT / "cp-frozen.json")),
+                separators=(",", ":"),
+                allow_nan=False,
+            )
+            + "\n"
+        )
     old = read("cp-" + db)["groups"]
     if groups.keys() != old.keys():
         raise ValueError("Unexpected arm")
@@ -67,7 +80,7 @@ if __name__ == "__main__":
     from scripts.tcp_study import load as temporal
 
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("sources", nargs="+", choices=DATABASES)
+    parser.add_argument("sources", nargs="+", choices=(*DATABASES, "ltstdb"))
     with threadpool_limits(1):
         bundle = (*load(), temporal()["models"]["full"], frozen()["primary"])
         for db in parser.parse_args().sources:

@@ -76,7 +76,7 @@ def calibration_inputs(scores, d, mu, scale, adaptive):
     logits = logit(np.clip(scores, 1e-5, 1 - 1e-5))[:, None]
     if not adaptive:
         return logits
-    profile = np.clip((d - mu) / scale, -2, 2)
+    profile = np.broadcast_to(np.clip((d - mu) / scale, -2, 2), (len(scores), len(mu)))
     return np.column_stack([logits, profile, profile * logits / 4])
 
 
@@ -127,7 +127,7 @@ def inference(x, p, valid, ranks, models, cfg):
     )
 
 
-VARIANTS = (*MODES, "locked_v", "rescue_only", "score_only")
+VARIANTS = (*MODES, "locked_v", "rescue_only", "score_only", "guarded")
 
 
 def qualifies(c, s, r, v, f, rule):
@@ -143,6 +143,7 @@ def changes(items, cfg, variant="full"):
         raise ValueError("Unknown selector")
     column = MODES.index(variant) if variant in MODES else 0
     queue = {}
+    support = sum(row[2] == 3 for row in items)
     for i, p, src, _, u, r, v, f, *scores in items:
         if (
             p not in (2, 3, 4, 6)
@@ -156,7 +157,16 @@ def changes(items, cfg, variant="full"):
         c = "veto" if src == 3 else "ventricular" if src == 2 else "rescue"
         if (variant == "locked_v" and src == 2) or (variant == "rescue_only" and src in (2, 3)):
             continue
-        if variant == "score_only":
+        if variant == "guarded" and src != 3:
+            # Revised after inspecting the original replays. Require separation
+            # from V templates and agreement across the three experts.
+            if support < 5 or u > 0.10:
+                continue
+            if src == 2:
+                keep = s >= 0.20 and r >= 0.80 and f >= 0.985 and f - v >= 0.15
+            else:
+                keep = s >= 0.15 and r >= 0.90 and f >= 0.95 and (f - v >= 0.05 or s >= 0.80)
+        elif variant == "score_only":
             keep = s <= 0.02 if src == 3 else s >= 0.6
         else:
             keep = qualifies(c, s, r, v, f, cfg["rules"][c])
