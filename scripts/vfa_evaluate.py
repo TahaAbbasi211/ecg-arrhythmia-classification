@@ -16,7 +16,7 @@ from scripts.vft_report import audit
 from src.datasets import spec
 from src.research import REPORT, RUN, save
 
-from src.vf_adapt import infer
+from src.vf_adapt import arbitrate, infer
 from src.vf_multirate import predict, recording
 
 
@@ -31,7 +31,7 @@ def load():
     return cfg, training["model"]
 
 
-def evaluate(db, models, bundle):
+def evaluate(db, models, bundle, exploratory=False):
     cfg, _ = bundle
     directory = RUN / "vfa-cache" / db
     index = json.loads((directory / "index.json").read_text())
@@ -49,8 +49,10 @@ def evaluate(db, models, bundle):
     fs = spec(db)["fs"]
     if fs != index["fs"] or fs != old["fs"] or (db == "mitdb" and set(keys) != set(protocols())):
         raise ValueError("Invalid cohort")
-    cms = {name: np.zeros((len(keys), 6, 6), int) for name in ("multirate", *cfg["variants"])}
-    changes = {k: np.zeros((2, 6), int) for k in cfg["variants"]}
+    prefix = "vfa-routing" if exploratory else "vfa"
+    names = ["routed", "arbitrated"] if exploratory else cfg["variants"]
+    cms = {name: np.zeros((len(keys), 6, 6), int) for name in ("multirate", *names)}
+    changes = {k: np.zeros((2, 6), int) for k in names}
     support = []
     for row in index["blocks"]:
         group = keys.index(row["group"])
@@ -76,6 +78,9 @@ def evaluate(db, models, bundle):
                     group=row["group"], eligible=len(ids), **{k: stats[k] for k in ("nv", "nf", "ready")}
                 )
             )
+            if exploratory:
+                route, adapt = arbitrate(base, prior["hybrid"], ids, stats, fs, cfg["rule"][2])
+                preds = dict(routed=route, arbitrated=adapt)
             y, missed = b["y"], b["missed"]
         cms["multirate"][group] += matrix(y, base, missed)
         for name, p in preds.items():
@@ -87,7 +92,7 @@ def evaluate(db, models, bundle):
     results = dict(
         keys=keys,
         fs=fs,
-        primary=cfg["primary"],
+        primary="arbitrated" if exploratory else cfg["primary"],
         reference=summary(before.sum(0)),
         reference_cm=before,
         support=support,
@@ -112,18 +117,22 @@ def evaluate(db, models, bundle):
             stats["F"]["f1"],
             flush=True,
         )
+    if exploratory:
+        results["versus_routed"] = vft_evaluate.paired(cms["routed"], cms["arbitrated"], keys)
     audit(results)
-    save(REPORT / f"vfa-{db}.json", results)
+    save(REPORT / f"{prefix}-{db}.json", results)
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("datasets", nargs="+")
+    parser.add_argument("--exploratory", action="store_true")
+    args = parser.parse_args()
     torch.set_num_threads(1)
     with threadpool_limits(1):
         bundle = load()
         models = vfr_evaluate.load()[1]
-        for db in parser.parse_args().datasets:
+        for db in args.datasets:
             if db not in bundle[0]["cohorts"]:
                 parser.error("Unknown cohort")
-            evaluate(db, models, bundle)
+            evaluate(db, models, bundle, args.exploratory)

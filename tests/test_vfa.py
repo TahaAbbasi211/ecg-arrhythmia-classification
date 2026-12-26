@@ -55,3 +55,17 @@ def test_protected_predictions_and_invalid_scores():
         np.testing.assert_array_equal(p[:3], labels[:3])
     with pytest.raises(ValueError):
         infer(*args, np.full(12, np.nan), 360, (cfg, model))
+
+
+def test_exploratory_routing_requires_opposing_evidence():
+    from src.vf_adapt import arbitrate
+
+    base = np.array([0, 1, 2, 2, 3, 3, 4])
+    hybrid = np.array([0, 1, 3, 3, 2, 2, 4])
+    ids = np.arange(2, 6)
+    stats = dict(local=np.array([-0.31, 0.4, 0.31, -0.5]), ready=True)
+    route, out = arbitrate(base, hybrid, ids, stats, 360, 0.3)
+    np.testing.assert_array_equal(route, hybrid)
+    np.testing.assert_array_equal(out, [0, 1, 2, 3, 3, 2, 4])
+    for result in arbitrate(base, hybrid, ids, stats, 128, 0.3):
+        np.testing.assert_array_equal(result, base)

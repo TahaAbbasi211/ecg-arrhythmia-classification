@@ -13,3 +13,8 @@ Only previous V calls can change to F in the primary rule. The normalized distan
 [Development](results/vfa-development.json) used 80 combinations of conditional, neural and margin thresholds. Require nonincreasing pair errors and nondecreasing V and F F1 both pooled and without patient 208. Maximize error reduction without 208 first, then pooled, then favor fewer changes and higher thresholds. The inherited mixture gate and thresholds used these development patients, so these results include selection bias. Eight recordings qualified. Errors fell from 413 to 403 overall and from 216 to 212 without 208.
 
 [Locked controls](results/vfa-frozen.json) replace the metric with unscaled inputs, replace local prototypes with global centers, omit distance checks, disable restoration, lift the sampling restriction or allow bidirectional corrections. The last control demotes F when the neural score is below 0.20 and local margin below 0.30. It performed better in development but risks additional lost F calls, the regression targeted on strict DS2. Keep the one-way rule primary. No control replaces the primary after replay.
+
+
+## Exploratory disagreement analysis
+
+After the primary replay showed one more error on strict DS2, test a separate rule based on the earlier rate-only comparison. Below 180 Hz retain the multi-resolution decisions. At higher rates default to the Transformer. When the two models disagree, keep the multi-resolution label if local prototypes support it by a margin greater than 0.30. Compare against both the multi-resolution baseline and the same rate routing without adaptation. This follow-up reuses the frozen metric, support sets and margin without a new threshold search. It is exploratory because the cohorts informed the design.

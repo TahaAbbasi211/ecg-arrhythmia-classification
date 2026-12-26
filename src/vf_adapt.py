@@ -157,3 +157,19 @@ def infer(beats, features, vf, previous, hybrid, moe, neural, fs, bundle):
         labels[ids] = p
         preds[key] = labels
     return preds, ids, stats
+
+
+def arbitrate(previous, hybrid, ids, stats, fs, margin):
+    """Exploratory high-rate routing. Override the Transformer only with strong local evidence."""
+    if fs < 180:
+        return previous.copy(), previous.copy()
+    routed = hybrid.copy()
+    local = stats["local"]
+    prefer_previous = ((previous[ids] == 3) & (local > margin)) | (
+        (previous[ids] == 2) & (local < -margin)
+    )
+    disputed = previous[ids] != hybrid[ids]
+    veto = ids[stats["ready"] & disputed & prefer_previous]
+    out = routed.copy()
+    out[veto] = previous[veto]
+    return routed, out
