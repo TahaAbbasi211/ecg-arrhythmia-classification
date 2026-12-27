@@ -130,19 +130,80 @@ def ask(data, initial, history, mode):
     return int(np.argmax(utility))
 
 
-def review(data, rule, mode, peaks, verified):
+# Exploratory follow-up after the initial replay. A similar beat still requires its own answer.
+FOLLOW = ("matched", "extended", "lean")
+
+
+def neighbours(data, base, wave):
+    result = {}
+    ids = np.flatnonzero(base == 0)
+    for seed in data["ids"]:
+        similarities = wave[ids] @ wave[seed]
+        use = np.flatnonzero((ids != seed) & (similarities >= 0.995))
+        best = use[np.argsort(-similarities[use], kind="stable")[:8]]
+        result[str(seed)] = ids[best].tolist()
+    return result
+
+
+def sequence(data, rule, mode, near):
+    """Yield global detection indices, updating the next request only after an answer."""
+    selector = "sensitive" if mode in FOLLOW else mode
+    initial = priority(data, rule, selector)
+    history = []
+    asked = set()
+    confirmed = []
+    extra = 0
+    limit = 8 if mode == "extended" else CAP
+    while len(asked) < limit:
+        if mode in FOLLOW and confirmed:
+            expand = (
+                (mode == "matched" and len(confirmed) >= 2)
+                or (mode == "extended" and len(history) >= 5)
+                or (mode == "lean" and len(history) >= 3)
+            )
+            if expand:
+                options = (i for seed in confirmed for i in near[str(seed)] if i not in asked)
+                candidate = next(options, None)
+                if candidate is not None and extra < (3 if mode == "extended" else 2):
+                    asked.add(candidate)
+                    answer = yield candidate
+                    extra += 1
+                    if answer != 3:
+                        break
+                    continue
+        if extra:
+            return
+        if mode == "lean" and len(history) >= 3:
+            return
+        j = ask(data, initial, history, selector)
+        if j is None:
+            return
+        idx = int(data["ids"][j])
+        if idx in asked:
+            raise ValueError("Duplicate query")
+        asked.add(idx)
+        answer = yield idx
+        history.append((j, answer))
+        if answer == 3:
+            confirmed.append(idx)
+
+
+def review(data, rule, mode, peaks, verified, near=None):
     """Replay a verified prefix. Unrequested or out-of-order labels are rejected."""
     if len(np.unique(peaks)) != len(peaks):
         raise ValueError("Ambiguous peak")
-    initial = priority(data, rule, mode)
-    history = []
+    if mode in FOLLOW and near is None:
+        raise ValueError("Missing neighbour lists")
+    stream = sequence(data, rule, mode, near)
+    pending = next(stream, None)
     accepted = set()
     for peak, label in verified:
-        j = ask(data, initial, history, mode)
-        if j is None or peak != peaks[data["ids"][j]] or label not in set("NSVFQX"):
+        if pending is None or peak != peaks[pending] or label not in set("NSVFQX"):
             raise ValueError("Expected the next requested peak and an NSVFQX label")
-        history.append((j, "NSVFQX".index(label)))
         if label == "F":
-            accepted.add(int(data["ids"][j]))
-    pending = ask(data, initial, history, mode)
-    return accepted, None if pending is None else int(data["ids"][pending])
+            accepted.add(pending)
+        try:
+            pending = stream.send("NSVFQX".index(label))
+        except StopIteration:
+            pending = None
+    return accepted, pending

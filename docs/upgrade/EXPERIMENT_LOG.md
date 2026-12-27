@@ -186,3 +186,14 @@ Truncation at the final annotations removed most unmatched detections
 without changing this finding. The alternative hard-label student also
 found one F. No automatic changes qualified. See the [five-cohort
 comparison](../research/residual_student.md) for costs and limitations.
+
+## Morphology changes, adaptive thresholds and disagreement
+
+Commit ff6fab2 fixed the primary and sensitive policies using grouped
+development scores. Active versus static found 5 versus 4 SVDB F in 282
+requests and 9 versus 10 on strict MIT-BIH in 77. Sensitive found four
+SVDB F with teacher scores below 0.50. Neither of the two new SLPDB hits
+met this cutoff. All 80 sensitive requests in the AF control were negative.
+After inspection we used confirmed F to request additional N neighbours.
+All three additional SVDB hits came from 873. The [report](../research/change_review.md)
+separates this exploratory result from the frozen comparison.

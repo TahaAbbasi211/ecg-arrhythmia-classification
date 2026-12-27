@@ -224,3 +224,15 @@ adaptive queue missed it. No production or automatic decisions changed.
 CSV confirmation on SVDB 806 and 875 changed only the requested N beat.
 Full tests passed 308 with one Dash warning. The locked suite passed 281
 and skipped 27 optional tests. Ruff, replay and release asset checks passed.
+
+## Sequential morphology and disagreement review
+
+Added [one-at-a-time review](../research/change_review.md) for one or two
+leads. The frozen sensitive selector found six F in 336 SVDB requests
+across five patients. One newly examined patient had reviewed F references.
+The same selector surfaced two of three missed F on this patient.
+The exploratory extension recovered three more SVDB F from one patient.
+These are simulated reviewer-assisted corrections. Automatic decisions
+remain unchanged. CSV replay passed on 873 and single-lead replay on slp61.
+Full tests passed 319 with one Dash warning. Locked tests passed 292 with
+27 optional skips. Ruff, report replay and deployment asset checks passed.
