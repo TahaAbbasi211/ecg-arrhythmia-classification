@@ -202,3 +202,14 @@ deferred two SVDB errors. No new automatic F detection was made in SVDB.
 The 56 additional negative controls showed no change. Keep the release
 model unchanged. Full tests passed 289 with one Dash warning. The locked
 suite passed 267 and skipped 22 optional tests. Ruff and asset checks passed.
+
+## Multiscale temporal F review
+
+Added the [patient-level Transformer study](../research/temporal_fusion.md),
+six checkpoints and optional CSV verification. The development guard found
+no automatic rule. The frozen queue located two SVDB F beats from different
+patients. An exploratory ordering located five across four patients with
+perfect confirmation. The single-scale control found the same five with
+fewer requests. Automatic decisions and release assets are unchanged.
+Full tests passed 297 with one Dash warning. The locked suite passed 272
+and skipped 25 optional tests. Ruff, report replay and asset checks passed.

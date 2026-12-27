@@ -162,3 +162,15 @@ No correct N, S, V or F call was lost by this revision. One-patient
 dependence and reuse of the inspected cohorts prevent a generalization
 claim. The [paired analysis](../research/metric_replay.md) separates
 conditional ranking, direct corrections and new review volume.
+
+## Patient-specific prototypes and class-balanced focal loss
+
+Commit bf01e43 froze six temporal encoders and the mixed queue before
+scoring 932,325 detections in SVDB, strict MIT-BIH DS2 and Long-Term ECG.
+The 0.90 confidence control produced four false F calls and one unscored Q.
+The frozen queue surfaced 2, 6 and 7 true F respectively for confirmation.
+The exploratory backlog plus full model surfaced 5, 9 and 6. These are
+review opportunities with perfect simulated verification. Automated
+recall did not improve. CSV checks reproduced the V-to-F confirmation on
+SVDB 803 and N-to-F confirmation on 875 without modifying other decisions.
+See the [study and ablations](../research/temporal_fusion.md).

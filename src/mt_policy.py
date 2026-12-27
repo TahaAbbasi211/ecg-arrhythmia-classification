@@ -44,3 +44,24 @@ def choose(base, s, z, cfg):
     auto = np.flatnonzero(candidates & eligible(z, all_scores[:, 0], cfg["rule"]))
     result["automatic"] = auto[np.argsort(-all_scores[auto, 0], kind="stable")[: cfg["cap"]]]
     return result
+
+
+def backlog(queues, model="full"):
+    """Post hoc comparison. Preserve earlier referrals in time order, then fill open slots."""
+    ordered = dict.fromkeys([*queues["chronological"], *queues[model]])
+    return np.array(list(ordered)[:BUDGET], dtype=int)
+
+
+def confirmed(peaks, queue, verified):
+    """Restrict manual F corrections to unique peaks from this recording's queue."""
+    allowed = {int(peaks[i]): int(i) for i in queue}
+    if len(allowed) != len(queue):
+        raise ValueError("Ambiguous peak")
+    changes = set()
+    for peak, label in verified:
+        if peak not in allowed or label not in set("NSVFQX"):
+            raise ValueError("Expected distinct queried peaks and NSVFQX labels")
+        i = allowed.pop(peak)
+        if label == "F":
+            changes.add(i)
+    return changes

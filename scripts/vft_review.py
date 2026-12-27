@@ -41,7 +41,12 @@ def compare(
     conformal_cap=False,
     domain_review=False,
     metric_review=False,
+    temporal_fusion=None,
+    fusion_verified=(),
 ):
+    metric_review = metric_review or temporal_fusion is not None
+    if fusion_verified and temporal_fusion is None:
+        raise ValueError("A temporal queue is required for verification")
     domain_review = domain_review or metric_review
     if domain_review and conformal_cap:
         raise ValueError("Domain review requires the uncapped comparator")
@@ -77,6 +82,8 @@ def compare(
     out = analyze_portable(signal, fs, load_model())
     peaks = out["peaks"]
     if not len(peaks):
+        if fusion_verified:
+            raise ValueError("No matching peaks")
         return []
     b = out["signal"][peaks[:, None] + np.arange(-90, 110)].astype("float32")
     x = out["features"].astype("float32")
@@ -321,9 +328,32 @@ def compare(
             delta = metric_decide(selected, base[selected], ev, cfg, "sparse")
             confidence = dict(zip(selected, relative[:, :2].mean(1).tolist(), strict=True))
             names = {2: "V", 3: "F", 6: "REVIEW"}
-            return [
+            metric_rows = [
                 r + (confidence.get(i), int(delta.get(i) == 6), names[delta[i]] if i in delta else r[-1])
                 for i, r in enumerate(domain_rows)
+            ]
+            if temporal_fusion is None:
+                return metric_rows
+            from scripts.mt_study import load as load_mt, infer as infer_mt
+            from src.mt_policy import MODES, backlog, choose, confirmed, scores as mt_scores
+
+            for i, label in delta.items():
+                base[i] = label
+            mt_cfg, models = load_mt()
+            raw, proto = infer_mt(b, x, models)
+            queues = choose(base, raw, proto, mt_cfg)
+            if temporal_fusion in ("backlog", "backlog-single"):
+                mode = "single" if temporal_fusion == "backlog-single" else "full"
+                queue, ranking = backlog(queues, mode), raw[:, MODES.index(mode)]
+            elif temporal_fusion == "mixed":
+                queue, ranking = queues["mixed"], mt_scores(raw)[:, 0]
+            else:
+                raise ValueError("Unknown temporal queue")
+            order = {i: rank for rank, i in enumerate(queue, 1)}
+            accepted = confirmed(peaks, queue, fusion_verified)
+            return [
+                r + (float(ranking[i]), order.get(i), "F" if i in accepted else r[-1])
+                for i, r in enumerate(metric_rows)
             ]
         return output
     if few_shot is None:
@@ -501,7 +531,27 @@ if __name__ == "__main__":
         action="store_true",
         help="Append experimental contrastive F/V decisions for sparse F calls",
     )
+    parser.add_argument(
+        "--temporal-fusion",
+        choices=("mixed", "backlog", "backlog-single"),
+        nargs="?",
+        const="mixed",
+        help="Append a five-peak queue. Backlog is a post hoc experiment.",
+    )
+    parser.add_argument(
+        "--fusion-verified", type=Path, help="CSV with peak_360hz,label for queried beats"
+    )
     args = parser.parse_args()
+    fusion_verified = []
+    if args.fusion_verified:
+        if not args.temporal_fusion:
+            parser.error("--fusion-verified requires --temporal-fusion")
+        with args.fusion_verified.open(encoding="utf-8-sig", newline="") as stream:
+            reader = csv.DictReader(stream)
+            if reader.fieldnames != ["peak_360hz", "label"]:
+                parser.error("Expected peak_360hz,label columns")
+            fusion_verified = [(int(r["peak_360hz"]), r["label"]) for r in reader]
+    args.metric_review = args.metric_review or args.temporal_fusion is not None
     args.domain_review = args.domain_review or args.metric_review
     if args.domain_review and args.conformal_cap:
         parser.error("--domain-review cannot be combined with --conformal-cap")
@@ -604,6 +654,8 @@ if __name__ == "__main__":
         headers.extend(["domain_F_score", "expert_F_std", "domain_decision"])
     if args.metric_review:
         headers.extend(["metric_F_rank", "metric_refer", "metric_decision"])
+    if args.temporal_fusion:
+        headers.extend(["fusion_F_score", "fusion_queue_position", "fusion_decision"])
     few_shot = None
     if args.few_shot:
         from scripts.shot_study import load as load_shots
@@ -646,6 +698,8 @@ if __name__ == "__main__":
         conformal_cap=args.conformal_cap,
         domain_review=args.domain_review,
         metric_review=args.metric_review,
+        temporal_fusion=args.temporal_fusion,
+        fusion_verified=fusion_verified,
     )
     with args.output.open("x", encoding="utf-8", newline="") as stream:
         writer = csv.writer(stream)
@@ -679,8 +733,8 @@ if __name__ == "__main__":
         print(sum(r[dom] != r[prev] for r in rows), "changes from conformal review. Exploratory only.")
     if args.metric_review:
         print(
-            sum(r[-1] != r[dom] for r in rows),
+            sum(r[headers.index("metric_decision")] != r[dom] for r in rows),
             "metric changes including",
-            sum(r[-2] for r in rows),
+            sum(r[headers.index("metric_refer")] for r in rows),
             "referrals.",
         )
