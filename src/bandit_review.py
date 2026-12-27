@@ -8,6 +8,9 @@ CAP = 12
 MODES = ("bandit", "frugal", "wide", "greedy", "fixed", "no_update", "no_fairness", "unweighted")
 
 
+EXPLORATORY = ("reserve", "economy", "no_probe", "no_reservation")
+
+
 def features(g):
     """Fixed node features. No patient ID, database identifier or answer is a predictor."""
     _, w = transition(g)
@@ -43,9 +46,27 @@ def update(inv, theta, x, reward):
     return inv - np.outer(v, v) / denom, theta + v * (reward - x @ theta) / denom
 
 
+def reserve(g, history):
+    """Probe consensus when two ordinary negative replies already covered both parent classes."""
+    if (
+        len(history) != 2
+        or set(history.values()) != {0, 2}
+        or any(g["base"][i] != y for i, y in history.items())
+    ):
+        return None
+    t, p, d, _ = g["scores"].T
+    eligible = g["seed"] & np.isin(g["base"], [0, 2]) & (t >= 0.2)
+    eligible[list(history)] = False
+    pool = np.flatnonzero(eligible)
+    if not len(pool):
+        return None
+    support = p[pool] - 0.5 * d[pool]
+    return int(pool[np.argmax(support)])
+
+
 def offers(g, cfg, mode="bandit"):
     """Yield (local node, scheduling priority). Only advance experts on observed answers."""
-    if mode not in MODES:
+    if mode not in (*MODES, *EXPLORATORY):
         raise ValueError("Invalid bandit mode")
     if not len(g["ids"]):
         return
@@ -104,12 +125,52 @@ def offers(g, cfg, mode="bandit"):
         if mode == "fixed":
             explore = alpha
         utility = bias + value + explore * width
-        if n >= 2 and not hits and not deferred and not conflict and (t[ids] + d[ids]).max() < penalty:
-            return
         j = int(np.argmax(utility))
-        i = int(ids[j])
-        priority = float(value[j] + explore * width[j] + 0.5 * hits / (1 + n) + 0.1 * t[i])
-        if mode != "no_fairness":
+        alternative = None
+        if mode in EXPLORATORY:
+            unknown = any(y == 4 for y in history.values())
+            repeated = len(set(history.values())) == 1
+            if not hits and n >= 3 and (long or not (conflict or unknown)):
+                return
+            if not hits and n == 2 and not (deferred or conflict or unknown):
+                alternative = reserve(g, history)
+                if alternative is not None and g["scores"][alternative, 1] - 0.5 * d[alternative] < (
+                    0.75 if mode == "economy" else 0.55
+                ):
+                    return
+                if alternative is None and (
+                    not repeated
+                    or not any(
+                        g["base"][i] in (0, 2) and g["base"][i] != next(iter(history.values()))
+                        for i in ids
+                    )
+                ):
+                    return
+                if mode == "no_probe":
+                    alternative = None
+            if n == 2 and not hits and not long and not unknown:
+                # Favor the pending Coverage check after two negatives.
+                if current[0] is not None:
+                    j = int(np.flatnonzero(ids == current[0])[0])
+            if not hits and n >= 3 and conflict and current[0] is not None:
+                j = int(np.flatnonzero(ids == current[0])[0])
+        elif n >= 2 and not hits and not deferred and not conflict and (t[ids] + d[ids]).max() < penalty:
+            return
+        i = int(ids[j]) if alternative is None else alternative
+        confidence = value[j] + explore * width[j]
+        if alternative is not None:
+            confidence = x[i] @ theta + explore * np.sqrt(max(0, x[i] @ inv @ x[i]))
+        priority = float(confidence + 0.5 * hits / (1 + n) + 0.1 * t[i])
+        if mode in EXPLORATORY:
+            if mode != "no_reservation":
+                if n == 2:
+                    priority += 2
+                elif not hits and (conflict or (unknown and n == 3)):
+                    priority += 1
+            if hits:
+                priority += 0.35 * hits / n
+            priority += 0.08 * (hits == 0) - 0.02 * n
+        elif mode != "no_fairness":
             priority += 0.18 * (hits == 0) - 0.055 * n
         answer = yield i, priority
         if answer not in range(6):

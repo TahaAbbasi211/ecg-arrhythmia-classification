@@ -259,3 +259,15 @@ goals externally. The default and automatic classifier remain unchanged.
 Replayed Outreach on two-lead 873 and single-lead slp61. Full tests
 passed 344 with one Dash warning. Locked tests passed 317 with 27 optional
 skips. Ruff, report replay and deployment asset checks passed.
+
+## Shared-budget contextual bandits
+
+Added [patient-local online review](../research/bandit_review.md) and
+a separate CSV command for multiple patients. The exploratory Economy
+policy retained 26 Long-Term ECG hits in 48 requests. At 47 requests
+each, European ST-T and Leipzig maintained 15 hits each and reached
+one more patient each than graph coverage. Independent confirmation is
+still needed. The two-patient smoke test completed six queries with three
+verified corrections. Full tests passed 358 with one Dash warning. Locked
+tests passed 331 with 27 optional skips. Ruff, report replay and deployment
+asset verification passed. Existing defaults remain unchanged.

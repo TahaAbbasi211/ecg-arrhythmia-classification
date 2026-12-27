@@ -223,3 +223,17 @@ European and Leipzig patients, Outreach gained five hits for five more
 requests but reached three fewer patients. The [paired analysis](../research/diverse_review.md)
 documents the negative primary result, reuse of earlier cohorts and
 component controls. No deployment change qualified.
+
+## Contextual bandits and shared review limits
+
+Commit 529a376 fixed the patient-balanced ridge prior, adaptive exploration
+and allocation policy before replay. With 534 requests the primary policy
+recovered 78 F across 26 patients or records. Eight records received no
+queries without access controls. All 149 received at least two with the
+primary policy. After error inspection Economy recovered 84 F across
+30 records in 499 requests. The mixed reference recovered 80 across 28
+in 534. The 35 saved requests came from SVDB and AF controls. The new
+Leipzig recovery depended on allocation at a common cohort budget.
+The [full comparison](../research/bandit_review.md) includes equal-length
+prefixes and reruns with one patient omitted. No new patients or automatic
+classification changes.
