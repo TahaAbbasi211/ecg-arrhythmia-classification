@@ -312,3 +312,15 @@ Twenty-eight unused LTAFDB prefixes provided negative controls with
 no reference F. Only one earlier record passed the strict joint test
 against both references. See [the full report](../research/safe_improvement.md)
 for support exclusions, per-record estimates and the failed release test.
+
+## Two-lead adaptive peak validation
+
+Commit e7a59f5 fixed the periodic artifact rule on 16 AF prefixes.
+The primary replay removed 5,352 unmatched V on 28 evaluation prefixes
+and 5,963 on 28 other one-hour recordings. Only two removals were
+within two seconds of any reference. None were matched and N, S and F
+calls stayed identical. A supplemental classifier frozen in d20527b lost
+two correct V in SVDB. An exploratory persistence check avoided those
+losses but all its incremental exclusions came from one recording.
+See [peak validation](../research/peak_validation.md) for annotation
+coverage, intervals, controls and reproducible commands.

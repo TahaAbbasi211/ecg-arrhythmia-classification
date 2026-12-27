@@ -335,3 +335,13 @@ The [study](../research/safe_improvement.md) failed the joint acceptance
 criterion. The candidate remains offline and production is unchanged.
 All 470 tests passed with one Dash warning. The locked environment
 passed 443 tests with 27 skips. Ruff and asset verification passed.
+
+## Peak validation during AF artifact periods
+
+Added an offline [two-lead peak audit](../research/peak_validation.md)
+with adaptive timing, channel quality estimates and periodic artifact
+detection. Tested 72 AF identifiers, strict DS2 and SVDB. Verified CSV
+outputs for 2,877 detections in record 74 and 8,128 in 114. The production
+pipeline and review queues remain unchanged. All 480 tests passed with
+one Dash warning. The locked environment passed 453 tests with 27 skips.
+Ruff and deployment asset verification passed.
