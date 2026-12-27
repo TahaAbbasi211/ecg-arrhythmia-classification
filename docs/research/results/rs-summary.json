@@ -1,0 +1,7286 @@
+{
+  "svdb": {
+    "patients": 78,
+    "events": 188349,
+    "normal": 166610,
+    "hidden": 18,
+    "positive": 3,
+    "before": {
+      "N": {
+        "precision": 0.9607926712131399,
+        "recall": 0.9858690764388102,
+        "f1": 0.9731693598650107,
+        "support": 162339,
+        "predicted": 166576
+      },
+      "S": {
+        "precision": 0.743844320889595,
+        "recall": 0.4606492867683227,
+        "f1": 0.568955042527339,
+        "support": 12198,
+        "predicted": 7554
+      },
+      "V": {
+        "precision": 0.8437013189323918,
+        "recall": 0.8170572261892789,
+        "f1": 0.8301655426118946,
+        "support": 9943,
+        "predicted": 9629
+      },
+      "F": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 23,
+        "predicted": 15
+      },
+      "V_to_F": 6,
+      "F_to_V": 3,
+      "confusions": 9
+    },
+    "automatic": {
+      "automatic": {
+        "after": {
+          "N": {
+            "precision": 0.9607926712131399,
+            "recall": 0.9858690764388102,
+            "f1": 0.9731693598650107,
+            "support": 162339,
+            "predicted": 166576
+          },
+          "S": {
+            "precision": 0.743844320889595,
+            "recall": 0.4606492867683227,
+            "f1": 0.568955042527339,
+            "support": 12198,
+            "predicted": 7554
+          },
+          "V": {
+            "precision": 0.8437013189323918,
+            "recall": 0.8170572261892789,
+            "f1": 0.8301655426118946,
+            "support": 9943,
+            "predicted": 9629
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 23,
+            "predicted": 15
+          },
+          "V_to_F": 6,
+          "F_to_V": 3,
+          "confusions": 9
+        },
+        "selected": 0,
+        "unknown": 0,
+        "correct": 0,
+        "from_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": null,
+        "patients": 0,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true
+      },
+      "confidence_only": {
+        "after": {
+          "N": {
+            "precision": 0.9607922004634577,
+            "recall": 0.9858567565403261,
+            "f1": 0.9731631160823683,
+            "support": 162339,
+            "predicted": 166574
+          },
+          "S": {
+            "precision": 0.743844320889595,
+            "recall": 0.4606492867683227,
+            "f1": 0.568955042527339,
+            "support": 12198,
+            "predicted": 7554
+          },
+          "V": {
+            "precision": 0.8437013189323918,
+            "recall": 0.8170572261892789,
+            "f1": 0.8301655426118946,
+            "support": 9943,
+            "predicted": 9629
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 23,
+            "predicted": 17
+          },
+          "V_to_F": 6,
+          "F_to_V": 3,
+          "confusions": 9
+        },
+        "selected": 3,
+        "unknown": 1,
+        "correct": 0,
+        "from_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.0,
+        "patients": 0,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "added_fp": 2,
+        "protected": false,
+        "precision_preserved": true
+      }
+    },
+    "perfect_confirmation": {
+      "combined_fixed": {
+        "after": {
+          "N": {
+            "precision": 0.9607984391415278,
+            "recall": 0.9858690764388102,
+            "f1": 0.9731723185999988,
+            "support": 162339,
+            "predicted": 166575
+          },
+          "S": {
+            "precision": 0.743844320889595,
+            "recall": 0.4606492867683227,
+            "f1": 0.568955042527339,
+            "support": 12198,
+            "predicted": 7554
+          },
+          "V": {
+            "precision": 0.8437013189323918,
+            "recall": 0.8170572261892789,
+            "f1": 0.8301655426118946,
+            "support": 9943,
+            "predicted": 9629
+          },
+          "F": {
+            "precision": 0.0625,
+            "recall": 0.043478260869565216,
+            "f1": 0.05128205128205128,
+            "support": 23,
+            "predicted": 16
+          },
+          "V_to_F": 6,
+          "F_to_V": 3,
+          "confusions": 9
+        },
+        "selected": 234,
+        "unknown": 2,
+        "correct": 1,
+        "from_class": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.004273504273504274,
+        "patients": 1,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          3.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          0,
+          0,
+          78,
+          0,
+          0
+        ],
+        "saved_vs_three": 0
+      },
+      "combined": {
+        "after": {
+          "N": {
+            "precision": 0.9607926712131399,
+            "recall": 0.9858690764388102,
+            "f1": 0.9731693598650107,
+            "support": 162339,
+            "predicted": 166576
+          },
+          "S": {
+            "precision": 0.743844320889595,
+            "recall": 0.4606492867683227,
+            "f1": 0.568955042527339,
+            "support": 12198,
+            "predicted": 7554
+          },
+          "V": {
+            "precision": 0.8437013189323918,
+            "recall": 0.8170572261892789,
+            "f1": 0.8301655426118946,
+            "support": 9943,
+            "predicted": 9629
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 23,
+            "predicted": 15
+          },
+          "V_to_F": 6,
+          "F_to_V": 3,
+          "confusions": 9
+        },
+        "selected": 88,
+        "unknown": 2,
+        "correct": 0,
+        "from_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.0,
+        "patients": 0,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          22,
+          35,
+          10,
+          11,
+          0,
+          0
+        ],
+        "saved_vs_three": 146
+      },
+      "teacher_fixed": {
+        "after": {
+          "N": {
+            "precision": 0.9608042071391694,
+            "recall": 0.9858690764388102,
+            "f1": 0.9731752773529778,
+            "support": 162339,
+            "predicted": 166574
+          },
+          "S": {
+            "precision": 0.743844320889595,
+            "recall": 0.4606492867683227,
+            "f1": 0.568955042527339,
+            "support": 12198,
+            "predicted": 7554
+          },
+          "V": {
+            "precision": 0.8437013189323918,
+            "recall": 0.8170572261892789,
+            "f1": 0.8301655426118946,
+            "support": 9943,
+            "predicted": 9629
+          },
+          "F": {
+            "precision": 0.11764705882352941,
+            "recall": 0.08695652173913043,
+            "f1": 0.1,
+            "support": 23,
+            "predicted": 17
+          },
+          "V_to_F": 6,
+          "F_to_V": 3,
+          "confusions": 9
+        },
+        "selected": 234,
+        "unknown": 2,
+        "correct": 2,
+        "from_class": [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.008547008547008548,
+        "patients": 2,
+        "outside_largest": 1,
+        "interval": [
+          0.0,
+          5.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          0,
+          0,
+          78,
+          0,
+          0
+        ],
+        "saved_vs_three": 0
+      },
+      "teacher": {
+        "after": {
+          "N": {
+            "precision": 0.9607926712131399,
+            "recall": 0.9858690764388102,
+            "f1": 0.9731693598650107,
+            "support": 162339,
+            "predicted": 166576
+          },
+          "S": {
+            "precision": 0.743844320889595,
+            "recall": 0.4606492867683227,
+            "f1": 0.568955042527339,
+            "support": 12198,
+            "predicted": 7554
+          },
+          "V": {
+            "precision": 0.8437013189323918,
+            "recall": 0.8170572261892789,
+            "f1": 0.8301655426118946,
+            "support": 9943,
+            "predicted": 9629
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 23,
+            "predicted": 15
+          },
+          "V_to_F": 6,
+          "F_to_V": 3,
+          "confusions": 9
+        },
+        "selected": 97,
+        "unknown": 1,
+        "correct": 0,
+        "from_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.0,
+        "patients": 0,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          26,
+          24,
+          11,
+          17,
+          0,
+          0
+        ],
+        "saved_vs_three": 137
+      },
+      "distilled_fixed": {
+        "after": {
+          "N": {
+            "precision": 0.9607984391415278,
+            "recall": 0.9858690764388102,
+            "f1": 0.9731723185999988,
+            "support": 162339,
+            "predicted": 166575
+          },
+          "S": {
+            "precision": 0.743844320889595,
+            "recall": 0.4606492867683227,
+            "f1": 0.568955042527339,
+            "support": 12198,
+            "predicted": 7554
+          },
+          "V": {
+            "precision": 0.8437013189323918,
+            "recall": 0.8170572261892789,
+            "f1": 0.8301655426118946,
+            "support": 9943,
+            "predicted": 9629
+          },
+          "F": {
+            "precision": 0.0625,
+            "recall": 0.043478260869565216,
+            "f1": 0.05128205128205128,
+            "support": 23,
+            "predicted": 16
+          },
+          "V_to_F": 6,
+          "F_to_V": 3,
+          "confusions": 9
+        },
+        "selected": 234,
+        "unknown": 2,
+        "correct": 1,
+        "from_class": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.004273504273504274,
+        "patients": 1,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          3.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          0,
+          0,
+          78,
+          0,
+          0
+        ],
+        "saved_vs_three": 0
+      },
+      "distilled": {
+        "after": {
+          "N": {
+            "precision": 0.9607926712131399,
+            "recall": 0.9858690764388102,
+            "f1": 0.9731693598650107,
+            "support": 162339,
+            "predicted": 166576
+          },
+          "S": {
+            "precision": 0.743844320889595,
+            "recall": 0.4606492867683227,
+            "f1": 0.568955042527339,
+            "support": 12198,
+            "predicted": 7554
+          },
+          "V": {
+            "precision": 0.8437013189323918,
+            "recall": 0.8170572261892789,
+            "f1": 0.8301655426118946,
+            "support": 9943,
+            "predicted": 9629
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 23,
+            "predicted": 15
+          },
+          "V_to_F": 6,
+          "F_to_V": 3,
+          "confusions": 9
+        },
+        "selected": 126,
+        "unknown": 2,
+        "correct": 0,
+        "from_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.0,
+        "patients": 0,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          21,
+          14,
+          17,
+          26,
+          0,
+          0
+        ],
+        "saved_vs_three": 108
+      },
+      "hard_fixed": {
+        "after": {
+          "N": {
+            "precision": 0.9607984391415278,
+            "recall": 0.9858690764388102,
+            "f1": 0.9731723185999988,
+            "support": 162339,
+            "predicted": 166575
+          },
+          "S": {
+            "precision": 0.743844320889595,
+            "recall": 0.4606492867683227,
+            "f1": 0.568955042527339,
+            "support": 12198,
+            "predicted": 7554
+          },
+          "V": {
+            "precision": 0.8437013189323918,
+            "recall": 0.8170572261892789,
+            "f1": 0.8301655426118946,
+            "support": 9943,
+            "predicted": 9629
+          },
+          "F": {
+            "precision": 0.0625,
+            "recall": 0.043478260869565216,
+            "f1": 0.05128205128205128,
+            "support": 23,
+            "predicted": 16
+          },
+          "V_to_F": 6,
+          "F_to_V": 3,
+          "confusions": 9
+        },
+        "selected": 234,
+        "unknown": 2,
+        "correct": 1,
+        "from_class": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.004273504273504274,
+        "patients": 1,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          3.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          0,
+          0,
+          78,
+          0,
+          0
+        ],
+        "saved_vs_three": 0
+      },
+      "hard": {
+        "after": {
+          "N": {
+            "precision": 0.9607926712131399,
+            "recall": 0.9858690764388102,
+            "f1": 0.9731693598650107,
+            "support": 162339,
+            "predicted": 166576
+          },
+          "S": {
+            "precision": 0.743844320889595,
+            "recall": 0.4606492867683227,
+            "f1": 0.568955042527339,
+            "support": 12198,
+            "predicted": 7554
+          },
+          "V": {
+            "precision": 0.8437013189323918,
+            "recall": 0.8170572261892789,
+            "f1": 0.8301655426118946,
+            "support": 9943,
+            "predicted": 9629
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 23,
+            "predicted": 15
+          },
+          "V_to_F": 6,
+          "F_to_V": 3,
+          "confusions": 9
+        },
+        "selected": 77,
+        "unknown": 2,
+        "correct": 0,
+        "from_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.0,
+        "patients": 0,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          30,
+          30,
+          7,
+          11,
+          0,
+          0
+        ],
+        "saved_vs_three": 157
+      },
+      "no_residual_fixed": {
+        "after": {
+          "N": {
+            "precision": 0.9607984391415278,
+            "recall": 0.9858690764388102,
+            "f1": 0.9731723185999988,
+            "support": 162339,
+            "predicted": 166575
+          },
+          "S": {
+            "precision": 0.743844320889595,
+            "recall": 0.4606492867683227,
+            "f1": 0.568955042527339,
+            "support": 12198,
+            "predicted": 7554
+          },
+          "V": {
+            "precision": 0.8437013189323918,
+            "recall": 0.8170572261892789,
+            "f1": 0.8301655426118946,
+            "support": 9943,
+            "predicted": 9629
+          },
+          "F": {
+            "precision": 0.0625,
+            "recall": 0.043478260869565216,
+            "f1": 0.05128205128205128,
+            "support": 23,
+            "predicted": 16
+          },
+          "V_to_F": 6,
+          "F_to_V": 3,
+          "confusions": 9
+        },
+        "selected": 234,
+        "unknown": 0,
+        "correct": 1,
+        "from_class": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.004273504273504274,
+        "patients": 1,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          3.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          0,
+          0,
+          78,
+          0,
+          0
+        ],
+        "saved_vs_three": 0
+      },
+      "no_residual": {
+        "after": {
+          "N": {
+            "precision": 0.9607926712131399,
+            "recall": 0.9858690764388102,
+            "f1": 0.9731693598650107,
+            "support": 162339,
+            "predicted": 166576
+          },
+          "S": {
+            "precision": 0.743844320889595,
+            "recall": 0.4606492867683227,
+            "f1": 0.568955042527339,
+            "support": 12198,
+            "predicted": 7554
+          },
+          "V": {
+            "precision": 0.8437013189323918,
+            "recall": 0.8170572261892789,
+            "f1": 0.8301655426118946,
+            "support": 9943,
+            "predicted": 9629
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 23,
+            "predicted": 15
+          },
+          "V_to_F": 6,
+          "F_to_V": 3,
+          "confusions": 9
+        },
+        "selected": 126,
+        "unknown": 0,
+        "correct": 0,
+        "from_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.0,
+        "patients": 0,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          32,
+          6,
+          0,
+          40,
+          0,
+          0
+        ],
+        "saved_vs_three": 108
+      },
+      "ensemble_fixed": {
+        "after": {
+          "N": {
+            "precision": 0.9607984391415278,
+            "recall": 0.9858690764388102,
+            "f1": 0.9731723185999988,
+            "support": 162339,
+            "predicted": 166575
+          },
+          "S": {
+            "precision": 0.743844320889595,
+            "recall": 0.4606492867683227,
+            "f1": 0.568955042527339,
+            "support": 12198,
+            "predicted": 7554
+          },
+          "V": {
+            "precision": 0.8437013189323918,
+            "recall": 0.8170572261892789,
+            "f1": 0.8301655426118946,
+            "support": 9943,
+            "predicted": 9629
+          },
+          "F": {
+            "precision": 0.0625,
+            "recall": 0.043478260869565216,
+            "f1": 0.05128205128205128,
+            "support": 23,
+            "predicted": 16
+          },
+          "V_to_F": 6,
+          "F_to_V": 3,
+          "confusions": 9
+        },
+        "selected": 234,
+        "unknown": 2,
+        "correct": 1,
+        "from_class": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.004273504273504274,
+        "patients": 1,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          3.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          0,
+          0,
+          78,
+          0,
+          0
+        ],
+        "saved_vs_three": 0
+      },
+      "ensemble": {
+        "after": {
+          "N": {
+            "precision": 0.9607926712131399,
+            "recall": 0.9858690764388102,
+            "f1": 0.9731693598650107,
+            "support": 162339,
+            "predicted": 166576
+          },
+          "S": {
+            "precision": 0.743844320889595,
+            "recall": 0.4606492867683227,
+            "f1": 0.568955042527339,
+            "support": 12198,
+            "predicted": 7554
+          },
+          "V": {
+            "precision": 0.8437013189323918,
+            "recall": 0.8170572261892789,
+            "f1": 0.8301655426118946,
+            "support": 9943,
+            "predicted": 9629
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 23,
+            "predicted": 15
+          },
+          "V_to_F": 6,
+          "F_to_V": 3,
+          "confusions": 9
+        },
+        "selected": 55,
+        "unknown": 1,
+        "correct": 0,
+        "from_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.0,
+        "patients": 0,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          42,
+          24,
+          5,
+          7,
+          0,
+          0
+        ],
+        "saved_vs_three": 179
+      },
+      "coverage": {
+        "after": {
+          "N": {
+            "precision": 0.9607984391415278,
+            "recall": 0.9858690764388102,
+            "f1": 0.9731723185999988,
+            "support": 162339,
+            "predicted": 166575
+          },
+          "S": {
+            "precision": 0.743844320889595,
+            "recall": 0.4606492867683227,
+            "f1": 0.568955042527339,
+            "support": 12198,
+            "predicted": 7554
+          },
+          "V": {
+            "precision": 0.8437013189323918,
+            "recall": 0.8170572261892789,
+            "f1": 0.8301655426118946,
+            "support": 9943,
+            "predicted": 9629
+          },
+          "F": {
+            "precision": 0.0625,
+            "recall": 0.043478260869565216,
+            "f1": 0.05128205128205128,
+            "support": 23,
+            "predicted": 16
+          },
+          "V_to_F": 6,
+          "F_to_V": 3,
+          "confusions": 9
+        },
+        "selected": 108,
+        "unknown": 3,
+        "correct": 1,
+        "from_class": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.009259259259259259,
+        "patients": 1,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          3.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          7,
+          43,
+          19,
+          9,
+          0,
+          0
+        ],
+        "saved_vs_three": 126
+      },
+      "fixed5": {
+        "after": {
+          "N": {
+            "precision": 0.9608042071391694,
+            "recall": 0.9858690764388102,
+            "f1": 0.9731752773529778,
+            "support": 162339,
+            "predicted": 166574
+          },
+          "S": {
+            "precision": 0.743844320889595,
+            "recall": 0.4606492867683227,
+            "f1": 0.568955042527339,
+            "support": 12198,
+            "predicted": 7554
+          },
+          "V": {
+            "precision": 0.8437013189323918,
+            "recall": 0.8170572261892789,
+            "f1": 0.8301655426118946,
+            "support": 9943,
+            "predicted": 9629
+          },
+          "F": {
+            "precision": 0.11764705882352941,
+            "recall": 0.08695652173913043,
+            "f1": 0.1,
+            "support": 23,
+            "predicted": 17
+          },
+          "V_to_F": 6,
+          "F_to_V": 3,
+          "confusions": 9
+        },
+        "selected": 390,
+        "unknown": 2,
+        "correct": 2,
+        "from_class": [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.005128205128205128,
+        "patients": 2,
+        "outside_largest": 1,
+        "interval": [
+          0.0,
+          5.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          78
+        ],
+        "saved_vs_three": -156
+      },
+      "compact": {
+        "after": {
+          "N": {
+            "precision": 0.9607926712131399,
+            "recall": 0.9858690764388102,
+            "f1": 0.9731693598650107,
+            "support": 162339,
+            "predicted": 166576
+          },
+          "S": {
+            "precision": 0.743844320889595,
+            "recall": 0.4606492867683227,
+            "f1": 0.568955042527339,
+            "support": 12198,
+            "predicted": 7554
+          },
+          "V": {
+            "precision": 0.8437013189323918,
+            "recall": 0.8170572261892789,
+            "f1": 0.8301655426118946,
+            "support": 9943,
+            "predicted": 9629
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 23,
+            "predicted": 15
+          },
+          "V_to_F": 6,
+          "F_to_V": 3,
+          "confusions": 9
+        },
+        "selected": 25,
+        "unknown": 1,
+        "correct": 0,
+        "from_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.0,
+        "patients": 0,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          65,
+          5,
+          4,
+          4,
+          0,
+          0
+        ],
+        "saved_vs_three": 209
+      },
+      "fallback": {
+        "after": {
+          "N": {
+            "precision": 0.9608042071391694,
+            "recall": 0.9858690764388102,
+            "f1": 0.9731752773529778,
+            "support": 162339,
+            "predicted": 166574
+          },
+          "S": {
+            "precision": 0.743844320889595,
+            "recall": 0.4606492867683227,
+            "f1": 0.568955042527339,
+            "support": 12198,
+            "predicted": 7554
+          },
+          "V": {
+            "precision": 0.8437013189323918,
+            "recall": 0.8170572261892789,
+            "f1": 0.8301655426118946,
+            "support": 9943,
+            "predicted": 9629
+          },
+          "F": {
+            "precision": 0.11764705882352941,
+            "recall": 0.08695652173913043,
+            "f1": 0.1,
+            "support": 23,
+            "predicted": 17
+          },
+          "V_to_F": 6,
+          "F_to_V": 3,
+          "confusions": 9
+        },
+        "selected": 122,
+        "unknown": 2,
+        "correct": 2,
+        "from_class": [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.01639344262295082,
+        "patients": 2,
+        "outside_largest": 1,
+        "interval": [
+          0.0,
+          5.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          9,
+          37,
+          11,
+          21,
+          0,
+          0
+        ],
+        "saved_vs_three": 112
+      }
+    }
+  },
+  "mitdb": {
+    "patients": 21,
+    "events": 47649,
+    "normal": 43414,
+    "hidden": 188,
+    "positive": 3,
+    "before": {
+      "N": {
+        "precision": 0.959827701379771,
+        "recall": 0.9874638608464856,
+        "f1": 0.9734496735232622,
+        "support": 42198,
+        "predicted": 43413
+      },
+      "S": {
+        "precision": 0.4056603773584906,
+        "recall": 0.12065095398428732,
+        "f1": 0.18598615916955016,
+        "support": 1782,
+        "predicted": 530
+      },
+      "V": {
+        "precision": 0.9485766758494031,
+        "recall": 0.9678326046221112,
+        "f1": 0.9581078992116246,
+        "support": 3202,
+        "predicted": 3267
+      },
+      "F": {
+        "precision": 0.8780487804878049,
+        "recall": 0.27906976744186046,
+        "f1": 0.4235294117647059,
+        "support": 387,
+        "predicted": 123
+      },
+      "V_to_F": 13,
+      "F_to_V": 32,
+      "confusions": 45
+    },
+    "automatic": {
+      "automatic": {
+        "after": {
+          "N": {
+            "precision": 0.959827701379771,
+            "recall": 0.9874638608464856,
+            "f1": 0.9734496735232622,
+            "support": 42198,
+            "predicted": 43413
+          },
+          "S": {
+            "precision": 0.4056603773584906,
+            "recall": 0.12065095398428732,
+            "f1": 0.18598615916955016,
+            "support": 1782,
+            "predicted": 530
+          },
+          "V": {
+            "precision": 0.9485766758494031,
+            "recall": 0.9678326046221112,
+            "f1": 0.9581078992116246,
+            "support": 3202,
+            "predicted": 3267
+          },
+          "F": {
+            "precision": 0.8780487804878049,
+            "recall": 0.27906976744186046,
+            "f1": 0.4235294117647059,
+            "support": 387,
+            "predicted": 123
+          },
+          "V_to_F": 13,
+          "F_to_V": 32,
+          "confusions": 45
+        },
+        "selected": 0,
+        "unknown": 0,
+        "correct": 0,
+        "from_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": null,
+        "patients": 0,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true
+      },
+      "confidence_only": {
+        "after": {
+          "N": {
+            "precision": 0.9598267760066341,
+            "recall": 0.9874401630409024,
+            "f1": 0.973437682513725,
+            "support": 42198,
+            "predicted": 43412
+          },
+          "S": {
+            "precision": 0.4056603773584906,
+            "recall": 0.12065095398428732,
+            "f1": 0.18598615916955016,
+            "support": 1782,
+            "predicted": 530
+          },
+          "V": {
+            "precision": 0.9485766758494031,
+            "recall": 0.9678326046221112,
+            "f1": 0.9581078992116246,
+            "support": 3202,
+            "predicted": 3267
+          },
+          "F": {
+            "precision": 0.8709677419354839,
+            "recall": 0.27906976744186046,
+            "f1": 0.4227005870841487,
+            "support": 387,
+            "predicted": 124
+          },
+          "V_to_F": 13,
+          "F_to_V": 32,
+          "confusions": 45
+        },
+        "selected": 1,
+        "unknown": 0,
+        "correct": 0,
+        "from_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.0,
+        "patients": 0,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "added_fp": 1,
+        "protected": false,
+        "precision_preserved": false
+      }
+    },
+    "perfect_confirmation": {
+      "combined_fixed": {
+        "after": {
+          "N": {
+            "precision": 0.959916146421249,
+            "recall": 0.9874638608464856,
+            "f1": 0.9734951581062297,
+            "support": 42198,
+            "predicted": 43409
+          },
+          "S": {
+            "precision": 0.4056603773584906,
+            "recall": 0.12065095398428732,
+            "f1": 0.18598615916955016,
+            "support": 1782,
+            "predicted": 530
+          },
+          "V": {
+            "precision": 0.9485766758494031,
+            "recall": 0.9678326046221112,
+            "f1": 0.9581078992116246,
+            "support": 3202,
+            "predicted": 3267
+          },
+          "F": {
+            "precision": 0.8818897637795275,
+            "recall": 0.28940568475452194,
+            "f1": 0.4357976653696498,
+            "support": 387,
+            "predicted": 127
+          },
+          "V_to_F": 13,
+          "F_to_V": 32,
+          "confusions": 45
+        },
+        "selected": 63,
+        "unknown": 0,
+        "correct": 4,
+        "from_class": [
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.06349206349206349,
+        "patients": 2,
+        "outside_largest": 1,
+        "interval": [
+          0.0,
+          11.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          0,
+          0,
+          21,
+          0,
+          0
+        ],
+        "saved_vs_three": 0
+      },
+      "combined": {
+        "after": {
+          "N": {
+            "precision": 0.959916146421249,
+            "recall": 0.9874638608464856,
+            "f1": 0.9734951581062297,
+            "support": 42198,
+            "predicted": 43409
+          },
+          "S": {
+            "precision": 0.4056603773584906,
+            "recall": 0.12065095398428732,
+            "f1": 0.18598615916955016,
+            "support": 1782,
+            "predicted": 530
+          },
+          "V": {
+            "precision": 0.9485766758494031,
+            "recall": 0.9678326046221112,
+            "f1": 0.9581078992116246,
+            "support": 3202,
+            "predicted": 3267
+          },
+          "F": {
+            "precision": 0.8818897637795275,
+            "recall": 0.28940568475452194,
+            "f1": 0.4357976653696498,
+            "support": 387,
+            "predicted": 127
+          },
+          "V_to_F": 13,
+          "F_to_V": 32,
+          "confusions": 45
+        },
+        "selected": 27,
+        "unknown": 0,
+        "correct": 4,
+        "from_class": [
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.14814814814814814,
+        "patients": 2,
+        "outside_largest": 1,
+        "interval": [
+          0.0,
+          11.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          6,
+          7,
+          4,
+          4,
+          0,
+          0
+        ],
+        "saved_vs_three": 36
+      },
+      "teacher_fixed": {
+        "after": {
+          "N": {
+            "precision": 0.9598940336328035,
+            "recall": 0.9874638608464856,
+            "f1": 0.9734837865620035,
+            "support": 42198,
+            "predicted": 43410
+          },
+          "S": {
+            "precision": 0.4056603773584906,
+            "recall": 0.12065095398428732,
+            "f1": 0.18598615916955016,
+            "support": 1782,
+            "predicted": 530
+          },
+          "V": {
+            "precision": 0.9485766758494031,
+            "recall": 0.9678326046221112,
+            "f1": 0.9581078992116246,
+            "support": 3202,
+            "predicted": 3267
+          },
+          "F": {
+            "precision": 0.8809523809523809,
+            "recall": 0.2868217054263566,
+            "f1": 0.4327485380116959,
+            "support": 387,
+            "predicted": 126
+          },
+          "V_to_F": 13,
+          "F_to_V": 32,
+          "confusions": 45
+        },
+        "selected": 63,
+        "unknown": 0,
+        "correct": 3,
+        "from_class": [
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.047619047619047616,
+        "patients": 2,
+        "outside_largest": 1,
+        "interval": [
+          0.0,
+          8.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          0,
+          0,
+          21,
+          0,
+          0
+        ],
+        "saved_vs_three": 0
+      },
+      "teacher": {
+        "after": {
+          "N": {
+            "precision": 0.9598719218631222,
+            "recall": 0.9874638608464856,
+            "f1": 0.9734724152834399,
+            "support": 42198,
+            "predicted": 43411
+          },
+          "S": {
+            "precision": 0.4056603773584906,
+            "recall": 0.12065095398428732,
+            "f1": 0.18598615916955016,
+            "support": 1782,
+            "predicted": 530
+          },
+          "V": {
+            "precision": 0.9485766758494031,
+            "recall": 0.9678326046221112,
+            "f1": 0.9581078992116246,
+            "support": 3202,
+            "predicted": 3267
+          },
+          "F": {
+            "precision": 0.88,
+            "recall": 0.2842377260981912,
+            "f1": 0.4296875,
+            "support": 387,
+            "predicted": 125
+          },
+          "V_to_F": 13,
+          "F_to_V": 32,
+          "confusions": 45
+        },
+        "selected": 27,
+        "unknown": 0,
+        "correct": 2,
+        "from_class": [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.07407407407407407,
+        "patients": 1,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          6.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          9,
+          3,
+          3,
+          6,
+          0,
+          0
+        ],
+        "saved_vs_three": 36
+      },
+      "distilled_fixed": {
+        "after": {
+          "N": {
+            "precision": 0.959916146421249,
+            "recall": 0.9874638608464856,
+            "f1": 0.9734951581062297,
+            "support": 42198,
+            "predicted": 43409
+          },
+          "S": {
+            "precision": 0.4056603773584906,
+            "recall": 0.12065095398428732,
+            "f1": 0.18598615916955016,
+            "support": 1782,
+            "predicted": 530
+          },
+          "V": {
+            "precision": 0.9485766758494031,
+            "recall": 0.9678326046221112,
+            "f1": 0.9581078992116246,
+            "support": 3202,
+            "predicted": 3267
+          },
+          "F": {
+            "precision": 0.8818897637795275,
+            "recall": 0.28940568475452194,
+            "f1": 0.4357976653696498,
+            "support": 387,
+            "predicted": 127
+          },
+          "V_to_F": 13,
+          "F_to_V": 32,
+          "confusions": 45
+        },
+        "selected": 63,
+        "unknown": 0,
+        "correct": 4,
+        "from_class": [
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.06349206349206349,
+        "patients": 3,
+        "outside_largest": 2,
+        "interval": [
+          0.0,
+          9.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          0,
+          0,
+          21,
+          0,
+          0
+        ],
+        "saved_vs_three": 0
+      },
+      "distilled": {
+        "after": {
+          "N": {
+            "precision": 0.959916146421249,
+            "recall": 0.9874638608464856,
+            "f1": 0.9734951581062297,
+            "support": 42198,
+            "predicted": 43409
+          },
+          "S": {
+            "precision": 0.4056603773584906,
+            "recall": 0.12065095398428732,
+            "f1": 0.18598615916955016,
+            "support": 1782,
+            "predicted": 530
+          },
+          "V": {
+            "precision": 0.9485766758494031,
+            "recall": 0.9678326046221112,
+            "f1": 0.9581078992116246,
+            "support": 3202,
+            "predicted": 3267
+          },
+          "F": {
+            "precision": 0.8818897637795275,
+            "recall": 0.28940568475452194,
+            "f1": 0.4357976653696498,
+            "support": 387,
+            "predicted": 127
+          },
+          "V_to_F": 13,
+          "F_to_V": 32,
+          "confusions": 45
+        },
+        "selected": 30,
+        "unknown": 0,
+        "correct": 4,
+        "from_class": [
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.13333333333333333,
+        "patients": 3,
+        "outside_largest": 2,
+        "interval": [
+          0.0,
+          9.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          6,
+          5,
+          5,
+          5,
+          0,
+          0
+        ],
+        "saved_vs_three": 33
+      },
+      "hard_fixed": {
+        "after": {
+          "N": {
+            "precision": 0.9599382602285293,
+            "recall": 0.9874638608464856,
+            "f1": 0.9735065299161274,
+            "support": 42198,
+            "predicted": 43408
+          },
+          "S": {
+            "precision": 0.4056603773584906,
+            "recall": 0.12065095398428732,
+            "f1": 0.18598615916955016,
+            "support": 1782,
+            "predicted": 530
+          },
+          "V": {
+            "precision": 0.9485766758494031,
+            "recall": 0.9678326046221112,
+            "f1": 0.9581078992116246,
+            "support": 3202,
+            "predicted": 3267
+          },
+          "F": {
+            "precision": 0.8828125,
+            "recall": 0.29198966408268734,
+            "f1": 0.4388349514563107,
+            "support": 387,
+            "predicted": 128
+          },
+          "V_to_F": 13,
+          "F_to_V": 32,
+          "confusions": 45
+        },
+        "selected": 63,
+        "unknown": 0,
+        "correct": 5,
+        "from_class": [
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.07936507936507936,
+        "patients": 2,
+        "outside_largest": 2,
+        "interval": [
+          0.0,
+          13.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          0,
+          0,
+          21,
+          0,
+          0
+        ],
+        "saved_vs_three": 0
+      },
+      "hard": {
+        "after": {
+          "N": {
+            "precision": 0.9599382602285293,
+            "recall": 0.9874638608464856,
+            "f1": 0.9735065299161274,
+            "support": 42198,
+            "predicted": 43408
+          },
+          "S": {
+            "precision": 0.4056603773584906,
+            "recall": 0.12065095398428732,
+            "f1": 0.18598615916955016,
+            "support": 1782,
+            "predicted": 530
+          },
+          "V": {
+            "precision": 0.9485766758494031,
+            "recall": 0.9678326046221112,
+            "f1": 0.9581078992116246,
+            "support": 3202,
+            "predicted": 3267
+          },
+          "F": {
+            "precision": 0.8828125,
+            "recall": 0.29198966408268734,
+            "f1": 0.4388349514563107,
+            "support": 387,
+            "predicted": 128
+          },
+          "V_to_F": 13,
+          "F_to_V": 32,
+          "confusions": 45
+        },
+        "selected": 28,
+        "unknown": 0,
+        "correct": 5,
+        "from_class": [
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.17857142857142858,
+        "patients": 2,
+        "outside_largest": 2,
+        "interval": [
+          0.0,
+          13.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          5,
+          10,
+          0,
+          6,
+          0,
+          0
+        ],
+        "saved_vs_three": 35
+      },
+      "no_residual_fixed": {
+        "after": {
+          "N": {
+            "precision": 0.9598719218631222,
+            "recall": 0.9874638608464856,
+            "f1": 0.9734724152834399,
+            "support": 42198,
+            "predicted": 43411
+          },
+          "S": {
+            "precision": 0.4056603773584906,
+            "recall": 0.12065095398428732,
+            "f1": 0.18598615916955016,
+            "support": 1782,
+            "predicted": 530
+          },
+          "V": {
+            "precision": 0.9485766758494031,
+            "recall": 0.9678326046221112,
+            "f1": 0.9581078992116246,
+            "support": 3202,
+            "predicted": 3267
+          },
+          "F": {
+            "precision": 0.88,
+            "recall": 0.2842377260981912,
+            "f1": 0.4296875,
+            "support": 387,
+            "predicted": 125
+          },
+          "V_to_F": 13,
+          "F_to_V": 32,
+          "confusions": 45
+        },
+        "selected": 63,
+        "unknown": 0,
+        "correct": 2,
+        "from_class": [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.031746031746031744,
+        "patients": 1,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          6.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          0,
+          0,
+          21,
+          0,
+          0
+        ],
+        "saved_vs_three": 0
+      },
+      "no_residual": {
+        "after": {
+          "N": {
+            "precision": 0.9598719218631222,
+            "recall": 0.9874638608464856,
+            "f1": 0.9734724152834399,
+            "support": 42198,
+            "predicted": 43411
+          },
+          "S": {
+            "precision": 0.4056603773584906,
+            "recall": 0.12065095398428732,
+            "f1": 0.18598615916955016,
+            "support": 1782,
+            "predicted": 530
+          },
+          "V": {
+            "precision": 0.9485766758494031,
+            "recall": 0.9678326046221112,
+            "f1": 0.9581078992116246,
+            "support": 3202,
+            "predicted": 3267
+          },
+          "F": {
+            "precision": 0.88,
+            "recall": 0.2842377260981912,
+            "f1": 0.4296875,
+            "support": 387,
+            "predicted": 125
+          },
+          "V_to_F": 13,
+          "F_to_V": 32,
+          "confusions": 45
+        },
+        "selected": 33,
+        "unknown": 0,
+        "correct": 2,
+        "from_class": [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.06060606060606061,
+        "patients": 1,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          6.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          9,
+          1,
+          1,
+          10,
+          0,
+          0
+        ],
+        "saved_vs_three": 30
+      },
+      "ensemble_fixed": {
+        "after": {
+          "N": {
+            "precision": 0.959916146421249,
+            "recall": 0.9874638608464856,
+            "f1": 0.9734951581062297,
+            "support": 42198,
+            "predicted": 43409
+          },
+          "S": {
+            "precision": 0.4056603773584906,
+            "recall": 0.12065095398428732,
+            "f1": 0.18598615916955016,
+            "support": 1782,
+            "predicted": 530
+          },
+          "V": {
+            "precision": 0.9485766758494031,
+            "recall": 0.9678326046221112,
+            "f1": 0.9581078992116246,
+            "support": 3202,
+            "predicted": 3267
+          },
+          "F": {
+            "precision": 0.8818897637795275,
+            "recall": 0.28940568475452194,
+            "f1": 0.4357976653696498,
+            "support": 387,
+            "predicted": 127
+          },
+          "V_to_F": 13,
+          "F_to_V": 32,
+          "confusions": 45
+        },
+        "selected": 63,
+        "unknown": 0,
+        "correct": 4,
+        "from_class": [
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.06349206349206349,
+        "patients": 2,
+        "outside_largest": 1,
+        "interval": [
+          0.0,
+          11.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          0,
+          0,
+          21,
+          0,
+          0
+        ],
+        "saved_vs_three": 0
+      },
+      "ensemble": {
+        "after": {
+          "N": {
+            "precision": 0.9598940336328035,
+            "recall": 0.9874638608464856,
+            "f1": 0.9734837865620035,
+            "support": 42198,
+            "predicted": 43410
+          },
+          "S": {
+            "precision": 0.4056603773584906,
+            "recall": 0.12065095398428732,
+            "f1": 0.18598615916955016,
+            "support": 1782,
+            "predicted": 530
+          },
+          "V": {
+            "precision": 0.9485766758494031,
+            "recall": 0.9678326046221112,
+            "f1": 0.9581078992116246,
+            "support": 3202,
+            "predicted": 3267
+          },
+          "F": {
+            "precision": 0.8809523809523809,
+            "recall": 0.2868217054263566,
+            "f1": 0.4327485380116959,
+            "support": 387,
+            "predicted": 126
+          },
+          "V_to_F": 13,
+          "F_to_V": 32,
+          "confusions": 45
+        },
+        "selected": 17,
+        "unknown": 0,
+        "correct": 3,
+        "from_class": [
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.17647058823529413,
+        "patients": 1,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          9.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          10,
+          8,
+          0,
+          3,
+          0,
+          0
+        ],
+        "saved_vs_three": 46
+      },
+      "coverage": {
+        "after": {
+          "N": {
+            "precision": 0.9598940336328035,
+            "recall": 0.9874638608464856,
+            "f1": 0.9734837865620035,
+            "support": 42198,
+            "predicted": 43410
+          },
+          "S": {
+            "precision": 0.4056603773584906,
+            "recall": 0.12065095398428732,
+            "f1": 0.18598615916955016,
+            "support": 1782,
+            "predicted": 530
+          },
+          "V": {
+            "precision": 0.9485766758494031,
+            "recall": 0.9678326046221112,
+            "f1": 0.9581078992116246,
+            "support": 3202,
+            "predicted": 3267
+          },
+          "F": {
+            "precision": 0.8809523809523809,
+            "recall": 0.2868217054263566,
+            "f1": 0.4327485380116959,
+            "support": 387,
+            "predicted": 126
+          },
+          "V_to_F": 13,
+          "F_to_V": 32,
+          "confusions": 45
+        },
+        "selected": 29,
+        "unknown": 0,
+        "correct": 3,
+        "from_class": [
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.10344827586206896,
+        "patients": 1,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          9.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          2,
+          12,
+          4,
+          3,
+          0,
+          0
+        ],
+        "saved_vs_three": 34
+      },
+      "fixed5": {
+        "after": {
+          "N": {
+            "precision": 0.9600267256474058,
+            "recall": 0.9874638608464856,
+            "f1": 0.9735520198126212,
+            "support": 42198,
+            "predicted": 43404
+          },
+          "S": {
+            "precision": 0.4056603773584906,
+            "recall": 0.12065095398428732,
+            "f1": 0.18598615916955016,
+            "support": 1782,
+            "predicted": 530
+          },
+          "V": {
+            "precision": 0.9485766758494031,
+            "recall": 0.9678326046221112,
+            "f1": 0.9581078992116246,
+            "support": 3202,
+            "predicted": 3267
+          },
+          "F": {
+            "precision": 0.8863636363636364,
+            "recall": 0.3023255813953488,
+            "f1": 0.4508670520231214,
+            "support": 387,
+            "predicted": 132
+          },
+          "V_to_F": 13,
+          "F_to_V": 32,
+          "confusions": 45
+        },
+        "selected": 105,
+        "unknown": 0,
+        "correct": 9,
+        "from_class": [
+          9,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.08571428571428572,
+        "patients": 3,
+        "outside_largest": 4,
+        "interval": [
+          0.0,
+          21.024999999999864
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          21
+        ],
+        "saved_vs_three": -42
+      },
+      "compact": {
+        "after": {
+          "N": {
+            "precision": 0.959916146421249,
+            "recall": 0.9874638608464856,
+            "f1": 0.9734951581062297,
+            "support": 42198,
+            "predicted": 43409
+          },
+          "S": {
+            "precision": 0.4056603773584906,
+            "recall": 0.12065095398428732,
+            "f1": 0.18598615916955016,
+            "support": 1782,
+            "predicted": 530
+          },
+          "V": {
+            "precision": 0.9485766758494031,
+            "recall": 0.9678326046221112,
+            "f1": 0.9581078992116246,
+            "support": 3202,
+            "predicted": 3267
+          },
+          "F": {
+            "precision": 0.8818897637795275,
+            "recall": 0.28940568475452194,
+            "f1": 0.4357976653696498,
+            "support": 387,
+            "predicted": 127
+          },
+          "V_to_F": 13,
+          "F_to_V": 32,
+          "confusions": 45
+        },
+        "selected": 15,
+        "unknown": 0,
+        "correct": 4,
+        "from_class": [
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.26666666666666666,
+        "patients": 2,
+        "outside_largest": 1,
+        "interval": [
+          0.0,
+          11.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          13,
+          4,
+          1,
+          3,
+          0,
+          0
+        ],
+        "saved_vs_three": 48
+      },
+      "fallback": {
+        "after": {
+          "N": {
+            "precision": 0.959916146421249,
+            "recall": 0.9874638608464856,
+            "f1": 0.9734951581062297,
+            "support": 42198,
+            "predicted": 43409
+          },
+          "S": {
+            "precision": 0.4056603773584906,
+            "recall": 0.12065095398428732,
+            "f1": 0.18598615916955016,
+            "support": 1782,
+            "predicted": 530
+          },
+          "V": {
+            "precision": 0.9485766758494031,
+            "recall": 0.9678326046221112,
+            "f1": 0.9581078992116246,
+            "support": 3202,
+            "predicted": 3267
+          },
+          "F": {
+            "precision": 0.8818897637795275,
+            "recall": 0.28940568475452194,
+            "f1": 0.4357976653696498,
+            "support": 387,
+            "predicted": 127
+          },
+          "V_to_F": 13,
+          "F_to_V": 32,
+          "confusions": 45
+        },
+        "selected": 37,
+        "unknown": 0,
+        "correct": 4,
+        "from_class": [
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.10810810810810811,
+        "patients": 2,
+        "outside_largest": 1,
+        "interval": [
+          0.0,
+          11.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          2,
+          8,
+          4,
+          7,
+          0,
+          0
+        ],
+        "saved_vs_three": 26
+      }
+    }
+  },
+  "ltdb": {
+    "patients": 7,
+    "events": 696327,
+    "normal": 597718,
+    "hidden": 1491,
+    "positive": 5,
+    "before": {
+      "N": {
+        "precision": 0.9910727132192774,
+        "recall": 0.9869217236002079,
+        "f1": 0.9889928628072958,
+        "support": 600232,
+        "predicted": 597718
+      },
+      "S": {
+        "precision": 0.2505800464037123,
+        "recall": 0.792,
+        "f1": 0.38070821983656467,
+        "support": 1500,
+        "predicted": 4741
+      },
+      "V": {
+        "precision": 0.9235457690690982,
+        "recall": 0.891255168109837,
+        "f1": 0.9071131966113268,
+        "support": 64095,
+        "predicted": 61854
+      },
+      "F": {
+        "precision": 0.5725714285714286,
+        "recall": 0.17228335625859698,
+        "f1": 0.2648691514670896,
+        "support": 2908,
+        "predicted": 875
+      },
+      "V_to_F": 154,
+      "F_to_V": 248,
+      "confusions": 402
+    },
+    "automatic": {
+      "automatic": {
+        "after": {
+          "N": {
+            "precision": 0.9910727132192774,
+            "recall": 0.9869217236002079,
+            "f1": 0.9889928628072958,
+            "support": 600232,
+            "predicted": 597718
+          },
+          "S": {
+            "precision": 0.2505800464037123,
+            "recall": 0.792,
+            "f1": 0.38070821983656467,
+            "support": 1500,
+            "predicted": 4741
+          },
+          "V": {
+            "precision": 0.9235457690690982,
+            "recall": 0.891255168109837,
+            "f1": 0.9071131966113268,
+            "support": 64095,
+            "predicted": 61854
+          },
+          "F": {
+            "precision": 0.5725714285714286,
+            "recall": 0.17228335625859698,
+            "f1": 0.2648691514670896,
+            "support": 2908,
+            "predicted": 875
+          },
+          "V_to_F": 154,
+          "F_to_V": 248,
+          "confusions": 402
+        },
+        "selected": 0,
+        "unknown": 0,
+        "correct": 0,
+        "from_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": null,
+        "patients": 0,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true
+      },
+      "confidence_only": {
+        "after": {
+          "N": {
+            "precision": 0.9910727132192774,
+            "recall": 0.9869217236002079,
+            "f1": 0.9889928628072958,
+            "support": 600232,
+            "predicted": 597718
+          },
+          "S": {
+            "precision": 0.2505800464037123,
+            "recall": 0.792,
+            "f1": 0.38070821983656467,
+            "support": 1500,
+            "predicted": 4741
+          },
+          "V": {
+            "precision": 0.9235457690690982,
+            "recall": 0.891255168109837,
+            "f1": 0.9071131966113268,
+            "support": 64095,
+            "predicted": 61854
+          },
+          "F": {
+            "precision": 0.5725714285714286,
+            "recall": 0.17228335625859698,
+            "f1": 0.2648691514670896,
+            "support": 2908,
+            "predicted": 875
+          },
+          "V_to_F": 154,
+          "F_to_V": 248,
+          "confusions": 402
+        },
+        "selected": 0,
+        "unknown": 0,
+        "correct": 0,
+        "from_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": null,
+        "patients": 0,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true
+      }
+    },
+    "perfect_confirmation": {
+      "combined_fixed": {
+        "after": {
+          "N": {
+            "precision": 0.9910826618839843,
+            "recall": 0.9869217236002079,
+            "f1": 0.9889978162585229,
+            "support": 600232,
+            "predicted": 597712
+          },
+          "S": {
+            "precision": 0.2505800464037123,
+            "recall": 0.792,
+            "f1": 0.38070821983656467,
+            "support": 1500,
+            "predicted": 4741
+          },
+          "V": {
+            "precision": 0.9235457690690982,
+            "recall": 0.891255168109837,
+            "f1": 0.9071131966113268,
+            "support": 64095,
+            "predicted": 61854
+          },
+          "F": {
+            "precision": 0.5754824063564131,
+            "recall": 0.17434662998624484,
+            "f1": 0.2676167854315123,
+            "support": 2908,
+            "predicted": 881
+          },
+          "V_to_F": 154,
+          "F_to_V": 248,
+          "confusions": 402
+        },
+        "selected": 21,
+        "unknown": 0,
+        "correct": 6,
+        "from_class": [
+          6,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.2857142857142857,
+        "patients": 2,
+        "outside_largest": 3,
+        "interval": [
+          0.0,
+          12.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          0,
+          0,
+          7,
+          0,
+          0
+        ],
+        "saved_vs_three": 0
+      },
+      "combined": {
+        "after": {
+          "N": {
+            "precision": 0.9910826618839843,
+            "recall": 0.9869217236002079,
+            "f1": 0.9889978162585229,
+            "support": 600232,
+            "predicted": 597712
+          },
+          "S": {
+            "precision": 0.2505800464037123,
+            "recall": 0.792,
+            "f1": 0.38070821983656467,
+            "support": 1500,
+            "predicted": 4741
+          },
+          "V": {
+            "precision": 0.9235457690690982,
+            "recall": 0.891255168109837,
+            "f1": 0.9071131966113268,
+            "support": 64095,
+            "predicted": 61854
+          },
+          "F": {
+            "precision": 0.5754824063564131,
+            "recall": 0.17434662998624484,
+            "f1": 0.2676167854315123,
+            "support": 2908,
+            "predicted": 881
+          },
+          "V_to_F": 154,
+          "F_to_V": 248,
+          "confusions": 402
+        },
+        "selected": 16,
+        "unknown": 0,
+        "correct": 6,
+        "from_class": [
+          6,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.375,
+        "patients": 2,
+        "outside_largest": 3,
+        "interval": [
+          0.0,
+          12.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          1,
+          3,
+          3,
+          0,
+          0
+        ],
+        "saved_vs_three": 5
+      },
+      "teacher_fixed": {
+        "after": {
+          "N": {
+            "precision": 0.9910810037593293,
+            "recall": 0.9869217236002079,
+            "f1": 0.9889969906798726,
+            "support": 600232,
+            "predicted": 597713
+          },
+          "S": {
+            "precision": 0.2505800464037123,
+            "recall": 0.792,
+            "f1": 0.38070821983656467,
+            "support": 1500,
+            "predicted": 4741
+          },
+          "V": {
+            "precision": 0.9235457690690982,
+            "recall": 0.891255168109837,
+            "f1": 0.9071131966113268,
+            "support": 64095,
+            "predicted": 61854
+          },
+          "F": {
+            "precision": 0.575,
+            "recall": 0.17400275103163687,
+            "f1": 0.26715945089757126,
+            "support": 2908,
+            "predicted": 880
+          },
+          "V_to_F": 154,
+          "F_to_V": 248,
+          "confusions": 402
+        },
+        "selected": 21,
+        "unknown": 0,
+        "correct": 5,
+        "from_class": [
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.23809523809523808,
+        "patients": 2,
+        "outside_largest": 2,
+        "interval": [
+          0.0,
+          11.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          0,
+          0,
+          7,
+          0,
+          0
+        ],
+        "saved_vs_three": 0
+      },
+      "teacher": {
+        "after": {
+          "N": {
+            "precision": 0.9910810037593293,
+            "recall": 0.9869217236002079,
+            "f1": 0.9889969906798726,
+            "support": 600232,
+            "predicted": 597713
+          },
+          "S": {
+            "precision": 0.2505800464037123,
+            "recall": 0.792,
+            "f1": 0.38070821983656467,
+            "support": 1500,
+            "predicted": 4741
+          },
+          "V": {
+            "precision": 0.9235457690690982,
+            "recall": 0.891255168109837,
+            "f1": 0.9071131966113268,
+            "support": 64095,
+            "predicted": 61854
+          },
+          "F": {
+            "precision": 0.575,
+            "recall": 0.17400275103163687,
+            "f1": 0.26715945089757126,
+            "support": 2908,
+            "predicted": 880
+          },
+          "V_to_F": 154,
+          "F_to_V": 248,
+          "confusions": 402
+        },
+        "selected": 20,
+        "unknown": 0,
+        "correct": 5,
+        "from_class": [
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.25,
+        "patients": 2,
+        "outside_largest": 2,
+        "interval": [
+          0.0,
+          11.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          0,
+          1,
+          6,
+          0,
+          0
+        ],
+        "saved_vs_three": 1
+      },
+      "distilled_fixed": {
+        "after": {
+          "N": {
+            "precision": 0.9910826618839843,
+            "recall": 0.9869217236002079,
+            "f1": 0.9889978162585229,
+            "support": 600232,
+            "predicted": 597712
+          },
+          "S": {
+            "precision": 0.2505800464037123,
+            "recall": 0.792,
+            "f1": 0.38070821983656467,
+            "support": 1500,
+            "predicted": 4741
+          },
+          "V": {
+            "precision": 0.9235457690690982,
+            "recall": 0.891255168109837,
+            "f1": 0.9071131966113268,
+            "support": 64095,
+            "predicted": 61854
+          },
+          "F": {
+            "precision": 0.5754824063564131,
+            "recall": 0.17434662998624484,
+            "f1": 0.2676167854315123,
+            "support": 2908,
+            "predicted": 881
+          },
+          "V_to_F": 154,
+          "F_to_V": 248,
+          "confusions": 402
+        },
+        "selected": 21,
+        "unknown": 0,
+        "correct": 6,
+        "from_class": [
+          6,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.2857142857142857,
+        "patients": 2,
+        "outside_largest": 3,
+        "interval": [
+          0.0,
+          12.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          0,
+          0,
+          7,
+          0,
+          0
+        ],
+        "saved_vs_three": 0
+      },
+      "distilled": {
+        "after": {
+          "N": {
+            "precision": 0.9910826618839843,
+            "recall": 0.9869217236002079,
+            "f1": 0.9889978162585229,
+            "support": 600232,
+            "predicted": 597712
+          },
+          "S": {
+            "precision": 0.2505800464037123,
+            "recall": 0.792,
+            "f1": 0.38070821983656467,
+            "support": 1500,
+            "predicted": 4741
+          },
+          "V": {
+            "precision": 0.9235457690690982,
+            "recall": 0.891255168109837,
+            "f1": 0.9071131966113268,
+            "support": 64095,
+            "predicted": 61854
+          },
+          "F": {
+            "precision": 0.5754824063564131,
+            "recall": 0.17434662998624484,
+            "f1": 0.2676167854315123,
+            "support": 2908,
+            "predicted": 881
+          },
+          "V_to_F": 154,
+          "F_to_V": 248,
+          "confusions": 402
+        },
+        "selected": 21,
+        "unknown": 0,
+        "correct": 6,
+        "from_class": [
+          6,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.2857142857142857,
+        "patients": 2,
+        "outside_largest": 3,
+        "interval": [
+          0.0,
+          12.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          0,
+          0,
+          7,
+          0,
+          0
+        ],
+        "saved_vs_three": 0
+      },
+      "hard_fixed": {
+        "after": {
+          "N": {
+            "precision": 0.9910793456402226,
+            "recall": 0.9869217236002079,
+            "f1": 0.9889961651026006,
+            "support": 600232,
+            "predicted": 597714
+          },
+          "S": {
+            "precision": 0.2505800464037123,
+            "recall": 0.792,
+            "f1": 0.38070821983656467,
+            "support": 1500,
+            "predicted": 4741
+          },
+          "V": {
+            "precision": 0.9235457690690982,
+            "recall": 0.891255168109837,
+            "f1": 0.9071131966113268,
+            "support": 64095,
+            "predicted": 61854
+          },
+          "F": {
+            "precision": 0.5745164960182025,
+            "recall": 0.17365887207702888,
+            "f1": 0.2667018748349617,
+            "support": 2908,
+            "predicted": 879
+          },
+          "V_to_F": 154,
+          "F_to_V": 248,
+          "confusions": 402
+        },
+        "selected": 21,
+        "unknown": 0,
+        "correct": 4,
+        "from_class": [
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.19047619047619047,
+        "patients": 2,
+        "outside_largest": 1,
+        "interval": [
+          0.0,
+          10.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          0,
+          0,
+          7,
+          0,
+          0
+        ],
+        "saved_vs_three": 0
+      },
+      "hard": {
+        "after": {
+          "N": {
+            "precision": 0.9910793456402226,
+            "recall": 0.9869217236002079,
+            "f1": 0.9889961651026006,
+            "support": 600232,
+            "predicted": 597714
+          },
+          "S": {
+            "precision": 0.2505800464037123,
+            "recall": 0.792,
+            "f1": 0.38070821983656467,
+            "support": 1500,
+            "predicted": 4741
+          },
+          "V": {
+            "precision": 0.9235457690690982,
+            "recall": 0.891255168109837,
+            "f1": 0.9071131966113268,
+            "support": 64095,
+            "predicted": 61854
+          },
+          "F": {
+            "precision": 0.5745164960182025,
+            "recall": 0.17365887207702888,
+            "f1": 0.2667018748349617,
+            "support": 2908,
+            "predicted": 879
+          },
+          "V_to_F": 154,
+          "F_to_V": 248,
+          "confusions": 402
+        },
+        "selected": 16,
+        "unknown": 0,
+        "correct": 4,
+        "from_class": [
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.25,
+        "patients": 2,
+        "outside_largest": 1,
+        "interval": [
+          0.0,
+          10.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          2,
+          1,
+          4,
+          0,
+          0
+        ],
+        "saved_vs_three": 5
+      },
+      "no_residual_fixed": {
+        "after": {
+          "N": {
+            "precision": 0.9910760294186537,
+            "recall": 0.9869217236002079,
+            "f1": 0.9889945139521916,
+            "support": 600232,
+            "predicted": 597716
+          },
+          "S": {
+            "precision": 0.2505800464037123,
+            "recall": 0.792,
+            "f1": 0.38070821983656467,
+            "support": 1500,
+            "predicted": 4741
+          },
+          "V": {
+            "precision": 0.9235457690690982,
+            "recall": 0.891255168109837,
+            "f1": 0.9071131966113268,
+            "support": 64095,
+            "predicted": 61854
+          },
+          "F": {
+            "precision": 0.5735461801596351,
+            "recall": 0.17297111416781294,
+            "f1": 0.2657859973579921,
+            "support": 2908,
+            "predicted": 877
+          },
+          "V_to_F": 154,
+          "F_to_V": 248,
+          "confusions": 402
+        },
+        "selected": 21,
+        "unknown": 0,
+        "correct": 2,
+        "from_class": [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.09523809523809523,
+        "patients": 1,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          6.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          0,
+          0,
+          7,
+          0,
+          0
+        ],
+        "saved_vs_three": 0
+      },
+      "no_residual": {
+        "after": {
+          "N": {
+            "precision": 0.9910760294186537,
+            "recall": 0.9869217236002079,
+            "f1": 0.9889945139521916,
+            "support": 600232,
+            "predicted": 597716
+          },
+          "S": {
+            "precision": 0.2505800464037123,
+            "recall": 0.792,
+            "f1": 0.38070821983656467,
+            "support": 1500,
+            "predicted": 4741
+          },
+          "V": {
+            "precision": 0.9235457690690982,
+            "recall": 0.891255168109837,
+            "f1": 0.9071131966113268,
+            "support": 64095,
+            "predicted": 61854
+          },
+          "F": {
+            "precision": 0.5735461801596351,
+            "recall": 0.17297111416781294,
+            "f1": 0.2657859973579921,
+            "support": 2908,
+            "predicted": 877
+          },
+          "V_to_F": 154,
+          "F_to_V": 248,
+          "confusions": 402
+        },
+        "selected": 20,
+        "unknown": 0,
+        "correct": 2,
+        "from_class": [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.1,
+        "patients": 1,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          6.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          0,
+          1,
+          6,
+          0,
+          0
+        ],
+        "saved_vs_three": 1
+      },
+      "ensemble_fixed": {
+        "after": {
+          "N": {
+            "precision": 0.9910826618839843,
+            "recall": 0.9869217236002079,
+            "f1": 0.9889978162585229,
+            "support": 600232,
+            "predicted": 597712
+          },
+          "S": {
+            "precision": 0.2505800464037123,
+            "recall": 0.792,
+            "f1": 0.38070821983656467,
+            "support": 1500,
+            "predicted": 4741
+          },
+          "V": {
+            "precision": 0.9235457690690982,
+            "recall": 0.891255168109837,
+            "f1": 0.9071131966113268,
+            "support": 64095,
+            "predicted": 61854
+          },
+          "F": {
+            "precision": 0.5754824063564131,
+            "recall": 0.17434662998624484,
+            "f1": 0.2676167854315123,
+            "support": 2908,
+            "predicted": 881
+          },
+          "V_to_F": 154,
+          "F_to_V": 248,
+          "confusions": 402
+        },
+        "selected": 21,
+        "unknown": 0,
+        "correct": 6,
+        "from_class": [
+          6,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.2857142857142857,
+        "patients": 2,
+        "outside_largest": 3,
+        "interval": [
+          0.0,
+          12.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          0,
+          0,
+          7,
+          0,
+          0
+        ],
+        "saved_vs_three": 0
+      },
+      "ensemble": {
+        "after": {
+          "N": {
+            "precision": 0.991077687526664,
+            "recall": 0.9869217236002079,
+            "f1": 0.9889953395267069,
+            "support": 600232,
+            "predicted": 597715
+          },
+          "S": {
+            "precision": 0.2505800464037123,
+            "recall": 0.792,
+            "f1": 0.38070821983656467,
+            "support": 1500,
+            "predicted": 4741
+          },
+          "V": {
+            "precision": 0.9235457690690982,
+            "recall": 0.891255168109837,
+            "f1": 0.9071131966113268,
+            "support": 64095,
+            "predicted": 61854
+          },
+          "F": {
+            "precision": 0.5740318906605922,
+            "recall": 0.1733149931224209,
+            "f1": 0.2662440570522979,
+            "support": 2908,
+            "predicted": 878
+          },
+          "V_to_F": 154,
+          "F_to_V": 248,
+          "confusions": 402
+        },
+        "selected": 12,
+        "unknown": 0,
+        "correct": 3,
+        "from_class": [
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.25,
+        "patients": 2,
+        "outside_largest": 1,
+        "interval": [
+          0.0,
+          7.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          3,
+          3,
+          1,
+          0,
+          0
+        ],
+        "saved_vs_three": 9
+      },
+      "coverage": {
+        "after": {
+          "N": {
+            "precision": 0.9910793456402226,
+            "recall": 0.9869217236002079,
+            "f1": 0.9889961651026006,
+            "support": 600232,
+            "predicted": 597714
+          },
+          "S": {
+            "precision": 0.2505800464037123,
+            "recall": 0.792,
+            "f1": 0.38070821983656467,
+            "support": 1500,
+            "predicted": 4741
+          },
+          "V": {
+            "precision": 0.9235457690690982,
+            "recall": 0.891255168109837,
+            "f1": 0.9071131966113268,
+            "support": 64095,
+            "predicted": 61854
+          },
+          "F": {
+            "precision": 0.5745164960182025,
+            "recall": 0.17365887207702888,
+            "f1": 0.2667018748349617,
+            "support": 2908,
+            "predicted": 879
+          },
+          "V_to_F": 154,
+          "F_to_V": 248,
+          "confusions": 402
+        },
+        "selected": 18,
+        "unknown": 0,
+        "correct": 4,
+        "from_class": [
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.2222222222222222,
+        "patients": 2,
+        "outside_largest": 2,
+        "interval": [
+          0.0,
+          8.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          0,
+          3,
+          4,
+          0,
+          0
+        ],
+        "saved_vs_three": 3
+      },
+      "fixed5": {
+        "after": {
+          "N": {
+            "precision": 0.9910892944380868,
+            "recall": 0.9869217236002079,
+            "f1": 0.9890011185869075,
+            "support": 600232,
+            "predicted": 597708
+          },
+          "S": {
+            "precision": 0.2505800464037123,
+            "recall": 0.792,
+            "f1": 0.38070821983656467,
+            "support": 1500,
+            "predicted": 4741
+          },
+          "V": {
+            "precision": 0.9235457690690982,
+            "recall": 0.891255168109837,
+            "f1": 0.9071131966113268,
+            "support": 64095,
+            "predicted": 61854
+          },
+          "F": {
+            "precision": 0.5774011299435028,
+            "recall": 0.17572214580467677,
+            "f1": 0.26944371210123913,
+            "support": 2908,
+            "predicted": 885
+          },
+          "V_to_F": 154,
+          "F_to_V": 248,
+          "confusions": 402
+        },
+        "selected": 35,
+        "unknown": 0,
+        "correct": 10,
+        "from_class": [
+          10,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.2857142857142857,
+        "patients": 2,
+        "outside_largest": 5,
+        "interval": [
+          0.0,
+          20.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          7
+        ],
+        "saved_vs_three": -14
+      },
+      "compact": {
+        "after": {
+          "N": {
+            "precision": 0.9910743713161915,
+            "recall": 0.9869217236002079,
+            "f1": 0.9889936883790545,
+            "support": 600232,
+            "predicted": 597717
+          },
+          "S": {
+            "precision": 0.2505800464037123,
+            "recall": 0.792,
+            "f1": 0.38070821983656467,
+            "support": 1500,
+            "predicted": 4741
+          },
+          "V": {
+            "precision": 0.9235457690690982,
+            "recall": 0.891255168109837,
+            "f1": 0.9071131966113268,
+            "support": 64095,
+            "predicted": 61854
+          },
+          "F": {
+            "precision": 0.5730593607305936,
+            "recall": 0.17262723521320494,
+            "f1": 0.2653276955602537,
+            "support": 2908,
+            "predicted": 876
+          },
+          "V_to_F": 154,
+          "F_to_V": 248,
+          "confusions": 402
+        },
+        "selected": 9,
+        "unknown": 0,
+        "correct": 1,
+        "from_class": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.1111111111111111,
+        "patients": 1,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          3.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          2,
+          2,
+          2,
+          1,
+          0,
+          0
+        ],
+        "saved_vs_three": 12
+      },
+      "fallback": {
+        "after": {
+          "N": {
+            "precision": 0.9910826618839843,
+            "recall": 0.9869217236002079,
+            "f1": 0.9889978162585229,
+            "support": 600232,
+            "predicted": 597712
+          },
+          "S": {
+            "precision": 0.2505800464037123,
+            "recall": 0.792,
+            "f1": 0.38070821983656467,
+            "support": 1500,
+            "predicted": 4741
+          },
+          "V": {
+            "precision": 0.9235457690690982,
+            "recall": 0.891255168109837,
+            "f1": 0.9071131966113268,
+            "support": 64095,
+            "predicted": 61854
+          },
+          "F": {
+            "precision": 0.5754824063564131,
+            "recall": 0.17434662998624484,
+            "f1": 0.2676167854315123,
+            "support": 2908,
+            "predicted": 881
+          },
+          "V_to_F": 154,
+          "F_to_V": 248,
+          "confusions": 402
+        },
+        "selected": 16,
+        "unknown": 0,
+        "correct": 6,
+        "from_class": [
+          6,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.375,
+        "patients": 2,
+        "outside_largest": 3,
+        "interval": [
+          0.0,
+          12.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          1,
+          3,
+          3,
+          0,
+          0
+        ],
+        "saved_vs_three": 5
+      }
+    }
+  },
+  "ltafdb": {
+    "patients": 16,
+    "events": 48455,
+    "normal": 34142,
+    "hidden": 0,
+    "positive": 0,
+    "before": {
+      "N": {
+        "precision": 0.9085876632886182,
+        "recall": 0.9686192468619247,
+        "f1": 0.937643573933019,
+        "support": 32026,
+        "predicted": 34142
+      },
+      "S": {
+        "precision": 0.4346153846153846,
+        "recall": 0.1285551763367463,
+        "f1": 0.1984196663740123,
+        "support": 879,
+        "predicted": 260
+      },
+      "V": {
+        "precision": 0.15479274611398963,
+        "recall": 0.9290573372206026,
+        "f1": 0.26537126995142263,
+        "support": 1029,
+        "predicted": 6176
+      },
+      "F": {
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "support": 0,
+        "predicted": 0
+      },
+      "V_to_F": 0,
+      "F_to_V": 0,
+      "confusions": 0
+    },
+    "automatic": {
+      "automatic": {
+        "after": {
+          "N": {
+            "precision": 0.9085876632886182,
+            "recall": 0.9686192468619247,
+            "f1": 0.937643573933019,
+            "support": 32026,
+            "predicted": 34142
+          },
+          "S": {
+            "precision": 0.4346153846153846,
+            "recall": 0.1285551763367463,
+            "f1": 0.1984196663740123,
+            "support": 879,
+            "predicted": 260
+          },
+          "V": {
+            "precision": 0.15479274611398963,
+            "recall": 0.9290573372206026,
+            "f1": 0.26537126995142263,
+            "support": 1029,
+            "predicted": 6176
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "selected": 0,
+        "unknown": 0,
+        "correct": 0,
+        "from_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": null,
+        "patients": 0,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true
+      },
+      "confidence_only": {
+        "after": {
+          "N": {
+            "precision": 0.9085849857942064,
+            "recall": 0.9685880222319365,
+            "f1": 0.9376275182492784,
+            "support": 32026,
+            "predicted": 34141
+          },
+          "S": {
+            "precision": 0.4346153846153846,
+            "recall": 0.1285551763367463,
+            "f1": 0.1984196663740123,
+            "support": 879,
+            "predicted": 260
+          },
+          "V": {
+            "precision": 0.15479274611398963,
+            "recall": 0.9290573372206026,
+            "f1": 0.26537126995142263,
+            "support": 1029,
+            "predicted": 6176
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0,
+            "support": 0,
+            "predicted": 1
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "selected": 1,
+        "unknown": 0,
+        "correct": 0,
+        "from_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.0,
+        "patients": 0,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "added_fp": 1,
+        "protected": false,
+        "precision_preserved": true
+      }
+    },
+    "perfect_confirmation": {
+      "combined_fixed": {
+        "after": {
+          "N": {
+            "precision": 0.9085876632886182,
+            "recall": 0.9686192468619247,
+            "f1": 0.937643573933019,
+            "support": 32026,
+            "predicted": 34142
+          },
+          "S": {
+            "precision": 0.4346153846153846,
+            "recall": 0.1285551763367463,
+            "f1": 0.1984196663740123,
+            "support": 879,
+            "predicted": 260
+          },
+          "V": {
+            "precision": 0.15479274611398963,
+            "recall": 0.9290573372206026,
+            "f1": 0.26537126995142263,
+            "support": 1029,
+            "predicted": 6176
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "selected": 48,
+        "unknown": 0,
+        "correct": 0,
+        "from_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.0,
+        "patients": 0,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          0,
+          0,
+          16,
+          0,
+          0
+        ],
+        "saved_vs_three": 0
+      },
+      "combined": {
+        "after": {
+          "N": {
+            "precision": 0.9085876632886182,
+            "recall": 0.9686192468619247,
+            "f1": 0.937643573933019,
+            "support": 32026,
+            "predicted": 34142
+          },
+          "S": {
+            "precision": 0.4346153846153846,
+            "recall": 0.1285551763367463,
+            "f1": 0.1984196663740123,
+            "support": 879,
+            "predicted": 260
+          },
+          "V": {
+            "precision": 0.15479274611398963,
+            "recall": 0.9290573372206026,
+            "f1": 0.26537126995142263,
+            "support": 1029,
+            "predicted": 6176
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "selected": 28,
+        "unknown": 0,
+        "correct": 0,
+        "from_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.0,
+        "patients": 0,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          1,
+          8,
+          1,
+          6,
+          0,
+          0
+        ],
+        "saved_vs_three": 20
+      },
+      "teacher_fixed": {
+        "after": {
+          "N": {
+            "precision": 0.9085876632886182,
+            "recall": 0.9686192468619247,
+            "f1": 0.937643573933019,
+            "support": 32026,
+            "predicted": 34142
+          },
+          "S": {
+            "precision": 0.4346153846153846,
+            "recall": 0.1285551763367463,
+            "f1": 0.1984196663740123,
+            "support": 879,
+            "predicted": 260
+          },
+          "V": {
+            "precision": 0.15479274611398963,
+            "recall": 0.9290573372206026,
+            "f1": 0.26537126995142263,
+            "support": 1029,
+            "predicted": 6176
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "selected": 48,
+        "unknown": 0,
+        "correct": 0,
+        "from_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.0,
+        "patients": 0,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          0,
+          0,
+          16,
+          0,
+          0
+        ],
+        "saved_vs_three": 0
+      },
+      "teacher": {
+        "after": {
+          "N": {
+            "precision": 0.9085876632886182,
+            "recall": 0.9686192468619247,
+            "f1": 0.937643573933019,
+            "support": 32026,
+            "predicted": 34142
+          },
+          "S": {
+            "precision": 0.4346153846153846,
+            "recall": 0.1285551763367463,
+            "f1": 0.1984196663740123,
+            "support": 879,
+            "predicted": 260
+          },
+          "V": {
+            "precision": 0.15479274611398963,
+            "recall": 0.9290573372206026,
+            "f1": 0.26537126995142263,
+            "support": 1029,
+            "predicted": 6176
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "selected": 37,
+        "unknown": 0,
+        "correct": 0,
+        "from_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.0,
+        "patients": 0,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          4,
+          3,
+          9,
+          0,
+          0
+        ],
+        "saved_vs_three": 11
+      },
+      "distilled_fixed": {
+        "after": {
+          "N": {
+            "precision": 0.9085876632886182,
+            "recall": 0.9686192468619247,
+            "f1": 0.937643573933019,
+            "support": 32026,
+            "predicted": 34142
+          },
+          "S": {
+            "precision": 0.4346153846153846,
+            "recall": 0.1285551763367463,
+            "f1": 0.1984196663740123,
+            "support": 879,
+            "predicted": 260
+          },
+          "V": {
+            "precision": 0.15479274611398963,
+            "recall": 0.9290573372206026,
+            "f1": 0.26537126995142263,
+            "support": 1029,
+            "predicted": 6176
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "selected": 48,
+        "unknown": 0,
+        "correct": 0,
+        "from_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.0,
+        "patients": 0,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          0,
+          0,
+          16,
+          0,
+          0
+        ],
+        "saved_vs_three": 0
+      },
+      "distilled": {
+        "after": {
+          "N": {
+            "precision": 0.9085876632886182,
+            "recall": 0.9686192468619247,
+            "f1": 0.937643573933019,
+            "support": 32026,
+            "predicted": 34142
+          },
+          "S": {
+            "precision": 0.4346153846153846,
+            "recall": 0.1285551763367463,
+            "f1": 0.1984196663740123,
+            "support": 879,
+            "predicted": 260
+          },
+          "V": {
+            "precision": 0.15479274611398963,
+            "recall": 0.9290573372206026,
+            "f1": 0.26537126995142263,
+            "support": 1029,
+            "predicted": 6176
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "selected": 41,
+        "unknown": 0,
+        "correct": 0,
+        "from_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.0,
+        "patients": 0,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          2,
+          3,
+          11,
+          0,
+          0
+        ],
+        "saved_vs_three": 7
+      },
+      "hard_fixed": {
+        "after": {
+          "N": {
+            "precision": 0.9085876632886182,
+            "recall": 0.9686192468619247,
+            "f1": 0.937643573933019,
+            "support": 32026,
+            "predicted": 34142
+          },
+          "S": {
+            "precision": 0.4346153846153846,
+            "recall": 0.1285551763367463,
+            "f1": 0.1984196663740123,
+            "support": 879,
+            "predicted": 260
+          },
+          "V": {
+            "precision": 0.15479274611398963,
+            "recall": 0.9290573372206026,
+            "f1": 0.26537126995142263,
+            "support": 1029,
+            "predicted": 6176
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "selected": 48,
+        "unknown": 0,
+        "correct": 0,
+        "from_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.0,
+        "patients": 0,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          0,
+          0,
+          16,
+          0,
+          0
+        ],
+        "saved_vs_three": 0
+      },
+      "hard": {
+        "after": {
+          "N": {
+            "precision": 0.9085876632886182,
+            "recall": 0.9686192468619247,
+            "f1": 0.937643573933019,
+            "support": 32026,
+            "predicted": 34142
+          },
+          "S": {
+            "precision": 0.4346153846153846,
+            "recall": 0.1285551763367463,
+            "f1": 0.1984196663740123,
+            "support": 879,
+            "predicted": 260
+          },
+          "V": {
+            "precision": 0.15479274611398963,
+            "recall": 0.9290573372206026,
+            "f1": 0.26537126995142263,
+            "support": 1029,
+            "predicted": 6176
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "selected": 35,
+        "unknown": 0,
+        "correct": 0,
+        "from_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.0,
+        "patients": 0,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          5,
+          3,
+          8,
+          0,
+          0
+        ],
+        "saved_vs_three": 13
+      },
+      "no_residual_fixed": {
+        "after": {
+          "N": {
+            "precision": 0.9085876632886182,
+            "recall": 0.9686192468619247,
+            "f1": 0.937643573933019,
+            "support": 32026,
+            "predicted": 34142
+          },
+          "S": {
+            "precision": 0.4346153846153846,
+            "recall": 0.1285551763367463,
+            "f1": 0.1984196663740123,
+            "support": 879,
+            "predicted": 260
+          },
+          "V": {
+            "precision": 0.15479274611398963,
+            "recall": 0.9290573372206026,
+            "f1": 0.26537126995142263,
+            "support": 1029,
+            "predicted": 6176
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "selected": 48,
+        "unknown": 0,
+        "correct": 0,
+        "from_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.0,
+        "patients": 0,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          0,
+          0,
+          16,
+          0,
+          0
+        ],
+        "saved_vs_three": 0
+      },
+      "no_residual": {
+        "after": {
+          "N": {
+            "precision": 0.9085876632886182,
+            "recall": 0.9686192468619247,
+            "f1": 0.937643573933019,
+            "support": 32026,
+            "predicted": 34142
+          },
+          "S": {
+            "precision": 0.4346153846153846,
+            "recall": 0.1285551763367463,
+            "f1": 0.1984196663740123,
+            "support": 879,
+            "predicted": 260
+          },
+          "V": {
+            "precision": 0.15479274611398963,
+            "recall": 0.9290573372206026,
+            "f1": 0.26537126995142263,
+            "support": 1029,
+            "predicted": 6176
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "selected": 46,
+        "unknown": 0,
+        "correct": 0,
+        "from_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.0,
+        "patients": 0,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          0,
+          2,
+          14,
+          0,
+          0
+        ],
+        "saved_vs_three": 2
+      },
+      "ensemble_fixed": {
+        "after": {
+          "N": {
+            "precision": 0.9085876632886182,
+            "recall": 0.9686192468619247,
+            "f1": 0.937643573933019,
+            "support": 32026,
+            "predicted": 34142
+          },
+          "S": {
+            "precision": 0.4346153846153846,
+            "recall": 0.1285551763367463,
+            "f1": 0.1984196663740123,
+            "support": 879,
+            "predicted": 260
+          },
+          "V": {
+            "precision": 0.15479274611398963,
+            "recall": 0.9290573372206026,
+            "f1": 0.26537126995142263,
+            "support": 1029,
+            "predicted": 6176
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "selected": 48,
+        "unknown": 0,
+        "correct": 0,
+        "from_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.0,
+        "patients": 0,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          0,
+          0,
+          16,
+          0,
+          0
+        ],
+        "saved_vs_three": 0
+      },
+      "ensemble": {
+        "after": {
+          "N": {
+            "precision": 0.9085876632886182,
+            "recall": 0.9686192468619247,
+            "f1": 0.937643573933019,
+            "support": 32026,
+            "predicted": 34142
+          },
+          "S": {
+            "precision": 0.4346153846153846,
+            "recall": 0.1285551763367463,
+            "f1": 0.1984196663740123,
+            "support": 879,
+            "predicted": 260
+          },
+          "V": {
+            "precision": 0.15479274611398963,
+            "recall": 0.9290573372206026,
+            "f1": 0.26537126995142263,
+            "support": 1029,
+            "predicted": 6176
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "selected": 28,
+        "unknown": 0,
+        "correct": 0,
+        "from_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.0,
+        "patients": 0,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          1,
+          7,
+          3,
+          5,
+          0,
+          0
+        ],
+        "saved_vs_three": 20
+      },
+      "coverage": {
+        "after": {
+          "N": {
+            "precision": 0.9085876632886182,
+            "recall": 0.9686192468619247,
+            "f1": 0.937643573933019,
+            "support": 32026,
+            "predicted": 34142
+          },
+          "S": {
+            "precision": 0.4346153846153846,
+            "recall": 0.1285551763367463,
+            "f1": 0.1984196663740123,
+            "support": 879,
+            "predicted": 260
+          },
+          "V": {
+            "precision": 0.15479274611398963,
+            "recall": 0.9290573372206026,
+            "f1": 0.26537126995142263,
+            "support": 1029,
+            "predicted": 6176
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "selected": 37,
+        "unknown": 0,
+        "correct": 0,
+        "from_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.0,
+        "patients": 0,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          2,
+          7,
+          7,
+          0,
+          0
+        ],
+        "saved_vs_three": 11
+      },
+      "fixed5": {
+        "after": {
+          "N": {
+            "precision": 0.9085876632886182,
+            "recall": 0.9686192468619247,
+            "f1": 0.937643573933019,
+            "support": 32026,
+            "predicted": 34142
+          },
+          "S": {
+            "precision": 0.4346153846153846,
+            "recall": 0.1285551763367463,
+            "f1": 0.1984196663740123,
+            "support": 879,
+            "predicted": 260
+          },
+          "V": {
+            "precision": 0.15479274611398963,
+            "recall": 0.9290573372206026,
+            "f1": 0.26537126995142263,
+            "support": 1029,
+            "predicted": 6176
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "selected": 80,
+        "unknown": 0,
+        "correct": 0,
+        "from_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.0,
+        "patients": 0,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          16
+        ],
+        "saved_vs_three": -32
+      },
+      "compact": {
+        "after": {
+          "N": {
+            "precision": 0.9085876632886182,
+            "recall": 0.9686192468619247,
+            "f1": 0.937643573933019,
+            "support": 32026,
+            "predicted": 34142
+          },
+          "S": {
+            "precision": 0.4346153846153846,
+            "recall": 0.1285551763367463,
+            "f1": 0.1984196663740123,
+            "support": 879,
+            "predicted": 260
+          },
+          "V": {
+            "precision": 0.15479274611398963,
+            "recall": 0.9290573372206026,
+            "f1": 0.26537126995142263,
+            "support": 1029,
+            "predicted": 6176
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "selected": 25,
+        "unknown": 0,
+        "correct": 0,
+        "from_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.0,
+        "patients": 0,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          4,
+          5,
+          1,
+          6,
+          0,
+          0
+        ],
+        "saved_vs_three": 23
+      },
+      "fallback": {
+        "after": {
+          "N": {
+            "precision": 0.9085876632886182,
+            "recall": 0.9686192468619247,
+            "f1": 0.937643573933019,
+            "support": 32026,
+            "predicted": 34142
+          },
+          "S": {
+            "precision": 0.4346153846153846,
+            "recall": 0.1285551763367463,
+            "f1": 0.1984196663740123,
+            "support": 879,
+            "predicted": 260
+          },
+          "V": {
+            "precision": 0.15479274611398963,
+            "recall": 0.9290573372206026,
+            "f1": 0.26537126995142263,
+            "support": 1029,
+            "predicted": 6176
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "selected": 29,
+        "unknown": 0,
+        "correct": 0,
+        "from_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.0,
+        "patients": 0,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          9,
+          1,
+          6,
+          0,
+          0
+        ],
+        "saved_vs_three": 19
+      }
+    }
+  },
+  "nsrdb": {
+    "patients": 2,
+    "events": 233801,
+    "normal": 202228,
+    "hidden": 5,
+    "positive": 2,
+    "before": {
+      "N": {
+        "precision": 0.997329746622624,
+        "recall": 0.9993410001932406,
+        "f1": 0.9983343604364817,
+        "support": 201821,
+        "predicted": 202228
+      },
+      "S": {
+        "precision": 0.17777777777777778,
+        "recall": 0.8,
+        "f1": 0.2909090909090909,
+        "support": 10,
+        "predicted": 45
+      },
+      "V": {
+        "precision": 0.20512820512820512,
+        "recall": 0.8421052631578947,
+        "f1": 0.32989690721649484,
+        "support": 19,
+        "predicted": 78
+      },
+      "F": {
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 8,
+        "predicted": 0
+      },
+      "V_to_F": 0,
+      "F_to_V": 1,
+      "confusions": 1
+    },
+    "automatic": {
+      "automatic": {
+        "after": {
+          "N": {
+            "precision": 0.997329746622624,
+            "recall": 0.9993410001932406,
+            "f1": 0.9983343604364817,
+            "support": 201821,
+            "predicted": 202228
+          },
+          "S": {
+            "precision": 0.17777777777777778,
+            "recall": 0.8,
+            "f1": 0.2909090909090909,
+            "support": 10,
+            "predicted": 45
+          },
+          "V": {
+            "precision": 0.20512820512820512,
+            "recall": 0.8421052631578947,
+            "f1": 0.32989690721649484,
+            "support": 19,
+            "predicted": 78
+          },
+          "F": {
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 8,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 1,
+          "confusions": 1
+        },
+        "selected": 0,
+        "unknown": 0,
+        "correct": 0,
+        "from_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": null,
+        "patients": 0,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true
+      },
+      "confidence_only": {
+        "after": {
+          "N": {
+            "precision": 0.997329746622624,
+            "recall": 0.9993410001932406,
+            "f1": 0.9983343604364817,
+            "support": 201821,
+            "predicted": 202228
+          },
+          "S": {
+            "precision": 0.17777777777777778,
+            "recall": 0.8,
+            "f1": 0.2909090909090909,
+            "support": 10,
+            "predicted": 45
+          },
+          "V": {
+            "precision": 0.20512820512820512,
+            "recall": 0.8421052631578947,
+            "f1": 0.32989690721649484,
+            "support": 19,
+            "predicted": 78
+          },
+          "F": {
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 8,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 1,
+          "confusions": 1
+        },
+        "selected": 0,
+        "unknown": 0,
+        "correct": 0,
+        "from_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": null,
+        "patients": 0,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true
+      }
+    },
+    "perfect_confirmation": {
+      "combined_fixed": {
+        "after": {
+          "N": {
+            "precision": 0.9973346783565004,
+            "recall": 0.9993410001932406,
+            "f1": 0.9983368312675722,
+            "support": 201821,
+            "predicted": 202227
+          },
+          "S": {
+            "precision": 0.17777777777777778,
+            "recall": 0.8,
+            "f1": 0.2909090909090909,
+            "support": 10,
+            "predicted": 45
+          },
+          "V": {
+            "precision": 0.20512820512820512,
+            "recall": 0.8421052631578947,
+            "f1": 0.32989690721649484,
+            "support": 19,
+            "predicted": 78
+          },
+          "F": {
+            "precision": 1.0,
+            "recall": 0.125,
+            "f1": 0.2222222222222222,
+            "support": 8,
+            "predicted": 1
+          },
+          "V_to_F": 0,
+          "F_to_V": 1,
+          "confusions": 1
+        },
+        "selected": 6,
+        "unknown": 0,
+        "correct": 1,
+        "from_class": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.16666666666666666,
+        "patients": 1,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          2.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        "saved_vs_three": 0
+      },
+      "combined": {
+        "after": {
+          "N": {
+            "precision": 0.9973346783565004,
+            "recall": 0.9993410001932406,
+            "f1": 0.9983368312675722,
+            "support": 201821,
+            "predicted": 202227
+          },
+          "S": {
+            "precision": 0.17777777777777778,
+            "recall": 0.8,
+            "f1": 0.2909090909090909,
+            "support": 10,
+            "predicted": 45
+          },
+          "V": {
+            "precision": 0.20512820512820512,
+            "recall": 0.8421052631578947,
+            "f1": 0.32989690721649484,
+            "support": 19,
+            "predicted": 78
+          },
+          "F": {
+            "precision": 1.0,
+            "recall": 0.125,
+            "f1": 0.2222222222222222,
+            "support": 8,
+            "predicted": 1
+          },
+          "V_to_F": 0,
+          "F_to_V": 1,
+          "confusions": 1
+        },
+        "selected": 2,
+        "unknown": 0,
+        "correct": 1,
+        "from_class": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.5,
+        "patients": 1,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          2.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "saved_vs_three": 4
+      },
+      "teacher_fixed": {
+        "after": {
+          "N": {
+            "precision": 0.9973346783565004,
+            "recall": 0.9993410001932406,
+            "f1": 0.9983368312675722,
+            "support": 201821,
+            "predicted": 202227
+          },
+          "S": {
+            "precision": 0.17777777777777778,
+            "recall": 0.8,
+            "f1": 0.2909090909090909,
+            "support": 10,
+            "predicted": 45
+          },
+          "V": {
+            "precision": 0.20512820512820512,
+            "recall": 0.8421052631578947,
+            "f1": 0.32989690721649484,
+            "support": 19,
+            "predicted": 78
+          },
+          "F": {
+            "precision": 1.0,
+            "recall": 0.125,
+            "f1": 0.2222222222222222,
+            "support": 8,
+            "predicted": 1
+          },
+          "V_to_F": 0,
+          "F_to_V": 1,
+          "confusions": 1
+        },
+        "selected": 6,
+        "unknown": 0,
+        "correct": 1,
+        "from_class": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.16666666666666666,
+        "patients": 1,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          2.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        "saved_vs_three": 0
+      },
+      "teacher": {
+        "after": {
+          "N": {
+            "precision": 0.997329746622624,
+            "recall": 0.9993410001932406,
+            "f1": 0.9983343604364817,
+            "support": 201821,
+            "predicted": 202228
+          },
+          "S": {
+            "precision": 0.17777777777777778,
+            "recall": 0.8,
+            "f1": 0.2909090909090909,
+            "support": 10,
+            "predicted": 45
+          },
+          "V": {
+            "precision": 0.20512820512820512,
+            "recall": 0.8421052631578947,
+            "f1": 0.32989690721649484,
+            "support": 19,
+            "predicted": 78
+          },
+          "F": {
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 8,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 1,
+          "confusions": 1
+        },
+        "selected": 2,
+        "unknown": 0,
+        "correct": 0,
+        "from_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.0,
+        "patients": 0,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "saved_vs_three": 4
+      },
+      "distilled_fixed": {
+        "after": {
+          "N": {
+            "precision": 0.9973346783565004,
+            "recall": 0.9993410001932406,
+            "f1": 0.9983368312675722,
+            "support": 201821,
+            "predicted": 202227
+          },
+          "S": {
+            "precision": 0.17777777777777778,
+            "recall": 0.8,
+            "f1": 0.2909090909090909,
+            "support": 10,
+            "predicted": 45
+          },
+          "V": {
+            "precision": 0.20512820512820512,
+            "recall": 0.8421052631578947,
+            "f1": 0.32989690721649484,
+            "support": 19,
+            "predicted": 78
+          },
+          "F": {
+            "precision": 1.0,
+            "recall": 0.125,
+            "f1": 0.2222222222222222,
+            "support": 8,
+            "predicted": 1
+          },
+          "V_to_F": 0,
+          "F_to_V": 1,
+          "confusions": 1
+        },
+        "selected": 6,
+        "unknown": 0,
+        "correct": 1,
+        "from_class": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.16666666666666666,
+        "patients": 1,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          2.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        "saved_vs_three": 0
+      },
+      "distilled": {
+        "after": {
+          "N": {
+            "precision": 0.9973346783565004,
+            "recall": 0.9993410001932406,
+            "f1": 0.9983368312675722,
+            "support": 201821,
+            "predicted": 202227
+          },
+          "S": {
+            "precision": 0.17777777777777778,
+            "recall": 0.8,
+            "f1": 0.2909090909090909,
+            "support": 10,
+            "predicted": 45
+          },
+          "V": {
+            "precision": 0.20512820512820512,
+            "recall": 0.8421052631578947,
+            "f1": 0.32989690721649484,
+            "support": 19,
+            "predicted": 78
+          },
+          "F": {
+            "precision": 1.0,
+            "recall": 0.125,
+            "f1": 0.2222222222222222,
+            "support": 8,
+            "predicted": 1
+          },
+          "V_to_F": 0,
+          "F_to_V": 1,
+          "confusions": 1
+        },
+        "selected": 4,
+        "unknown": 0,
+        "correct": 1,
+        "from_class": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.25,
+        "patients": 1,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          2.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "saved_vs_three": 2
+      },
+      "hard_fixed": {
+        "after": {
+          "N": {
+            "precision": 0.9973346783565004,
+            "recall": 0.9993410001932406,
+            "f1": 0.9983368312675722,
+            "support": 201821,
+            "predicted": 202227
+          },
+          "S": {
+            "precision": 0.17777777777777778,
+            "recall": 0.8,
+            "f1": 0.2909090909090909,
+            "support": 10,
+            "predicted": 45
+          },
+          "V": {
+            "precision": 0.20512820512820512,
+            "recall": 0.8421052631578947,
+            "f1": 0.32989690721649484,
+            "support": 19,
+            "predicted": 78
+          },
+          "F": {
+            "precision": 1.0,
+            "recall": 0.125,
+            "f1": 0.2222222222222222,
+            "support": 8,
+            "predicted": 1
+          },
+          "V_to_F": 0,
+          "F_to_V": 1,
+          "confusions": 1
+        },
+        "selected": 6,
+        "unknown": 0,
+        "correct": 1,
+        "from_class": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.16666666666666666,
+        "patients": 1,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          2.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        "saved_vs_three": 0
+      },
+      "hard": {
+        "after": {
+          "N": {
+            "precision": 0.9973346783565004,
+            "recall": 0.9993410001932406,
+            "f1": 0.9983368312675722,
+            "support": 201821,
+            "predicted": 202227
+          },
+          "S": {
+            "precision": 0.17777777777777778,
+            "recall": 0.8,
+            "f1": 0.2909090909090909,
+            "support": 10,
+            "predicted": 45
+          },
+          "V": {
+            "precision": 0.20512820512820512,
+            "recall": 0.8421052631578947,
+            "f1": 0.32989690721649484,
+            "support": 19,
+            "predicted": 78
+          },
+          "F": {
+            "precision": 1.0,
+            "recall": 0.125,
+            "f1": 0.2222222222222222,
+            "support": 8,
+            "predicted": 1
+          },
+          "V_to_F": 0,
+          "F_to_V": 1,
+          "confusions": 1
+        },
+        "selected": 2,
+        "unknown": 0,
+        "correct": 1,
+        "from_class": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.5,
+        "patients": 1,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          2.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "saved_vs_three": 4
+      },
+      "no_residual_fixed": {
+        "after": {
+          "N": {
+            "precision": 0.997329746622624,
+            "recall": 0.9993410001932406,
+            "f1": 0.9983343604364817,
+            "support": 201821,
+            "predicted": 202228
+          },
+          "S": {
+            "precision": 0.17777777777777778,
+            "recall": 0.8,
+            "f1": 0.2909090909090909,
+            "support": 10,
+            "predicted": 45
+          },
+          "V": {
+            "precision": 0.20512820512820512,
+            "recall": 0.8421052631578947,
+            "f1": 0.32989690721649484,
+            "support": 19,
+            "predicted": 78
+          },
+          "F": {
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 8,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 1,
+          "confusions": 1
+        },
+        "selected": 6,
+        "unknown": 0,
+        "correct": 0,
+        "from_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.0,
+        "patients": 0,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        "saved_vs_three": 0
+      },
+      "no_residual": {
+        "after": {
+          "N": {
+            "precision": 0.997329746622624,
+            "recall": 0.9993410001932406,
+            "f1": 0.9983343604364817,
+            "support": 201821,
+            "predicted": 202228
+          },
+          "S": {
+            "precision": 0.17777777777777778,
+            "recall": 0.8,
+            "f1": 0.2909090909090909,
+            "support": 10,
+            "predicted": 45
+          },
+          "V": {
+            "precision": 0.20512820512820512,
+            "recall": 0.8421052631578947,
+            "f1": 0.32989690721649484,
+            "support": 19,
+            "predicted": 78
+          },
+          "F": {
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 8,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 1,
+          "confusions": 1
+        },
+        "selected": 3,
+        "unknown": 0,
+        "correct": 0,
+        "from_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.0,
+        "patients": 0,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "saved_vs_three": 3
+      },
+      "ensemble_fixed": {
+        "after": {
+          "N": {
+            "precision": 0.9973346783565004,
+            "recall": 0.9993410001932406,
+            "f1": 0.9983368312675722,
+            "support": 201821,
+            "predicted": 202227
+          },
+          "S": {
+            "precision": 0.17777777777777778,
+            "recall": 0.8,
+            "f1": 0.2909090909090909,
+            "support": 10,
+            "predicted": 45
+          },
+          "V": {
+            "precision": 0.20512820512820512,
+            "recall": 0.8421052631578947,
+            "f1": 0.32989690721649484,
+            "support": 19,
+            "predicted": 78
+          },
+          "F": {
+            "precision": 1.0,
+            "recall": 0.125,
+            "f1": 0.2222222222222222,
+            "support": 8,
+            "predicted": 1
+          },
+          "V_to_F": 0,
+          "F_to_V": 1,
+          "confusions": 1
+        },
+        "selected": 6,
+        "unknown": 0,
+        "correct": 1,
+        "from_class": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.16666666666666666,
+        "patients": 1,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          2.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        "saved_vs_three": 0
+      },
+      "ensemble": {
+        "after": {
+          "N": {
+            "precision": 0.997329746622624,
+            "recall": 0.9993410001932406,
+            "f1": 0.9983343604364817,
+            "support": 201821,
+            "predicted": 202228
+          },
+          "S": {
+            "precision": 0.17777777777777778,
+            "recall": 0.8,
+            "f1": 0.2909090909090909,
+            "support": 10,
+            "predicted": 45
+          },
+          "V": {
+            "precision": 0.20512820512820512,
+            "recall": 0.8421052631578947,
+            "f1": 0.32989690721649484,
+            "support": 19,
+            "predicted": 78
+          },
+          "F": {
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 8,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 1,
+          "confusions": 1
+        },
+        "selected": 0,
+        "unknown": 0,
+        "correct": 0,
+        "from_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": null,
+        "patients": 0,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "saved_vs_three": 6
+      },
+      "coverage": {
+        "after": {
+          "N": {
+            "precision": 0.997329746622624,
+            "recall": 0.9993410001932406,
+            "f1": 0.9983343604364817,
+            "support": 201821,
+            "predicted": 202228
+          },
+          "S": {
+            "precision": 0.17777777777777778,
+            "recall": 0.8,
+            "f1": 0.2909090909090909,
+            "support": 10,
+            "predicted": 45
+          },
+          "V": {
+            "precision": 0.20512820512820512,
+            "recall": 0.8421052631578947,
+            "f1": 0.32989690721649484,
+            "support": 19,
+            "predicted": 78
+          },
+          "F": {
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 8,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 1,
+          "confusions": 1
+        },
+        "selected": 2,
+        "unknown": 0,
+        "correct": 0,
+        "from_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.0,
+        "patients": 0,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "saved_vs_three": 4
+      },
+      "fixed5": {
+        "after": {
+          "N": {
+            "precision": 0.9973346783565004,
+            "recall": 0.9993410001932406,
+            "f1": 0.9983368312675722,
+            "support": 201821,
+            "predicted": 202227
+          },
+          "S": {
+            "precision": 0.17777777777777778,
+            "recall": 0.8,
+            "f1": 0.2909090909090909,
+            "support": 10,
+            "predicted": 45
+          },
+          "V": {
+            "precision": 0.20512820512820512,
+            "recall": 0.8421052631578947,
+            "f1": 0.32989690721649484,
+            "support": 19,
+            "predicted": 78
+          },
+          "F": {
+            "precision": 1.0,
+            "recall": 0.125,
+            "f1": 0.2222222222222222,
+            "support": 8,
+            "predicted": 1
+          },
+          "V_to_F": 0,
+          "F_to_V": 1,
+          "confusions": 1
+        },
+        "selected": 10,
+        "unknown": 0,
+        "correct": 1,
+        "from_class": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.1,
+        "patients": 1,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          2.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        "saved_vs_three": -4
+      },
+      "compact": {
+        "after": {
+          "N": {
+            "precision": 0.9973346783565004,
+            "recall": 0.9993410001932406,
+            "f1": 0.9983368312675722,
+            "support": 201821,
+            "predicted": 202227
+          },
+          "S": {
+            "precision": 0.17777777777777778,
+            "recall": 0.8,
+            "f1": 0.2909090909090909,
+            "support": 10,
+            "predicted": 45
+          },
+          "V": {
+            "precision": 0.20512820512820512,
+            "recall": 0.8421052631578947,
+            "f1": 0.32989690721649484,
+            "support": 19,
+            "predicted": 78
+          },
+          "F": {
+            "precision": 1.0,
+            "recall": 0.125,
+            "f1": 0.2222222222222222,
+            "support": 8,
+            "predicted": 1
+          },
+          "V_to_F": 0,
+          "F_to_V": 1,
+          "confusions": 1
+        },
+        "selected": 1,
+        "unknown": 0,
+        "correct": 1,
+        "from_class": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 1.0,
+        "patients": 1,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          2.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "saved_vs_three": 5
+      },
+      "fallback": {
+        "after": {
+          "N": {
+            "precision": 0.9973346783565004,
+            "recall": 0.9993410001932406,
+            "f1": 0.9983368312675722,
+            "support": 201821,
+            "predicted": 202227
+          },
+          "S": {
+            "precision": 0.17777777777777778,
+            "recall": 0.8,
+            "f1": 0.2909090909090909,
+            "support": 10,
+            "predicted": 45
+          },
+          "V": {
+            "precision": 0.20512820512820512,
+            "recall": 0.8421052631578947,
+            "f1": 0.32989690721649484,
+            "support": 19,
+            "predicted": 78
+          },
+          "F": {
+            "precision": 1.0,
+            "recall": 0.125,
+            "f1": 0.2222222222222222,
+            "support": 8,
+            "predicted": 1
+          },
+          "V_to_F": 0,
+          "F_to_V": 1,
+          "confusions": 1
+        },
+        "selected": 2,
+        "unknown": 0,
+        "correct": 1,
+        "from_class": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.5,
+        "patients": 1,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          2.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "saved_vs_three": 4
+      }
+    }
+  },
+  "nsrdb_trim": {
+    "patients": 2,
+    "events": 202018,
+    "normal": 201950,
+    "hidden": 5,
+    "positive": 2,
+    "before": {
+      "N": {
+        "precision": 0.9986976974498638,
+        "recall": 0.9993360453074754,
+        "f1": 0.9990167694064209,
+        "support": 201821,
+        "predicted": 201950
+      },
+      "S": {
+        "precision": 0.17777777777777778,
+        "recall": 0.8,
+        "f1": 0.2909090909090909,
+        "support": 10,
+        "predicted": 45
+      },
+      "V": {
+        "precision": 0.8888888888888888,
+        "recall": 0.8421052631578947,
+        "f1": 0.8648648648648649,
+        "support": 19,
+        "predicted": 18
+      },
+      "F": {
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 8,
+        "predicted": 0
+      },
+      "V_to_F": 0,
+      "F_to_V": 1,
+      "confusions": 1
+    },
+    "automatic": {
+      "automatic": {
+        "after": {
+          "N": {
+            "precision": 0.9986976974498638,
+            "recall": 0.9993360453074754,
+            "f1": 0.9990167694064209,
+            "support": 201821,
+            "predicted": 201950
+          },
+          "S": {
+            "precision": 0.17777777777777778,
+            "recall": 0.8,
+            "f1": 0.2909090909090909,
+            "support": 10,
+            "predicted": 45
+          },
+          "V": {
+            "precision": 0.8888888888888888,
+            "recall": 0.8421052631578947,
+            "f1": 0.8648648648648649,
+            "support": 19,
+            "predicted": 18
+          },
+          "F": {
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 8,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 1,
+          "confusions": 1
+        },
+        "selected": 0,
+        "unknown": 0,
+        "correct": 0,
+        "from_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": null,
+        "patients": 0,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true
+      },
+      "confidence_only": {
+        "after": {
+          "N": {
+            "precision": 0.9986976974498638,
+            "recall": 0.9993360453074754,
+            "f1": 0.9990167694064209,
+            "support": 201821,
+            "predicted": 201950
+          },
+          "S": {
+            "precision": 0.17777777777777778,
+            "recall": 0.8,
+            "f1": 0.2909090909090909,
+            "support": 10,
+            "predicted": 45
+          },
+          "V": {
+            "precision": 0.8888888888888888,
+            "recall": 0.8421052631578947,
+            "f1": 0.8648648648648649,
+            "support": 19,
+            "predicted": 18
+          },
+          "F": {
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 8,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 1,
+          "confusions": 1
+        },
+        "selected": 0,
+        "unknown": 0,
+        "correct": 0,
+        "from_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": null,
+        "patients": 0,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true
+      }
+    },
+    "perfect_confirmation": {
+      "combined_fixed": {
+        "after": {
+          "N": {
+            "precision": 0.9987026427464359,
+            "recall": 0.9993360453074754,
+            "f1": 0.9990192436287986,
+            "support": 201821,
+            "predicted": 201949
+          },
+          "S": {
+            "precision": 0.17777777777777778,
+            "recall": 0.8,
+            "f1": 0.2909090909090909,
+            "support": 10,
+            "predicted": 45
+          },
+          "V": {
+            "precision": 0.8888888888888888,
+            "recall": 0.8421052631578947,
+            "f1": 0.8648648648648649,
+            "support": 19,
+            "predicted": 18
+          },
+          "F": {
+            "precision": 1.0,
+            "recall": 0.125,
+            "f1": 0.2222222222222222,
+            "support": 8,
+            "predicted": 1
+          },
+          "V_to_F": 0,
+          "F_to_V": 1,
+          "confusions": 1
+        },
+        "selected": 6,
+        "unknown": 0,
+        "correct": 1,
+        "from_class": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.16666666666666666,
+        "patients": 1,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          2.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        "saved_vs_three": 0
+      },
+      "combined": {
+        "after": {
+          "N": {
+            "precision": 0.9987026427464359,
+            "recall": 0.9993360453074754,
+            "f1": 0.9990192436287986,
+            "support": 201821,
+            "predicted": 201949
+          },
+          "S": {
+            "precision": 0.17777777777777778,
+            "recall": 0.8,
+            "f1": 0.2909090909090909,
+            "support": 10,
+            "predicted": 45
+          },
+          "V": {
+            "precision": 0.8888888888888888,
+            "recall": 0.8421052631578947,
+            "f1": 0.8648648648648649,
+            "support": 19,
+            "predicted": 18
+          },
+          "F": {
+            "precision": 1.0,
+            "recall": 0.125,
+            "f1": 0.2222222222222222,
+            "support": 8,
+            "predicted": 1
+          },
+          "V_to_F": 0,
+          "F_to_V": 1,
+          "confusions": 1
+        },
+        "selected": 2,
+        "unknown": 0,
+        "correct": 1,
+        "from_class": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.5,
+        "patients": 1,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          2.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "saved_vs_three": 4
+      },
+      "teacher_fixed": {
+        "after": {
+          "N": {
+            "precision": 0.9987026427464359,
+            "recall": 0.9993360453074754,
+            "f1": 0.9990192436287986,
+            "support": 201821,
+            "predicted": 201949
+          },
+          "S": {
+            "precision": 0.17777777777777778,
+            "recall": 0.8,
+            "f1": 0.2909090909090909,
+            "support": 10,
+            "predicted": 45
+          },
+          "V": {
+            "precision": 0.8888888888888888,
+            "recall": 0.8421052631578947,
+            "f1": 0.8648648648648649,
+            "support": 19,
+            "predicted": 18
+          },
+          "F": {
+            "precision": 1.0,
+            "recall": 0.125,
+            "f1": 0.2222222222222222,
+            "support": 8,
+            "predicted": 1
+          },
+          "V_to_F": 0,
+          "F_to_V": 1,
+          "confusions": 1
+        },
+        "selected": 6,
+        "unknown": 0,
+        "correct": 1,
+        "from_class": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.16666666666666666,
+        "patients": 1,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          2.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        "saved_vs_three": 0
+      },
+      "teacher": {
+        "after": {
+          "N": {
+            "precision": 0.9986976974498638,
+            "recall": 0.9993360453074754,
+            "f1": 0.9990167694064209,
+            "support": 201821,
+            "predicted": 201950
+          },
+          "S": {
+            "precision": 0.17777777777777778,
+            "recall": 0.8,
+            "f1": 0.2909090909090909,
+            "support": 10,
+            "predicted": 45
+          },
+          "V": {
+            "precision": 0.8888888888888888,
+            "recall": 0.8421052631578947,
+            "f1": 0.8648648648648649,
+            "support": 19,
+            "predicted": 18
+          },
+          "F": {
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 8,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 1,
+          "confusions": 1
+        },
+        "selected": 2,
+        "unknown": 0,
+        "correct": 0,
+        "from_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.0,
+        "patients": 0,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "saved_vs_three": 4
+      },
+      "distilled_fixed": {
+        "after": {
+          "N": {
+            "precision": 0.9987026427464359,
+            "recall": 0.9993360453074754,
+            "f1": 0.9990192436287986,
+            "support": 201821,
+            "predicted": 201949
+          },
+          "S": {
+            "precision": 0.17777777777777778,
+            "recall": 0.8,
+            "f1": 0.2909090909090909,
+            "support": 10,
+            "predicted": 45
+          },
+          "V": {
+            "precision": 0.8888888888888888,
+            "recall": 0.8421052631578947,
+            "f1": 0.8648648648648649,
+            "support": 19,
+            "predicted": 18
+          },
+          "F": {
+            "precision": 1.0,
+            "recall": 0.125,
+            "f1": 0.2222222222222222,
+            "support": 8,
+            "predicted": 1
+          },
+          "V_to_F": 0,
+          "F_to_V": 1,
+          "confusions": 1
+        },
+        "selected": 6,
+        "unknown": 0,
+        "correct": 1,
+        "from_class": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.16666666666666666,
+        "patients": 1,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          2.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        "saved_vs_three": 0
+      },
+      "distilled": {
+        "after": {
+          "N": {
+            "precision": 0.9987026427464359,
+            "recall": 0.9993360453074754,
+            "f1": 0.9990192436287986,
+            "support": 201821,
+            "predicted": 201949
+          },
+          "S": {
+            "precision": 0.17777777777777778,
+            "recall": 0.8,
+            "f1": 0.2909090909090909,
+            "support": 10,
+            "predicted": 45
+          },
+          "V": {
+            "precision": 0.8888888888888888,
+            "recall": 0.8421052631578947,
+            "f1": 0.8648648648648649,
+            "support": 19,
+            "predicted": 18
+          },
+          "F": {
+            "precision": 1.0,
+            "recall": 0.125,
+            "f1": 0.2222222222222222,
+            "support": 8,
+            "predicted": 1
+          },
+          "V_to_F": 0,
+          "F_to_V": 1,
+          "confusions": 1
+        },
+        "selected": 4,
+        "unknown": 0,
+        "correct": 1,
+        "from_class": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.25,
+        "patients": 1,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          2.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "saved_vs_three": 2
+      },
+      "hard_fixed": {
+        "after": {
+          "N": {
+            "precision": 0.9987026427464359,
+            "recall": 0.9993360453074754,
+            "f1": 0.9990192436287986,
+            "support": 201821,
+            "predicted": 201949
+          },
+          "S": {
+            "precision": 0.17777777777777778,
+            "recall": 0.8,
+            "f1": 0.2909090909090909,
+            "support": 10,
+            "predicted": 45
+          },
+          "V": {
+            "precision": 0.8888888888888888,
+            "recall": 0.8421052631578947,
+            "f1": 0.8648648648648649,
+            "support": 19,
+            "predicted": 18
+          },
+          "F": {
+            "precision": 1.0,
+            "recall": 0.125,
+            "f1": 0.2222222222222222,
+            "support": 8,
+            "predicted": 1
+          },
+          "V_to_F": 0,
+          "F_to_V": 1,
+          "confusions": 1
+        },
+        "selected": 6,
+        "unknown": 0,
+        "correct": 1,
+        "from_class": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.16666666666666666,
+        "patients": 1,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          2.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        "saved_vs_three": 0
+      },
+      "hard": {
+        "after": {
+          "N": {
+            "precision": 0.9987026427464359,
+            "recall": 0.9993360453074754,
+            "f1": 0.9990192436287986,
+            "support": 201821,
+            "predicted": 201949
+          },
+          "S": {
+            "precision": 0.17777777777777778,
+            "recall": 0.8,
+            "f1": 0.2909090909090909,
+            "support": 10,
+            "predicted": 45
+          },
+          "V": {
+            "precision": 0.8888888888888888,
+            "recall": 0.8421052631578947,
+            "f1": 0.8648648648648649,
+            "support": 19,
+            "predicted": 18
+          },
+          "F": {
+            "precision": 1.0,
+            "recall": 0.125,
+            "f1": 0.2222222222222222,
+            "support": 8,
+            "predicted": 1
+          },
+          "V_to_F": 0,
+          "F_to_V": 1,
+          "confusions": 1
+        },
+        "selected": 2,
+        "unknown": 0,
+        "correct": 1,
+        "from_class": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.5,
+        "patients": 1,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          2.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "saved_vs_three": 4
+      },
+      "no_residual_fixed": {
+        "after": {
+          "N": {
+            "precision": 0.9986976974498638,
+            "recall": 0.9993360453074754,
+            "f1": 0.9990167694064209,
+            "support": 201821,
+            "predicted": 201950
+          },
+          "S": {
+            "precision": 0.17777777777777778,
+            "recall": 0.8,
+            "f1": 0.2909090909090909,
+            "support": 10,
+            "predicted": 45
+          },
+          "V": {
+            "precision": 0.8888888888888888,
+            "recall": 0.8421052631578947,
+            "f1": 0.8648648648648649,
+            "support": 19,
+            "predicted": 18
+          },
+          "F": {
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 8,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 1,
+          "confusions": 1
+        },
+        "selected": 6,
+        "unknown": 0,
+        "correct": 0,
+        "from_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.0,
+        "patients": 0,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        "saved_vs_three": 0
+      },
+      "no_residual": {
+        "after": {
+          "N": {
+            "precision": 0.9986976974498638,
+            "recall": 0.9993360453074754,
+            "f1": 0.9990167694064209,
+            "support": 201821,
+            "predicted": 201950
+          },
+          "S": {
+            "precision": 0.17777777777777778,
+            "recall": 0.8,
+            "f1": 0.2909090909090909,
+            "support": 10,
+            "predicted": 45
+          },
+          "V": {
+            "precision": 0.8888888888888888,
+            "recall": 0.8421052631578947,
+            "f1": 0.8648648648648649,
+            "support": 19,
+            "predicted": 18
+          },
+          "F": {
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 8,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 1,
+          "confusions": 1
+        },
+        "selected": 0,
+        "unknown": 0,
+        "correct": 0,
+        "from_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": null,
+        "patients": 0,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "saved_vs_three": 6
+      },
+      "ensemble_fixed": {
+        "after": {
+          "N": {
+            "precision": 0.9987026427464359,
+            "recall": 0.9993360453074754,
+            "f1": 0.9990192436287986,
+            "support": 201821,
+            "predicted": 201949
+          },
+          "S": {
+            "precision": 0.17777777777777778,
+            "recall": 0.8,
+            "f1": 0.2909090909090909,
+            "support": 10,
+            "predicted": 45
+          },
+          "V": {
+            "precision": 0.8888888888888888,
+            "recall": 0.8421052631578947,
+            "f1": 0.8648648648648649,
+            "support": 19,
+            "predicted": 18
+          },
+          "F": {
+            "precision": 1.0,
+            "recall": 0.125,
+            "f1": 0.2222222222222222,
+            "support": 8,
+            "predicted": 1
+          },
+          "V_to_F": 0,
+          "F_to_V": 1,
+          "confusions": 1
+        },
+        "selected": 6,
+        "unknown": 0,
+        "correct": 1,
+        "from_class": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.16666666666666666,
+        "patients": 1,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          2.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        "saved_vs_three": 0
+      },
+      "ensemble": {
+        "after": {
+          "N": {
+            "precision": 0.9986976974498638,
+            "recall": 0.9993360453074754,
+            "f1": 0.9990167694064209,
+            "support": 201821,
+            "predicted": 201950
+          },
+          "S": {
+            "precision": 0.17777777777777778,
+            "recall": 0.8,
+            "f1": 0.2909090909090909,
+            "support": 10,
+            "predicted": 45
+          },
+          "V": {
+            "precision": 0.8888888888888888,
+            "recall": 0.8421052631578947,
+            "f1": 0.8648648648648649,
+            "support": 19,
+            "predicted": 18
+          },
+          "F": {
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 8,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 1,
+          "confusions": 1
+        },
+        "selected": 0,
+        "unknown": 0,
+        "correct": 0,
+        "from_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": null,
+        "patients": 0,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "saved_vs_three": 6
+      },
+      "coverage": {
+        "after": {
+          "N": {
+            "precision": 0.9986976974498638,
+            "recall": 0.9993360453074754,
+            "f1": 0.9990167694064209,
+            "support": 201821,
+            "predicted": 201950
+          },
+          "S": {
+            "precision": 0.17777777777777778,
+            "recall": 0.8,
+            "f1": 0.2909090909090909,
+            "support": 10,
+            "predicted": 45
+          },
+          "V": {
+            "precision": 0.8888888888888888,
+            "recall": 0.8421052631578947,
+            "f1": 0.8648648648648649,
+            "support": 19,
+            "predicted": 18
+          },
+          "F": {
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 8,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 1,
+          "confusions": 1
+        },
+        "selected": 2,
+        "unknown": 0,
+        "correct": 0,
+        "from_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.0,
+        "patients": 0,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "saved_vs_three": 4
+      },
+      "fixed5": {
+        "after": {
+          "N": {
+            "precision": 0.9987026427464359,
+            "recall": 0.9993360453074754,
+            "f1": 0.9990192436287986,
+            "support": 201821,
+            "predicted": 201949
+          },
+          "S": {
+            "precision": 0.17777777777777778,
+            "recall": 0.8,
+            "f1": 0.2909090909090909,
+            "support": 10,
+            "predicted": 45
+          },
+          "V": {
+            "precision": 0.8888888888888888,
+            "recall": 0.8421052631578947,
+            "f1": 0.8648648648648649,
+            "support": 19,
+            "predicted": 18
+          },
+          "F": {
+            "precision": 1.0,
+            "recall": 0.125,
+            "f1": 0.2222222222222222,
+            "support": 8,
+            "predicted": 1
+          },
+          "V_to_F": 0,
+          "F_to_V": 1,
+          "confusions": 1
+        },
+        "selected": 10,
+        "unknown": 0,
+        "correct": 1,
+        "from_class": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.1,
+        "patients": 1,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          2.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        "saved_vs_three": -4
+      },
+      "compact": {
+        "after": {
+          "N": {
+            "precision": 0.9987026427464359,
+            "recall": 0.9993360453074754,
+            "f1": 0.9990192436287986,
+            "support": 201821,
+            "predicted": 201949
+          },
+          "S": {
+            "precision": 0.17777777777777778,
+            "recall": 0.8,
+            "f1": 0.2909090909090909,
+            "support": 10,
+            "predicted": 45
+          },
+          "V": {
+            "precision": 0.8888888888888888,
+            "recall": 0.8421052631578947,
+            "f1": 0.8648648648648649,
+            "support": 19,
+            "predicted": 18
+          },
+          "F": {
+            "precision": 1.0,
+            "recall": 0.125,
+            "f1": 0.2222222222222222,
+            "support": 8,
+            "predicted": 1
+          },
+          "V_to_F": 0,
+          "F_to_V": 1,
+          "confusions": 1
+        },
+        "selected": 1,
+        "unknown": 0,
+        "correct": 1,
+        "from_class": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 1.0,
+        "patients": 1,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          2.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "saved_vs_three": 5
+      },
+      "fallback": {
+        "after": {
+          "N": {
+            "precision": 0.9987026427464359,
+            "recall": 0.9993360453074754,
+            "f1": 0.9990192436287986,
+            "support": 201821,
+            "predicted": 201949
+          },
+          "S": {
+            "precision": 0.17777777777777778,
+            "recall": 0.8,
+            "f1": 0.2909090909090909,
+            "support": 10,
+            "predicted": 45
+          },
+          "V": {
+            "precision": 0.8888888888888888,
+            "recall": 0.8421052631578947,
+            "f1": 0.8648648648648649,
+            "support": 19,
+            "predicted": 18
+          },
+          "F": {
+            "precision": 1.0,
+            "recall": 0.125,
+            "f1": 0.2222222222222222,
+            "support": 8,
+            "predicted": 1
+          },
+          "V_to_F": 0,
+          "F_to_V": 1,
+          "confusions": 1
+        },
+        "selected": 2,
+        "unknown": 0,
+        "correct": 1,
+        "from_class": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "yield_per_request": 0.5,
+        "patients": 1,
+        "outside_largest": 0,
+        "interval": [
+          0.0,
+          2.0
+        ],
+        "added_fp": 0,
+        "protected": true,
+        "precision_preserved": true,
+        "budgets": [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "saved_vs_three": 4
+      }
+    }
+  }
+}

@@ -68,14 +68,16 @@ def evaluate(d, cfg, bundle):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("sources", nargs="+", choices=("svdb", "mitdb", "ltdb", "ltafdb", "nsrdb"))
+    parser.add_argument(
+        "sources", nargs="+", choices=("svdb", "mitdb", "ltdb", "ltafdb", "nsrdb", "nsrdb_trim")
+    )
     torch.set_num_threads(1)
     with threadpool_limits(1):
         cfg, bundle = load()
         for db in parser.parse_args().sources:
             keys = (
                 KEYS
-                if db == "nsrdb"
+                if db in ("nsrdb", "nsrdb_trim")
                 else json.loads(FILE_NEW.read_text())
                 if db == "ltafdb"
                 else read("mt-" + db)["records"]

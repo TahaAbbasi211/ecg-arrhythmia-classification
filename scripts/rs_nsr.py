@@ -2,11 +2,12 @@
 
 from concurrent.futures import ThreadPoolExecutor
 from hashlib import sha256
+import json
+from pathlib import Path
 import time
 from urllib.request import Request, urlopen
 import wfdb
 from scripts.mlf_data import ROOT, manifest, fetch
-from src.research import save
 
 DB = "nsrdb"
 KEYS = ("16265", "16786")
@@ -63,7 +64,8 @@ def prepare():
         fetch(DB, key + ".dat", files[key + ".dat"])
         records[key].update(hea=files[key + ".hea"], dat=files[key + ".dat"])
         print("verified", key, flush=True)
-    save(ROOT / DB / "rs-inventory.json", records)
+    if records != json.loads(Path("configs/residual-nsrdb.json").read_text()):
+        raise ValueError("NSRDB source inventory changed")
 
 
 if __name__ == "__main__":

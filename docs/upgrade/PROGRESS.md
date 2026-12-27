@@ -213,3 +213,14 @@ perfect confirmation. The single-scale control found the same five with
 fewer requests. Automatic decisions and release assets are unchanged.
 Full tests passed 297 with one Dash warning. The locked suite passed 272
 and skipped 25 optional tests. Ruff, report replay and asset checks passed.
+
+## Adaptive residual review for N calls
+
+Added three [residual review modes](../research/residual_student.md) to
+the offline CSV workflow. Across 16 additional Long Term AF records and
+two new F-positive NSRDB recordings, compact review surfaced the same
+single F as a fixed teacher queue with 26 requests versus 54. The primary
+adaptive queue missed it. No production or automatic decisions changed.
+CSV confirmation on SVDB 806 and 875 changed only the requested N beat.
+Full tests passed 308 with one Dash warning. The locked suite passed 281
+and skipped 27 optional tests. Ruff, replay and release asset checks passed.

@@ -174,3 +174,15 @@ review opportunities with perfect simulated verification. Automated
 recall did not improve. CSV checks reproduced the V-to-F confirmation on
 SVDB 803 and N-to-F confirmation on 875 without modifying other decisions.
 See the [study and ablations](../research/temporal_fusion.md).
+
+## Patient-specific residuals and adaptive N review
+
+Commit 534c6d8 froze the nested teacher, three students and adaptive
+budgets. The primary ranker missed the SVDB N errors. After inspecting
+these results, commit 99ccdfc recorded a fallback before the new NSRDB
+test. We inventoried all 18 NSRDB records and scored both F-positive
+records in full. One of five N errors appeared in the compact queue.
+Truncation at the final annotations removed most unmatched detections
+without changing this finding. The alternative hard-label student also
+found one F. No automatic changes qualified. See the [five-cohort
+comparison](../research/residual_student.md) for costs and limitations.
