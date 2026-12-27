@@ -6,6 +6,9 @@ from src.bandit_review import offers, features, schedule
 MODES = ("economy", "conservative", "strict", "compact", "tail", "no_guard", "no_priority", "no_margin")
 
 
+EXPLORATORY = ("redundant",)
+
+
 def context(g, x, i, priority, history):
     labels = [y for _, y in history]
     n = len(labels)
@@ -99,13 +102,21 @@ def gate(g, entry, history, estimate_row, rule, mode):
                 or (hits and history[-1][1] == 3)
                 or not g["seed"][i]
             )
+        if mode == "redundant" and not protect:
+            # After concordant negatives, avoid another low-value check of the same kind.
+            previous = {y for _, y in history}
+            repeated = len(previous) == 1 and (
+                g["base"][i] in previous or all(g["base"][j] == g["base"][i] for j, _ in history)
+            )
+            if repeated and upper < 1.5:
+                return None
         if (mode == "no_guard" or not protect) and upper < limit:
             return None
     return i, priority + weight * min(1.0, upper)
 
 
 def proposals(g, parent, cfg, mode="conservative"):
-    if mode not in MODES:
+    if mode not in (*MODES, *EXPLORATORY):
         raise ValueError("Invalid conservative selector")
     stream = offers(g, parent, "economy")
     entry = next(stream, None)
@@ -125,7 +136,15 @@ def proposals(g, parent, cfg, mode="conservative"):
             break
 
 
-def verified_queue(streams, budget, confirm=False):
+def needs_second(confirm, base):
+    if confirm == "protected":
+        return base in (0, 2)
+    if not isinstance(confirm, bool):
+        raise ValueError("Invalid confirmation rule")
+    return confirm
+
+
+def verified_queue(streams, budget, confirm=False, graphs=None):
     """A second read consumes a slot. Disagreement or missing confirmation withholds F."""
     queue = schedule(streams, budget)
     pending = next(queue, None)
@@ -134,7 +153,10 @@ def verified_queue(streams, budget, confirm=False):
         k, i = pending
         y = yield k, i, 1
         used += 1
-        if confirm and y == 3:
+        if confirm == "protected" and graphs is None:
+            raise ValueError("Missing original classes")
+        base = graphs[k]["base"][i] if graphs is not None else None
+        if y == 3 and needs_second(confirm, base):
             if used >= budget:
                 return
             second = yield k, i, 2

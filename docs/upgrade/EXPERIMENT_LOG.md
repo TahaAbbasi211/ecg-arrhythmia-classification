@@ -237,3 +237,16 @@ Leipzig recovery depended on allocation at a common cohort budget.
 The [full comparison](../research/bandit_review.md) includes equal-length
 prefixes and reruns with one patient omitted. No new patients or automatic
 classification changes.
+
+## Conservative contextual review and reader errors
+
+Commit 26c57c6 fixed conservative stopping, risk allocation, a randomized
+logging mixture and synthetic reader scenarios. The primary policy saved
+three SVDB checks at the same 84 F and 30 beneficiaries overall. Removing
+the uncertainty margin lost three beneficiaries. Simulated sequential DR
+estimated 83.65 F for the primary policy. No real randomized reader log
+was available. At 10% misses and 2% false confirmations, a second read
+for all proposed F reduced mean additional false F from 7.86 to 0.14,
+but true recoveries fell from 71.71 to 41.34. Correlated errors raised
+the double-read false count to 3.70. See the [complete comparison](../research/conservative_review.md)
+for budget accounting, selective confirmation and limitations.

@@ -271,3 +271,14 @@ still needed. The two-patient smoke test completed six queries with three
 verified corrections. Full tests passed 358 with one Dash warning. Locked
 tests passed 331 with 27 optional skips. Ruff, report replay and deployment
 asset verification passed. Existing defaults remain unchanged.
+
+## Conservative review and simulated second reads
+
+Added a separate [conservative queue](../research/conservative_review.md)
+with budgeted second reads and a sequential doubly robust estimator.
+Economy used 499 reads. Conservative used 496 and the exploratory repeated
+negative rule used 492 with the same 30 beneficiaries under correct replies.
+No new patients or automatic changes. Replayed a three-read two-patient
+CSV batch with an F confirmation. Full tests passed 375 with one Dash
+warning. Locked tests passed 348 with 27 optional skips. Ruff, estimator
+replay and deployment asset checks passed.
