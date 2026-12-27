@@ -45,6 +45,7 @@ class Window(NamedTuple):
 INITIAL = Window(TEMPORAL, ROOT, MANIFEST, START, END)
 FINAL = Window(CONFIRM, CACHE / "confirmation", Path("configs/qv-confirm.json"), END, 7200 * 128)
 LATER = Window("af150", CACHE / "later", Path("configs/br-later.json"), FINAL.end, 9000 * 128)
+CHECK = Window("af180", CACHE / "check", Path("configs/br-check.json"), LATER.end, 10800 * 128)
 
 
 def sources():
@@ -65,6 +66,9 @@ def acquire(item, window):
     elif window == LATER:
         source = FINAL.folder
         previous = json.loads(FINAL.manifest.read_text())[key]
+    elif window == CHECK:
+        source = LATER.folder
+        previous = json.loads(LATER.manifest.read_text())[key]
     for ext in ("hea", "atr"):
         name = f"{key}.{ext}"
         data = (source / name).read_bytes()
@@ -158,10 +162,10 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--workers", type=int, default=5)
     group = parser.add_mutually_exclusive_group()
-    group.add_argument("--confirmation", action="store_true")
-    group.add_argument("--later", action="store_true")
+    for flag, block in (("--confirmation", FINAL), ("--later", LATER), ("--check", CHECK)):
+        group.add_argument(flag, dest="window", action="store_const", const=block)
     args = parser.parse_args()
-    window = LATER if args.later else FINAL if args.confirmation else INITIAL
+    window = args.window or INITIAL
     n = args.workers
     window.folder.mkdir(exist_ok=True, parents=True)
     with ThreadPoolExecutor(n) as pool:

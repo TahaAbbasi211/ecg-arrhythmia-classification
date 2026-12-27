@@ -11,15 +11,16 @@ from scripts.pv_base import CACHE, DEV, HOLD, CONTROLS, metadata, recording
 from scripts.pv_followup import FOLLOW
 from scripts.pv_fetch import FOLDER, MANIFEST as FIRST
 from scripts.pv_replication import DIR, REPEAT, MANIFEST as SECOND
-from scripts.qv_temporal import TEMPORAL, CONFIRM, FINAL, LATER, recording as later, sources
+from scripts.qv_temporal import INITIAL, FINAL, LATER, CHECK, recording as later, sources
 from scripts.train_v3 import fast_filtfilt_sos
 from src.qrs_validation import features
 
 PREVIOUS = (DEV, HOLD, FOLLOW, REPEAT, *CONTROLS)
+WINDOWS = {w.name: w for w in (INITIAL, FINAL, LATER, CHECK)}
 
 
 def keys(db):
-    if db in (TEMPORAL, CONFIRM, LATER.name):
+    if db in WINDOWS:
         return list(sources())
     if db == REPEAT:
         return list(json.loads(SECOND.read_text()))
@@ -27,12 +28,8 @@ def keys(db):
 
 
 def pair(db, key):
-    if db == LATER.name:
-        return later(key, LATER)
-    if db == TEMPORAL:
-        return later(key)
-    if db == CONFIRM:
-        return later(key, FINAL)
+    if db in WINDOWS:
+        return later(key, WINDOWS[db])
     if db in (FOLLOW, REPEAT):
         directory, manifest, start = (FOLDER, FIRST, 1800) if db == FOLLOW else (DIR, SECOND, 0)
         path = directory / key
@@ -64,19 +61,15 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--workers", type=int, default=5)
     group = parser.add_mutually_exclusive_group()
-    group.add_argument("--temporal", action="store_true")
-    group.add_argument("--confirmation", action="store_true")
-    group.add_argument("--later", action="store_true")
+    for flag, block in (
+        ("--temporal", INITIAL),
+        ("--confirmation", FINAL),
+        ("--later", LATER),
+        ("--check", CHECK),
+    ):
+        group.add_argument(flag, dest="window", action="store_const", const=block)
     args = parser.parse_args()
-    dbs = (
-        (LATER.name,)
-        if args.later
-        else (CONFIRM,)
-        if args.confirmation
-        else (TEMPORAL,)
-        if args.temporal
-        else PREVIOUS
-    )
+    dbs = (args.window.name,) if args.window else PREVIOUS
     tasks = [(db, key) for db in dbs for key in keys(db)]
     with ProcessPoolExecutor(args.workers) as pool:
         list(pool.map(prepare, tasks))
