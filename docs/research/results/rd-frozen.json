@@ -1,0 +1,90 @@
+{
+  "parent": "b48eee16b0546d628b571afc0c251c5cefaf550653179637c6696a402d007c7e",
+  "prior": "079db3d6b83b028b14fd4181054967075f3350f034186fddacbc267b027e0fda",
+  "rule": {
+    "alarm": 2.0794415416798357,
+    "minimum": 6,
+    "excess": 0.15,
+    "miss": 0.35,
+    "contamination": 0.05,
+    "copy": 0.5,
+    "negatives": 2,
+    "split": 0.75
+  },
+  "modes": [
+    "conservative",
+    "residual2",
+    "rotate",
+    "guarded",
+    "static",
+    "audit",
+    "lock_v"
+  ],
+  "budgets": {
+    "svdb": 223,
+    "mitdb": 75,
+    "ltdb": 48,
+    "nsrdb_trim": 9,
+    "ltafdb": 45,
+    "slpdb": 5,
+    "edb": 47,
+    "leipzig": 47
+  },
+  "seed": 13417,
+  "draws": 256,
+  "scenarios": {
+    "perfect": [
+      "perfect",
+      "perfect",
+      0,
+      false
+    ],
+    "moderate": [
+      "moderate",
+      "moderate",
+      0,
+      false
+    ],
+    "correlated": [
+      "correlated",
+      "correlated",
+      0,
+      false
+    ],
+    "abrupt": [
+      "moderate",
+      "fatigue",
+      0.35,
+      false
+    ],
+    "gradual": [
+      "moderate",
+      "fatigue",
+      0.2,
+      true
+    ],
+    "shared": [
+      "moderate",
+      "stress",
+      0.35,
+      false
+    ],
+    "reversal": [
+      "specialists",
+      "swapped",
+      0.35,
+      false
+    ]
+  },
+  "fatigue_a": [
+    0.25,
+    0.14,
+    0
+  ],
+  "repeat": [
+    "moderate",
+    "abrupt",
+    "gradual"
+  ],
+  "repeat_draws": 256
+}
