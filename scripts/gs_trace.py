@@ -12,6 +12,7 @@ from src.reviewer_drift import guarded_queue
 from src.reviewer_weighting import weighted_queue
 
 STREAMS = (17, 18)
+FOLLOWUP = 19
 BASELINES = ("screened", "symmetric")
 CACHE = RUN / "gs-traces"
 
@@ -74,12 +75,15 @@ def chunks(db):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--workers", type=int, default=4)
+    parser.add_argument(
+        "--followup", action="store_true", help="Only generate the fresh confirmation stream"
+    )
     args = parser.parse_args()
     CACHE.mkdir(parents=True, exist_ok=True)
     with ProcessPoolExecutor(max_workers=args.workers) as pool:
         jobs = [
             pool.submit(partial(produce, db, stream, lo, hi))
-            for stream in STREAMS
+            for stream in ((FOLLOWUP,) if args.followup else STREAMS)
             for db in frozen()[0]["budgets"]
             for lo, hi in chunks(db)
         ]

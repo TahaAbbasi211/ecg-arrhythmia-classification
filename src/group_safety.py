@@ -45,18 +45,23 @@ def assess(g, nodes, first, second, accepted, model, episode=None):
         return np.bincount(episode, weights=mask)[episode] - mask
 
     matches = count(v & (first == 2))
-    conflicts = count((v & ~np.isin(first, (2, 4))) | (first == 3))
+    positives = count(first == 3)
+    conflicts = count(v & ~np.isin(first, (2, 3, 4))) + positives
     prior = predict(g, model)[nodes]
     score = adjust(prior, matches, conflicts, model["strength"])
     group = stratum(g)
     cold = model["cold"]
     empty = (matches + conflicts) == 0
-    cutoff = np.where(empty, cold["cutoffs"][group], model["cutoffs"][group])
+    contextual = np.where(empty, cold["cutoffs"][group], model["cutoffs"][group])
+    # Patient evidence may tighten the cold-start rule, never relax it.
+    # An independent F vote elsewhere also suspends the veto.
+    cutoff = np.where(positives > 0, 1.0, np.maximum(contextual, cold["cutoffs"][group]))
     return dict(
         score=score,
         cutoff=cutoff,
         hold=eligible & (score > cutoff),
-        witness=eligible & (score > cutoff) & (matches > 0) & (conflicts == 0),
+        contextual=eligible & (score > contextual),
+        witness=eligible & (score > contextual) & (matches > 0) & (conflicts == 0),
         pooled=eligible & (score > np.where(empty, cold["pooled"], model["pooled"])),
         static=eligible & (prior > cold["cutoffs"][group]),
     )
