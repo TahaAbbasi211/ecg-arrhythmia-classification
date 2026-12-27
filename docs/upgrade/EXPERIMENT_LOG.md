@@ -250,3 +250,15 @@ for all proposed F reduced mean additional false F from 7.86 to 0.14,
 but true recoveries fell from 71.71 to 41.34. Correlated errors raised
 the double-read false count to 3.70. See the [complete comparison](../research/conservative_review.md)
 for budget accounting, selective confirmation and limitations.
+
+## Reliability, consensus and adaptive second opinions
+
+Commit 8753ba0 fixed the initial routing policies and assumptions.
+In 256 moderate simulations Adaptive reduced false F from 7.86 to 5.95
+but lost 0.73 true recoveries and 0.12 beneficiaries on average.
+The exploratory two-negative residual audit preserved the beneficiary
+sets in both moderate runs. On 512 fresh draws false F fell from 8.19
+to 7.88 and true F increased from 71.40 to 71.84 under the 499-read cap.
+Incorrect V changes rose slightly. Reversed skills made routing harmful.
+[Full report](../research/reviewer_consensus.md) includes the four-negative
+variant, paired comparisons, budget use and limitations of simulated audits.

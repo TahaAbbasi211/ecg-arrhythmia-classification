@@ -1,0 +1,136 @@
+"""Offline reviewer routing. Keep the audit output separate from blinded read requests."""
+
+import argparse
+import csv
+from pathlib import Path
+
+import numpy as np
+from scripts.cb_review import load_batch, table
+from scripts.cr_report import Cache, frozen
+from scripts.rc_report import settings, predictor
+from src.reviewer_consensus import reliability, route
+
+LABELS = "NSVFQX"
+COLUMNS = [
+    "patient",
+    "peak_360hz",
+    "previous",
+    "reader",
+    "first",
+    "other",
+    "second",
+    "prior",
+    "posterior",
+    "request_reader",
+    "request_read",
+    "decision",
+]
+
+
+def review(timelines, budget, readers, answers, mode):
+    cfg = settings()
+    parent, cb, _, _ = frozen()
+    graphs = {}
+    for key, (peaks, base, g, _) in timelines.items():
+        if (
+            len(peaks) != len(base)
+            or (np.diff(peaks) <= 0).any()
+            or not np.array_equal(base[g["ids"]], g["base"])
+        ):
+            raise ValueError("Ambiguous timeline")
+        graphs[key] = g
+    cache = Cache(graphs, cb, parent)
+    cases = []
+    queue = route(
+        {k: cache.stream(k, "redundant") for k in graphs},
+        graphs,
+        predictor(cache, cfg["model"]),
+        budget,
+        readers,
+        cfg["rule"],
+        cases,
+        mode,
+    )
+
+    def peak(c):
+        return int(timelines[c.key][0][graphs[c.key]["ids"][c.node]])
+
+    pending = next(queue, None)
+    for k, i, n, r, label in answers:
+        if pending is None:
+            raise ValueError("Unexpected replies after stop")
+        case, reader, stage = pending
+        if (k, i, n, r) != (case.key, peak(case), stage, reader) or label not in set(LABELS):
+            raise ValueError(
+                "Expected the requested patient, peak, read number, reader and NSVFQX label"
+            )
+        try:
+            pending = queue.send(LABELS.index(label))
+        except StopIteration:
+            pending = None
+
+    rows = []
+    for c in cases:
+        base = graphs[c.key]["base"][c.node]
+        original = "REVIEW" if base == 6 else "NSVFX"[base]
+        request = pending[1:] if pending and pending[0] is c else ("", 0)
+        # A deferred second read may still reverse a previous provisional F.
+        decision = "PENDING" if pending else ("F" if c.accepted else original)
+        rows.append(
+            [
+                c.key,
+                peak(c),
+                original,
+                c.reader,
+                "" if c.first is None else LABELS[c.first],
+                c.other or "",
+                "" if c.second is None else LABELS[c.second],
+                c.prior,
+                "" if c.score is None else c.score,
+                *request,
+                decision,
+            ]
+        )
+    return rows
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("batch", type=Path)
+    parser.add_argument("--audit", type=Path, required=True)
+    parser.add_argument("--budget", type=int, required=True)
+    parser.add_argument("--mode", choices=("adaptive", "deferred", "single"), default="adaptive")
+    parser.add_argument("--answers", type=Path)
+    parser.add_argument("--output", type=Path, required=True)
+    args = parser.parse_args()
+    readers = reliability(
+        (r, g, int(tp), int(fn), int(fp), int(tn))
+        for r, g, tp, fn, fp, tn in table(args.audit, ["reader", "stratum", "tp", "fn", "fp", "tn"])
+    )
+    answers = []
+    if args.answers:
+        answers = [
+            (k, int(i), int(n), r, y)
+            for k, i, n, r, y in table(
+                args.answers, ["patient", "peak_360hz", "read", "reader", "label"]
+            )
+        ]
+    rows = review(load_batch(args.batch), args.budget, readers, answers, args.mode)
+    with args.output.open("x", encoding="utf8", newline="") as stream:
+        writer = csv.writer(stream)
+        writer.writerow(COLUMNS)
+        writer.writerows(rows)
+    print(
+        "Next request",
+        next(((r[0], r[1], r[10], r[9]) for r in rows if r[10]), "none"),
+        "Research only.",
+    )
+
+
+if __name__ == "__main__":
+    from threadpoolctl import threadpool_limits
+    import torch
+
+    torch.set_num_threads(1)
+    with threadpool_limits(1):
+        main()

@@ -7,6 +7,8 @@ import re
 from scipy.special import expit
 from src.bandit_review import schedule
 
+EXPLORATORY = {"residual": 4, "residual2": 2}
+
 
 def stratum(base):
     if base not in (0, 2, 4, 6):
@@ -31,12 +33,12 @@ def reliability(rows):
     return readers
 
 
-def posterior(prior, rates, positive=True, copy=0.0):
-    """For a repeat following F, copying makes a matching vote less informative."""
+def posterior(prior, rates, positive=True, copy=0.0, first_positive=True):
+    """Copying makes a matching second vote less informative."""
     se, fp = rates
     if not all(0 < x < 1 for x in (prior, se, fp)) or not 0 <= copy < 1:
         raise ValueError("Invalid probability")
-    a, b = (copy + (1 - copy) * x for x in (se, fp))
+    a, b = (copy * first_positive + (1 - copy) * x for x in (se, fp))
     if not positive:
         a, b = 1 - a, 1 - b
     return prior * a / (prior * a + (1 - prior) * b)
@@ -76,9 +78,31 @@ class Case:
     accepted: bool = False
 
 
+def residual_audits(cases, readers, graphs, history, rule, minimum):
+    """Exploratory bidirectional audits only after primary acquisition has ended."""
+    for j, case in enumerate(cases):
+        if case.first == 4:
+            continue
+        pool = readers[stratum(graphs[case.key]["base"][case.node])]
+        p = case.score
+        other = choose(pool, p, case.reader)
+        se, fp = pool[other]
+        if case.first == 3:
+            # Protect isolated positives unless there is substantial negative evidence.
+            if p >= rule["urgent"] or sum(y not in (3, 4) for _, y in history[case.key]) < minimum:
+                continue
+            gain = (1 - p) * (1 - fp) - p * (1 - se)
+        else:
+            if posterior(p, pool[other]) < 0.75:
+                continue
+            gain = p * se - (1 - p) * fp
+        if gain > 0:
+            yield -gain, j, case, pool, other
+
+
 def route(streams, graphs, predict, budget, readers, rule, cases, mode="adaptive"):
     """Yield (case, reader, stage). Only completed cases can change a decision."""
-    if mode not in ("adaptive", "deferred", "single") or cases or not streams:
+    if mode not in ("adaptive", "deferred", "single", *EXPLORATORY) or cases or not streams:
         raise ValueError("Invalid routing request")
     copy = rule["copy"]
     if not 0 <= copy < 1:
@@ -98,8 +122,10 @@ def route(streams, graphs, predict, budget, readers, rule, cases, mode="adaptive
             raise ValueError("Invalid second label")
         case.second = label
         if label != 4:
-            case.score = posterior(case.score, pool[other], label == 3, copy)
+            case.score = posterior(case.score, pool[other], label == 3, copy, case.first == 3)
         case.accepted = label == 3 and case.score >= rule["consensus"]
+        if mode in EXPLORATORY and (case.first == 3) != (label == 3):
+            case.accepted = label != 4 and case.score >= 0.75
 
     while pending is not None and used < budget:
         k, i = pending
@@ -119,7 +145,7 @@ def route(streams, graphs, predict, budget, readers, rule, cases, mode="adaptive
             case.score = posterior(p, pool[first], y == 3)
         if y == 3:
             case.accepted = True
-            if mode != "single":
+            if mode in ("adaptive", "deferred"):
                 other = choose(pool, case.score, first)
                 se, fp = pool[other]
                 # Expected false confirmations avoided minus true recoveries lost.
@@ -147,6 +173,8 @@ def route(streams, graphs, predict, budget, readers, rule, cases, mode="adaptive
             pending = None
 
     # Post-queue corrections cannot retroactively influence the acquisition history.
+    if mode in EXPLORATORY and used < budget:
+        backlog = residual_audits(cases, readers, graphs, history, rule, EXPLORATORY[mode])
     for _, _, case, pool, other in sorted(backlog):
         if used == budget:
             break

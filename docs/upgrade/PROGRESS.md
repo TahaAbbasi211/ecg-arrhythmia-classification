@@ -282,3 +282,13 @@ No new patients or automatic changes. Replayed a three-read two-patient
 CSV batch with an F confirmation. Full tests passed 375 with one Dash
 warning. Locked tests passed 348 with 27 optional skips. Ruff, estimator
 replay and deployment asset checks passed.
+
+## Reader reliability and second opinions
+
+Added an [offline research queue](../research/reviewer_consensus.md)
+and replayed eight cohorts with seven error scenarios. A second run
+used 512 new moderate error draws on the same recordings. Verified
+a two-record SVDB batch with simulated responses, including an F/V
+disagreement that preserved V. Full tests passed 392 with one Dash
+warning. Locked tests passed 365 with 27 optional skips. Ruff and
+deployment asset verification passed. Production defaults unchanged.
