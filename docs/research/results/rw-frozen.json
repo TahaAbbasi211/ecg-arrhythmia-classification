@@ -1,0 +1,72 @@
+{
+  "protocol": {
+    "parent": "71786895b447c5ddf8bc58e4cadf22925b925d568734618b53170b41c6c60251",
+    "source": "3fc78b532d54613990b62ca3fef966319d903467006d302da7fc97772b523131",
+    "params": {
+      "radius": 0.18,
+      "probe": 0.16,
+      "prior": 0.1,
+      "decay": 0.96,
+      "sensitivity_loss": 0.2,
+      "false_increase": 0.125,
+      "v_cost": 2.0,
+      "minimum_negatives": 2
+    },
+    "budgets": {
+      "svdb": 223,
+      "mitdb": 75,
+      "ltdb": 48,
+      "nsrdb_trim": 9,
+      "ltafdb": 45,
+      "slpdb": 5,
+      "edb": 47,
+      "leipzig": 47
+    },
+    "seed": 13417,
+    "modes": [
+      "screened",
+      "robust",
+      "no_dro",
+      "no_limits",
+      "fixed_weights"
+    ],
+    "scenarios": [
+      "perfect",
+      "moderate",
+      "correlated",
+      "abrupt",
+      "gradual",
+      "shared",
+      "reversal",
+      "mirror",
+      "gradual_b"
+    ],
+    "draws": 256,
+    "streams": [
+      13,
+      14
+    ]
+  },
+  "development": {
+    "patients": 54,
+    "n": 204,
+    "limits": {
+      "0": 0.45,
+      "2": 0.65
+    },
+    "diagnostics": {
+      "0": {
+        "positive": 20,
+        "negative": 103,
+        "protected_if_isolated": 6,
+        "minimum_positive": 0.47435965604554864
+      },
+      "2": {
+        "positive": 16,
+        "negative": 65,
+        "protected_if_isolated": 17,
+        "minimum_positive": 0.6604207231336805
+      }
+    }
+  }
+}
