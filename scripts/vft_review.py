@@ -43,6 +43,7 @@ def compare(
     metric_review=False,
     temporal_fusion=None,
     fusion_verified=(),
+    detections=None,
 ):
     metric_review = metric_review or temporal_fusion is not None
     if fusion_verified and temporal_fusion is None:
@@ -79,14 +80,24 @@ def compare(
         raise ValueError("Multi-resolution review requires the mixture")
     if gate is not None and contrastive is None:
         raise ValueError("Both experts are required")
-    out = analyze_portable(signal, fs, load_model())
-    peaks = out["peaks"]
+    if detections is None:
+        out = analyze_portable(signal, fs, load_model())
+        peaks = out["peaks"]
+    else:
+        x, peaks, b = detections
     if not len(peaks):
         if fusion_verified:
             raise ValueError("No matching peaks")
         return []
-    b = out["signal"][peaks[:, None] + np.arange(-90, 110)].astype("float32")
-    x = out["features"].astype("float32")
+    if detections is None:
+        b = out["signal"][peaks[:, None] + np.arange(-90, 110)]
+        x = out["features"]
+        production = out["pred"]
+    else:
+        model = load_model()["model"]
+        production = (batch.predict(model, x) * model["decision_weights"]).argmax(1)
+    b = b.astype("float32")
+    x = x.astype("float32")
     f, _ = recording(x, b)
     z = evidence(x, b)
     vf = batch.predict(tree, design(f, z))[:, :5]
@@ -98,7 +109,7 @@ def compare(
     rows = [
         (
             int(t),
-            "NSV"[out["pred"][i]],
+            "NSV"[production[i]],
             "NSVFX"[pred["reference"][i]],
             "NSVFX"[pred["cnn"][i]],
             "NSVFX"[pred[primary][i]],
@@ -334,21 +345,39 @@ def compare(
             ]
             if temporal_fusion is None:
                 return metric_rows
-            from scripts.mt_study import load as load_mt, infer as infer_mt
-            from src.mt_policy import MODES, backlog, choose, confirmed, scores as mt_scores
+            from src.mt_policy import confirmed
 
             for i, label in delta.items():
                 base[i] = label
-            mt_cfg, models = load_mt()
-            raw, proto = infer_mt(b, x, models)
-            queues = choose(base, raw, proto, mt_cfg)
-            if temporal_fusion in ("backlog", "backlog-single"):
-                mode = "single" if temporal_fusion == "backlog-single" else "full"
-                queue, ranking = backlog(queues, mode), raw[:, MODES.index(mode)]
-            elif temporal_fusion == "mixed":
-                queue, ranking = queues["mixed"], mt_scores(raw)[:, 0]
+            if temporal_fusion in ("residual", "residual-compact", "residual-fallback"):
+                from scripts.rs_study import load as load_students, infer as infer_students
+                from src.residual_policy import queues as student_queues, rankings, fallback
+
+                cfg, bundle = load_students()
+                raw = infer_students(b, x, bundle)
+                chosen = student_queues(base, raw, cfg)
+                if temporal_fusion == "residual-fallback":
+                    queue, key = fallback(chosen, raw)
+                elif temporal_fusion == "residual-compact":
+                    queue, key = chosen["compact"], "combined"
+                else:
+                    key = cfg["primary"]
+                    queue = chosen[key]
+                ranking = rankings(raw)[key]
             else:
-                raise ValueError("Unknown temporal queue")
+                from scripts.mt_study import load as load_mt, infer as infer_mt
+                from src.mt_policy import MODES, backlog, choose, scores as mt_scores
+
+                mt_cfg, models = load_mt()
+                raw, proto = infer_mt(b, x, models)
+                queues = choose(base, raw, proto, mt_cfg)
+                if temporal_fusion in ("backlog", "backlog-single"):
+                    mode = "single" if temporal_fusion == "backlog-single" else "full"
+                    queue, ranking = backlog(queues, mode), raw[:, MODES.index(mode)]
+                elif temporal_fusion == "mixed":
+                    queue, ranking = queues["mixed"], mt_scores(raw)[:, 0]
+                else:
+                    raise ValueError("Unknown temporal queue")
             order = {i: rank for rank, i in enumerate(queue, 1)}
             accepted = confirmed(peaks, queue, fusion_verified)
             return [
@@ -533,10 +562,17 @@ if __name__ == "__main__":
     )
     parser.add_argument(
         "--temporal-fusion",
-        choices=("mixed", "backlog", "backlog-single"),
+        choices=(
+            "mixed",
+            "backlog",
+            "backlog-single",
+            "residual",
+            "residual-compact",
+            "residual-fallback",
+        ),
         nargs="?",
         const="mixed",
-        help="Append a five-peak queue. Backlog is a post hoc experiment.",
+        help="Append a review queue. Residual modes select up to three N peaks. Backlog is exploratory.",
     )
     parser.add_argument(
         "--fusion-verified", type=Path, help="CSV with peak_360hz,label for queried beats"

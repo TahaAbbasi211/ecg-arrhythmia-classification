@@ -54,3 +54,14 @@ def queues(base, s, cfg):
     result["automatic"] = select(ids[:1], score, [cfg["auto"], 0])
     result["confidence_only"] = select(ids[:1], score, [0.90, 0])
     return result
+
+
+def fallback(chosen, s):
+    """Exploratory rule after inspecting SVDB. Retain moderate teacher-only proposals."""
+    if len(chosen["combined"]):
+        return chosen["combined"], "combined"
+    ids = chosen["teacher_fixed"]
+    teacher = rankings(s)["teacher"]
+    if len(ids) and teacher[ids[0]] >= 0.30:
+        return select(ids, teacher, (0.20, 0.50)), "teacher"
+    return ids[:0], "teacher"
