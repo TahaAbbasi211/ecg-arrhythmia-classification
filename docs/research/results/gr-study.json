@@ -1,0 +1,29 @@
+{
+  "frozen": "277bd6a1b1546c3deed4b5a428234d0cb1bcc9a8c8c54d58e655a18a2137d545",
+  "cohorts": {
+    "svdb": {
+      "sha256": "77eb499190de0de795b2ffe39bc80239d3bcc4383abc81b639953e60e1acf957",
+      "parent": "6dc6b6a7315660605d6f501e28faf5a5e2f2f56e3d6c8e654040008bb83a5fb3"
+    },
+    "mitdb": {
+      "sha256": "cb532e43a8022ed14a6260e1a39684ae786d3e8065c04ff77569cc42171ed1b5",
+      "parent": "6fa0f34a2a5f39c085381dbfc0e7e7d623523af78b41b8b93499df9f0d7dfadd"
+    },
+    "ltdb": {
+      "sha256": "e92da13f0496810b342a60cddde974e9facaff589a97388b7ba41f08f3d5d3d9",
+      "parent": "9269d89a1093a90b2dd1971b465269ca4dfba1e14f2b86b37457a6cc9350e422"
+    },
+    "nsrdb_trim": {
+      "sha256": "3e355bc34d59dccd2fe3ac5ed0c408b2a936d150e7f77aa8dad0b62c57d39d91",
+      "parent": "8265d8882e1e147b05de1a2b9645579189e789d28cc53a327ca52f9521df19d6"
+    },
+    "ltafdb": {
+      "sha256": "20db0b789d5f0fb64b5010935cf5a9b17949942e3ec560e52d22751d5c3b8940",
+      "parent": "4a7db20114dffd5be2f7a838e3f8bb5f9a460bcecc881ee4e888369d06c75fce"
+    },
+    "slpdb": {
+      "sha256": "2c6ddbb313d5af8e50d4cfce7b786a79c0a961afa97d837810d4374fde766cf7",
+      "parent": "c5b9975780ba6475e64f89e963fd9bba093a5393a803cbaed6b56e379f063407"
+    }
+  }
+}

@@ -6,6 +6,7 @@ from scipy.special import betainc
 MODES = ("graph", "compact", "broad", "no_graph", "no_adaptation", "one_hop", "no_stop")
 K = 6
 CAP = 8
+EXPLORATORY = ("balanced", "coverage")
 
 
 def adapt(wave):
@@ -140,7 +141,7 @@ def tier(graph):
 
 def sequence(graph, cfg, mode="graph"):
     """Request a single node at a time. No label is inferred as a decision."""
-    if mode not in MODES:
+    if mode not in (*MODES, *EXPLORATORY):
         raise ValueError("Invalid graph mode")
     bonus, limit, risk = cfg["rule"]
     if mode == "compact":
@@ -152,7 +153,9 @@ def sequence(graph, cfg, mode="graph"):
     edges, weights = transition(graph, mode == "no_adaptation")
     rates = np.array(cfg["rates"])[tier(graph)]
     history = []
-    while len(history) < CAP:
+    while len(history) < (6 if mode == "balanced" else CAP):
+        if mode == "coverage" and sum(y == 3 for _, y in history) >= 5:
+            return
         evidence = diffuse(edges, weights, history, 1 if mode == "one_hop" else 5)
         if mode == "no_graph":
             evidence[:] = 0
@@ -167,8 +170,25 @@ def sequence(graph, cfg, mode="graph"):
         promoted = (pos > 0.025) & (pos > neg)
         utility[promoted] = np.maximum(utility[promoted], 0)
         utility = (utility + 0.4 * posterior + 3 * pos) / (1 + 3 * neg)
+        threshold = risk
+        if mode in EXPLORATORY and len(history) >= limit:
+            # Reserve at most two late checks for unresolved teacher/student disagreements.
+            threshold = 0.65
+            conflict = any(
+                graph["base"][i] in (0, 2) and y in (0, 2) and graph["base"][i] != y
+                for i, y in history[:3]
+            )
+            if len(history) < 5 and conflict:
+                t, _, delta, _ = graph["scores"].T
+                contested = (delta >= 0.20) & (t >= 0.20) & np.isin(graph["base"], [0, 2])
+                promoted |= contested
+                utility[contested] = t[contested] + 3 * pos[contested] - neg[contested]
         if mode != "no_stop":
-            utility[failure > risk] = -np.inf
+            blocked = failure > threshold
+            if mode == "coverage":
+                # Preserve earlier referrals even when the predicted yield is low.
+                blocked &= graph["base"] != 6
+            utility[blocked] = -np.inf
         if len(history) >= limit:
             utility[~promoted] = -np.inf
         for i, y in history:

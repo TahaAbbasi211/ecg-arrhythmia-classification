@@ -16,11 +16,21 @@ from scripts.rs_full import segment
 from scripts.tcp_external import models
 from scripts.verify_assets import digest
 from src.change_review import pool, review, neighbours, FOLLOW
+from src.graph_review import build, review as graph_review
 from src.portable import check_sample_rate
 from src.research import REPORT
 
 
-def timeline(a, b, fs):
+GRAPH_MODES = {
+    "graph-coverage": "coverage",
+    "graph-balanced": "balanced",
+    "graph": "graph",
+    "graph-compact": "compact",
+    "graph-broad": "broad",
+}
+
+
+def timeline(a, b, fs, *, graph=False):
     fs = check_sample_rate(fs)
     bundle = models()
     _, nets = load()
@@ -38,6 +48,8 @@ def timeline(a, b, fs):
         )
     peaks, base, s, wave, z = [np.concatenate(col) for col in zip(*parts, strict=True)]
     data = pool(base, s, wave, z)
+    if graph:
+        return peaks, base, build(base, wave, data), None
     return peaks, base, data, neighbours(data, base, wave)
 
 
@@ -46,7 +58,13 @@ def render(timeline, mode, verified):
     cfg = read("dc-frozen")
     if cfg["parent"] != digest(REPORT / "rs-frozen.json"):
         raise ValueError("Changed parent")
-    accepted, pending = review(data, cfg["rule"], mode, peaks, verified, near)
+    if mode in GRAPH_MODES:
+        policy = read("gr-frozen")
+        if policy["parent"] != digest(REPORT / "dc-frozen.json"):
+            raise ValueError("Changed graph comparator")
+        accepted, pending = graph_review(data, policy, GRAPH_MODES[mode], peaks, verified)
+    else:
+        accepted, pending = review(data, cfg["rule"], mode, peaks, verified, near)
     answered = dict(verified)
     for i, peak in enumerate(peaks):
         original = "REVIEW" if base[i] == 6 else "NSVFX"[base[i]]
@@ -65,7 +83,9 @@ def main():
     parser.add_argument("--column", required=True)
     parser.add_argument("--second-column")
     parser.add_argument("--fs", type=float, required=True)
-    parser.add_argument("--mode", choices=("active", "sensitive", "compact", *FOLLOW), default="active")
+    parser.add_argument(
+        "--mode", choices=("active", "sensitive", "compact", *FOLLOW, *GRAPH_MODES), default="active"
+    )
     parser.add_argument("--answers", type=Path)
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
@@ -84,7 +104,7 @@ def main():
             if reader.fieldnames != ["peak_360hz", "label"]:
                 parser.error("Expected peak_360hz,label in review order")
             verified = [(int(t["peak_360hz"]), t["label"]) for t in reader]
-    rows = list(render(timeline(a, b, args.fs), args.mode, verified))
+    rows = list(render(timeline(a, b, args.fs, graph=args.mode in GRAPH_MODES), args.mode, verified))
     with args.output.open("x", encoding="utf-8", newline="") as stream:
         writer = csv.writer(stream)
         writer.writerow(["peak_360hz", "previous", "answer", "request_review", "decision"])

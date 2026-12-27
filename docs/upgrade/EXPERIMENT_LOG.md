@@ -197,3 +197,15 @@ met this cutoff. All 80 sensitive requests in the AF control were negative.
 After inspection we used confirmed F to request additional N neighbours.
 All three additional SVDB hits came from 873. The [report](../research/change_review.md)
 separates this exploratory result from the frozen comparison.
+
+## Graph propagation, patient adaptation and Bayesian review risk
+
+Commit e27ea26 froze the graph and controls after grouped development.
+Graph recovered 18 F beyond the shortlist. Five steps and one step tied.
+Raw edges lost one hit on strict MIT-BIH. Removing the risk filter lost
+three hits overall with two fewer reviews. Seven of the ten SVDB hits
+came from 873. After inspection we capped confirmed F at five per record
+and preserved access to earlier referrals. This exploratory policy found
+nine SVDB F in five patients with 253 requests versus 339 for extended.
+Long-Term ECG lost two hits. See the [paired results](../research/graph_review.md)
+for workload, concentration and the perfect-answer assumption.

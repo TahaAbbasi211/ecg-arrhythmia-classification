@@ -236,3 +236,14 @@ These are simulated reviewer-assisted corrections. Automatic decisions
 remain unchanged. CSV replay passed on 873 and single-lead replay on slp61.
 Full tests passed 319 with one Dash warning. Locked tests passed 292 with
 27 optional skips. Ruff, report replay and deployment asset checks passed.
+
+## Patient-specific graph review
+
+Added optional [graph review](../research/graph_review.md) with Bayesian
+query filtering and per-beat confirmation. The frozen policy saved 163
+of 562 requests at the same pooled yield of 35 F, but reached three fewer
+records. Exploratory coverage found 33 in 421 requests across the original
+14 records. No new patients or automatic changes. Replayed graph-coverage
+on two-lead 873 and single-lead slp61. Full tests passed 330 with one Dash
+warning. Locked tests passed 303 with 27 optional skips. Ruff, report
+replay and deployment asset checks passed.
