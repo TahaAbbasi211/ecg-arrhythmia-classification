@@ -9,8 +9,10 @@ from scripts.cb_review import load_batch, table
 from scripts.cr_report import Cache, frozen
 from scripts.rc_report import settings, predictor
 from src.reviewer_consensus import reliability, route
+from src.reviewer_drift import guarded_queue
 
 LABELS = "NSVFQX"
+MONITORED = ("guarded", "balanced", "screened", "lock_v")
 COLUMNS = [
     "patient",
     "peak_360hz",
@@ -41,16 +43,18 @@ def review(timelines, budget, readers, answers, mode):
         graphs[key] = g
     cache = Cache(graphs, cb, parent)
     cases = []
-    queue = route(
-        {k: cache.stream(k, "redundant") for k in graphs},
-        graphs,
-        predictor(cache, cfg["model"]),
-        budget,
-        readers,
-        cfg["rule"],
-        cases,
-        mode,
-    )
+    monitors = {}
+    streams = {k: cache.stream(k, "redundant") for k in graphs}
+    predict = predictor(cache, cfg["model"])
+    if mode in MONITORED:
+        from scripts.rd_freeze import protocol
+        from scripts.dro_report import read
+
+        if protocol() != read("rd-frozen"):
+            raise ValueError("Changed reviewer protocol")
+        queue = guarded_queue(streams, graphs, predict, budget, readers, cases, monitors, mode)
+    else:
+        queue = route(streams, graphs, predict, budget, readers, cfg["rule"], cases, mode)
 
     def peak(c):
         return int(timelines[c.key][0][graphs[c.key]["ids"][c.node]])
@@ -70,7 +74,7 @@ def review(timelines, budget, readers, answers, mode):
             pending = None
 
     rows = []
-    for c in cases:
+    for step, c in enumerate(cases, 1):
         base = graphs[c.key]["base"][c.node]
         original = "REVIEW" if base == 6 else "NSVFX"[base]
         request = pending[1:] if pending and pending[0] is c else ("", 0)
@@ -89,6 +93,7 @@ def review(timelines, budget, readers, answers, mode):
                 "" if c.score is None else c.score,
                 *request,
                 decision,
+                *([int(monitors[c.reader].alarm_at == step)] if mode in MONITORED else []),
             ]
         )
     return rows
@@ -99,7 +104,12 @@ def main():
     parser.add_argument("batch", type=Path)
     parser.add_argument("--audit", type=Path, required=True)
     parser.add_argument("--budget", type=int, required=True)
-    parser.add_argument("--mode", choices=("adaptive", "deferred", "single"), default="adaptive")
+    parser.add_argument(
+        "--mode",
+        choices=("adaptive", "deferred", "single", *MONITORED),
+        default="adaptive",
+        help="Guarded, balanced, screened and lock_v monitor drift and may accept a split vote outside V. Lock_v preserves every V.",
+    )
     parser.add_argument("--answers", type=Path)
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
@@ -118,7 +128,12 @@ def main():
     rows = review(load_batch(args.batch), args.budget, readers, answers, args.mode)
     with args.output.open("x", encoding="utf8", newline="") as stream:
         writer = csv.writer(stream)
-        writer.writerow(COLUMNS)
+        if args.mode in MONITORED:
+            writer.writerow(
+                ["lower_posterior" if k == "posterior" else k for k in COLUMNS] + ["drift_alarm"]
+            )
+        else:
+            writer.writerow(COLUMNS)
         writer.writerows(rows)
     print(
         "Next request",

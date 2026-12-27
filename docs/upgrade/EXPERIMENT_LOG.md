@@ -262,3 +262,15 @@ to 7.88 and true F increased from 71.40 to 71.84 under the 499-read cap.
 Incorrect V changes rose slightly. Reversed skills made routing harmful.
 [Full report](../research/reviewer_consensus.md) includes the four-negative
 variant, paired comparisons, budget use and limitations of simulated audits.
+
+## Simulated temporal changes in reader accuracy
+
+Local commit aba896d fixed the initial experiment. The first detector
+alerted in four cohorts under perfect replies. Patient diversity and
+negative history screening reduced false alarms. Under an equal mixture
+of A-only and B-only sudden degradation, Screened averaged 19.99 false
+F versus 24.07 for Residual2, and 3.30 versus 4.08 incorrect V changes.
+When only B deteriorated, Residual2 had fewer errors. With stable moderate
+errors Screened lost 0.13 recoveries and V F1 fell slightly. The
+[study](../research/reviewer_drift.md) distinguishes the original policies
+from exploratory variants and the fresh matched comparison.

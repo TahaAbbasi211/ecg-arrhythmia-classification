@@ -292,3 +292,14 @@ a two-record SVDB batch with simulated responses, including an F/V
 disagreement that preserved V. Full tests passed 392 with one Dash
 warning. Locked tests passed 365 with 27 optional skips. Ruff and
 deployment asset verification passed. Production defaults unchanged.
+
+## Reviewer drift and class safeguards
+
+Added [monitored research queues](../research/reviewer_drift.md) with
+conservative Bayesian evidence and V safeguards. Replayed eight existing
+cohorts under fixed read caps and simulated changes in reviewer quality.
+Verified the offline coordinator on two SVDB recordings with conflicting
+F/V answers and checked the screened queue on three derived timelines.
+Full tests passed 418 with one Dash warning. Locked tests passed 391
+with 27 optional skips. Ruff and deployment asset verification passed.
+No changes to production inference or the default research queue.
