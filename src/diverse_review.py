@@ -1,10 +1,11 @@
 """Patient-local facility location and hierarchical Bayesian acquisition."""
 
 import numpy as np
-from scipy.special import betaln, softmax
+from scipy.special import betaln, softmax, betainc
 from src.graph_review import tier, score, transition, diffuse
 
 MODES = ("diverse", "lean", "broad", "extended", "adaptive", "no_facility", "no_hierarchy", "no_graph")
+EXPLORATORY = ("outreach", "capped")
 ODDS = np.array([0.025, 0.25, 1, 4, 16])
 CAP = 12
 
@@ -72,10 +73,48 @@ def gains(matrix, covered):
     return np.maximum(matrix - covered, 0).sum(1)
 
 
+def outreach(graph, p, gain, history, linked, pos, neg, initial, rates):
+    """Exploratory alternative. Reserve a check for a different morphology after repeated N/V."""
+    base = graph["base"]
+    teacher, _, delta, _ = graph["scores"].T
+    n = len(history)
+    positives = sum(y == 3 for _, y in history)
+    long_span = graph["ids"][-1] >= 10000
+    if (n >= 8 and positives < 3) or (n >= 6 and not long_span):
+        return None
+    conflict = any(base[i] in (0, 2) and y in (0, 2) and base[i] != y for i, y in history[:3])
+    prior_review = any(base[i] == 6 for i, _ in history)
+    if n >= 2 and not (prior_review or positives or conflict):
+        return None
+    a = 4 * rates + 6 * pos
+    b = 4 * (1 - rates) + 6 * neg + 0.25 * sum(y not in (3, 4) for _, y in history)
+    eligible = graph["seed"] & ((base == 6) | (betainc(a, b, 0.02) <= 0.55))
+    utility = (
+        np.where(linked, np.maximum(0, initial), initial) + 0.4 * a / (a + b) + p + 3 * pos + 0.1 * gain
+    ) / (1 + 3 * neg)
+    if n >= 3:
+        eligible = (n < 5) & conflict & (teacher >= 0.2) & (delta >= 0.2) & np.isin(base, [0, 2])
+        utility[eligible] = (
+            teacher[eligible] + 3 * pos[eligible] - neg[eligible] + 0.1 * gain[eligible] + p[eligible]
+        )
+    for i, y in history:
+        if y not in (3, 4):
+            utility[base == base[i]] *= 0.8
+    if n == 2 and history[0][1] == history[1][1] and history[0][1] in (0, 2):
+        other = (base == 2 - history[0][1]) & (teacher >= 0.2)
+        if other.any():
+            eligible |= other
+            utility[other] = 2 + teacher[other] * delta[other] + 0.3 * gain[other] + p[other]
+    utility[~(eligible | linked)] = -np.inf
+    return utility
+
+
 def sequence(graph, cfg, mode="diverse"):
     """Update posterior and coverage only after a requested answer arrives."""
-    if mode not in MODES:
+    if mode not in (*MODES, *EXPLORATORY):
         raise ValueError("Unknown selector")
+    if not len(graph["ids"]):
+        return
     strength, limit, floor, cap = cfg["rule"]
     if mode == "lean":
         limit, cap = 2, 5
@@ -83,7 +122,7 @@ def sequence(graph, cfg, mode="diverse"):
         limit, floor = 4, 0.0
     # Extra slots only on long timelines. Require multiple hits before exceeding six.
     long_span = len(graph["ids"]) and graph["ids"][-1] >= 10000
-    if mode == "extended" or (mode == "adaptive" and long_span):
+    if mode == "outreach" or mode == "extended" or (mode == "adaptive" and long_span):
         cap = CAP
     if mode == "no_facility":
         strength = 0
@@ -108,28 +147,47 @@ def sequence(graph, cfg, mode="diverse"):
             neg[:] = 0
         # A verified hit opens graph neighbours. Keep a separate route for contested seeds.
         linked = (pos > 0.025) & (pos > neg)
-        eligible = graph["seed"].copy()
-        if len(history) >= limit:
-            conflict = any(base[i] in (0, 2) and y in (0, 2) and y != base[i] for i, y in history[:3])
-            eligible &= (len(history) < 5) & (
-                (base == 6) | ((teacher >= 0.2) & (delta >= 0.2) & conflict & (len(history) >= 3))
-            )
-        if len(history) == 2 and limit == 3:
-            eligible &= (base == 6) | (teacher >= 0.2) | (delta >= 0.2)
-        if len(history) >= 2:
-            eligible &= (p >= floor) | (base == 6)
-        if mode == "adaptive" and len(history) >= 6 and hits.sum() < 2:
-            return
-        if len(history) >= 8 and hits.sum() < 3:
-            return
         gain = gains(mat, covered) / normalizer
-        utility = np.where(linked, np.maximum(0, initial), initial)
-        utility = (utility + 1.5 * p + 3 * pos + strength * gain) / (1 + 3 * neg)
-        utility[~(eligible | linked)] = -np.inf
-        for i, y in history:
-            if y not in (3, 4):
-                utility[base == base[i]] *= 0.8
-            utility[i] = -np.inf
+        if mode in EXPLORATORY:
+            utility = outreach(
+                graph,
+                p,
+                gain,
+                history,
+                linked,
+                pos,
+                neg,
+                initial,
+                np.array(cfg["model"]["rates"])[strata],
+            )
+            if utility is None:
+                return
+            for i, _ in history:
+                utility[i] = -np.inf
+        else:
+            eligible = graph["seed"].copy()
+            if len(history) >= limit:
+                conflict = any(
+                    base[i] in (0, 2) and y in (0, 2) and y != base[i] for i, y in history[:3]
+                )
+                eligible &= (len(history) < 5) & (
+                    (base == 6) | ((teacher >= 0.2) & (delta >= 0.2) & conflict & (len(history) >= 3))
+                )
+            if len(history) == 2 and limit == 3:
+                eligible &= (base == 6) | (teacher >= 0.2) | (delta >= 0.2)
+            if len(history) >= 2:
+                eligible &= (p >= floor) | (base == 6)
+            if mode == "adaptive" and len(history) >= 6 and hits.sum() < 2:
+                return
+            if len(history) >= 8 and hits.sum() < 3:
+                return
+            utility = np.where(linked, np.maximum(0, initial), initial)
+            utility = (utility + 1.5 * p + 3 * pos + strength * gain) / (1 + 3 * neg)
+            utility[~(eligible | linked)] = -np.inf
+            for i, y in history:
+                if y not in (3, 4):
+                    utility[base == base[i]] *= 0.8
+                utility[i] = -np.inf
         if not np.isfinite(utility).any():
             return
         j = int(np.argmax(utility))

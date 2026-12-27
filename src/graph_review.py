@@ -206,18 +206,22 @@ def sequence(graph, cfg, mode="graph"):
 
 
 def review(graph, cfg, mode, peaks, verified):
+    return verify_requests(sequence(graph, cfg, mode), graph["ids"], peaks, verified)
+
+
+def verify_requests(stream, ids, peaks, verified):
+    """Accept only explicit F replies matching this patient’s next requested peak."""
     if len(np.unique(peaks)) != len(peaks):
         raise ValueError("Ambiguous peaks")
-    stream = sequence(graph, cfg, mode)
     pending = next(stream, None)
     accepted = set()
     for peak, label in verified:
-        if pending is None or peak != peaks[graph["ids"][pending]] or label not in set("NSVFQX"):
+        if pending is None or peak != peaks[ids[pending]] or label not in set("NSVFQX"):
             raise ValueError("Expected the next requested peak and an NSVFQX label")
         if label == "F":
-            accepted.add(int(graph["ids"][pending]))
+            accepted.add(int(ids[pending]))
         try:
             pending = stream.send("NSVFQX".index(label))
         except StopIteration:
             pending = None
-    return accepted, None if pending is None else int(graph["ids"][pending])
+    return accepted, None if pending is None else int(ids[pending])

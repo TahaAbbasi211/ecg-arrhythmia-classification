@@ -10,7 +10,7 @@ from scripts.gr_report import frozen as graph_frozen, load_patient, COHORTS
 from scripts.mt_report import assess
 from scripts.verify_assets import digest
 from scripts.vft_metrics import summary
-from src.diverse_review import CAP, MODES
+from src.diverse_review import CAP, MODES, EXPLORATORY
 from src.research import CFG, REPORT, save
 
 
@@ -67,7 +67,7 @@ def report(db, cfg, graph_cfg, sources):
     graphs, before = inputs(db, sources)
     result = {}
     stats = {}
-    for mode in ("coverage", "graph", *MODES):
+    for mode in ("coverage", "graph", *MODES, *EXPLORATORY):
         queues = []
         trace = {}
         patient = []
@@ -100,7 +100,7 @@ def report(db, cfg, graph_cfg, sources):
                 result[mode][k] != old[k] for k in ("selected", "correct", "patients", "after")
             ) or result[mode]["hits"] != {k: len(v) for k, v in old["hits"].items()}:
                 raise ValueError("Comparator drift")
-    for mode in MODES:
+    for mode in (*MODES, *EXPLORATORY):
         result[mode]["vs_coverage"] = paired(stats["coverage"], stats[mode])
     return dict(patients=len(graphs), automatic=summary(before.sum(0)), perfect_confirmation=result)
 
