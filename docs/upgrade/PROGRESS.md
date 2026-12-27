@@ -324,3 +324,14 @@ inference and the default research queue remain unchanged.
 A 16-read CSV replay passed. All 461 tests passed with one Dash warning.
 The locked run passed 434 tests with 27 skips. Ruff and deployment
 asset verification passed.
+
+## Two-comparator non-inferiority study
+
+Added a patient-balanced counterfactual decision model, paired replay
+and exact simultaneous tests against Screened and Symmetric. Acquired
+and verified 28 additional Long Term AF recording prefixes. Confirmed
+9,444 portable detection and classification results on three records.
+The [study](../research/safe_improvement.md) failed the joint acceptance
+criterion. The candidate remains offline and production is unchanged.
+All 470 tests passed with one Dash warning. The locked environment
+passed 443 tests with 27 skips. Ruff and asset verification passed.

@@ -299,3 +299,16 @@ precision, recall or F1 losses on comparable record or cohort pairs.
 Against Screened there were still 15 cohort-scenario F1 losses.
 See the [paired study](../research/group_safety.md) for all comparators,
 record totals and limitations of repeated simulated reviews.
+
+## Safe policy improvement and counterfactual V retention
+
+Commit 766374c fixed the modeled loss, thresholds and simultaneous
+record-level tests before stream 20 scoring. Across 149 earlier records
+the candidate retained 347 additional correct V in 2,304 paired trials
+versus Symmetric without losing a recovered F. Against Screened, V F1
+fell in 129 earlier and 23 new record-scenario pairs. A truth-assisted
+bound leaves at least 74 and 16 of those losses for a veto-only policy.
+Twenty-eight unused LTAFDB prefixes provided negative controls with
+no reference F. Only one earlier record passed the strict joint test
+against both references. See [the full report](../research/safe_improvement.md)
+for support exclusions, per-record estimates and the failed release test.

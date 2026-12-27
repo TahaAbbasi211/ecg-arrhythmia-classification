@@ -18,7 +18,7 @@ FIELDS = ["reads", "second", "true_f", "false_f", "patients", "harm_v", "removed
 METRICS = ("precision", "recall", "f1")
 
 
-def replay(records, t, model, modes):
+def replay(records, t, model, modes, *, extension=None):
     _, scenarios, draws, budget, _ = t.shape
     out = {m: np.zeros((scenarios, draws, len(records), len(FIELDS)), int) for m in modes}
     for b in range(2):
@@ -33,6 +33,10 @@ def replay(records, t, model, modes):
             base_v = g["base"][nodes] == 2
             if b == 0:
                 policies = {"screened": flags}
+            elif extension is not None:
+                policies = extension(g, nodes, first, second, flags, ep)
+                if set(policies) != set(modes) - {"screened"}:
+                    raise ValueError("Incomplete policy comparison")
             else:
                 checks = assess(g, nodes, first, second, flags, model, ep)
                 policies = dict(
