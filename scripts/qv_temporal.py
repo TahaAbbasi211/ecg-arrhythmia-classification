@@ -3,6 +3,8 @@
 import argparse
 from concurrent.futures import ThreadPoolExecutor, ProcessPoolExecutor
 from hashlib import sha256
+from functools import partial
+from typing import NamedTuple
 import json
 from pathlib import Path
 import time
@@ -29,6 +31,21 @@ START = 3600 * 128
 END = 5400 * 128
 
 
+CONFIRM = "af120"
+
+
+class Window(NamedTuple):
+    name: str
+    folder: Path
+    manifest: Path
+    start: int
+    end: int
+
+
+INITIAL = Window(TEMPORAL, ROOT, MANIFEST, START, END)
+FINAL = Window(CONFIRM, CACHE / "confirmation", Path("configs/qv-confirm.json"), END, 7200 * 128)
+
+
 def sources():
     groups = json.loads(FILE.read_text()) | records()
     hashes = json.loads(FIRST.read_text()) | json.loads(SECOND.read_text())
@@ -37,27 +54,31 @@ def sources():
     return {k: dict(v, hour=hashes[k]) for k, v in groups.items()}
 
 
-def acquire(item):
+def acquire(item, window):
     key, checks = item
     source = FOLDER if key in json.loads(FIRST.read_text()) else DIR
+    previous = checks["hour"]
+    if window == FINAL:
+        source = ROOT
+        previous = json.loads(MANIFEST.read_text())[key]
     for ext in ("hea", "atr"):
         name = f"{key}.{ext}"
         data = (source / name).read_bytes()
         if sha256(data).hexdigest() != checks[ext]:
             raise ValueError("Changed metadata")
-        (ROOT / name).write_bytes(data)
-    path = ROOT / f"{key}.dat"
+        (window.folder / name).write_bytes(data)
+    path = window.folder / f"{key}.dat"
     if path.exists():
         data = path.read_bytes()
     else:
         prefix = (source / path.name).read_bytes()
-        if sha256(prefix).hexdigest() != checks["hour"]:
-            raise ValueError("Changed first hour")
+        if sha256(prefix).hexdigest() != previous:
+            raise ValueError("Changed prefix")
         url = f"https://physionet.org/files/ltafdb/1.0.0/{path.name}"
         for attempt in range(5):
             try:
-                lo = 4 * START if attempt < 2 else 0
-                hi = 4 * END
+                lo = 4 * window.start if attempt < 2 else 0
+                hi = 4 * window.end
                 request = Request(url, headers={"Range": f"bytes={lo}-{hi - 1}"})
                 with urlopen(request, timeout=60) as response:
                     if response.status == 206:
@@ -76,26 +97,26 @@ def acquire(item):
                     raise
                 time.sleep(2**attempt)
         path.write_bytes(data)
-    if len(data) != 4 * END or sha256(data[: 4 * START]).hexdigest() != checks["hour"]:
+    if len(data) != 4 * window.end or sha256(data[: 4 * window.start]).hexdigest() != previous:
         raise ValueError("Wrong length or alignment")
     print("verified", key, flush=True)
     return key, sha256(data).hexdigest()
 
 
-def recording(key):
-    path = ROOT / key
+def recording(key, window=INITIAL):
+    path = window.folder / key
     checks = sources()[key]
-    checks["dat"] = json.loads(MANIFEST.read_text())[key]
+    checks["dat"] = json.loads(window.manifest.read_text())[key]
     for ext in ("hea", "atr", "dat"):
         if sha256(path.with_suffix("." + ext).read_bytes()).hexdigest() != checks[ext]:
             raise ValueError("Changed source")
-    r = wfdb.rdrecord(str(path), sampfrom=START, sampto=END)
-    if r.fs != 128 or r.p_signal.shape != (END - START, 2):
+    r = wfdb.rdrecord(str(path), sampfrom=window.start, sampto=window.end)
+    if r.fs != 128 or r.p_signal.shape != (window.end - window.start, 2):
         raise ValueError("Unexpected signal")
     return r.p_signal, r.fs
 
 
-def generate(keys):
+def generate(keys, window):
     import torch
     from scripts.rs_full import segment
     from scripts.tcp_external import models
@@ -104,18 +125,20 @@ def generate(keys):
     with threadpool_limits(1):
         bundle = models()
         for key in keys:
-            signal, fs = recording(key)
+            signal, fs = recording(key, window)
             p, x = extract(signal, fs, fast_filtfilt_sos)
             data, primary = segment(*signal.T, fs, bundle)
             np.testing.assert_array_equal(p, primary)
             base = data["base"]
-            ann = wfdb.rdann(str(ROOT / key), "atr", sampfrom=START, sampto=END - 1)
+            ann = wfdb.rdann(
+                str(window.folder / key), "atr", sampfrom=window.start, sampto=window.end - 1
+            )
             use = [j for j, s in enumerate(ann.symbol) if s in AAMI_MAP]
-            times = np.rint((ann.sample[use] - START) * 360.0 / fs).astype(int)
+            times = np.rint((ann.sample[use] - window.start) * 360.0 / fs).astype(int)
             labels = np.array(["NSVFQ".index(AAMI_MAP[ann.symbol[j]]) for j in use], int)
             y, m = references(p, times, labels)
             np.savez(
-                cache_file(TEMPORAL, key),
+                cache_file(window.name, key),
                 p=p,
                 x=x,
                 base=base,
@@ -130,12 +153,15 @@ def generate(keys):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--workers", type=int, default=5)
-    n = parser.parse_args().workers
-    ROOT.mkdir(exist_ok=True, parents=True)
+    parser.add_argument("--confirmation", action="store_true")
+    args = parser.parse_args()
+    window = FINAL if args.confirmation else INITIAL
+    n = args.workers
+    window.folder.mkdir(exist_ok=True, parents=True)
     with ThreadPoolExecutor(n) as pool:
-        result = dict(pool.map(acquire, sources().items()))
-    if MANIFEST.exists() and json.loads(MANIFEST.read_text()) != result:
+        result = dict(pool.map(partial(acquire, window=window), sources().items()))
+    if window.manifest.exists() and json.loads(window.manifest.read_text()) != result:
         raise ValueError("Changed temporal data")
-    save(MANIFEST, result)
+    save(window.manifest, result)
     with ProcessPoolExecutor(n) as pool:
-        list(pool.map(generate, [list(result)[i::n] for i in range(n)]))
+        list(pool.map(partial(generate, window=window), [list(result)[i::n] for i in range(n)]))

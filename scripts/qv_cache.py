@@ -11,7 +11,7 @@ from scripts.pv_base import CACHE, DEV, HOLD, CONTROLS, metadata, recording
 from scripts.pv_followup import FOLLOW
 from scripts.pv_fetch import FOLDER, MANIFEST as FIRST
 from scripts.pv_replication import DIR, REPEAT, MANIFEST as SECOND
-from scripts.qv_temporal import TEMPORAL, recording as later, sources
+from scripts.qv_temporal import TEMPORAL, CONFIRM, FINAL, recording as later, sources
 from scripts.train_v3 import fast_filtfilt_sos
 from src.qrs_validation import features
 
@@ -19,7 +19,7 @@ PREVIOUS = (DEV, HOLD, FOLLOW, REPEAT, *CONTROLS)
 
 
 def keys(db):
-    if db == TEMPORAL:
+    if db in (TEMPORAL, CONFIRM):
         return list(sources())
     if db == REPEAT:
         return list(json.loads(SECOND.read_text()))
@@ -29,6 +29,8 @@ def keys(db):
 def pair(db, key):
     if db == TEMPORAL:
         return later(key)
+    if db == CONFIRM:
+        return later(key, FINAL)
     if db in (FOLLOW, REPEAT):
         directory, manifest, start = (FOLDER, FIRST, 1800) if db == FOLLOW else (DIR, SECOND, 0)
         path = directory / key
@@ -59,9 +61,11 @@ def prepare(item):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--workers", type=int, default=5)
-    parser.add_argument("--temporal", action="store_true")
+    group = parser.add_mutually_exclusive_group()
+    group.add_argument("--temporal", action="store_true")
+    group.add_argument("--confirmation", action="store_true")
     args = parser.parse_args()
-    dbs = (TEMPORAL,) if args.temporal else PREVIOUS
+    dbs = (CONFIRM,) if args.confirmation else (TEMPORAL,) if args.temporal else PREVIOUS
     tasks = [(db, key) for db in dbs for key in keys(db)]
     with ProcessPoolExecutor(args.workers) as pool:
         list(pool.map(prepare, tasks))
