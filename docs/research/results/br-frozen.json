@@ -1,0 +1,859 @@
+{
+  "protocol": {
+    "inputs": {
+      "docs/research/results/qv-frozen.json": "3b0181a6add2d85ae07f0be54499471e0185b3c595941a239dc0ccc543ff2fc9",
+      "docs/research/results/qv-summary.json": "4decb76d0391cecbc170b9bf6e41393aa5fa90e6d5b11d538e100e775cd11bf5",
+      "docs/research/results/pv-risk.json": "3117d6ce5316f4966e79d46ebfc4630e1eb012a6cc23effd38c7ef902a0c924b",
+      "configs/br-later.json": "be430212eceec5096aaa996844fa60fa6923e22e169c01db6e97075d6eedf2db",
+      "src/beat_reclassification.py": "45c18cfd8a03ed0d1f8ebc588bfb222ad664928b0417953e14d25cb15a845618",
+      "scripts/br_cache.py": "d51fdd312ce3e16bf70d5d5a0fd73dc9701836d66b7ecd5987512c9cc6138de8",
+      "scripts/br_freeze.py": "6fe7de1df3206f374b58308dbbda40d2703c156e3e5bf950de657ce8ddc0d02c"
+    },
+    "groups": {
+      "calibration": {
+        "ltafdb": [
+          "204",
+          "205",
+          "206",
+          "207",
+          "208",
+          "21",
+          "22",
+          "23",
+          "24",
+          "25",
+          "26",
+          "28",
+          "30",
+          "32",
+          "33",
+          "34"
+        ],
+        "af28": [
+          "35",
+          "37",
+          "38",
+          "39",
+          "42",
+          "43",
+          "44",
+          "45",
+          "47",
+          "48",
+          "49",
+          "51",
+          "53",
+          "54",
+          "55",
+          "56",
+          "58",
+          "60",
+          "62",
+          "64",
+          "65",
+          "68",
+          "69",
+          "70",
+          "71",
+          "72",
+          "74",
+          "75"
+        ],
+        "af_later": [
+          "35",
+          "37",
+          "38",
+          "39",
+          "42",
+          "43",
+          "44",
+          "45",
+          "47",
+          "48",
+          "49",
+          "51",
+          "53",
+          "54",
+          "55",
+          "56",
+          "58",
+          "60",
+          "62",
+          "64",
+          "65",
+          "68",
+          "69",
+          "70",
+          "71",
+          "72",
+          "74",
+          "75"
+        ],
+        "af90": [
+          "35",
+          "37",
+          "38",
+          "39",
+          "42",
+          "43",
+          "44",
+          "45",
+          "47",
+          "48",
+          "49",
+          "51",
+          "53",
+          "54",
+          "55",
+          "56",
+          "58",
+          "60",
+          "62",
+          "64",
+          "65",
+          "68",
+          "69",
+          "70",
+          "71",
+          "72",
+          "74",
+          "75"
+        ],
+        "mitdb": [
+          "100",
+          "103",
+          "105",
+          "111",
+          "113",
+          "117",
+          "121",
+          "123",
+          "200",
+          "210",
+          "212",
+          "213",
+          "214",
+          "219",
+          "221",
+          "222",
+          "228",
+          "231",
+          "232",
+          "233",
+          "234"
+        ],
+        "svdb": [
+          "800",
+          "801",
+          "802",
+          "803",
+          "804",
+          "805",
+          "806",
+          "807",
+          "808",
+          "809",
+          "810",
+          "811",
+          "812",
+          "820",
+          "821",
+          "822",
+          "823",
+          "824",
+          "825",
+          "826",
+          "827",
+          "828",
+          "829",
+          "840",
+          "841",
+          "842",
+          "843",
+          "844",
+          "845",
+          "846",
+          "847",
+          "848",
+          "849",
+          "850",
+          "851",
+          "852",
+          "853",
+          "854",
+          "855",
+          "856",
+          "857",
+          "858",
+          "859",
+          "860",
+          "861",
+          "862",
+          "863",
+          "864",
+          "865",
+          "866",
+          "867",
+          "868",
+          "869",
+          "870",
+          "871",
+          "872",
+          "873",
+          "874",
+          "875",
+          "876",
+          "877",
+          "878",
+          "879",
+          "880",
+          "881",
+          "882",
+          "883",
+          "884",
+          "885",
+          "886",
+          "887",
+          "888",
+          "889",
+          "890",
+          "891",
+          "892",
+          "893",
+          "894"
+        ]
+      },
+      "separate": {
+        "af_repeat": [
+          "104",
+          "105",
+          "11",
+          "110",
+          "111",
+          "112",
+          "113",
+          "114",
+          "115",
+          "116",
+          "117",
+          "118",
+          "119",
+          "12",
+          "120",
+          "121",
+          "122",
+          "13",
+          "15",
+          "16",
+          "17",
+          "18",
+          "19",
+          "20",
+          "200",
+          "201",
+          "202",
+          "203"
+        ],
+        "af90": [
+          "104",
+          "105",
+          "11",
+          "110",
+          "111",
+          "112",
+          "113",
+          "114",
+          "115",
+          "116",
+          "117",
+          "118",
+          "119",
+          "12",
+          "120",
+          "121",
+          "122",
+          "13",
+          "15",
+          "16",
+          "17",
+          "18",
+          "19",
+          "20",
+          "200",
+          "201",
+          "202",
+          "203"
+        ],
+        "af120": [
+          "104",
+          "105",
+          "11",
+          "110",
+          "111",
+          "112",
+          "113",
+          "114",
+          "115",
+          "116",
+          "117",
+          "118",
+          "119",
+          "12",
+          "120",
+          "121",
+          "122",
+          "13",
+          "15",
+          "16",
+          "17",
+          "18",
+          "19",
+          "20",
+          "200",
+          "201",
+          "202",
+          "203"
+        ]
+      },
+      "temporal": {
+        "af120": [
+          "35",
+          "37",
+          "38",
+          "39",
+          "42",
+          "43",
+          "44",
+          "45",
+          "47",
+          "48",
+          "49",
+          "51",
+          "53",
+          "54",
+          "55",
+          "56",
+          "58",
+          "60",
+          "62",
+          "64",
+          "65",
+          "68",
+          "69",
+          "70",
+          "71",
+          "72",
+          "74",
+          "75"
+        ]
+      },
+      "future": {
+        "af150": [
+          "35",
+          "37",
+          "38",
+          "39",
+          "42",
+          "43",
+          "44",
+          "45",
+          "47",
+          "48",
+          "49",
+          "51",
+          "53",
+          "54",
+          "55",
+          "56",
+          "58",
+          "60",
+          "62",
+          "64",
+          "65",
+          "68",
+          "69",
+          "70",
+          "71",
+          "72",
+          "74",
+          "75",
+          "104",
+          "105",
+          "11",
+          "110",
+          "111",
+          "112",
+          "113",
+          "114",
+          "115",
+          "116",
+          "117",
+          "118",
+          "119",
+          "12",
+          "120",
+          "121",
+          "122",
+          "13",
+          "15",
+          "16",
+          "17",
+          "18",
+          "19",
+          "20",
+          "200",
+          "201",
+          "202",
+          "203"
+        ]
+      }
+    },
+    "primary": "af150",
+    "tolerances": [
+      36,
+      54
+    ],
+    "margin": 1.1,
+    "constraint": "No wrong override per calibration record even at 110% of each threshold",
+    "acceptance": "No lost true V and no decrease in N/S/F precision, recall or F1 in any record"
+  },
+  "limits": {
+    "normal": 0.5,
+    "irregular": 0.45,
+    "early": 0.6
+  },
+  "stats": {
+    "normal": {
+      "selected": {
+        "limit": 0.5,
+        "correct": 37,
+        "records": 6,
+        "wrong_wider": 0,
+        "lost_v_wider": 0
+      },
+      "grid": [
+        {
+          "limit": 0.0,
+          "correct": 0,
+          "records": 0,
+          "wrong_wider": 0,
+          "lost_v_wider": 0
+        },
+        {
+          "limit": 0.05,
+          "correct": 0,
+          "records": 0,
+          "wrong_wider": 0,
+          "lost_v_wider": 0
+        },
+        {
+          "limit": 0.1,
+          "correct": 0,
+          "records": 0,
+          "wrong_wider": 0,
+          "lost_v_wider": 0
+        },
+        {
+          "limit": 0.15,
+          "correct": 1,
+          "records": 1,
+          "wrong_wider": 0,
+          "lost_v_wider": 0
+        },
+        {
+          "limit": 0.2,
+          "correct": 1,
+          "records": 1,
+          "wrong_wider": 0,
+          "lost_v_wider": 0
+        },
+        {
+          "limit": 0.25,
+          "correct": 3,
+          "records": 2,
+          "wrong_wider": 0,
+          "lost_v_wider": 0
+        },
+        {
+          "limit": 0.3,
+          "correct": 9,
+          "records": 4,
+          "wrong_wider": 0,
+          "lost_v_wider": 0
+        },
+        {
+          "limit": 0.35,
+          "correct": 15,
+          "records": 4,
+          "wrong_wider": 0,
+          "lost_v_wider": 0
+        },
+        {
+          "limit": 0.4,
+          "correct": 21,
+          "records": 4,
+          "wrong_wider": 0,
+          "lost_v_wider": 0
+        },
+        {
+          "limit": 0.45,
+          "correct": 34,
+          "records": 5,
+          "wrong_wider": 0,
+          "lost_v_wider": 0
+        },
+        {
+          "limit": 0.5,
+          "correct": 37,
+          "records": 6,
+          "wrong_wider": 0,
+          "lost_v_wider": 0
+        },
+        {
+          "limit": 0.55,
+          "correct": 42,
+          "records": 7,
+          "wrong_wider": 1,
+          "lost_v_wider": 1
+        },
+        {
+          "limit": 0.6,
+          "correct": 44,
+          "records": 8,
+          "wrong_wider": 3,
+          "lost_v_wider": 1
+        },
+        {
+          "limit": 0.65,
+          "correct": 55,
+          "records": 12,
+          "wrong_wider": 4,
+          "lost_v_wider": 1
+        },
+        {
+          "limit": 0.7,
+          "correct": 66,
+          "records": 14,
+          "wrong_wider": 5,
+          "lost_v_wider": 2
+        },
+        {
+          "limit": 0.75,
+          "correct": 77,
+          "records": 17,
+          "wrong_wider": 7,
+          "lost_v_wider": 4
+        },
+        {
+          "limit": 0.8,
+          "correct": 85,
+          "records": 20,
+          "wrong_wider": 12,
+          "lost_v_wider": 8
+        },
+        {
+          "limit": 0.85,
+          "correct": 93,
+          "records": 20,
+          "wrong_wider": 18,
+          "lost_v_wider": 11
+        },
+        {
+          "limit": 0.9,
+          "correct": 102,
+          "records": 22,
+          "wrong_wider": 19,
+          "lost_v_wider": 11
+        }
+      ]
+    },
+    "irregular": {
+      "selected": {
+        "limit": 0.45,
+        "correct": 3,
+        "records": 3,
+        "wrong_wider": 0,
+        "lost_v_wider": 0
+      },
+      "grid": [
+        {
+          "limit": 0.0,
+          "correct": 0,
+          "records": 0,
+          "wrong_wider": 0,
+          "lost_v_wider": 0
+        },
+        {
+          "limit": 0.05,
+          "correct": 0,
+          "records": 0,
+          "wrong_wider": 0,
+          "lost_v_wider": 0
+        },
+        {
+          "limit": 0.1,
+          "correct": 0,
+          "records": 0,
+          "wrong_wider": 0,
+          "lost_v_wider": 0
+        },
+        {
+          "limit": 0.15,
+          "correct": 0,
+          "records": 0,
+          "wrong_wider": 0,
+          "lost_v_wider": 0
+        },
+        {
+          "limit": 0.2,
+          "correct": 0,
+          "records": 0,
+          "wrong_wider": 0,
+          "lost_v_wider": 0
+        },
+        {
+          "limit": 0.25,
+          "correct": 0,
+          "records": 0,
+          "wrong_wider": 0,
+          "lost_v_wider": 0
+        },
+        {
+          "limit": 0.3,
+          "correct": 1,
+          "records": 1,
+          "wrong_wider": 0,
+          "lost_v_wider": 0
+        },
+        {
+          "limit": 0.35,
+          "correct": 1,
+          "records": 1,
+          "wrong_wider": 0,
+          "lost_v_wider": 0
+        },
+        {
+          "limit": 0.4,
+          "correct": 1,
+          "records": 1,
+          "wrong_wider": 0,
+          "lost_v_wider": 0
+        },
+        {
+          "limit": 0.45,
+          "correct": 3,
+          "records": 3,
+          "wrong_wider": 0,
+          "lost_v_wider": 0
+        },
+        {
+          "limit": 0.5,
+          "correct": 6,
+          "records": 5,
+          "wrong_wider": 1,
+          "lost_v_wider": 0
+        },
+        {
+          "limit": 0.55,
+          "correct": 9,
+          "records": 6,
+          "wrong_wider": 1,
+          "lost_v_wider": 0
+        },
+        {
+          "limit": 0.6,
+          "correct": 10,
+          "records": 6,
+          "wrong_wider": 1,
+          "lost_v_wider": 0
+        },
+        {
+          "limit": 0.65,
+          "correct": 12,
+          "records": 7,
+          "wrong_wider": 1,
+          "lost_v_wider": 0
+        },
+        {
+          "limit": 0.7,
+          "correct": 13,
+          "records": 7,
+          "wrong_wider": 3,
+          "lost_v_wider": 1
+        },
+        {
+          "limit": 0.75,
+          "correct": 21,
+          "records": 9,
+          "wrong_wider": 3,
+          "lost_v_wider": 1
+        },
+        {
+          "limit": 0.8,
+          "correct": 25,
+          "records": 11,
+          "wrong_wider": 3,
+          "lost_v_wider": 1
+        },
+        {
+          "limit": 0.85,
+          "correct": 30,
+          "records": 12,
+          "wrong_wider": 5,
+          "lost_v_wider": 1
+        },
+        {
+          "limit": 0.9,
+          "correct": 33,
+          "records": 12,
+          "wrong_wider": 6,
+          "lost_v_wider": 1
+        }
+      ]
+    },
+    "early": {
+      "selected": {
+        "limit": 0.6,
+        "correct": 30,
+        "records": 7,
+        "wrong_wider": 0,
+        "lost_v_wider": 0
+      },
+      "grid": [
+        {
+          "limit": 0.0,
+          "correct": 0,
+          "records": 0,
+          "wrong_wider": 0,
+          "lost_v_wider": 0
+        },
+        {
+          "limit": 0.05,
+          "correct": 0,
+          "records": 0,
+          "wrong_wider": 0,
+          "lost_v_wider": 0
+        },
+        {
+          "limit": 0.1,
+          "correct": 0,
+          "records": 0,
+          "wrong_wider": 0,
+          "lost_v_wider": 0
+        },
+        {
+          "limit": 0.15,
+          "correct": 0,
+          "records": 0,
+          "wrong_wider": 0,
+          "lost_v_wider": 0
+        },
+        {
+          "limit": 0.2,
+          "correct": 0,
+          "records": 0,
+          "wrong_wider": 0,
+          "lost_v_wider": 0
+        },
+        {
+          "limit": 0.25,
+          "correct": 1,
+          "records": 1,
+          "wrong_wider": 0,
+          "lost_v_wider": 0
+        },
+        {
+          "limit": 0.3,
+          "correct": 5,
+          "records": 3,
+          "wrong_wider": 0,
+          "lost_v_wider": 0
+        },
+        {
+          "limit": 0.35,
+          "correct": 9,
+          "records": 4,
+          "wrong_wider": 0,
+          "lost_v_wider": 0
+        },
+        {
+          "limit": 0.4,
+          "correct": 12,
+          "records": 5,
+          "wrong_wider": 0,
+          "lost_v_wider": 0
+        },
+        {
+          "limit": 0.45,
+          "correct": 16,
+          "records": 5,
+          "wrong_wider": 0,
+          "lost_v_wider": 0
+        },
+        {
+          "limit": 0.5,
+          "correct": 17,
+          "records": 6,
+          "wrong_wider": 0,
+          "lost_v_wider": 0
+        },
+        {
+          "limit": 0.55,
+          "correct": 18,
+          "records": 6,
+          "wrong_wider": 0,
+          "lost_v_wider": 0
+        },
+        {
+          "limit": 0.6,
+          "correct": 30,
+          "records": 7,
+          "wrong_wider": 0,
+          "lost_v_wider": 0
+        },
+        {
+          "limit": 0.65,
+          "correct": 34,
+          "records": 7,
+          "wrong_wider": 2,
+          "lost_v_wider": 1
+        },
+        {
+          "limit": 0.7,
+          "correct": 39,
+          "records": 8,
+          "wrong_wider": 7,
+          "lost_v_wider": 6
+        },
+        {
+          "limit": 0.75,
+          "correct": 45,
+          "records": 10,
+          "wrong_wider": 9,
+          "lost_v_wider": 8
+        },
+        {
+          "limit": 0.8,
+          "correct": 53,
+          "records": 10,
+          "wrong_wider": 10,
+          "lost_v_wider": 9
+        },
+        {
+          "limit": 0.85,
+          "correct": 63,
+          "records": 10,
+          "wrong_wider": 11,
+          "lost_v_wider": 9
+        },
+        {
+          "limit": 0.9,
+          "correct": 74,
+          "records": 12,
+          "wrong_wider": 13,
+          "lost_v_wider": 10
+        }
+      ]
+    }
+  }
+}
