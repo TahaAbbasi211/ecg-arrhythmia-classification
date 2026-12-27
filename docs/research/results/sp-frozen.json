@@ -1,0 +1,321 @@
+{
+  "protocol": {
+    "parent": "f8c723066aa9b217a23e75c51b4b5214c4cda96fa50de5fb010d2d43d132f3c6",
+    "development": "b0da9cd15db8ad030e11aef73ad7fd7be06278e41016f864e170126aec6811b0",
+    "new": "a6d2e248e09f69e21bfe5a8341e6dd33ddf3c748cc63b7980d55edfbf3026b16",
+    "history": [
+      17,
+      18,
+      19
+    ],
+    "stream": 20,
+    "budgets": {
+      "svdb": 223,
+      "mitdb": 75,
+      "ltdb": 48,
+      "nsrdb_trim": 9,
+      "ltafdb": 45,
+      "slpdb": 5,
+      "edb": 47,
+      "leipzig": 47,
+      "ltafdb_holdout": 88
+    },
+    "references": [
+      "screened",
+      "symmetric"
+    ],
+    "alpha": 0.05,
+    "loss_probability_margin": 0.05,
+    "endpoint": "any V precision, recall or F1 decline, true F loss or extra false F in any scenario of a draw",
+    "correction": "one-sided exact binomial upper limit, Bonferroni over 177 records times two references",
+    "acceptance": "no observed decline and upper limit below margin against both references, plus complete V support",
+    "scenarios": [
+      "perfect",
+      "moderate",
+      "correlated",
+      "abrupt",
+      "gradual",
+      "shared",
+      "reversal",
+      "mirror",
+      "gradual_b"
+    ],
+    "draws": 256
+  },
+  "model": {
+    "coef": [
+      [
+        1.8447237014189433,
+        -1.6215408177778903,
+        -2.527660759248951,
+        -1.024740768685347,
+        0.7051648134837073,
+        0.7341105276035796,
+        0.29866448393914624,
+        1.5261792781206867,
+        3.319629486728264,
+        -0.2986640963878239,
+        -2.931521787549316,
+        -2.706156809783925,
+        -0.6334315198431227,
+        -1.3050208184733072,
+        -1.8731831826834175,
+        0.6334319073943857,
+        -0.4258185318310868,
+        2.2221534200301334,
+        -0.2601591228473639,
+        -1.2864681586261828,
+        1.792408150825339,
+        -0.8091617057524783,
+        -0.12269953828890039,
+        -0.5138671739176279,
+        3.7767802858807156
+      ],
+      [
+        2.629164626067245,
+        3.64151028605319,
+        -2.220470175900378,
+        1.0062200828315422,
+        -0.22746100346943132,
+        -2.32092882322833,
+        -0.2660457023110834,
+        1.6032056455024084,
+        1.9908725566208643,
+        0.26604490515602824,
+        0.7114396337979307,
+        3.621047292547579,
+        1.8474563609979846,
+        -0.9040355223002746,
+        -0.9820849800641928,
+        -1.8474571581530366,
+        -0.5641251043915434,
+        -0.8028456703155148,
+        -1.752023876792855,
+        -1.16207812505665,
+        -3.0298499124429945,
+        -1.396454035354919,
+        0.44895312744701776,
+        1.0459425525356139,
+        -2.137624967035679
+      ],
+      [
+        -4.473888327486131,
+        -2.0199694682752836,
+        4.748130935149338,
+        0.01852068585383429,
+        -0.47770381001418866,
+        1.586818295624793,
+        -0.032618781627974075,
+        -3.129384923623128,
+        -5.310502043349084,
+        0.03261919123172978,
+        2.2200821537514037,
+        -0.9148904827636262,
+        -1.2140248411548304,
+        2.2090563407735138,
+        2.855268162747606,
+        1.2140252507585712,
+        0.989943636222633,
+        -1.4193077497146243,
+        2.012182999640228,
+        2.448546283682834,
+        1.2374417616176594,
+        2.2056157411073887,
+        -0.3262535891581137,
+        -0.5320753786179909,
+        -1.6391553188450423
+      ]
+    ],
+    "intercept": [
+      0.9281673270468614,
+      -2.4412020564560084,
+      1.513034729409147
+    ],
+    "ratio": 20,
+    "f_cost": 2,
+    "c": 10.0,
+    "threshold": 0.2518311547941379
+  },
+  "grid": [
+    {
+      "c": 0.1,
+      "ratio": 40,
+      "threshold": 1e-08,
+      "retained": 0,
+      "screened_deficits": 0,
+      "eligible": 41071,
+      "unconstrained_bad": 0
+    },
+    {
+      "c": 0.1,
+      "ratio": 20,
+      "threshold": 1e-08,
+      "retained": 0,
+      "screened_deficits": 0,
+      "eligible": 41071,
+      "unconstrained_bad": 0
+    },
+    {
+      "c": 0.1,
+      "ratio": 10,
+      "threshold": 1e-08,
+      "retained": 0,
+      "screened_deficits": 0,
+      "eligible": 41071,
+      "unconstrained_bad": 0
+    },
+    {
+      "c": 0.1,
+      "ratio": 5,
+      "threshold": 0.16132503352159894,
+      "retained": 218,
+      "screened_deficits": 55,
+      "eligible": 41071,
+      "unconstrained_bad": 890
+    },
+    {
+      "c": 0.1,
+      "ratio": 2,
+      "threshold": 0.5473074868838529,
+      "retained": 0,
+      "screened_deficits": 0,
+      "eligible": 41071,
+      "unconstrained_bad": 14435
+    },
+    {
+      "c": 1.0,
+      "ratio": 40,
+      "threshold": 1e-08,
+      "retained": 0,
+      "screened_deficits": 0,
+      "eligible": 41071,
+      "unconstrained_bad": 0
+    },
+    {
+      "c": 1.0,
+      "ratio": 20,
+      "threshold": 1e-08,
+      "retained": 218,
+      "screened_deficits": 55,
+      "eligible": 41071,
+      "unconstrained_bad": 0
+    },
+    {
+      "c": 1.0,
+      "ratio": 10,
+      "threshold": 0.3279353298060173,
+      "retained": 218,
+      "screened_deficits": 55,
+      "eligible": 41071,
+      "unconstrained_bad": 237
+    },
+    {
+      "c": 1.0,
+      "ratio": 5,
+      "threshold": 0.6101750358158369,
+      "retained": 218,
+      "screened_deficits": 55,
+      "eligible": 41071,
+      "unconstrained_bad": 7089
+    },
+    {
+      "c": 1.0,
+      "ratio": 2,
+      "threshold": 0.8149460728232397,
+      "retained": 0,
+      "screened_deficits": 0,
+      "eligible": 41071,
+      "unconstrained_bad": 26410
+    },
+    {
+      "c": 10.0,
+      "ratio": 40,
+      "threshold": 1e-08,
+      "retained": 218,
+      "screened_deficits": 55,
+      "eligible": 41071,
+      "unconstrained_bad": 0
+    },
+    {
+      "c": 10.0,
+      "ratio": 20,
+      "threshold": 0.2518311547941379,
+      "retained": 427,
+      "screened_deficits": 98,
+      "eligible": 41071,
+      "unconstrained_bad": 233
+    },
+    {
+      "c": 10.0,
+      "ratio": 10,
+      "threshold": 0.5199458636261982,
+      "retained": 218,
+      "screened_deficits": 55,
+      "eligible": 41071,
+      "unconstrained_bad": 7084
+    },
+    {
+      "c": 10.0,
+      "ratio": 5,
+      "threshold": 0.7298047319404384,
+      "retained": 218,
+      "screened_deficits": 55,
+      "eligible": 41071,
+      "unconstrained_bad": 7692
+    },
+    {
+      "c": 10.0,
+      "ratio": 2,
+      "threshold": 0.8733802766601921,
+      "retained": 0,
+      "screened_deficits": 0,
+      "eligible": 41071,
+      "unconstrained_bad": 20542
+    },
+    {
+      "c": 100.0,
+      "ratio": 40,
+      "threshold": 0.5602363483339797,
+      "retained": 218,
+      "screened_deficits": 55,
+      "eligible": 41071,
+      "unconstrained_bad": 473
+    },
+    {
+      "c": 100.0,
+      "ratio": 20,
+      "threshold": 0.6651088938052785,
+      "retained": 218,
+      "screened_deficits": 55,
+      "eligible": 41071,
+      "unconstrained_bad": 1386
+    },
+    {
+      "c": 100.0,
+      "ratio": 10,
+      "threshold": 0.7208343793487495,
+      "retained": 218,
+      "screened_deficits": 55,
+      "eligible": 41071,
+      "unconstrained_bad": 7365
+    },
+    {
+      "c": 100.0,
+      "ratio": 5,
+      "threshold": 0.8111742861920627,
+      "retained": 0,
+      "screened_deficits": 0,
+      "eligible": 41071,
+      "unconstrained_bad": 8710
+    },
+    {
+      "c": 100.0,
+      "ratio": 2,
+      "threshold": 0.9038636278876783,
+      "retained": 0,
+      "screened_deficits": 0,
+      "eligible": 41071,
+      "unconstrained_bad": 20470
+    }
+  ]
+}

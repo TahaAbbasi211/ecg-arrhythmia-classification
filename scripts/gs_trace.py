@@ -18,11 +18,16 @@ CACHE = RUN / "gs-traces"
 
 
 def sessions(db, stream, lo, hi):
-    cfg, limits, rd, rc = frozen()
-    data = cohort(db)
+    cfg = frozen()[0]
     budget = cfg["budgets"][db]
     index = list(cfg["budgets"]).index(db)
+    return paired(cohort(db), budget, index, stream, lo, hi)
+
+
+def paired(data, budget, index, stream, lo, hi, *, random_ties=False):
+    cfg, limits, rd, rc = frozen()
     rng = np.random.default_rng([cfg["seed"], index, stream])
+    ties = np.random.default_rng([cfg["seed"], index, stream, 1]).integers(0, 2**62, size=hi)
     shape = {k: len(y) for k, (_, y) in data[2].items()}
     ids = {k: j for j, k in enumerate(shape)}
     rng.bit_generator.advance(lo * sum(shape.values()) * 3)
@@ -49,7 +54,7 @@ def sessions(db, stream, lo, hi):
                         cases,
                         limits,
                         mode,
-                        tie_seed=100000 * index + lo + j,
+                        tie_seed=int(ties[lo + j]) if random_ties else 100000 * index + lo + j,
                     )
 
                 simulate(data, env, mode, uniforms, rc["rule"], set(), queue_factory=capture)
