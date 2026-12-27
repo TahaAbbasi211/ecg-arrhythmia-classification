@@ -1,0 +1,194 @@
+{
+  "models": {
+    "distilled": "557f05d8a05bb0ad74d78ea7dcb3f07b373fabffef20a6f8470e37bb7ac39cc7",
+    "hard": "f2448f9579968b17bcbb9a6ed1c93f7a6e14b66596fdae5a91c4e1d4f9f774e0",
+    "no_residual": "953c6fdecae36e9e3c873fe97a1ced592eeabbe9539114fd21d0f19a4016009b"
+  },
+  "primary": "ensemble",
+  "controls": "b08ec37ee8dd3db62e9882abf19ef5a4d9387b074f57172ae2f74ca2539c9024",
+  "parent": "f189feb267325027b0f5d62fb39ac39bdbeee7af048bd1f974c1f59b275714f7",
+  "prior": "df438f2b3a6b474acfa8c4c75282537ca222bf77096f3066e3f7c1019e8c0e86",
+  "patients": {
+    "incartdb-1": 0,
+    "incartdb-11": 0,
+    "incartdb-15": 0,
+    "incartdb-16": 0,
+    "incartdb-17": 0,
+    "incartdb-19": 0,
+    "incartdb-22": 0,
+    "incartdb-24": 0,
+    "incartdb-31": 0,
+    "incartdb-8": 0,
+    "mitdb-106": 0,
+    "mitdb-114": 0,
+    "mitdb-116": 0,
+    "mitdb-124": 0,
+    "mitdb-215": 0,
+    "mitdb-220": 0,
+    "incartdb-13": 1,
+    "incartdb-18": 1,
+    "incartdb-20": 1,
+    "incartdb-27": 1,
+    "incartdb-30": 1,
+    "incartdb-32": 1,
+    "incartdb-4": 1,
+    "incartdb-5": 1,
+    "incartdb-6": 1,
+    "mitdb-101": 1,
+    "mitdb-118": 1,
+    "mitdb-119": 1,
+    "mitdb-122": 1,
+    "mitdb-201": 1,
+    "mitdb-205": 1,
+    "incartdb-10": 2,
+    "incartdb-12": 2,
+    "incartdb-23": 2,
+    "incartdb-25": 2,
+    "incartdb-28": 2,
+    "incartdb-29": 2,
+    "incartdb-9": 2,
+    "mitdb-109": 2,
+    "mitdb-112": 2,
+    "mitdb-207": 2,
+    "mitdb-223": 2,
+    "mitdb-230": 2,
+    "incartdb-14": 3,
+    "incartdb-2": 3,
+    "incartdb-21": 3,
+    "incartdb-26": 3,
+    "incartdb-3": 3,
+    "incartdb-7": 3,
+    "mitdb-108": 3,
+    "mitdb-115": 3,
+    "mitdb-203": 3,
+    "mitdb-208": 3,
+    "mitdb-209": 3
+  },
+  "eligible": 195828,
+  "hidden": 320,
+  "positive": 18,
+  "rules": {
+    "combined": [
+      0.30000000000000004,
+      0.95
+    ],
+    "teacher": [
+      0.6000000000000001,
+      0.95
+    ],
+    "distilled": [
+      0.25,
+      0.85
+    ],
+    "hard": [
+      0.25,
+      0.95
+    ],
+    "no_residual": [
+      0.4,
+      0.7
+    ],
+    "ensemble": [
+      0.4,
+      0.95
+    ]
+  },
+  "compact": [
+    0.7000000000000001,
+    0.95
+  ],
+  "auto": 1.01,
+  "development": {
+    "combined": {
+      "rule": [
+        0.30000000000000004,
+        0.95
+      ],
+      "patients": 9,
+      "outside208": 11,
+      "hits": 14,
+      "cost": 79,
+      "auto": 1.01,
+      "fixed_hits": 16,
+      "fixed_patients": 11
+    },
+    "teacher": {
+      "rule": [
+        0.6000000000000001,
+        0.95
+      ],
+      "patients": 8,
+      "outside208": 9,
+      "hits": 12,
+      "cost": 92,
+      "auto": 1.01,
+      "fixed_hits": 14,
+      "fixed_patients": 10
+    },
+    "distilled": {
+      "rule": [
+        0.25,
+        0.85
+      ],
+      "patients": 8,
+      "outside208": 9,
+      "hits": 12,
+      "cost": 98,
+      "auto": 1.01,
+      "fixed_hits": 14,
+      "fixed_patients": 9
+    },
+    "hard": {
+      "rule": [
+        0.25,
+        0.95
+      ],
+      "patients": 8,
+      "outside208": 8,
+      "hits": 11,
+      "cost": 77,
+      "auto": 1.01,
+      "fixed_hits": 12,
+      "fixed_patients": 9
+    },
+    "no_residual": {
+      "rule": [
+        0.4,
+        0.7
+      ],
+      "patients": 10,
+      "outside208": 13,
+      "hits": 16,
+      "cost": 97,
+      "auto": 1.01,
+      "fixed_hits": 17,
+      "fixed_patients": 11
+    },
+    "ensemble": {
+      "rule": [
+        0.4,
+        0.95
+      ],
+      "patients": 9,
+      "outside208": 11,
+      "hits": 14,
+      "cost": 59,
+      "auto": 1.01,
+      "fixed_hits": 16,
+      "fixed_patients": 11
+    },
+    "compact": {
+      "rule": [
+        0.7000000000000001,
+        0.95
+      ],
+      "patients": 7,
+      "outside208": 9,
+      "hits": 12,
+      "cost": 30,
+      "auto": 1.01,
+      "fixed_hits": 16,
+      "fixed_patients": 11
+    }
+  }
+}
