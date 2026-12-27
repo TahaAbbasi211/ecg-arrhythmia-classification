@@ -345,3 +345,13 @@ outputs for 2,877 detections in record 74 and 8,128 in 114. The production
 pipeline and review queues remain unchanged. All 480 tests passed with
 one Dash warning. The locked environment passed 453 tests with 27 skips.
 Ruff and deployment asset verification passed.
+
+## QRS morphology and temporal consistency
+
+Added an optional [QRS audit](../research/qrs_validation.md) to the
+offline two-lead CSV tool. The study covers two additional half-hours
+on each of 56 AF recordings. CSV results agreed on 7,009 detections.
+The deployed pipeline and default research outputs remain unchanged.
+All 485 tests passed with one Dash warning. The locked environment
+passed 458 tests with 27 optional skips. Ruff and deployment asset
+verification passed.

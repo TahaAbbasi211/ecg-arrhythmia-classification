@@ -324,3 +324,14 @@ two correct V in SVDB. An exploratory persistence check avoided those
 losses but all its incremental exclusions came from one recording.
 See [peak validation](../research/peak_validation.md) for annotation
 coverage, intervals, controls and reproducible commands.
+
+## Patient-local QRS templates and lead timing
+
+Commit 55356f2 fixed the first morphology rule. It removed a matched
+N reference at minutes 60–90. Commit 7dbc18e added a recurrent primary
+morphology safeguard before scoring minutes 90–120 on the same
+56 LTAFDB identifiers. Twelve of 100 unmatched V disappeared from
+annotated intervals. False V fell from 2,587 to 2,575. There were no
+additional missed references. The 150 ms sensitivity check reproduced
+this decrease. See [the full study](../research/qrs_validation.md)
+for class tradeoffs, calibration reuse and the temporal split.

@@ -14,7 +14,57 @@ from src.peak_validation import NAMES, extract, masks
 from src.research import REPORT
 
 
-def audit(signal, fs, bundle, exploratory=False):
+QRS_FIELDS = [
+    "qrs_anchors",
+    "delay_360hz",
+    "lag_error_360hz",
+    "template_primary",
+    "template_secondary",
+    "paired_shape",
+    "noise_score",
+    "qrs_keep",
+    "qrs_decision",
+]
+
+
+def template_audit(signal, fs, peaks, base, x):
+    from scripts.qv_freeze import protocol as template_protocol
+    from src.qrs_validation import COLUMNS as fields, features, evidence
+    from src.qrs_protection import revised
+
+    cfg = read("qv-frozen")
+    report = read("qv-summary")
+    if (
+        cfg["protocol"] != template_protocol()
+        or report["frozen"] != digest(REPORT / "qv-frozen.json")
+        or report["followup"]["rule"] != digest(Path("src/qrs_protection.py"))
+    ):
+        raise ValueError("Changed QRS validation rule")
+    q = features(signal, fs, peaks, base, x, fast_filtfilt_sos)
+    e = evidence(peaks, base, x, q, read("pv-risk")["model"])
+    mask = e["baseline"] | revised(e, q, cfg["best"]["rule"])
+    columns = [
+        fields.index(k)
+        for k in ("anchors", "delay", "residual", "template_a", "template_b", "paired_shape")
+    ]
+    result = []
+    for i, removed in enumerate(mask):
+        values = q[i, columns].tolist() if q[i, 0] else [""] * len(columns)
+        result.append(
+            [
+                *values,
+                e["risk"][i] if e["eligible"][i] else "",
+                int(not removed),
+                "EXCLUDED" if removed else LABELS[base[i]],
+            ]
+        )
+    return result
+
+
+LABELS = ("N", "S", "V", "F", "X", "MISSED", "REVIEW")
+
+
+def audit(signal, fs, bundle, exploratory=False, qrs=False):
     from scripts.rs_full import segment
 
     if read("pv-frozen")["protocol"] != protocol():
@@ -29,15 +79,18 @@ def audit(signal, fs, bundle, exploratory=False):
         if digest(REPORT / "pv-risk.json") != read("pv-summary")["risk"]:
             raise ValueError("Changed supplemental noise classifier")
         extra = sustained(peaks, veto(base, x, read("pv-risk")["model"]) & ~removed)
-    labels = ("N", "S", "V", "F", "X", "MISSED", "REVIEW")
-    for p, label, rejected, features, flag in zip(peaks, base, removed, x, extra, strict=True):
+    extra_fields = template_audit(signal, fs, peaks, base, x) if qrs else [()] * len(peaks)
+    for p, label, rejected, features, flag, details in zip(
+        peaks, base, removed, x, extra, extra_fields, strict=True
+    ):
         yield (
             int(p),
-            labels[label],
+            LABELS[label],
             int(not rejected),
-            "EXCLUDED" if rejected else labels[label],
+            "EXCLUDED" if rejected else LABELS[label],
             *[float(features[NAMES.index(k)]) for k in COLUMNS],
             *([int(flag)] if exploratory else []),
+            *details,
         )
 
 
@@ -55,6 +108,11 @@ def main():
         action="store_true",
         help="Flag additional exploratory exclusions without changing the primary decision",
     )
+    parser.add_argument(
+        "--qrs-audit",
+        action="store_true",
+        help="Append morphology and timing evidence and the protected QRS decision",
+    )
     args = parser.parse_args()
     with args.input.open(encoding="utf-8-sig", newline="") as stream:
         reader = csv.DictReader(stream)
@@ -63,15 +121,18 @@ def main():
         signal = np.asarray([[float(r[k]) for k in args.leads] for r in reader], float)
     from scripts.tcp_external import models
 
-    rows = list(audit(signal, args.fs, models(), args.burst_audit))
+    rows = list(audit(signal, args.fs, models(), args.burst_audit, args.qrs_audit))
     with args.output.open("x", encoding="utf8", newline="") as stream:
         writer = csv.writer(stream)
         writer.writerow(
             ["peak_360hz", "original", "keep", "validated", *COLUMNS]
             + (["burst_flag"] if args.burst_audit else [])
+            + (QRS_FIELDS if args.qrs_audit else [])
         )
         writer.writerows(rows)
     print(len(rows), "detections,", sum(r[2] == 0 for r in rows), "excluded. Research only.")
+    if args.qrs_audit:
+        print(sum(r[-2] == 0 for r in rows), "total exclusions with QRS validation.")
 
 
 if __name__ == "__main__":
