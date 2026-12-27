@@ -1,0 +1,2111 @@
+{
+  "parent": "9f1d68ab0e06e49c15ae5259cf0bb5c8dfa5ef9f14cd6031427e9f795b4ff14d",
+  "prior": "4356602147738bbe3066958e2c4e01faca7641c4278a9506d52256e6f215bc42",
+  "primary": "graph",
+  "rule": [
+    0.25,
+    3,
+    0.55
+  ],
+  "rates": [
+    0.09545454545454546,
+    0.06515151515151514,
+    0.06958874458874459,
+    0.03756097935350481
+  ],
+  "fold_rates": {
+    "0": [
+      0.09615384615384616,
+      0.07478632478632478,
+      0.08134920634920635,
+      0.04885460035124645
+    ],
+    "1": [
+      0.06875,
+      0.06458333333333333,
+      0.06860119047619047,
+      0.04655391776449831
+    ],
+    "2": [
+      0.12209302325581395,
+      0.06782945736434108,
+      0.06782945736434107,
+      0.03726962087512189
+    ],
+    "3": [
+      0.09659090909090909,
+      0.05871212121212121,
+      0.06588203463203463,
+      0.024488222077716112
+    ]
+  },
+  "development": {
+    "graph": {
+      "cost": 174,
+      "hits": 29,
+      "patients": 10,
+      "outside_largest": 21,
+      "outside208": 21
+    },
+    "compact": {
+      "cost": 126,
+      "hits": 25,
+      "patients": 8,
+      "outside_largest": 17,
+      "outside208": 17
+    },
+    "broad": {
+      "cost": 277,
+      "hits": 29,
+      "patients": 10,
+      "outside_largest": 21,
+      "outside208": 21
+    },
+    "no_graph": {
+      "cost": 157,
+      "hits": 16,
+      "patients": 10,
+      "outside_largest": 13,
+      "outside208": 13
+    },
+    "no_adaptation": {
+      "cost": 173,
+      "hits": 29,
+      "patients": 10,
+      "outside_largest": 21,
+      "outside208": 21
+    },
+    "one_hop": {
+      "cost": 175,
+      "hits": 29,
+      "patients": 10,
+      "outside_largest": 21,
+      "outside208": 21
+    },
+    "no_stop": {
+      "cost": 177,
+      "hits": 27,
+      "patients": 8,
+      "outside_largest": 19,
+      "outside208": 19
+    }
+  },
+  "grid": [
+    [
+      [
+        0,
+        2,
+        0.4
+      ],
+      {
+        "cost": 74,
+        "hits": 13,
+        "patients": 3,
+        "outside_largest": 5,
+        "outside208": 5
+      }
+    ],
+    [
+      [
+        0,
+        2,
+        0.45
+      ],
+      {
+        "cost": 93,
+        "hits": 18,
+        "patients": 4,
+        "outside_largest": 10,
+        "outside208": 10
+      }
+    ],
+    [
+      [
+        0,
+        2,
+        0.5
+      ],
+      {
+        "cost": 88,
+        "hits": 13,
+        "patients": 3,
+        "outside_largest": 5,
+        "outside208": 5
+      }
+    ],
+    [
+      [
+        0,
+        2,
+        0.52
+      ],
+      {
+        "cost": 88,
+        "hits": 13,
+        "patients": 3,
+        "outside_largest": 5,
+        "outside208": 5
+      }
+    ],
+    [
+      [
+        0,
+        2,
+        0.535
+      ],
+      {
+        "cost": 121,
+        "hits": 21,
+        "patients": 8,
+        "outside_largest": 13,
+        "outside208": 13
+      }
+    ],
+    [
+      [
+        0,
+        2,
+        0.55
+      ],
+      {
+        "cost": 126,
+        "hits": 24,
+        "patients": 8,
+        "outside_largest": 16,
+        "outside208": 16
+      }
+    ],
+    [
+      [
+        0,
+        2,
+        0.57
+      ],
+      {
+        "cost": 124,
+        "hits": 22,
+        "patients": 7,
+        "outside_largest": 14,
+        "outside208": 14
+      }
+    ],
+    [
+      [
+        0,
+        2,
+        0.6
+      ],
+      {
+        "cost": 124,
+        "hits": 22,
+        "patients": 7,
+        "outside_largest": 14,
+        "outside208": 14
+      }
+    ],
+    [
+      [
+        0,
+        2,
+        0.65
+      ],
+      {
+        "cost": 124,
+        "hits": 22,
+        "patients": 7,
+        "outside_largest": 14,
+        "outside208": 14
+      }
+    ],
+    [
+      [
+        0,
+        3,
+        0.4
+      ],
+      {
+        "cost": 74,
+        "hits": 13,
+        "patients": 3,
+        "outside_largest": 5,
+        "outside208": 5
+      }
+    ],
+    [
+      [
+        0,
+        3,
+        0.45
+      ],
+      {
+        "cost": 93,
+        "hits": 18,
+        "patients": 4,
+        "outside_largest": 10,
+        "outside208": 10
+      }
+    ],
+    [
+      [
+        0,
+        3,
+        0.5
+      ],
+      {
+        "cost": 108,
+        "hits": 17,
+        "patients": 4,
+        "outside_largest": 9,
+        "outside208": 9
+      }
+    ],
+    [
+      [
+        0,
+        3,
+        0.52
+      ],
+      {
+        "cost": 103,
+        "hits": 13,
+        "patients": 3,
+        "outside_largest": 5,
+        "outside208": 5
+      }
+    ],
+    [
+      [
+        0,
+        3,
+        0.535
+      ],
+      {
+        "cost": 144,
+        "hits": 22,
+        "patients": 8,
+        "outside_largest": 14,
+        "outside208": 14
+      }
+    ],
+    [
+      [
+        0,
+        3,
+        0.55
+      ],
+      {
+        "cost": 174,
+        "hits": 27,
+        "patients": 10,
+        "outside_largest": 19,
+        "outside208": 19
+      }
+    ],
+    [
+      [
+        0,
+        3,
+        0.57
+      ],
+      {
+        "cost": 177,
+        "hits": 25,
+        "patients": 8,
+        "outside_largest": 17,
+        "outside208": 17
+      }
+    ],
+    [
+      [
+        0,
+        3,
+        0.6
+      ],
+      {
+        "cost": 177,
+        "hits": 25,
+        "patients": 8,
+        "outside_largest": 17,
+        "outside208": 17
+      }
+    ],
+    [
+      [
+        0,
+        3,
+        0.65
+      ],
+      {
+        "cost": 177,
+        "hits": 25,
+        "patients": 8,
+        "outside_largest": 17,
+        "outside208": 17
+      }
+    ],
+    [
+      [
+        0,
+        4,
+        0.4
+      ],
+      {
+        "cost": 74,
+        "hits": 13,
+        "patients": 3,
+        "outside_largest": 5,
+        "outside208": 5
+      }
+    ],
+    [
+      [
+        0,
+        4,
+        0.45
+      ],
+      {
+        "cost": 93,
+        "hits": 18,
+        "patients": 4,
+        "outside_largest": 10,
+        "outside208": 10
+      }
+    ],
+    [
+      [
+        0,
+        4,
+        0.5
+      ],
+      {
+        "cost": 122,
+        "hits": 18,
+        "patients": 5,
+        "outside_largest": 10,
+        "outside208": 10
+      }
+    ],
+    [
+      [
+        0,
+        4,
+        0.52
+      ],
+      {
+        "cost": 118,
+        "hits": 13,
+        "patients": 3,
+        "outside_largest": 5,
+        "outside208": 5
+      }
+    ],
+    [
+      [
+        0,
+        4,
+        0.535
+      ],
+      {
+        "cost": 160,
+        "hits": 22,
+        "patients": 8,
+        "outside_largest": 14,
+        "outside208": 14
+      }
+    ],
+    [
+      [
+        0,
+        4,
+        0.55
+      ],
+      {
+        "cost": 198,
+        "hits": 30,
+        "patients": 10,
+        "outside_largest": 22,
+        "outside208": 22
+      }
+    ],
+    [
+      [
+        0,
+        4,
+        0.57
+      ],
+      {
+        "cost": 227,
+        "hits": 28,
+        "patients": 9,
+        "outside_largest": 20,
+        "outside208": 20
+      }
+    ],
+    [
+      [
+        0,
+        4,
+        0.6
+      ],
+      {
+        "cost": 228,
+        "hits": 28,
+        "patients": 9,
+        "outside_largest": 20,
+        "outside208": 20
+      }
+    ],
+    [
+      [
+        0,
+        4,
+        0.65
+      ],
+      {
+        "cost": 228,
+        "hits": 28,
+        "patients": 9,
+        "outside_largest": 20,
+        "outside208": 20
+      }
+    ],
+    [
+      [
+        0,
+        5,
+        0.4
+      ],
+      {
+        "cost": 74,
+        "hits": 13,
+        "patients": 3,
+        "outside_largest": 5,
+        "outside208": 5
+      }
+    ],
+    [
+      [
+        0,
+        5,
+        0.45
+      ],
+      {
+        "cost": 93,
+        "hits": 18,
+        "patients": 4,
+        "outside_largest": 10,
+        "outside208": 10
+      }
+    ],
+    [
+      [
+        0,
+        5,
+        0.5
+      ],
+      {
+        "cost": 135,
+        "hits": 19,
+        "patients": 5,
+        "outside_largest": 11,
+        "outside208": 11
+      }
+    ],
+    [
+      [
+        0,
+        5,
+        0.52
+      ],
+      {
+        "cost": 133,
+        "hits": 13,
+        "patients": 3,
+        "outside_largest": 5,
+        "outside208": 5
+      }
+    ],
+    [
+      [
+        0,
+        5,
+        0.535
+      ],
+      {
+        "cost": 179,
+        "hits": 26,
+        "patients": 8,
+        "outside_largest": 18,
+        "outside208": 18
+      }
+    ],
+    [
+      [
+        0,
+        5,
+        0.55
+      ],
+      {
+        "cost": 217,
+        "hits": 30,
+        "patients": 10,
+        "outside_largest": 22,
+        "outside208": 22
+      }
+    ],
+    [
+      [
+        0,
+        5,
+        0.57
+      ],
+      {
+        "cost": 267,
+        "hits": 29,
+        "patients": 9,
+        "outside_largest": 21,
+        "outside208": 21
+      }
+    ],
+    [
+      [
+        0,
+        5,
+        0.6
+      ],
+      {
+        "cost": 276,
+        "hits": 29,
+        "patients": 10,
+        "outside_largest": 21,
+        "outside208": 21
+      }
+    ],
+    [
+      [
+        0,
+        5,
+        0.65
+      ],
+      {
+        "cost": 277,
+        "hits": 29,
+        "patients": 10,
+        "outside_largest": 21,
+        "outside208": 21
+      }
+    ],
+    [
+      [
+        0.25,
+        2,
+        0.4
+      ],
+      {
+        "cost": 74,
+        "hits": 13,
+        "patients": 3,
+        "outside_largest": 5,
+        "outside208": 5
+      }
+    ],
+    [
+      [
+        0.25,
+        2,
+        0.45
+      ],
+      {
+        "cost": 93,
+        "hits": 18,
+        "patients": 4,
+        "outside_largest": 10,
+        "outside208": 10
+      }
+    ],
+    [
+      [
+        0.25,
+        2,
+        0.5
+      ],
+      {
+        "cost": 88,
+        "hits": 13,
+        "patients": 3,
+        "outside_largest": 5,
+        "outside208": 5
+      }
+    ],
+    [
+      [
+        0.25,
+        2,
+        0.52
+      ],
+      {
+        "cost": 88,
+        "hits": 13,
+        "patients": 3,
+        "outside_largest": 5,
+        "outside208": 5
+      }
+    ],
+    [
+      [
+        0.25,
+        2,
+        0.535
+      ],
+      {
+        "cost": 120,
+        "hits": 19,
+        "patients": 7,
+        "outside_largest": 11,
+        "outside208": 11
+      }
+    ],
+    [
+      [
+        0.25,
+        2,
+        0.55
+      ],
+      {
+        "cost": 126,
+        "hits": 25,
+        "patients": 8,
+        "outside_largest": 17,
+        "outside208": 17
+      }
+    ],
+    [
+      [
+        0.25,
+        2,
+        0.57
+      ],
+      {
+        "cost": 124,
+        "hits": 23,
+        "patients": 7,
+        "outside_largest": 15,
+        "outside208": 15
+      }
+    ],
+    [
+      [
+        0.25,
+        2,
+        0.6
+      ],
+      {
+        "cost": 124,
+        "hits": 23,
+        "patients": 7,
+        "outside_largest": 15,
+        "outside208": 15
+      }
+    ],
+    [
+      [
+        0.25,
+        2,
+        0.65
+      ],
+      {
+        "cost": 124,
+        "hits": 23,
+        "patients": 7,
+        "outside_largest": 15,
+        "outside208": 15
+      }
+    ],
+    [
+      [
+        0.25,
+        3,
+        0.4
+      ],
+      {
+        "cost": 74,
+        "hits": 13,
+        "patients": 3,
+        "outside_largest": 5,
+        "outside208": 5
+      }
+    ],
+    [
+      [
+        0.25,
+        3,
+        0.45
+      ],
+      {
+        "cost": 93,
+        "hits": 18,
+        "patients": 4,
+        "outside_largest": 10,
+        "outside208": 10
+      }
+    ],
+    [
+      [
+        0.25,
+        3,
+        0.5
+      ],
+      {
+        "cost": 108,
+        "hits": 17,
+        "patients": 4,
+        "outside_largest": 9,
+        "outside208": 9
+      }
+    ],
+    [
+      [
+        0.25,
+        3,
+        0.52
+      ],
+      {
+        "cost": 103,
+        "hits": 13,
+        "patients": 3,
+        "outside_largest": 5,
+        "outside208": 5
+      }
+    ],
+    [
+      [
+        0.25,
+        3,
+        0.535
+      ],
+      {
+        "cost": 141,
+        "hits": 21,
+        "patients": 7,
+        "outside_largest": 13,
+        "outside208": 13
+      }
+    ],
+    [
+      [
+        0.25,
+        3,
+        0.55
+      ],
+      {
+        "cost": 174,
+        "hits": 29,
+        "patients": 10,
+        "outside_largest": 21,
+        "outside208": 21
+      }
+    ],
+    [
+      [
+        0.25,
+        3,
+        0.57
+      ],
+      {
+        "cost": 177,
+        "hits": 27,
+        "patients": 8,
+        "outside_largest": 19,
+        "outside208": 19
+      }
+    ],
+    [
+      [
+        0.25,
+        3,
+        0.6
+      ],
+      {
+        "cost": 177,
+        "hits": 27,
+        "patients": 8,
+        "outside_largest": 19,
+        "outside208": 19
+      }
+    ],
+    [
+      [
+        0.25,
+        3,
+        0.65
+      ],
+      {
+        "cost": 177,
+        "hits": 27,
+        "patients": 8,
+        "outside_largest": 19,
+        "outside208": 19
+      }
+    ],
+    [
+      [
+        0.25,
+        4,
+        0.4
+      ],
+      {
+        "cost": 74,
+        "hits": 13,
+        "patients": 3,
+        "outside_largest": 5,
+        "outside208": 5
+      }
+    ],
+    [
+      [
+        0.25,
+        4,
+        0.45
+      ],
+      {
+        "cost": 93,
+        "hits": 18,
+        "patients": 4,
+        "outside_largest": 10,
+        "outside208": 10
+      }
+    ],
+    [
+      [
+        0.25,
+        4,
+        0.5
+      ],
+      {
+        "cost": 122,
+        "hits": 18,
+        "patients": 5,
+        "outside_largest": 10,
+        "outside208": 10
+      }
+    ],
+    [
+      [
+        0.25,
+        4,
+        0.52
+      ],
+      {
+        "cost": 118,
+        "hits": 13,
+        "patients": 3,
+        "outside_largest": 5,
+        "outside208": 5
+      }
+    ],
+    [
+      [
+        0.25,
+        4,
+        0.535
+      ],
+      {
+        "cost": 157,
+        "hits": 21,
+        "patients": 7,
+        "outside_largest": 13,
+        "outside208": 13
+      }
+    ],
+    [
+      [
+        0.25,
+        4,
+        0.55
+      ],
+      {
+        "cost": 196,
+        "hits": 30,
+        "patients": 10,
+        "outside_largest": 22,
+        "outside208": 22
+      }
+    ],
+    [
+      [
+        0.25,
+        4,
+        0.57
+      ],
+      {
+        "cost": 226,
+        "hits": 28,
+        "patients": 9,
+        "outside_largest": 20,
+        "outside208": 20
+      }
+    ],
+    [
+      [
+        0.25,
+        4,
+        0.6
+      ],
+      {
+        "cost": 227,
+        "hits": 28,
+        "patients": 9,
+        "outside_largest": 20,
+        "outside208": 20
+      }
+    ],
+    [
+      [
+        0.25,
+        4,
+        0.65
+      ],
+      {
+        "cost": 227,
+        "hits": 28,
+        "patients": 9,
+        "outside_largest": 20,
+        "outside208": 20
+      }
+    ],
+    [
+      [
+        0.25,
+        5,
+        0.4
+      ],
+      {
+        "cost": 74,
+        "hits": 13,
+        "patients": 3,
+        "outside_largest": 5,
+        "outside208": 5
+      }
+    ],
+    [
+      [
+        0.25,
+        5,
+        0.45
+      ],
+      {
+        "cost": 93,
+        "hits": 18,
+        "patients": 4,
+        "outside_largest": 10,
+        "outside208": 10
+      }
+    ],
+    [
+      [
+        0.25,
+        5,
+        0.5
+      ],
+      {
+        "cost": 135,
+        "hits": 19,
+        "patients": 5,
+        "outside_largest": 11,
+        "outside208": 11
+      }
+    ],
+    [
+      [
+        0.25,
+        5,
+        0.52
+      ],
+      {
+        "cost": 133,
+        "hits": 13,
+        "patients": 3,
+        "outside_largest": 5,
+        "outside208": 5
+      }
+    ],
+    [
+      [
+        0.25,
+        5,
+        0.535
+      ],
+      {
+        "cost": 176,
+        "hits": 25,
+        "patients": 7,
+        "outside_largest": 17,
+        "outside208": 17
+      }
+    ],
+    [
+      [
+        0.25,
+        5,
+        0.55
+      ],
+      {
+        "cost": 218,
+        "hits": 34,
+        "patients": 10,
+        "outside_largest": 26,
+        "outside208": 26
+      }
+    ],
+    [
+      [
+        0.25,
+        5,
+        0.57
+      ],
+      {
+        "cost": 266,
+        "hits": 29,
+        "patients": 9,
+        "outside_largest": 21,
+        "outside208": 21
+      }
+    ],
+    [
+      [
+        0.25,
+        5,
+        0.6
+      ],
+      {
+        "cost": 276,
+        "hits": 29,
+        "patients": 10,
+        "outside_largest": 21,
+        "outside208": 21
+      }
+    ],
+    [
+      [
+        0.25,
+        5,
+        0.65
+      ],
+      {
+        "cost": 277,
+        "hits": 29,
+        "patients": 10,
+        "outside_largest": 21,
+        "outside208": 21
+      }
+    ],
+    [
+      [
+        0.5,
+        2,
+        0.4
+      ],
+      {
+        "cost": 74,
+        "hits": 13,
+        "patients": 3,
+        "outside_largest": 5,
+        "outside208": 5
+      }
+    ],
+    [
+      [
+        0.5,
+        2,
+        0.45
+      ],
+      {
+        "cost": 94,
+        "hits": 18,
+        "patients": 4,
+        "outside_largest": 10,
+        "outside208": 10
+      }
+    ],
+    [
+      [
+        0.5,
+        2,
+        0.5
+      ],
+      {
+        "cost": 89,
+        "hits": 13,
+        "patients": 3,
+        "outside_largest": 5,
+        "outside208": 5
+      }
+    ],
+    [
+      [
+        0.5,
+        2,
+        0.52
+      ],
+      {
+        "cost": 89,
+        "hits": 13,
+        "patients": 3,
+        "outside_largest": 5,
+        "outside208": 5
+      }
+    ],
+    [
+      [
+        0.5,
+        2,
+        0.535
+      ],
+      {
+        "cost": 121,
+        "hits": 19,
+        "patients": 7,
+        "outside_largest": 11,
+        "outside208": 11
+      }
+    ],
+    [
+      [
+        0.5,
+        2,
+        0.55
+      ],
+      {
+        "cost": 127,
+        "hits": 25,
+        "patients": 8,
+        "outside_largest": 17,
+        "outside208": 17
+      }
+    ],
+    [
+      [
+        0.5,
+        2,
+        0.57
+      ],
+      {
+        "cost": 125,
+        "hits": 23,
+        "patients": 7,
+        "outside_largest": 15,
+        "outside208": 15
+      }
+    ],
+    [
+      [
+        0.5,
+        2,
+        0.6
+      ],
+      {
+        "cost": 125,
+        "hits": 23,
+        "patients": 7,
+        "outside_largest": 15,
+        "outside208": 15
+      }
+    ],
+    [
+      [
+        0.5,
+        2,
+        0.65
+      ],
+      {
+        "cost": 125,
+        "hits": 23,
+        "patients": 7,
+        "outside_largest": 15,
+        "outside208": 15
+      }
+    ],
+    [
+      [
+        0.5,
+        3,
+        0.4
+      ],
+      {
+        "cost": 74,
+        "hits": 13,
+        "patients": 3,
+        "outside_largest": 5,
+        "outside208": 5
+      }
+    ],
+    [
+      [
+        0.5,
+        3,
+        0.45
+      ],
+      {
+        "cost": 94,
+        "hits": 18,
+        "patients": 4,
+        "outside_largest": 10,
+        "outside208": 10
+      }
+    ],
+    [
+      [
+        0.5,
+        3,
+        0.5
+      ],
+      {
+        "cost": 109,
+        "hits": 17,
+        "patients": 4,
+        "outside_largest": 9,
+        "outside208": 9
+      }
+    ],
+    [
+      [
+        0.5,
+        3,
+        0.52
+      ],
+      {
+        "cost": 104,
+        "hits": 13,
+        "patients": 3,
+        "outside_largest": 5,
+        "outside208": 5
+      }
+    ],
+    [
+      [
+        0.5,
+        3,
+        0.535
+      ],
+      {
+        "cost": 141,
+        "hits": 20,
+        "patients": 7,
+        "outside_largest": 12,
+        "outside208": 12
+      }
+    ],
+    [
+      [
+        0.5,
+        3,
+        0.55
+      ],
+      {
+        "cost": 175,
+        "hits": 28,
+        "patients": 10,
+        "outside_largest": 20,
+        "outside208": 20
+      }
+    ],
+    [
+      [
+        0.5,
+        3,
+        0.57
+      ],
+      {
+        "cost": 178,
+        "hits": 26,
+        "patients": 8,
+        "outside_largest": 18,
+        "outside208": 18
+      }
+    ],
+    [
+      [
+        0.5,
+        3,
+        0.6
+      ],
+      {
+        "cost": 178,
+        "hits": 26,
+        "patients": 8,
+        "outside_largest": 18,
+        "outside208": 18
+      }
+    ],
+    [
+      [
+        0.5,
+        3,
+        0.65
+      ],
+      {
+        "cost": 178,
+        "hits": 26,
+        "patients": 8,
+        "outside_largest": 18,
+        "outside208": 18
+      }
+    ],
+    [
+      [
+        0.5,
+        4,
+        0.4
+      ],
+      {
+        "cost": 74,
+        "hits": 13,
+        "patients": 3,
+        "outside_largest": 5,
+        "outside208": 5
+      }
+    ],
+    [
+      [
+        0.5,
+        4,
+        0.45
+      ],
+      {
+        "cost": 94,
+        "hits": 18,
+        "patients": 4,
+        "outside_largest": 10,
+        "outside208": 10
+      }
+    ],
+    [
+      [
+        0.5,
+        4,
+        0.5
+      ],
+      {
+        "cost": 123,
+        "hits": 18,
+        "patients": 5,
+        "outside_largest": 10,
+        "outside208": 10
+      }
+    ],
+    [
+      [
+        0.5,
+        4,
+        0.52
+      ],
+      {
+        "cost": 119,
+        "hits": 13,
+        "patients": 3,
+        "outside_largest": 5,
+        "outside208": 5
+      }
+    ],
+    [
+      [
+        0.5,
+        4,
+        0.535
+      ],
+      {
+        "cost": 157,
+        "hits": 21,
+        "patients": 7,
+        "outside_largest": 13,
+        "outside208": 13
+      }
+    ],
+    [
+      [
+        0.5,
+        4,
+        0.55
+      ],
+      {
+        "cost": 197,
+        "hits": 30,
+        "patients": 10,
+        "outside_largest": 22,
+        "outside208": 22
+      }
+    ],
+    [
+      [
+        0.5,
+        4,
+        0.57
+      ],
+      {
+        "cost": 227,
+        "hits": 28,
+        "patients": 9,
+        "outside_largest": 20,
+        "outside208": 20
+      }
+    ],
+    [
+      [
+        0.5,
+        4,
+        0.6
+      ],
+      {
+        "cost": 228,
+        "hits": 28,
+        "patients": 9,
+        "outside_largest": 20,
+        "outside208": 20
+      }
+    ],
+    [
+      [
+        0.5,
+        4,
+        0.65
+      ],
+      {
+        "cost": 228,
+        "hits": 28,
+        "patients": 9,
+        "outside_largest": 20,
+        "outside208": 20
+      }
+    ],
+    [
+      [
+        0.5,
+        5,
+        0.4
+      ],
+      {
+        "cost": 74,
+        "hits": 13,
+        "patients": 3,
+        "outside_largest": 5,
+        "outside208": 5
+      }
+    ],
+    [
+      [
+        0.5,
+        5,
+        0.45
+      ],
+      {
+        "cost": 94,
+        "hits": 18,
+        "patients": 4,
+        "outside_largest": 10,
+        "outside208": 10
+      }
+    ],
+    [
+      [
+        0.5,
+        5,
+        0.5
+      ],
+      {
+        "cost": 136,
+        "hits": 19,
+        "patients": 5,
+        "outside_largest": 11,
+        "outside208": 11
+      }
+    ],
+    [
+      [
+        0.5,
+        5,
+        0.52
+      ],
+      {
+        "cost": 134,
+        "hits": 13,
+        "patients": 3,
+        "outside_largest": 5,
+        "outside208": 5
+      }
+    ],
+    [
+      [
+        0.5,
+        5,
+        0.535
+      ],
+      {
+        "cost": 176,
+        "hits": 25,
+        "patients": 7,
+        "outside_largest": 17,
+        "outside208": 17
+      }
+    ],
+    [
+      [
+        0.5,
+        5,
+        0.55
+      ],
+      {
+        "cost": 219,
+        "hits": 34,
+        "patients": 10,
+        "outside_largest": 26,
+        "outside208": 26
+      }
+    ],
+    [
+      [
+        0.5,
+        5,
+        0.57
+      ],
+      {
+        "cost": 267,
+        "hits": 29,
+        "patients": 9,
+        "outside_largest": 21,
+        "outside208": 21
+      }
+    ],
+    [
+      [
+        0.5,
+        5,
+        0.6
+      ],
+      {
+        "cost": 277,
+        "hits": 29,
+        "patients": 10,
+        "outside_largest": 21,
+        "outside208": 21
+      }
+    ],
+    [
+      [
+        0.5,
+        5,
+        0.65
+      ],
+      {
+        "cost": 278,
+        "hits": 29,
+        "patients": 10,
+        "outside_largest": 21,
+        "outside208": 21
+      }
+    ],
+    [
+      [
+        0.75,
+        2,
+        0.4
+      ],
+      {
+        "cost": 74,
+        "hits": 13,
+        "patients": 3,
+        "outside_largest": 5,
+        "outside208": 5
+      }
+    ],
+    [
+      [
+        0.75,
+        2,
+        0.45
+      ],
+      {
+        "cost": 94,
+        "hits": 18,
+        "patients": 4,
+        "outside_largest": 10,
+        "outside208": 10
+      }
+    ],
+    [
+      [
+        0.75,
+        2,
+        0.5
+      ],
+      {
+        "cost": 89,
+        "hits": 13,
+        "patients": 3,
+        "outside_largest": 5,
+        "outside208": 5
+      }
+    ],
+    [
+      [
+        0.75,
+        2,
+        0.52
+      ],
+      {
+        "cost": 89,
+        "hits": 13,
+        "patients": 3,
+        "outside_largest": 5,
+        "outside208": 5
+      }
+    ],
+    [
+      [
+        0.75,
+        2,
+        0.535
+      ],
+      {
+        "cost": 121,
+        "hits": 19,
+        "patients": 7,
+        "outside_largest": 11,
+        "outside208": 11
+      }
+    ],
+    [
+      [
+        0.75,
+        2,
+        0.55
+      ],
+      {
+        "cost": 127,
+        "hits": 25,
+        "patients": 8,
+        "outside_largest": 17,
+        "outside208": 17
+      }
+    ],
+    [
+      [
+        0.75,
+        2,
+        0.57
+      ],
+      {
+        "cost": 125,
+        "hits": 23,
+        "patients": 7,
+        "outside_largest": 15,
+        "outside208": 15
+      }
+    ],
+    [
+      [
+        0.75,
+        2,
+        0.6
+      ],
+      {
+        "cost": 125,
+        "hits": 23,
+        "patients": 7,
+        "outside_largest": 15,
+        "outside208": 15
+      }
+    ],
+    [
+      [
+        0.75,
+        2,
+        0.65
+      ],
+      {
+        "cost": 125,
+        "hits": 23,
+        "patients": 7,
+        "outside_largest": 15,
+        "outside208": 15
+      }
+    ],
+    [
+      [
+        0.75,
+        3,
+        0.4
+      ],
+      {
+        "cost": 74,
+        "hits": 13,
+        "patients": 3,
+        "outside_largest": 5,
+        "outside208": 5
+      }
+    ],
+    [
+      [
+        0.75,
+        3,
+        0.45
+      ],
+      {
+        "cost": 94,
+        "hits": 18,
+        "patients": 4,
+        "outside_largest": 10,
+        "outside208": 10
+      }
+    ],
+    [
+      [
+        0.75,
+        3,
+        0.5
+      ],
+      {
+        "cost": 109,
+        "hits": 17,
+        "patients": 4,
+        "outside_largest": 9,
+        "outside208": 9
+      }
+    ],
+    [
+      [
+        0.75,
+        3,
+        0.52
+      ],
+      {
+        "cost": 104,
+        "hits": 13,
+        "patients": 3,
+        "outside_largest": 5,
+        "outside208": 5
+      }
+    ],
+    [
+      [
+        0.75,
+        3,
+        0.535
+      ],
+      {
+        "cost": 141,
+        "hits": 20,
+        "patients": 7,
+        "outside_largest": 12,
+        "outside208": 12
+      }
+    ],
+    [
+      [
+        0.75,
+        3,
+        0.55
+      ],
+      {
+        "cost": 175,
+        "hits": 28,
+        "patients": 10,
+        "outside_largest": 20,
+        "outside208": 20
+      }
+    ],
+    [
+      [
+        0.75,
+        3,
+        0.57
+      ],
+      {
+        "cost": 178,
+        "hits": 26,
+        "patients": 8,
+        "outside_largest": 18,
+        "outside208": 18
+      }
+    ],
+    [
+      [
+        0.75,
+        3,
+        0.6
+      ],
+      {
+        "cost": 178,
+        "hits": 26,
+        "patients": 8,
+        "outside_largest": 18,
+        "outside208": 18
+      }
+    ],
+    [
+      [
+        0.75,
+        3,
+        0.65
+      ],
+      {
+        "cost": 178,
+        "hits": 26,
+        "patients": 8,
+        "outside_largest": 18,
+        "outside208": 18
+      }
+    ],
+    [
+      [
+        0.75,
+        4,
+        0.4
+      ],
+      {
+        "cost": 74,
+        "hits": 13,
+        "patients": 3,
+        "outside_largest": 5,
+        "outside208": 5
+      }
+    ],
+    [
+      [
+        0.75,
+        4,
+        0.45
+      ],
+      {
+        "cost": 94,
+        "hits": 18,
+        "patients": 4,
+        "outside_largest": 10,
+        "outside208": 10
+      }
+    ],
+    [
+      [
+        0.75,
+        4,
+        0.5
+      ],
+      {
+        "cost": 123,
+        "hits": 18,
+        "patients": 5,
+        "outside_largest": 10,
+        "outside208": 10
+      }
+    ],
+    [
+      [
+        0.75,
+        4,
+        0.52
+      ],
+      {
+        "cost": 119,
+        "hits": 13,
+        "patients": 3,
+        "outside_largest": 5,
+        "outside208": 5
+      }
+    ],
+    [
+      [
+        0.75,
+        4,
+        0.535
+      ],
+      {
+        "cost": 157,
+        "hits": 21,
+        "patients": 7,
+        "outside_largest": 13,
+        "outside208": 13
+      }
+    ],
+    [
+      [
+        0.75,
+        4,
+        0.55
+      ],
+      {
+        "cost": 197,
+        "hits": 30,
+        "patients": 10,
+        "outside_largest": 22,
+        "outside208": 22
+      }
+    ],
+    [
+      [
+        0.75,
+        4,
+        0.57
+      ],
+      {
+        "cost": 227,
+        "hits": 28,
+        "patients": 9,
+        "outside_largest": 20,
+        "outside208": 20
+      }
+    ],
+    [
+      [
+        0.75,
+        4,
+        0.6
+      ],
+      {
+        "cost": 228,
+        "hits": 28,
+        "patients": 9,
+        "outside_largest": 20,
+        "outside208": 20
+      }
+    ],
+    [
+      [
+        0.75,
+        4,
+        0.65
+      ],
+      {
+        "cost": 228,
+        "hits": 28,
+        "patients": 9,
+        "outside_largest": 20,
+        "outside208": 20
+      }
+    ],
+    [
+      [
+        0.75,
+        5,
+        0.4
+      ],
+      {
+        "cost": 74,
+        "hits": 13,
+        "patients": 3,
+        "outside_largest": 5,
+        "outside208": 5
+      }
+    ],
+    [
+      [
+        0.75,
+        5,
+        0.45
+      ],
+      {
+        "cost": 94,
+        "hits": 18,
+        "patients": 4,
+        "outside_largest": 10,
+        "outside208": 10
+      }
+    ],
+    [
+      [
+        0.75,
+        5,
+        0.5
+      ],
+      {
+        "cost": 136,
+        "hits": 19,
+        "patients": 5,
+        "outside_largest": 11,
+        "outside208": 11
+      }
+    ],
+    [
+      [
+        0.75,
+        5,
+        0.52
+      ],
+      {
+        "cost": 134,
+        "hits": 13,
+        "patients": 3,
+        "outside_largest": 5,
+        "outside208": 5
+      }
+    ],
+    [
+      [
+        0.75,
+        5,
+        0.535
+      ],
+      {
+        "cost": 176,
+        "hits": 25,
+        "patients": 7,
+        "outside_largest": 17,
+        "outside208": 17
+      }
+    ],
+    [
+      [
+        0.75,
+        5,
+        0.55
+      ],
+      {
+        "cost": 219,
+        "hits": 34,
+        "patients": 10,
+        "outside_largest": 26,
+        "outside208": 26
+      }
+    ],
+    [
+      [
+        0.75,
+        5,
+        0.57
+      ],
+      {
+        "cost": 267,
+        "hits": 29,
+        "patients": 9,
+        "outside_largest": 21,
+        "outside208": 21
+      }
+    ],
+    [
+      [
+        0.75,
+        5,
+        0.6
+      ],
+      {
+        "cost": 277,
+        "hits": 29,
+        "patients": 10,
+        "outside_largest": 21,
+        "outside208": 21
+      }
+    ],
+    [
+      [
+        0.75,
+        5,
+        0.65
+      ],
+      {
+        "cost": 278,
+        "hits": 29,
+        "patients": 10,
+        "outside_largest": 21,
+        "outside208": 21
+      }
+    ]
+  ]
+}
