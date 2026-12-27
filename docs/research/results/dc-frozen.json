@@ -1,0 +1,63 @@
+{
+  "parent": "3edbb929daacf0d56cb42ece60800a0ba34171cff4a93aa96f17ae0b040a4bef",
+  "rule": [
+    0.4,
+    0.8,
+    0.7,
+    0.2
+  ],
+  "slpdb": "f4a5103f47b07521ca88887a5a1e507c101030822dc93e39d2b4d09312219cc3",
+  "primary": "active",
+  "low_confidence": "sensitive",
+  "feasible": 32,
+  "development": {
+    "active": {
+      "patients": 12,
+      "hits": 19,
+      "outside208": 14,
+      "cost": 209
+    },
+    "static": {
+      "patients": 11,
+      "hits": 17,
+      "outside208": 12,
+      "cost": 209
+    },
+    "no_change": {
+      "patients": 10,
+      "hits": 20,
+      "outside208": 15,
+      "cost": 204
+    },
+    "no_disagreement": {
+      "patients": 12,
+      "hits": 20,
+      "outside208": 15,
+      "cost": 209
+    },
+    "global": {
+      "patients": 12,
+      "hits": 21,
+      "outside208": 16,
+      "cost": 238
+    },
+    "teacher": {
+      "patients": 10,
+      "hits": 20,
+      "outside208": 15,
+      "cost": 270
+    },
+    "compact": {
+      "patients": 9,
+      "hits": 11,
+      "outside208": 8,
+      "cost": 136
+    },
+    "sensitive": {
+      "patients": 11,
+      "hits": 18,
+      "outside208": 13,
+      "cost": 235
+    }
+  }
+}

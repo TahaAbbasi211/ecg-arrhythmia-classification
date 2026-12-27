@@ -13,9 +13,9 @@ DB = "nsrdb"
 KEYS = ("16265", "16786")
 
 
-def part(item):
+def part(item, db=DB):
     key, lo, hi = item
-    url = f"https://physionet.org/files/{DB}/1.0.0/{key}.dat"
+    url = f"https://physionet.org/files/{db}/1.0.0/{key}.dat"
     for attempt in range(4):
         try:
             request = Request(url, headers={"Range": f"bytes={lo}-{hi - 1}"})

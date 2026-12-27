@@ -1,0 +1,76 @@
+{
+  "slp01a": {
+    "F": 0,
+    "ecg": "8382c53a6c6fc5cd909b553235a1b0ed63492bfe834a68d184b611af38bf1fb2"
+  },
+  "slp01b": {
+    "F": 0,
+    "ecg": "4cc7a8b63ee3ce8cef7e0d774898a008dd2e6d8740a212377d08928f1eee5d3d"
+  },
+  "slp02a": {
+    "F": 0,
+    "ecg": "bff9f0b5595d442146931f02a25a9c62d77526b157fd9b5421d3e19891aa8c7c"
+  },
+  "slp02b": {
+    "F": 0,
+    "ecg": "2f17a333f41ca980a7e7e0652764a260b872f7690dc55e6325498e0e0046d451"
+  },
+  "slp03": {
+    "F": 0,
+    "ecg": "f13b87ecaf124c880171f109be79eca2f9bf7917c55738c391fe569448d21cf3"
+  },
+  "slp04": {
+    "F": 0,
+    "ecg": "b35c2ac9da67eb7f1bf61d83118f992808066ee3bbaf7ebeb1f2ac2415496d7a"
+  },
+  "slp14": {
+    "F": 0,
+    "ecg": "f29f7930c09eee131754347d68fd26c187e9021734c9b76b8f25feaea53c94ec"
+  },
+  "slp16": {
+    "F": 0,
+    "ecg": "a2c958952398673a794568d80e27e49b72b8f876dd656482393b66bd24faac5e"
+  },
+  "slp32": {
+    "F": 0,
+    "ecg": "716eead8c2357981de2758fae3a244e2199edab662b5b0c11766c3cf034cc713"
+  },
+  "slp37": {
+    "F": 0,
+    "ecg": "9b329d8cec014770d4541d42b47af812bb7be94516da0a07741aad3d6e0868d1"
+  },
+  "slp41": {
+    "F": 0,
+    "ecg": "a8ca2027d03fb8b1b14e1ee189c62fd0bc70ed0781cd3e9752dee431e47af90b"
+  },
+  "slp45": {
+    "F": 0,
+    "ecg": "bcf134d037da9ed5b5b46e63ed7fd612476488d50e02a94c636c40804f6843aa"
+  },
+  "slp48": {
+    "F": 0,
+    "ecg": "e86982cf71cf40bca0df6b597b266196a3e3048be1b1f743bb4cd8503aa807f4"
+  },
+  "slp59": {
+    "F": 0,
+    "ecg": "529c1ff545eb52605d0538270b28d40a54733eeb9e36e4d2976fc81d9eabd5d3"
+  },
+  "slp60": {
+    "F": 0,
+    "ecg": "daa488a037555b104d4a170ece41b5b4d88eae456728aa0130d6ba0365aab560"
+  },
+  "slp61": {
+    "F": 4,
+    "ecg": "6f05e1e4300ab80923c7c14ce4922c014b19abeb756308efda55b98244f7bcce",
+    "hea": "7f06b762a77168d101ebfbf62a779a4b578c7d5e85bb232e6fd6ebe772609ddf",
+    "dat": "030949c4049bbb7762fb2b8e8d618a897eafe1b6b54ae6eebc971de35320c792"
+  },
+  "slp66": {
+    "F": 0,
+    "ecg": "822d430194b2e5629b89b29595d98de769b96b54bd217b9cfb6f9c4455a7b348"
+  },
+  "slp67x": {
+    "F": 0,
+    "ecg": "90523d897642dbc8376d825845b32d65906bdd78176fbfef7f616ca488fe02a6"
+  }
+}
