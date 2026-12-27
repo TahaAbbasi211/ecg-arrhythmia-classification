@@ -1,0 +1,122 @@
+{
+  "protocol": {
+    "sources": {
+      "configs/residual-ltafdb.json": "b08ec37ee8dd3db62e9882abf19ef5a4d9387b074f57172ae2f74ca2539c9024",
+      "configs/sp-ltafdb.json": "e302a54c8537757fc9fd11f484e80ac5625b5234058c4581c3e6b12c5f5adbf6",
+      "configs/pv-followup.json": "839bc08eb328e7c0b6a15635abdb809ffef546bfd3eb2ea4f24aee039ed48bd1",
+      "src/peak_validation.py": "998a6f6c063f1efd8b4981763405ab1877597ad59ed2665958be493bc09825a8",
+      "scripts/pv_cache.py": "32a26b700c5fd97b394104d7f8af9c2670bd167308c9cb998556acd5fc55bf51",
+      "scripts/pv_base.py": "e3a0668004fc69b2bd6ea8399770d4dee1b2913ad17f3b6151e400d9827c613c",
+      "scripts/pv_followup.py": "2595993996aec8bab77a9554fb25d421c700a12f7fb032a53fc7a103d3e843ef",
+      "docs/research/results/sp-ltafdb.json": "a6d2e248e09f69e21bfe5a8341e6dd33ddf3c748cc63b7980d55edfbf3026b16",
+      "docs/research/results/dc-ltafdb.json": "4a7db20114dffd5be2f7a838e3f8bb5f9a460bcecc881ee4e888369d06c75fce",
+      "docs/research/results/dc-mitdb.json": "6fa0f34a2a5f39c085381dbfc0e7e7d623523af78b41b8b93499df9f0d7dfadd",
+      "docs/research/results/dc-svdb.json": "6dc6b6a7315660605d6f501e28faf5a5e2f2f56e3d6c8e654040008bb83a5fb3"
+    },
+    "primary": "adaptive",
+    "modes": [
+      "single",
+      "agreement",
+      "dual",
+      "adaptive",
+      "transient",
+      "all_peaks"
+    ],
+    "development": "ltafdb",
+    "evaluation": [
+      "af28",
+      "af_later",
+      "mitdb",
+      "svdb"
+    ],
+    "columns": [
+      "before",
+      "after",
+      "local_rr",
+      "short",
+      "long",
+      "split",
+      "recent_density",
+      "a_energy",
+      "a_slope",
+      "a_contrast",
+      "a_sharpness",
+      "a_relative",
+      "a_relative_slope",
+      "a_quality",
+      "a_focus",
+      "a_roughness",
+      "b_energy",
+      "b_slope",
+      "b_contrast",
+      "b_sharpness",
+      "b_relative",
+      "b_relative_slope",
+      "b_quality",
+      "b_focus",
+      "b_roughness",
+      "lag",
+      "agreement",
+      "local_agreement",
+      "relative_quality",
+      "a_square",
+      "b_square"
+    ],
+    "tolerance": 36,
+    "guard": "no new missed reference and no N S V F true positive loss per record",
+    "views": [
+      "full",
+      "span"
+    ]
+  },
+  "removed_development": {
+    "single": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      4216
+    ],
+    "agreement": [
+      59,
+      0,
+      25,
+      0,
+      0,
+      1756
+    ],
+    "dual": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      4209
+    ],
+    "adaptive": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      4236
+    ],
+    "transient": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      4243
+    ],
+    "all_peaks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      7112
+    ]
+  }
+}
