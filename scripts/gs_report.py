@@ -1,6 +1,7 @@
 """Audit new F and V outcomes at equal cost down to every paired record and draw."""
 
 from hashlib import sha256
+from pathlib import Path
 import json
 import numpy as np
 from scripts.cr_report import inputs
@@ -110,9 +111,9 @@ def audit(before, rows, reference, mode):
     a = rows[reference] if reference != "automatic" else np.zeros_like(rows[mode])
     b = rows[mode]
     result = dict(draw=compare(before, a, b), record=compare(before, a.mean(1), b.mean(1)))
+    delta = metrics(before, b) - metrics(before, a)
     result["any_record_drop"] = {
-        k: int(np.any((metrics(before, b) - metrics(before, a))[..., i] < -1e-12, axis=(0, 1)).sum())
-        for i, k in enumerate(METRICS)
+        k: int(np.any(delta[..., i] < -1e-12, axis=(0, 1)).sum()) for i, k in enumerate(METRICS)
     }
     return result
 
@@ -156,6 +157,7 @@ def run(stream, cfg, model, modes):
     cm = np.concatenate(matrices)
     by_db = {k: np.stack([r.mean(1).sum(1) for r in total[k]], axis=1) for k in modes}
     db_cm = np.stack([m.sum(0) for m in matrices])
+    by_draw = {k: np.stack([r.sum(2) for r in total[k]], axis=2) for k in modes}
     contrasts = {}
     for ref in ("symmetric", "screened", "automatic"):
         contrasts[ref] = {}
@@ -164,6 +166,9 @@ def run(stream, cfg, model, modes):
                 continue
             check = audit(cm, data, ref, k)
             check["cohort"] = compare(db_cm, by_db.get(ref, np.zeros_like(by_db[k])), by_db[k])
+            check["cohort_draw"] = compare(
+                db_cm, by_draw.get(ref, np.zeros_like(by_draw[k])), by_draw[k]
+            )
             contrasts[ref][k] = check
     all_rows = {k: r.sum(2).mean(1) for k, r in data.items()}
     return dict(
@@ -190,7 +195,7 @@ def main():
         original_mode="contextual",
         followup_mode="group_safe",
         followup_stream=FOLLOWUP,
-        rule=digest(__import__("pathlib").Path("src/group_safety.py")),
+        rule=digest(Path("src/group_safety.py")),
     )
     for stream in (*STREAMS, FOLLOWUP):
         result, records = run(stream, cfg, gs["model"], [*gs["protocol"]["modes"], "contextual"])

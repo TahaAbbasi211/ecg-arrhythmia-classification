@@ -287,3 +287,15 @@ drift equally weighted. Pooled V F1 held across nine scenarios, but
 there were cohort-specific losses and some V precision tradeoffs.
 See the [full study](../research/reviewer_weighting.md) for role gaps,
 paired variability, development assumptions and reproducible commands.
+
+## V safety by group and patient
+
+The thresholds frozen in cbabfe4 used four development folds. The
+first contextual rule lost true F on streams 17 and 18. Commit 0d737a4
+retained the cold-start floor for the follow-up. On stream 19 the
+revised rule retained 182 correct V across 2,304 paired trials without
+losing a recovered F. Against Symmetric there were no observed V
+precision, recall or F1 losses on comparable record or cohort pairs.
+Against Screened there were still 15 cohort-scenario F1 losses.
+See the [paired study](../research/group_safety.md) for all comparators,
+record totals and limitations of repeated simulated reviews.

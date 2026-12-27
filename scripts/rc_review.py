@@ -11,13 +11,15 @@ from scripts.dro_report import read
 from scripts.rc_report import settings, predictor
 from scripts.verify_assets import digest
 from src.research import REPORT
+from src.group_safety import assess
 from src.reviewer_consensus import reliability, route
 from src.reviewer_drift import guarded_queue
 from src.reviewer_weighting import POOLED, weighted_queue
 
 LABELS = "NSVFQX"
 MONITORED = ("guarded", "balanced", "screened", "lock_v")
-WEIGHTED = ("robust", *POOLED)
+WEIGHTED = ("robust", *POOLED, "group_safe")
+SAFETY_FIELDS = ["v_score", "v_cutoff", "v_retained"]
 WEIGHTED_FIELDS = ["target_share", "drift_score", "needs_confirmation"]
 COLUMNS = [
     "patient",
@@ -33,6 +35,37 @@ COLUMNS = [
     "request_read",
     "decision",
 ]
+
+
+def safeguards(graphs, cases):
+    report = read("gs-summary")
+    if (
+        digest(REPORT / "gs-frozen.json") != report["frozen"]
+        or digest(Path("src/group_safety.py")) != report["rule"]
+    ):
+        raise ValueError("Changed V safeguard")
+    model = read("gs-frozen")["model"]
+    fields = [["", "", ""] for _ in cases]
+    for key, g in graphs.items():
+        ids = [j for j, c in enumerate(cases) if c.key == key]
+        if not ids:
+            continue
+        batch = [cases[j] for j in ids]
+        check = assess(
+            g,
+            [c.node for c in batch],
+            [c.first for c in batch],
+            [-1 if c.second is None else c.second for c in batch],
+            [c.accepted for c in batch],
+            model,
+        )
+        for i, j in enumerate(ids):
+            c = cases[j]
+            if g["base"][c.node] == 2 and c.accepted and c.second is None:
+                fields[j] = [check["score"][i], check["cutoff"][i], int(check["hold"][i])]
+                if check["hold"][i]:
+                    c.accepted = False
+    return fields
 
 
 def review(timelines, budget, readers, answers, mode, tie_seed=0):
@@ -58,7 +91,10 @@ def review(timelines, budget, readers, answers, mode, tie_seed=0):
         if digest(REPORT / "rw-frozen.json") != read("rw-summary")["frozen"]:
             raise ValueError("Changed reviewer calibration")
         limits = weighting_settings()[1]
-        queue = weighted_queue(streams, graphs, predict, budget, readers, cases, limits, mode, tie_seed)
+        allocation = "symmetric" if mode == "group_safe" else mode
+        queue = weighted_queue(
+            streams, graphs, predict, budget, readers, cases, limits, allocation, tie_seed
+        )
     elif mode in MONITORED:
         from scripts.rd_freeze import protocol
 
@@ -85,6 +121,8 @@ def review(timelines, budget, readers, answers, mode, tie_seed=0):
         except StopIteration:
             pending = None
 
+    safety = mode == "group_safe"
+    fields = safeguards(graphs, cases) if safety and pending is None else None
     rows = []
     for step, c in enumerate(cases, 1):
         base = graphs[c.key]["base"][c.node]
@@ -107,6 +145,7 @@ def review(timelines, budget, readers, answers, mode, tie_seed=0):
                 decision,
                 *([int(monitors[c.reader].alarm_at == step)] if mode in MONITORED else []),
                 *([c.share, c.suspicion, int(c.needs_confirmation)] if mode in WEIGHTED else []),
+                *((fields[step - 1] if fields is not None else ["", "", ""]) if safety else []),
             ]
         )
     return rows
@@ -128,7 +167,7 @@ def main():
         "--tie-seed",
         type=int,
         default=0,
-        help="Reproducible tie breaks in symmetric mode. Keep fixed within a batch.",
+        help="Reproducible tie breaks in symmetric and group_safe. Keep fixed within a batch.",
     )
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
@@ -149,6 +188,8 @@ def main():
         writer = csv.writer(stream)
         if args.mode in MONITORED or args.mode in WEIGHTED:
             extra = WEIGHTED_FIELDS if args.mode in WEIGHTED else ["drift_alarm"]
+            if args.mode == "group_safe":
+                extra = extra + SAFETY_FIELDS
             writer.writerow(["lower_posterior" if k == "posterior" else k for k in COLUMNS] + extra)
         else:
             writer.writerow(COLUMNS)

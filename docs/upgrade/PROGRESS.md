@@ -313,3 +313,14 @@ and exercised 16-slot coordinator replays on four derived SVDB timelines.
 All 450 tests passed with one Dash warning. The locked environment passed
 423 tests with 27 optional skips. Ruff and deployment asset checks passed.
 Production inference and default research routing are unchanged.
+
+## Patient-level calibration for reviewed V calls
+
+Added the optional [group_safe review mode](../research/group_safety.md)
+and an audit of every record and cohort under nine reviewer scenarios.
+The final rule preserved Symmetric's F recovery on all three paired
+streams. Gains were concentrated in SVDB and European ST-T. Production
+inference and the default research queue remain unchanged.
+A 16-read CSV replay passed. All 461 tests passed with one Dash warning.
+The locked run passed 434 tests with 27 skips. Ruff and deployment
+asset verification passed.
