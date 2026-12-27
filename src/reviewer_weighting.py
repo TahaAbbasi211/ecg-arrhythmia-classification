@@ -3,12 +3,15 @@
 from collections import Counter, defaultdict
 from dataclasses import dataclass, field
 from math import exp, log
+from random import Random
 
 from src.bandit_review import schedule
 from src.reviewer_consensus import Case, choose, stratum
 from src.reviewer_drift import lower_probability
 
 MODES = ("robust", "no_dro", "no_limits", "fixed_weights")
+EXPLORATORY = ("pooled", "corroborated")
+POOLED = (*EXPLORATORY, "symmetric")
 PARAMS = dict(
     radius=0.18,
     probe=0.16,
@@ -82,6 +85,12 @@ def weights(pool, belief, p, base, mode):
     if mode == "fixed_weights":
         return dict.fromkeys(pool, 1 / len(pool))
     radius = 0 if mode == "no_dro" else PARAMS["radius"]
+    if mode in POOLED:
+        # Share historical rates within a stratum for allocation only. Scoring
+        # each actual vote still uses the individual audit and prior evidence.
+        center = tuple(sum(col) / len(pool) for col in zip(*pool.values(), strict=True))
+        pool = dict.fromkeys(pool, center)
+        radius = 0.04
     penalty = PARAMS["v_cost"] if base == 2 else 1
     costs, delta = {}, {}
     for r, (se, fp) in pool.items():
@@ -106,10 +115,16 @@ class WeightedCase(Case):
     needs_confirmation: bool = False
 
 
-def review_order(cases, graphs, readers, belief, limits):
+def review_order(cases, graphs, readers, belief, limits, mode):
     """Apply class-specific constraints before allocating remaining slots."""
     negative = Counter(c.key for c in cases if c.first not in (3, 4))
     positive = Counter(c.key for c in cases if c.first == 3)
+    if mode in ("corroborated", "symmetric"):
+        matches = {
+            (c.key, c.first)
+            for c in cases
+            if c.first in (0, 2) and graphs[c.key]["base"][c.node] == c.first
+        }
     for j, c in enumerate(cases):
         if c.first == 4:
             continue
@@ -120,7 +135,12 @@ def review_order(cases, graphs, readers, belief, limits):
         if c.first == 3:
             if negative[c.key] < PARAMS["minimum_negatives"]:
                 continue
-            if positive[c.key] == 1 and p < limits.get(str(base), 0.0):
+            cutoff = limits.get(str(base), 0.0)
+            if mode in ("corroborated", "symmetric") and (c.key, base) not in matches:
+                # Keep the previous V floor when there is no other
+                # beat agreeing with the original class.
+                cutoff = 0.5 if base == 2 else 0.0
+            if positive[c.key] == 1 and p < cutoff:
                 c.needs_confirmation = True
                 c.accepted = False
             if not c.needs_confirmation and p >= (0.70 if base == 2 else 0.60):
@@ -144,9 +164,10 @@ def review_order(cases, graphs, readers, belief, limits):
             yield -gain, j, c, other, rates
 
 
-def weighted_queue(streams, graphs, predict, budget, readers, cases, limits, mode="robust"):
-    if not streams or cases or mode not in MODES:
+def weighted_queue(streams, graphs, predict, budget, readers, cases, limits, mode="robust", tie_seed=0):
+    if not streams or cases or mode not in (*MODES, *POOLED):
         raise ValueError("Invalid reviewer queue")
+    draws = Random(tie_seed) if mode == "symmetric" else None
     if mode == "no_limits":
         limits = {}
     evidence = {r: Evidence() for r in readers["nv"]}
@@ -162,10 +183,14 @@ def weighted_queue(streams, graphs, predict, budget, readers, cases, limits, mod
         p = predict(key, h, i)
         belief = {r: m.probability() for r, m in evidence.items()}
         mix = weights(pool, belief, p, base, mode)
-        # Weighted round robin with separate credit for each original class.
-        credit = deficits[base]
+        # The pooled ablations carry credit across class boundaries.
+        credit = deficits[None if mode in POOLED else base]
         credit.update(mix)
         r = min(mix, key=lambda k: (-credit[k], k))
+        if draws is not None:
+            tied = sorted(k for k in mix if credit[r] - credit[k] < 1e-12)
+            if len(tied) > 1:
+                r = draws.choice(tied)
         credit[r] -= 1
         c = WeightedCase(key, i, p, r, share=mix[r], suspicion=belief[r])
         cases.append(c)
@@ -184,7 +209,7 @@ def weighted_queue(streams, graphs, predict, budget, readers, cases, limits, mod
             break
 
     belief = {r: m.probability() for r, m in evidence.items()}
-    audits = sorted(review_order(cases, graphs, readers, belief, limits))
+    audits = sorted(review_order(cases, graphs, readers, belief, limits, mode))
     for _, _, c, other, rates in audits[: budget - len(cases)]:
         c.other = other
         c.accepted = False

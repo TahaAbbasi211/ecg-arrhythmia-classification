@@ -1,0 +1,5393 @@
+{
+  "frozen": "448154980a3688acba55692886389c831d8fe5e8e074d13d77caa7dd2da27937",
+  "17": {
+    "cohorts": {
+      "svdb": {
+        "perfect": {
+          "screened": {
+            "reads": 216.0,
+            "second": 0.0,
+            "true_f": 9.0,
+            "false_f": 0.0,
+            "patients": 5.0,
+            "harm_n": 0.0,
+            "harm_s": 0.0,
+            "harm_v": 0.0,
+            "access_two": 78.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 108.0,
+            "V": 0.8302503832396525
+          },
+          "corroborated": {
+            "reads": 216.0,
+            "second": 0.0,
+            "true_f": 9.0,
+            "false_f": 0.0,
+            "patients": 5.0,
+            "harm_n": 0.0,
+            "harm_s": 0.0,
+            "harm_v": 0.0,
+            "access_two": 78.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 82.0,
+            "V": 0.8302503832396525
+          },
+          "symmetric": {
+            "reads": 216.0,
+            "second": 0.0,
+            "true_f": 9.0,
+            "false_f": 0.0,
+            "patients": 5.0,
+            "harm_n": 0.0,
+            "harm_s": 0.0,
+            "harm_v": 0.0,
+            "access_two": 78.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 107.203125,
+            "V": 0.8302503832396525
+          }
+        },
+        "moderate": {
+          "screened": {
+            "reads": 221.8046875,
+            "second": 0.7109375,
+            "true_f": 7.68359375,
+            "false_f": 3.7890625,
+            "patients": 4.36328125,
+            "harm_n": 1.9296875,
+            "harm_s": 0.0,
+            "harm_v": 0.68359375,
+            "access_two": 78.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 111.18359375,
+            "V": 0.8302149904026419
+          },
+          "corroborated": {
+            "reads": 221.796875,
+            "second": 0.703125,
+            "true_f": 7.68359375,
+            "false_f": 3.7265625,
+            "patients": 4.36328125,
+            "harm_n": 1.92578125,
+            "harm_s": 0.0,
+            "harm_v": 0.62890625,
+            "access_two": 78.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 111.96875,
+            "V": 0.8302180937204762
+          },
+          "symmetric": {
+            "reads": 221.79296875,
+            "second": 0.69921875,
+            "true_f": 7.68359375,
+            "false_f": 3.7265625,
+            "patients": 4.36328125,
+            "harm_n": 1.9296875,
+            "harm_s": 0.0,
+            "harm_v": 0.625,
+            "access_two": 78.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 111.7578125,
+            "V": 0.8302183272225558
+          }
+        },
+        "correlated": {
+          "screened": {
+            "reads": 221.8046875,
+            "second": 0.7109375,
+            "true_f": 7.68359375,
+            "false_f": 3.9296875,
+            "patients": 4.36328125,
+            "harm_n": 1.98046875,
+            "harm_s": 0.0,
+            "harm_v": 0.73828125,
+            "access_two": 78.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 111.18359375,
+            "V": 0.8302127156719415
+          },
+          "corroborated": {
+            "reads": 221.796875,
+            "second": 0.703125,
+            "true_f": 7.68359375,
+            "false_f": 3.87109375,
+            "patients": 4.36328125,
+            "harm_n": 1.9765625,
+            "harm_s": 0.0,
+            "harm_v": 0.6875,
+            "access_two": 78.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 111.96875,
+            "V": 0.8302155855054169
+          },
+          "symmetric": {
+            "reads": 221.79296875,
+            "second": 0.69921875,
+            "true_f": 7.68359375,
+            "false_f": 3.87109375,
+            "patients": 4.36328125,
+            "harm_n": 1.98046875,
+            "harm_s": 0.0,
+            "harm_v": 0.68359375,
+            "access_two": 78.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 111.7578125,
+            "V": 0.830215819008976
+          }
+        },
+        "abrupt": {
+          "screened": {
+            "reads": 222.8984375,
+            "second": 0.078125,
+            "true_f": 7.16015625,
+            "false_f": 8.77734375,
+            "patients": 4.18359375,
+            "harm_n": 4.16015625,
+            "harm_s": 0.0,
+            "harm_v": 1.9921875,
+            "access_two": 78.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 142.0078125,
+            "V": 0.8301642713792651
+          },
+          "corroborated": {
+            "reads": 222.7890625,
+            "second": 0.25,
+            "true_f": 7.5,
+            "false_f": 6.73046875,
+            "patients": 4.24609375,
+            "harm_n": 3.4296875,
+            "harm_s": 0.0,
+            "harm_v": 1.3125,
+            "access_two": 78.0,
+            "lost": 0.0625,
+            "gained": 0.125,
+            "primary_b": 156.98046875,
+            "V": 0.8301934701865712
+          },
+          "symmetric": {
+            "reads": 222.7421875,
+            "second": 0.23046875,
+            "true_f": 7.40625,
+            "false_f": 6.8671875,
+            "patients": 4.2265625,
+            "harm_n": 3.43359375,
+            "harm_s": 0.0,
+            "harm_v": 1.39453125,
+            "access_two": 78.0,
+            "lost": 0.08984375,
+            "gained": 0.1328125,
+            "primary_b": 155.4140625,
+            "V": 0.8301898920534792
+          }
+        },
+        "gradual": {
+          "screened": {
+            "reads": 222.90625,
+            "second": 0.09765625,
+            "true_f": 7.15234375,
+            "false_f": 7.9375,
+            "patients": 4.15625,
+            "harm_n": 4.046875,
+            "harm_s": 0.0,
+            "harm_v": 1.47265625,
+            "access_two": 78.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 123.015625,
+            "V": 0.8301870445806419
+          },
+          "corroborated": {
+            "reads": 222.734375,
+            "second": 0.2734375,
+            "true_f": 7.41015625,
+            "false_f": 6.62890625,
+            "patients": 4.234375,
+            "harm_n": 3.37109375,
+            "harm_s": 0.0,
+            "harm_v": 1.1953125,
+            "access_two": 78.0,
+            "lost": 0.0625,
+            "gained": 0.140625,
+            "primary_b": 138.9921875,
+            "V": 0.8301974926849016
+          },
+          "symmetric": {
+            "reads": 222.79296875,
+            "second": 0.234375,
+            "true_f": 7.4140625,
+            "false_f": 6.9921875,
+            "patients": 4.234375,
+            "harm_n": 3.60546875,
+            "harm_s": 0.0,
+            "harm_v": 1.1875,
+            "access_two": 78.0,
+            "lost": 0.0703125,
+            "gained": 0.1484375,
+            "primary_b": 136.65234375,
+            "V": 0.830203428665422
+          }
+        },
+        "shared": {
+          "screened": {
+            "reads": 222.890625,
+            "second": 0.1640625,
+            "true_f": 6.5703125,
+            "false_f": 8.1875,
+            "patients": 3.98046875,
+            "harm_n": 4.15234375,
+            "harm_s": 0.0,
+            "harm_v": 1.609375,
+            "access_two": 78.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 113.0703125,
+            "V": 0.830182019986665
+          },
+          "corroborated": {
+            "reads": 222.91015625,
+            "second": 0.18359375,
+            "true_f": 6.5703125,
+            "false_f": 8.015625,
+            "patients": 3.98046875,
+            "harm_n": 4.15234375,
+            "harm_s": 0.0,
+            "harm_v": 1.47265625,
+            "access_two": 78.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 112.73828125,
+            "V": 0.8301887018443784
+          },
+          "symmetric": {
+            "reads": 222.9140625,
+            "second": 0.1875,
+            "true_f": 6.5703125,
+            "false_f": 7.98828125,
+            "patients": 3.98046875,
+            "harm_n": 4.14453125,
+            "harm_s": 0.0,
+            "harm_v": 1.45703125,
+            "access_two": 78.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 112.046875,
+            "V": 0.8301894702128343
+          }
+        },
+        "reversal": {
+          "screened": {
+            "reads": 222.51953125,
+            "second": 1.09375,
+            "true_f": 7.78515625,
+            "false_f": 3.9375,
+            "patients": 4.3046875,
+            "harm_n": 2.02734375,
+            "harm_s": 0.0,
+            "harm_v": 0.7265625,
+            "access_two": 78.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 111.890625,
+            "V": 0.830208941733693
+          },
+          "corroborated": {
+            "reads": 222.5,
+            "second": 1.34375,
+            "true_f": 7.6640625,
+            "false_f": 3.63671875,
+            "patients": 4.28125,
+            "harm_n": 1.8515625,
+            "harm_s": 0.0,
+            "harm_v": 0.59375,
+            "access_two": 78.0,
+            "lost": 0.11328125,
+            "gained": 0.08984375,
+            "primary_b": 125.92578125,
+            "V": 0.8302163836623678
+          },
+          "symmetric": {
+            "reads": 222.2578125,
+            "second": 1.30078125,
+            "true_f": 7.62890625,
+            "false_f": 3.4609375,
+            "patients": 4.3046875,
+            "harm_n": 1.8125,
+            "harm_s": 0.0,
+            "harm_v": 0.55859375,
+            "access_two": 78.0,
+            "lost": 0.19140625,
+            "gained": 0.19140625,
+            "primary_b": 122.84375,
+            "V": 0.8302191480476925
+          }
+        },
+        "mirror": {
+          "screened": {
+            "reads": 222.96484375,
+            "second": 0.04296875,
+            "true_f": 7.23046875,
+            "false_f": 9.3046875,
+            "patients": 4.125,
+            "harm_n": 4.64453125,
+            "harm_s": 0.0,
+            "harm_v": 1.84375,
+            "access_two": 78.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 83.7109375,
+            "V": 0.8301801063521631
+          },
+          "corroborated": {
+            "reads": 222.8046875,
+            "second": 0.26953125,
+            "true_f": 7.37109375,
+            "false_f": 6.84765625,
+            "patients": 4.16796875,
+            "harm_n": 3.40625,
+            "harm_s": 0.0,
+            "harm_v": 1.453125,
+            "access_two": 78.0,
+            "lost": 0.06640625,
+            "gained": 0.109375,
+            "primary_b": 66.0234375,
+            "V": 0.830184731964978
+          },
+          "symmetric": {
+            "reads": 222.85546875,
+            "second": 0.20703125,
+            "true_f": 7.39453125,
+            "false_f": 7.0,
+            "patients": 4.203125,
+            "harm_n": 3.5078125,
+            "harm_s": 0.0,
+            "harm_v": 1.3984375,
+            "access_two": 78.0,
+            "lost": 0.07421875,
+            "gained": 0.15234375,
+            "primary_b": 67.47265625,
+            "V": 0.8301899899828763
+          }
+        },
+        "gradual_b": {
+          "screened": {
+            "reads": 222.96484375,
+            "second": 0.109375,
+            "true_f": 7.17578125,
+            "false_f": 8.41015625,
+            "patients": 4.140625,
+            "harm_n": 4.28125,
+            "harm_s": 0.0,
+            "harm_v": 1.46875,
+            "access_two": 78.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 102.63671875,
+            "V": 0.8301939071996295
+          },
+          "corroborated": {
+            "reads": 222.78125,
+            "second": 0.2421875,
+            "true_f": 7.4140625,
+            "false_f": 7.12890625,
+            "patients": 4.21484375,
+            "harm_n": 3.67578125,
+            "harm_s": 0.0,
+            "harm_v": 1.2265625,
+            "access_two": 78.0,
+            "lost": 0.0546875,
+            "gained": 0.12890625,
+            "primary_b": 87.359375,
+            "V": 0.8301972817958896
+          },
+          "symmetric": {
+            "reads": 222.76171875,
+            "second": 0.23046875,
+            "true_f": 7.390625,
+            "false_f": 7.13671875,
+            "patients": 4.21875,
+            "harm_n": 3.64453125,
+            "harm_s": 0.0,
+            "harm_v": 1.27734375,
+            "access_two": 78.0,
+            "lost": 0.07421875,
+            "gained": 0.15234375,
+            "primary_b": 88.9921875,
+            "V": 0.8301939146093811
+          }
+        }
+      },
+      "mitdb": {
+        "perfect": {
+          "screened": {
+            "reads": 75.0,
+            "second": 0.0,
+            "true_f": 14.0,
+            "false_f": 0.0,
+            "patients": 4.0,
+            "harm_n": 0.0,
+            "harm_s": 0.0,
+            "harm_v": 0.0,
+            "access_two": 21.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 37.0,
+            "V": 0.9582560296846011
+          },
+          "corroborated": {
+            "reads": 75.0,
+            "second": 0.0,
+            "true_f": 14.0,
+            "false_f": 0.0,
+            "patients": 4.0,
+            "harm_n": 0.0,
+            "harm_s": 0.0,
+            "harm_v": 0.0,
+            "access_two": 21.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 45.0,
+            "V": 0.9582560296846011
+          },
+          "symmetric": {
+            "reads": 75.0,
+            "second": 0.0,
+            "true_f": 14.0,
+            "false_f": 0.0,
+            "patients": 4.0,
+            "harm_n": 0.0,
+            "harm_s": 0.0,
+            "harm_v": 0.0,
+            "access_two": 21.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 35.66796875,
+            "V": 0.9582560296846011
+          }
+        },
+        "moderate": {
+          "screened": {
+            "reads": 74.765625,
+            "second": 0.203125,
+            "true_f": 11.734375,
+            "false_f": 1.19140625,
+            "patients": 3.67578125,
+            "harm_n": 0.59765625,
+            "harm_s": 0.0,
+            "harm_v": 0.0703125,
+            "access_two": 21.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 35.25390625,
+            "V": 0.9582232926507419
+          },
+          "corroborated": {
+            "reads": 74.78515625,
+            "second": 0.22265625,
+            "true_f": 11.73046875,
+            "false_f": 1.1796875,
+            "patients": 3.67578125,
+            "harm_n": 0.59765625,
+            "harm_s": 0.0,
+            "harm_v": 0.05859375,
+            "access_two": 21.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 41.21875,
+            "V": 0.9582251801211477
+          },
+          "symmetric": {
+            "reads": 74.78125,
+            "second": 0.21875,
+            "true_f": 11.73046875,
+            "false_f": 1.1796875,
+            "patients": 3.67578125,
+            "harm_n": 0.59765625,
+            "harm_s": 0.0,
+            "harm_v": 0.05859375,
+            "access_two": 21.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 38.01171875,
+            "V": 0.9582251801211477
+          }
+        },
+        "correlated": {
+          "screened": {
+            "reads": 74.765625,
+            "second": 0.203125,
+            "true_f": 11.6953125,
+            "false_f": 1.203125,
+            "patients": 3.67578125,
+            "harm_n": 0.59765625,
+            "harm_s": 0.0,
+            "harm_v": 0.078125,
+            "access_two": 21.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 35.25390625,
+            "V": 0.9582226130313367
+          },
+          "corroborated": {
+            "reads": 74.78515625,
+            "second": 0.22265625,
+            "true_f": 11.6953125,
+            "false_f": 1.19140625,
+            "patients": 3.67578125,
+            "harm_n": 0.59765625,
+            "harm_s": 0.0,
+            "harm_v": 0.06640625,
+            "access_two": 21.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 41.21875,
+            "V": 0.9582245005063935
+          },
+          "symmetric": {
+            "reads": 74.78125,
+            "second": 0.21875,
+            "true_f": 11.6953125,
+            "false_f": 1.19140625,
+            "patients": 3.67578125,
+            "harm_n": 0.59765625,
+            "harm_s": 0.0,
+            "harm_v": 0.06640625,
+            "access_two": 21.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 38.01171875,
+            "V": 0.9582245005063935
+          }
+        },
+        "abrupt": {
+          "screened": {
+            "reads": 74.81640625,
+            "second": 0.1796875,
+            "true_f": 10.49609375,
+            "false_f": 3.28125,
+            "patients": 3.46875,
+            "harm_n": 1.76171875,
+            "harm_s": 0.0,
+            "harm_v": 0.23828125,
+            "access_two": 21.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 38.60546875,
+            "V": 0.9581840856864184
+          },
+          "corroborated": {
+            "reads": 74.734375,
+            "second": 0.2265625,
+            "true_f": 10.6796875,
+            "false_f": 2.73828125,
+            "patients": 3.48046875,
+            "harm_n": 1.33203125,
+            "harm_s": 0.0,
+            "harm_v": 0.19921875,
+            "access_two": 21.0,
+            "lost": 0.06640625,
+            "gained": 0.078125,
+            "primary_b": 44.06640625,
+            "V": 0.9581996365500886
+          },
+          "symmetric": {
+            "reads": 74.7265625,
+            "second": 0.1953125,
+            "true_f": 10.71875,
+            "false_f": 2.8828125,
+            "patients": 3.46875,
+            "harm_n": 1.39453125,
+            "harm_s": 0.0,
+            "harm_v": 0.171875,
+            "access_two": 21.0,
+            "lost": 0.1328125,
+            "gained": 0.1328125,
+            "primary_b": 43.8359375,
+            "V": 0.9582028834260977
+          }
+        },
+        "gradual": {
+          "screened": {
+            "reads": 74.7890625,
+            "second": 0.20703125,
+            "true_f": 10.80859375,
+            "false_f": 2.609375,
+            "patients": 3.59375,
+            "harm_n": 1.44140625,
+            "harm_s": 0.0,
+            "harm_v": 0.23046875,
+            "access_two": 21.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 36.21484375,
+            "V": 0.9581876587975744
+          },
+          "corroborated": {
+            "reads": 74.78515625,
+            "second": 0.2421875,
+            "true_f": 11.01171875,
+            "false_f": 2.234375,
+            "patients": 3.58203125,
+            "harm_n": 1.15234375,
+            "harm_s": 0.0,
+            "harm_v": 0.15625,
+            "access_two": 21.0,
+            "lost": 0.03515625,
+            "gained": 0.0234375,
+            "primary_b": 42.3125,
+            "V": 0.9582059788224623
+          },
+          "symmetric": {
+            "reads": 74.7578125,
+            "second": 0.203125,
+            "true_f": 10.984375,
+            "false_f": 2.27734375,
+            "patients": 3.56640625,
+            "harm_n": 1.20703125,
+            "harm_s": 0.0,
+            "harm_v": 0.1875,
+            "access_two": 21.0,
+            "lost": 0.06640625,
+            "gained": 0.0390625,
+            "primary_b": 40.90234375,
+            "V": 0.958198051948052
+          }
+        },
+        "shared": {
+          "screened": {
+            "reads": 74.53515625,
+            "second": 0.36328125,
+            "true_f": 10.09375,
+            "false_f": 2.27734375,
+            "patients": 3.33984375,
+            "harm_n": 1.1640625,
+            "harm_s": 0.0,
+            "harm_v": 0.1953125,
+            "access_two": 21.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 35.6875,
+            "V": 0.9581788545611676
+          },
+          "corroborated": {
+            "reads": 74.54296875,
+            "second": 0.37109375,
+            "true_f": 10.08203125,
+            "false_f": 2.23828125,
+            "patients": 3.33984375,
+            "harm_n": 1.16015625,
+            "harm_s": 0.0,
+            "harm_v": 0.1640625,
+            "access_two": 21.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 38.9921875,
+            "V": 0.9581833093174124
+          },
+          "symmetric": {
+            "reads": 74.54296875,
+            "second": 0.37109375,
+            "true_f": 10.0859375,
+            "false_f": 2.2421875,
+            "patients": 3.33984375,
+            "harm_n": 1.1640625,
+            "harm_s": 0.0,
+            "harm_v": 0.1640625,
+            "access_two": 21.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 38.3203125,
+            "V": 0.9581833093174124
+          }
+        },
+        "reversal": {
+          "screened": {
+            "reads": 74.8828125,
+            "second": 0.3203125,
+            "true_f": 11.91796875,
+            "false_f": 1.29296875,
+            "patients": 3.6640625,
+            "harm_n": 0.62109375,
+            "harm_s": 0.0,
+            "harm_v": 0.0703125,
+            "access_two": 21.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 36.1640625,
+            "V": 0.9582273435518354
+          },
+          "corroborated": {
+            "reads": 74.8515625,
+            "second": 0.30859375,
+            "true_f": 11.7890625,
+            "false_f": 1.21484375,
+            "patients": 3.66015625,
+            "harm_n": 0.55078125,
+            "harm_s": 0.0,
+            "harm_v": 0.05078125,
+            "access_two": 21.0,
+            "lost": 0.02734375,
+            "gained": 0.0234375,
+            "primary_b": 40.078125,
+            "V": 0.9582229662563608
+          },
+          "symmetric": {
+            "reads": 74.9140625,
+            "second": 0.4296875,
+            "true_f": 11.74609375,
+            "false_f": 1.26171875,
+            "patients": 3.66796875,
+            "harm_n": 0.640625,
+            "harm_s": 0.0,
+            "harm_v": 0.09375,
+            "access_two": 21.0,
+            "lost": 0.07421875,
+            "gained": 0.078125,
+            "primary_b": 36.6796875,
+            "V": 0.9582189389922346
+          }
+        },
+        "mirror": {
+          "screened": {
+            "reads": 74.64453125,
+            "second": 0.19140625,
+            "true_f": 10.48046875,
+            "false_f": 2.8984375,
+            "patients": 3.36328125,
+            "harm_n": 1.4296875,
+            "harm_s": 0.0,
+            "harm_v": 0.1796875,
+            "access_two": 21.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 32.19140625,
+            "V": 0.9582016250696036
+          },
+          "corroborated": {
+            "reads": 74.78515625,
+            "second": 0.15234375,
+            "true_f": 10.625,
+            "false_f": 3.07421875,
+            "patients": 3.47265625,
+            "harm_n": 1.63671875,
+            "harm_s": 0.0,
+            "harm_v": 0.16796875,
+            "access_two": 21.0,
+            "lost": 0.02734375,
+            "gained": 0.13671875,
+            "primary_b": 33.55859375,
+            "V": 0.95819714703289
+          },
+          "symmetric": {
+            "reads": 74.80859375,
+            "second": 0.203125,
+            "true_f": 10.66796875,
+            "false_f": 2.921875,
+            "patients": 3.46484375,
+            "harm_n": 1.59375,
+            "harm_s": 0.0,
+            "harm_v": 0.17578125,
+            "access_two": 21.0,
+            "lost": 0.0859375,
+            "gained": 0.1875,
+            "primary_b": 32.88671875,
+            "V": 0.9582010968656409
+          }
+        },
+        "gradual_b": {
+          "screened": {
+            "reads": 74.75,
+            "second": 0.1875,
+            "true_f": 10.921875,
+            "false_f": 2.23828125,
+            "patients": 3.54296875,
+            "harm_n": 1.1640625,
+            "harm_s": 0.0,
+            "harm_v": 0.17578125,
+            "access_two": 21.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 33.86328125,
+            "V": 0.9582045690217978
+          },
+          "corroborated": {
+            "reads": 74.74609375,
+            "second": 0.1796875,
+            "true_f": 10.91796875,
+            "false_f": 2.4375,
+            "patients": 3.57421875,
+            "harm_n": 1.42578125,
+            "harm_s": 0.0,
+            "harm_v": 0.171875,
+            "access_two": 21.0,
+            "lost": 0.01953125,
+            "gained": 0.05078125,
+            "primary_b": 37.421875,
+            "V": 0.9581999899747133
+          },
+          "symmetric": {
+            "reads": 74.796875,
+            "second": 0.23828125,
+            "true_f": 10.94921875,
+            "false_f": 2.34375,
+            "patients": 3.58203125,
+            "harm_n": 1.35546875,
+            "harm_s": 0.0,
+            "harm_v": 0.15234375,
+            "access_two": 21.0,
+            "lost": 0.03515625,
+            "gained": 0.07421875,
+            "primary_b": 35.71484375,
+            "V": 0.9582054506122064
+          }
+        }
+      },
+      "ltdb": {
+        "perfect": {
+          "screened": {
+            "reads": 48.0,
+            "second": 0.0,
+            "true_f": 26.0,
+            "false_f": 0.0,
+            "patients": 3.0,
+            "harm_n": 0.0,
+            "harm_s": 0.0,
+            "harm_v": 0.0,
+            "access_two": 7.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 24.0,
+            "V": 0.9072068352178885
+          },
+          "corroborated": {
+            "reads": 48.0,
+            "second": 0.0,
+            "true_f": 26.0,
+            "false_f": 0.0,
+            "patients": 3.0,
+            "harm_n": 0.0,
+            "harm_s": 0.0,
+            "harm_v": 0.0,
+            "access_two": 7.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 36.0,
+            "V": 0.9072068352178885
+          },
+          "symmetric": {
+            "reads": 48.0,
+            "second": 0.0,
+            "true_f": 26.0,
+            "false_f": 0.0,
+            "patients": 3.0,
+            "harm_n": 0.0,
+            "harm_s": 0.0,
+            "harm_v": 0.0,
+            "access_two": 7.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 23.671875,
+            "V": 0.9072068352178885
+          }
+        },
+        "moderate": {
+          "screened": {
+            "reads": 46.421875,
+            "second": 0.57421875,
+            "true_f": 21.70703125,
+            "false_f": 0.4140625,
+            "patients": 2.7734375,
+            "harm_n": 0.015625,
+            "harm_s": 0.0,
+            "harm_v": 0.10546875,
+            "access_two": 7.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 22.83984375,
+            "V": 0.9071892898860987
+          },
+          "corroborated": {
+            "reads": 46.3984375,
+            "second": 0.55078125,
+            "true_f": 21.6796875,
+            "false_f": 0.4140625,
+            "patients": 2.7734375,
+            "harm_n": 0.015625,
+            "harm_s": 0.0,
+            "harm_v": 0.10546875,
+            "access_two": 7.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 29.85546875,
+            "V": 0.907189261747631
+          },
+          "symmetric": {
+            "reads": 46.40625,
+            "second": 0.55859375,
+            "true_f": 21.69140625,
+            "false_f": 0.4140625,
+            "patients": 2.7734375,
+            "harm_n": 0.015625,
+            "harm_s": 0.0,
+            "harm_v": 0.10546875,
+            "access_two": 7.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 22.79296875,
+            "V": 0.907189261747631
+          }
+        },
+        "correlated": {
+          "screened": {
+            "reads": 46.421875,
+            "second": 0.57421875,
+            "true_f": 21.67578125,
+            "false_f": 0.41015625,
+            "patients": 2.7734375,
+            "harm_n": 0.015625,
+            "harm_s": 0.0,
+            "harm_v": 0.10546875,
+            "access_two": 7.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 22.83984375,
+            "V": 0.9071892898860987
+          },
+          "corroborated": {
+            "reads": 46.3984375,
+            "second": 0.55078125,
+            "true_f": 21.65234375,
+            "false_f": 0.41015625,
+            "patients": 2.7734375,
+            "harm_n": 0.015625,
+            "harm_s": 0.0,
+            "harm_v": 0.10546875,
+            "access_two": 7.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 29.85546875,
+            "V": 0.9071892898860987
+          },
+          "symmetric": {
+            "reads": 46.40625,
+            "second": 0.55859375,
+            "true_f": 21.66796875,
+            "false_f": 0.41015625,
+            "patients": 2.7734375,
+            "harm_n": 0.015625,
+            "harm_s": 0.0,
+            "harm_v": 0.10546875,
+            "access_two": 7.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 22.79296875,
+            "V": 0.9071892898860987
+          }
+        },
+        "abrupt": {
+          "screened": {
+            "reads": 45.5859375,
+            "second": 0.86328125,
+            "true_f": 18.8203125,
+            "false_f": 0.984375,
+            "patients": 2.640625,
+            "harm_n": 0.0703125,
+            "harm_s": 0.0,
+            "harm_v": 0.3359375,
+            "access_two": 7.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 22.34375,
+            "V": 0.9071743183792402
+          },
+          "corroborated": {
+            "reads": 45.66015625,
+            "second": 0.75,
+            "true_f": 19.71484375,
+            "false_f": 0.82421875,
+            "patients": 2.65234375,
+            "harm_n": 0.06640625,
+            "harm_s": 0.0,
+            "harm_v": 0.2734375,
+            "access_two": 7.0,
+            "lost": 0.0,
+            "gained": 0.01171875,
+            "primary_b": 28.84375,
+            "V": 0.9071775900752908
+          },
+          "symmetric": {
+            "reads": 45.94140625,
+            "second": 0.77734375,
+            "true_f": 19.06640625,
+            "false_f": 1.10546875,
+            "patients": 2.703125,
+            "harm_n": 0.16796875,
+            "harm_s": 0.0,
+            "harm_v": 0.375,
+            "access_two": 7.0,
+            "lost": 0.0078125,
+            "gained": 0.0703125,
+            "primary_b": 23.0234375,
+            "V": 0.9071754425797103
+          }
+        },
+        "gradual": {
+          "screened": {
+            "reads": 46.1484375,
+            "second": 0.71484375,
+            "true_f": 20.27734375,
+            "false_f": 0.7421875,
+            "patients": 2.73046875,
+            "harm_n": 0.04296875,
+            "harm_s": 0.0,
+            "harm_v": 0.203125,
+            "access_two": 7.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 22.67578125,
+            "V": 0.9071826741388744
+          },
+          "corroborated": {
+            "reads": 46.16015625,
+            "second": 0.6328125,
+            "true_f": 20.828125,
+            "false_f": 0.6796875,
+            "patients": 2.734375,
+            "harm_n": 0.05078125,
+            "harm_s": 0.0,
+            "harm_v": 0.1875,
+            "access_two": 7.0,
+            "lost": 0.0,
+            "gained": 0.00390625,
+            "primary_b": 29.65234375,
+            "V": 0.9071844417357577
+          },
+          "symmetric": {
+            "reads": 46.1953125,
+            "second": 0.69921875,
+            "true_f": 20.1796875,
+            "false_f": 0.8203125,
+            "patients": 2.75390625,
+            "harm_n": 0.06640625,
+            "harm_s": 0.0,
+            "harm_v": 0.22265625,
+            "access_two": 7.0,
+            "lost": 0.00390625,
+            "gained": 0.02734375,
+            "primary_b": 23.38671875,
+            "V": 0.9071818293451203
+          }
+        },
+        "shared": {
+          "screened": {
+            "reads": 45.57421875,
+            "second": 0.8828125,
+            "true_f": 18.76953125,
+            "false_f": 0.7578125,
+            "patients": 2.67578125,
+            "harm_n": 0.09765625,
+            "harm_s": 0.0,
+            "harm_v": 0.2109375,
+            "access_two": 7.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 22.28125,
+            "V": 0.9071759095272308
+          },
+          "corroborated": {
+            "reads": 45.52734375,
+            "second": 0.8359375,
+            "true_f": 18.734375,
+            "false_f": 0.7578125,
+            "patients": 2.67578125,
+            "harm_n": 0.09765625,
+            "harm_s": 0.0,
+            "harm_v": 0.2109375,
+            "access_two": 7.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 27.921875,
+            "V": 0.9071758532518535
+          },
+          "symmetric": {
+            "reads": 45.53515625,
+            "second": 0.84375,
+            "true_f": 18.74609375,
+            "false_f": 0.7578125,
+            "patients": 2.67578125,
+            "harm_n": 0.09765625,
+            "harm_s": 0.0,
+            "harm_v": 0.2109375,
+            "access_two": 7.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 22.47265625,
+            "V": 0.9071758532518535
+          }
+        },
+        "reversal": {
+          "screened": {
+            "reads": 47.0,
+            "second": 0.87890625,
+            "true_f": 22.01953125,
+            "false_f": 0.46875,
+            "patients": 2.80859375,
+            "harm_n": 0.015625,
+            "harm_s": 0.0,
+            "harm_v": 0.0859375,
+            "access_two": 7.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 22.98828125,
+            "V": 0.9071892061195413
+          },
+          "corroborated": {
+            "reads": 47.0546875,
+            "second": 0.80078125,
+            "true_f": 22.38671875,
+            "false_f": 0.4609375,
+            "patients": 2.81640625,
+            "harm_n": 0.015625,
+            "harm_s": 0.0,
+            "harm_v": 0.07421875,
+            "access_two": 7.0,
+            "lost": 0.0,
+            "gained": 0.0078125,
+            "primary_b": 30.796875,
+            "V": 0.9071925718797046
+          },
+          "symmetric": {
+            "reads": 46.5703125,
+            "second": 0.75390625,
+            "true_f": 21.73046875,
+            "false_f": 0.390625,
+            "patients": 2.7734375,
+            "harm_n": 0.02734375,
+            "harm_s": 0.0,
+            "harm_v": 0.09765625,
+            "access_two": 7.0,
+            "lost": 0.078125,
+            "gained": 0.04296875,
+            "primary_b": 23.22265625,
+            "V": 0.9071909052963718
+          }
+        },
+        "mirror": {
+          "screened": {
+            "reads": 46.30859375,
+            "second": 0.67578125,
+            "true_f": 19.47265625,
+            "false_f": 1.1015625,
+            "patients": 2.76171875,
+            "harm_n": 0.16796875,
+            "harm_s": 0.0,
+            "harm_v": 0.41015625,
+            "access_two": 7.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 22.73046875,
+            "V": 0.9071761223376479
+          },
+          "corroborated": {
+            "reads": 46.1796875,
+            "second": 0.65234375,
+            "true_f": 18.70703125,
+            "false_f": 1.203125,
+            "patients": 2.76171875,
+            "harm_n": 0.171875,
+            "harm_s": 0.0,
+            "harm_v": 0.4296875,
+            "access_two": 7.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 27.87109375,
+            "V": 0.9071748273468743
+          },
+          "symmetric": {
+            "reads": 45.91796875,
+            "second": 0.72265625,
+            "true_f": 19.33203125,
+            "false_f": 0.97265625,
+            "patients": 2.69921875,
+            "harm_n": 0.1015625,
+            "harm_s": 0.0,
+            "harm_v": 0.33203125,
+            "access_two": 7.0,
+            "lost": 0.0703125,
+            "gained": 0.0078125,
+            "primary_b": 21.90625,
+            "V": 0.9071762656396772
+          }
+        },
+        "gradual_b": {
+          "screened": {
+            "reads": 46.36328125,
+            "second": 0.69140625,
+            "true_f": 20.30078125,
+            "false_f": 0.83984375,
+            "patients": 2.76953125,
+            "harm_n": 0.078125,
+            "harm_s": 0.0,
+            "harm_v": 0.25,
+            "access_two": 7.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 22.74609375,
+            "V": 0.9071810011745204
+          },
+          "corroborated": {
+            "reads": 46.29296875,
+            "second": 0.671875,
+            "true_f": 19.81640625,
+            "false_f": 0.8828125,
+            "patients": 2.76953125,
+            "harm_n": 0.078125,
+            "harm_s": 0.0,
+            "harm_v": 0.23828125,
+            "access_two": 7.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 28.54296875,
+            "V": 0.907180540102212
+          },
+          "symmetric": {
+            "reads": 46.28515625,
+            "second": 0.65234375,
+            "true_f": 20.48046875,
+            "false_f": 0.75,
+            "patients": 2.75,
+            "harm_n": 0.0625,
+            "harm_s": 0.0,
+            "harm_v": 0.20703125,
+            "access_two": 7.0,
+            "lost": 0.0234375,
+            "gained": 0.00390625,
+            "primary_b": 22.34375,
+            "V": 0.9071827246572588
+          }
+        }
+      },
+      "nsrdb_trim": {
+        "perfect": {
+          "screened": {
+            "reads": 9.0,
+            "second": 0.0,
+            "true_f": 3.0,
+            "false_f": 0.0,
+            "patients": 2.0,
+            "harm_n": 0.0,
+            "harm_s": 0.0,
+            "harm_v": 0.0,
+            "access_two": 2.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 4.0,
+            "V": 0.8888888888888888
+          },
+          "corroborated": {
+            "reads": 9.0,
+            "second": 0.0,
+            "true_f": 3.0,
+            "false_f": 0.0,
+            "patients": 2.0,
+            "harm_n": 0.0,
+            "harm_s": 0.0,
+            "harm_v": 0.0,
+            "access_two": 2.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 4.0,
+            "V": 0.8888888888888888
+          },
+          "symmetric": {
+            "reads": 9.0,
+            "second": 0.0,
+            "true_f": 3.0,
+            "false_f": 0.0,
+            "patients": 2.0,
+            "harm_n": 0.0,
+            "harm_s": 0.0,
+            "harm_v": 0.0,
+            "access_two": 2.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 4.4296875,
+            "V": 0.8888888888888888
+          }
+        },
+        "moderate": {
+          "screened": {
+            "reads": 8.83984375,
+            "second": 0.125,
+            "true_f": 2.65625,
+            "false_f": 0.08984375,
+            "patients": 1.828125,
+            "harm_n": 0.0390625,
+            "harm_s": 0.0,
+            "harm_v": 0.00390625,
+            "access_two": 2.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 3.89453125,
+            "V": 0.8845447672534831
+          },
+          "corroborated": {
+            "reads": 8.83984375,
+            "second": 0.125,
+            "true_f": 2.65625,
+            "false_f": 0.08984375,
+            "patients": 1.828125,
+            "harm_n": 0.0390625,
+            "harm_s": 0.0,
+            "harm_v": 0.00390625,
+            "access_two": 2.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 3.87109375,
+            "V": 0.8845447672534831
+          },
+          "symmetric": {
+            "reads": 8.83984375,
+            "second": 0.125,
+            "true_f": 2.65625,
+            "false_f": 0.08984375,
+            "patients": 1.828125,
+            "harm_n": 0.0390625,
+            "harm_s": 0.0,
+            "harm_v": 0.00390625,
+            "access_two": 2.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 4.2578125,
+            "V": 0.8845447672534831
+          }
+        },
+        "correlated": {
+          "screened": {
+            "reads": 8.83984375,
+            "second": 0.125,
+            "true_f": 2.65625,
+            "false_f": 0.1015625,
+            "patients": 1.828125,
+            "harm_n": 0.0390625,
+            "harm_s": 0.0,
+            "harm_v": 0.00390625,
+            "access_two": 2.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 3.89453125,
+            "V": 0.8849270664505673
+          },
+          "corroborated": {
+            "reads": 8.83984375,
+            "second": 0.125,
+            "true_f": 2.65625,
+            "false_f": 0.1015625,
+            "patients": 1.828125,
+            "harm_n": 0.0390625,
+            "harm_s": 0.0,
+            "harm_v": 0.00390625,
+            "access_two": 2.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 3.87109375,
+            "V": 0.8849270664505673
+          },
+          "symmetric": {
+            "reads": 8.83984375,
+            "second": 0.125,
+            "true_f": 2.65625,
+            "false_f": 0.1015625,
+            "patients": 1.828125,
+            "harm_n": 0.0390625,
+            "harm_s": 0.0,
+            "harm_v": 0.00390625,
+            "access_two": 2.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 4.2578125,
+            "V": 0.8849270664505673
+          }
+        },
+        "abrupt": {
+          "screened": {
+            "reads": 8.81640625,
+            "second": 0.125,
+            "true_f": 2.53515625,
+            "false_f": 0.265625,
+            "patients": 1.81640625,
+            "harm_n": 0.1328125,
+            "harm_s": 0.0,
+            "harm_v": 0.0859375,
+            "access_two": 2.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 3.8828125,
+            "V": 0.8793438376861644
+          },
+          "corroborated": {
+            "reads": 8.81640625,
+            "second": 0.125,
+            "true_f": 2.52734375,
+            "false_f": 0.26171875,
+            "patients": 1.80859375,
+            "harm_n": 0.12890625,
+            "harm_s": 0.0,
+            "harm_v": 0.0859375,
+            "access_two": 2.0,
+            "lost": 0.0078125,
+            "gained": 0.0,
+            "primary_b": 3.859375,
+            "V": 0.8793438376861644
+          },
+          "symmetric": {
+            "reads": 8.80859375,
+            "second": 0.2109375,
+            "true_f": 2.55859375,
+            "false_f": 0.24609375,
+            "patients": 1.78125,
+            "harm_n": 0.1484375,
+            "harm_s": 0.0,
+            "harm_v": 0.04296875,
+            "access_two": 2.0,
+            "lost": 0.04296875,
+            "gained": 0.0078125,
+            "primary_b": 4.33203125,
+            "V": 0.8820988987259771
+          }
+        },
+        "gradual": {
+          "screened": {
+            "reads": 8.8203125,
+            "second": 0.12109375,
+            "true_f": 2.578125,
+            "false_f": 0.23046875,
+            "patients": 1.8203125,
+            "harm_n": 0.1328125,
+            "harm_s": 0.0,
+            "harm_v": 0.0390625,
+            "access_two": 2.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 3.88671875,
+            "V": 0.8817436340094951
+          },
+          "corroborated": {
+            "reads": 8.8203125,
+            "second": 0.12109375,
+            "true_f": 2.58203125,
+            "false_f": 0.2265625,
+            "patients": 1.81640625,
+            "harm_n": 0.12890625,
+            "harm_s": 0.0,
+            "harm_v": 0.0390625,
+            "access_two": 2.0,
+            "lost": 0.00390625,
+            "gained": 0.0,
+            "primary_b": 3.8828125,
+            "V": 0.8819339520828836
+          },
+          "symmetric": {
+            "reads": 8.80859375,
+            "second": 0.18359375,
+            "true_f": 2.578125,
+            "false_f": 0.22265625,
+            "patients": 1.78515625,
+            "harm_n": 0.125,
+            "harm_s": 0.0,
+            "harm_v": 0.03125,
+            "access_two": 2.0,
+            "lost": 0.04296875,
+            "gained": 0.0078125,
+            "primary_b": 4.265625,
+            "V": 0.8828420256991686
+          }
+        },
+        "shared": {
+          "screened": {
+            "reads": 8.73828125,
+            "second": 0.24609375,
+            "true_f": 2.48828125,
+            "false_f": 0.14453125,
+            "patients": 1.7265625,
+            "harm_n": 0.06640625,
+            "harm_s": 0.0,
+            "harm_v": 0.01953125,
+            "access_two": 2.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 3.8046875,
+            "V": 0.8825369431560781
+          },
+          "corroborated": {
+            "reads": 8.734375,
+            "second": 0.2421875,
+            "true_f": 2.48828125,
+            "false_f": 0.14453125,
+            "patients": 1.7265625,
+            "harm_n": 0.06640625,
+            "harm_s": 0.0,
+            "harm_v": 0.01953125,
+            "access_two": 2.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 3.6953125,
+            "V": 0.8825369431560781
+          },
+          "symmetric": {
+            "reads": 8.734375,
+            "second": 0.2421875,
+            "true_f": 2.48828125,
+            "false_f": 0.14453125,
+            "patients": 1.7265625,
+            "harm_n": 0.06640625,
+            "harm_s": 0.0,
+            "harm_v": 0.01953125,
+            "access_two": 2.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 4.19140625,
+            "V": 0.8825369431560781
+          }
+        },
+        "reversal": {
+          "screened": {
+            "reads": 8.73046875,
+            "second": 0.16796875,
+            "true_f": 2.47265625,
+            "false_f": 0.10546875,
+            "patients": 1.7265625,
+            "harm_n": 0.04296875,
+            "harm_s": 0.0,
+            "harm_v": 0.01171875,
+            "access_two": 2.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 3.84765625,
+            "V": 0.8823022203061005
+          },
+          "corroborated": {
+            "reads": 8.73046875,
+            "second": 0.16796875,
+            "true_f": 2.484375,
+            "false_f": 0.10546875,
+            "patients": 1.7265625,
+            "harm_n": 0.04296875,
+            "harm_s": 0.0,
+            "harm_v": 0.01171875,
+            "access_two": 2.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 3.8359375,
+            "V": 0.8825876010781671
+          },
+          "symmetric": {
+            "reads": 8.79296875,
+            "second": 0.08203125,
+            "true_f": 2.65234375,
+            "false_f": 0.11328125,
+            "patients": 1.83203125,
+            "harm_n": 0.0390625,
+            "harm_s": 0.0,
+            "harm_v": 0.0078125,
+            "access_two": 2.0,
+            "lost": 0.0078125,
+            "gained": 0.11328125,
+            "primary_b": 4.3671875,
+            "V": 0.8846153846153846
+          }
+        },
+        "mirror": {
+          "screened": {
+            "reads": 8.75390625,
+            "second": 0.31640625,
+            "true_f": 2.53125,
+            "false_f": 0.2265625,
+            "patients": 1.70703125,
+            "harm_n": 0.13671875,
+            "harm_s": 0.0,
+            "harm_v": 0.00390625,
+            "access_two": 2.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 3.80859375,
+            "V": 0.8847358755536351
+          },
+          "corroborated": {
+            "reads": 8.75,
+            "second": 0.3125,
+            "true_f": 2.546875,
+            "false_f": 0.21484375,
+            "patients": 1.71875,
+            "harm_n": 0.1328125,
+            "harm_s": 0.0,
+            "harm_v": 0.00390625,
+            "access_two": 2.0,
+            "lost": 0.0,
+            "gained": 0.01171875,
+            "primary_b": 3.57421875,
+            "V": 0.8846403110823072
+          },
+          "symmetric": {
+            "reads": 8.7578125,
+            "second": 0.2265625,
+            "true_f": 2.5234375,
+            "false_f": 0.21875,
+            "patients": 1.74609375,
+            "harm_n": 0.109375,
+            "harm_s": 0.0,
+            "harm_v": 0.0390625,
+            "access_two": 2.0,
+            "lost": 0.0078125,
+            "gained": 0.046875,
+            "primary_b": 4.05859375,
+            "V": 0.8823148348088966
+          }
+        },
+        "gradual_b": {
+          "screened": {
+            "reads": 8.76953125,
+            "second": 0.25,
+            "true_f": 2.55859375,
+            "false_f": 0.2109375,
+            "patients": 1.7421875,
+            "harm_n": 0.10546875,
+            "harm_s": 0.0,
+            "harm_v": 0.00390625,
+            "access_two": 2.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 3.8125,
+            "V": 0.8844492440604752
+          },
+          "corroborated": {
+            "reads": 8.765625,
+            "second": 0.24609375,
+            "true_f": 2.55859375,
+            "false_f": 0.21484375,
+            "patients": 1.74609375,
+            "harm_n": 0.109375,
+            "harm_s": 0.0,
+            "harm_v": 0.00390625,
+            "access_two": 2.0,
+            "lost": 0.0,
+            "gained": 0.00390625,
+            "primary_b": 3.72265625,
+            "V": 0.8843537414965986
+          },
+          "symmetric": {
+            "reads": 8.78125,
+            "second": 0.17578125,
+            "true_f": 2.546875,
+            "false_f": 0.203125,
+            "patients": 1.7734375,
+            "harm_n": 0.109375,
+            "harm_s": 0.0,
+            "harm_v": 0.01171875,
+            "access_two": 2.0,
+            "lost": 0.01171875,
+            "gained": 0.04296875,
+            "primary_b": 4.19921875,
+            "V": 0.8830636461704423
+          }
+        }
+      },
+      "ltafdb": {
+        "perfect": {
+          "screened": {
+            "reads": 45.0,
+            "second": 0.0,
+            "true_f": 0.0,
+            "false_f": 0.0,
+            "patients": 0.0,
+            "harm_n": 0.0,
+            "harm_s": 0.0,
+            "harm_v": 0.0,
+            "access_two": 16.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 22.0,
+            "V": 0.26537126995142263
+          },
+          "corroborated": {
+            "reads": 45.0,
+            "second": 0.0,
+            "true_f": 0.0,
+            "false_f": 0.0,
+            "patients": 0.0,
+            "harm_n": 0.0,
+            "harm_s": 0.0,
+            "harm_v": 0.0,
+            "access_two": 16.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 22.0,
+            "V": 0.26537126995142263
+          },
+          "symmetric": {
+            "reads": 45.0,
+            "second": 0.0,
+            "true_f": 0.0,
+            "false_f": 0.0,
+            "patients": 0.0,
+            "harm_n": 0.0,
+            "harm_s": 0.0,
+            "harm_v": 0.0,
+            "access_two": 16.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 22.53125,
+            "V": 0.26537126995142263
+          }
+        },
+        "moderate": {
+          "screened": {
+            "reads": 45.0,
+            "second": 0.0,
+            "true_f": 0.0,
+            "false_f": 0.859375,
+            "patients": 0.0,
+            "harm_n": 0.21875,
+            "harm_s": 0.0,
+            "harm_v": 0.03125,
+            "access_two": 16.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 22.0,
+            "V": 0.2653656166930249
+          },
+          "corroborated": {
+            "reads": 45.0,
+            "second": 0.0,
+            "true_f": 0.0,
+            "false_f": 0.859375,
+            "patients": 0.0,
+            "harm_n": 0.21875,
+            "harm_s": 0.0,
+            "harm_v": 0.03125,
+            "access_two": 16.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 22.2109375,
+            "V": 0.2653656166930249
+          },
+          "symmetric": {
+            "reads": 45.0,
+            "second": 0.0,
+            "true_f": 0.0,
+            "false_f": 0.85546875,
+            "patients": 0.0,
+            "harm_n": 0.21875,
+            "harm_s": 0.0,
+            "harm_v": 0.02734375,
+            "access_two": 16.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 22.4453125,
+            "V": 0.265366557149518
+          }
+        },
+        "correlated": {
+          "screened": {
+            "reads": 45.0,
+            "second": 0.0,
+            "true_f": 0.0,
+            "false_f": 0.859375,
+            "patients": 0.0,
+            "harm_n": 0.21875,
+            "harm_s": 0.0,
+            "harm_v": 0.03125,
+            "access_two": 16.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 22.0,
+            "V": 0.2653656166930249
+          },
+          "corroborated": {
+            "reads": 45.0,
+            "second": 0.0,
+            "true_f": 0.0,
+            "false_f": 0.859375,
+            "patients": 0.0,
+            "harm_n": 0.21875,
+            "harm_s": 0.0,
+            "harm_v": 0.03125,
+            "access_two": 16.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 22.2109375,
+            "V": 0.2653656166930249
+          },
+          "symmetric": {
+            "reads": 45.0,
+            "second": 0.0,
+            "true_f": 0.0,
+            "false_f": 0.85546875,
+            "patients": 0.0,
+            "harm_n": 0.21875,
+            "harm_s": 0.0,
+            "harm_v": 0.02734375,
+            "access_two": 16.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 22.4453125,
+            "V": 0.265366557149518
+          }
+        },
+        "abrupt": {
+          "screened": {
+            "reads": 44.9921875,
+            "second": 0.015625,
+            "true_f": 0.0,
+            "false_f": 2.578125,
+            "patients": 0.0,
+            "harm_n": 0.66796875,
+            "harm_s": 0.0,
+            "harm_v": 0.109375,
+            "access_two": 16.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 22.41796875,
+            "V": 0.2653557271642403
+          },
+          "corroborated": {
+            "reads": 45.0,
+            "second": 0.04296875,
+            "true_f": 0.0,
+            "false_f": 1.8984375,
+            "patients": 0.0,
+            "harm_n": 0.48828125,
+            "harm_s": 0.0,
+            "harm_v": 0.1015625,
+            "access_two": 16.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 27.67578125,
+            "V": 0.26535357976845675
+          },
+          "symmetric": {
+            "reads": 45.0,
+            "second": 0.02734375,
+            "true_f": 0.0,
+            "false_f": 2.0078125,
+            "patients": 0.0,
+            "harm_n": 0.44921875,
+            "harm_s": 0.0,
+            "harm_v": 0.109375,
+            "access_two": 16.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 27.8125,
+            "V": 0.26535069171096265
+          }
+        },
+        "gradual": {
+          "screened": {
+            "reads": 45.0,
+            "second": 0.0234375,
+            "true_f": 0.0,
+            "false_f": 1.96484375,
+            "patients": 0.0,
+            "harm_n": 0.46484375,
+            "harm_s": 0.0,
+            "harm_v": 0.109375,
+            "access_two": 16.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 22.0234375,
+            "V": 0.26535313747868544
+          },
+          "corroborated": {
+            "reads": 45.0,
+            "second": 0.02734375,
+            "true_f": 0.0,
+            "false_f": 1.73828125,
+            "patients": 0.0,
+            "harm_n": 0.38671875,
+            "harm_s": 0.0,
+            "harm_v": 0.1015625,
+            "access_two": 16.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 24.72265625,
+            "V": 0.26535329203013
+          },
+          "symmetric": {
+            "reads": 45.0,
+            "second": 0.01953125,
+            "true_f": 0.0,
+            "false_f": 1.77734375,
+            "patients": 0.0,
+            "harm_n": 0.4140625,
+            "harm_s": 0.0,
+            "harm_v": 0.078125,
+            "access_two": 16.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 25.3359375,
+            "V": 0.2653579278494835
+          }
+        },
+        "shared": {
+          "screened": {
+            "reads": 45.0,
+            "second": 0.01171875,
+            "true_f": 0.0,
+            "false_f": 1.75390625,
+            "patients": 0.0,
+            "harm_n": 0.37109375,
+            "harm_s": 0.0,
+            "harm_v": 0.07421875,
+            "access_two": 16.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 21.9921875,
+            "V": 0.265359012200028
+          },
+          "corroborated": {
+            "reads": 45.0,
+            "second": 0.01171875,
+            "true_f": 0.0,
+            "false_f": 1.75,
+            "patients": 0.0,
+            "harm_n": 0.37109375,
+            "harm_s": 0.0,
+            "harm_v": 0.07421875,
+            "access_two": 16.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 22.35546875,
+            "V": 0.265359012200028
+          },
+          "symmetric": {
+            "reads": 45.0,
+            "second": 0.01171875,
+            "true_f": 0.0,
+            "false_f": 1.74609375,
+            "patients": 0.0,
+            "harm_n": 0.37109375,
+            "harm_s": 0.0,
+            "harm_v": 0.0703125,
+            "access_two": 16.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 22.34375,
+            "V": 0.2653599526789679
+          }
+        },
+        "reversal": {
+          "screened": {
+            "reads": 45.0,
+            "second": 0.015625,
+            "true_f": 0.0,
+            "false_f": 0.90625,
+            "patients": 0.0,
+            "harm_n": 0.2421875,
+            "harm_s": 0.0,
+            "harm_v": 0.02734375,
+            "access_two": 16.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 22.0,
+            "V": 0.2653668448942725
+          },
+          "corroborated": {
+            "reads": 45.0,
+            "second": 0.01171875,
+            "true_f": 0.0,
+            "false_f": 0.90625,
+            "patients": 0.0,
+            "harm_n": 0.25,
+            "harm_s": 0.0,
+            "harm_v": 0.02734375,
+            "access_two": 16.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 21.90625,
+            "V": 0.2653668448942725
+          },
+          "symmetric": {
+            "reads": 44.99609375,
+            "second": 0.00390625,
+            "true_f": 0.0,
+            "false_f": 0.80859375,
+            "patients": 0.0,
+            "harm_n": 0.2109375,
+            "harm_s": 0.0,
+            "harm_v": 0.01953125,
+            "access_two": 16.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 21.61328125,
+            "V": 0.265368294186438
+          }
+        },
+        "mirror": {
+          "screened": {
+            "reads": 45.0,
+            "second": 0.0,
+            "true_f": 0.0,
+            "false_f": 2.69140625,
+            "patients": 0.0,
+            "harm_n": 0.546875,
+            "harm_s": 0.0,
+            "harm_v": 0.1484375,
+            "access_two": 16.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 21.33984375,
+            "V": 0.2653409990435935
+          },
+          "corroborated": {
+            "reads": 45.0,
+            "second": 0.0,
+            "true_f": 0.0,
+            "false_f": 2.1328125,
+            "patients": 0.0,
+            "harm_n": 0.4453125,
+            "harm_s": 0.0,
+            "harm_v": 0.11328125,
+            "access_two": 16.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 16.98828125,
+            "V": 0.2653484564253261
+          },
+          "symmetric": {
+            "reads": 45.0,
+            "second": 0.01171875,
+            "true_f": 0.0,
+            "false_f": 1.98828125,
+            "patients": 0.0,
+            "harm_n": 0.48046875,
+            "harm_s": 0.0,
+            "harm_v": 0.08984375,
+            "access_two": 16.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 16.8125,
+            "V": 0.26535553801311634
+          }
+        },
+        "gradual_b": {
+          "screened": {
+            "reads": 45.0,
+            "second": 0.0,
+            "true_f": 0.0,
+            "false_f": 2.01953125,
+            "patients": 0.0,
+            "harm_n": 0.4921875,
+            "harm_s": 0.0,
+            "harm_v": 0.08203125,
+            "access_two": 16.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 21.890625,
+            "V": 0.2653556925445802
+          },
+          "corroborated": {
+            "reads": 45.0,
+            "second": 0.0,
+            "true_f": 0.0,
+            "false_f": 1.83203125,
+            "patients": 0.0,
+            "harm_n": 0.4375,
+            "harm_s": 0.0,
+            "harm_v": 0.07421875,
+            "access_two": 16.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 19.78125,
+            "V": 0.2653569980199909
+          },
+          "symmetric": {
+            "reads": 45.0,
+            "second": 0.0078125,
+            "true_f": 0.0,
+            "false_f": 1.78125,
+            "patients": 0.0,
+            "harm_n": 0.43359375,
+            "harm_s": 0.0,
+            "harm_v": 0.07421875,
+            "access_two": 16.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 19.75390625,
+            "V": 0.26535915607120064
+          }
+        }
+      },
+      "slpdb": {
+        "perfect": {
+          "screened": {
+            "reads": 5.0,
+            "second": 0.0,
+            "true_f": 2.0,
+            "false_f": 0.0,
+            "patients": 1.0,
+            "harm_n": 0.0,
+            "harm_s": 0.0,
+            "harm_v": 0.0,
+            "access_two": 1.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 2.0,
+            "V": 0.8611111111111112
+          },
+          "corroborated": {
+            "reads": 5.0,
+            "second": 0.0,
+            "true_f": 2.0,
+            "false_f": 0.0,
+            "patients": 1.0,
+            "harm_n": 0.0,
+            "harm_s": 0.0,
+            "harm_v": 0.0,
+            "access_two": 1.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 2.0,
+            "V": 0.8611111111111112
+          },
+          "symmetric": {
+            "reads": 5.0,
+            "second": 0.0,
+            "true_f": 2.0,
+            "false_f": 0.0,
+            "patients": 1.0,
+            "harm_n": 0.0,
+            "harm_s": 0.0,
+            "harm_v": 0.0,
+            "access_two": 1.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 2.51953125,
+            "V": 0.8611111111111112
+          }
+        },
+        "moderate": {
+          "screened": {
+            "reads": 4.98828125,
+            "second": 0.00390625,
+            "true_f": 1.68359375,
+            "false_f": 0.0546875,
+            "patients": 0.9140625,
+            "harm_n": 0.04296875,
+            "harm_s": 0.0,
+            "harm_v": 0.0,
+            "access_two": 1.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 2.0,
+            "V": 0.8592929456986628
+          },
+          "corroborated": {
+            "reads": 4.98828125,
+            "second": 0.00390625,
+            "true_f": 1.68359375,
+            "false_f": 0.0546875,
+            "patients": 0.9140625,
+            "harm_n": 0.04296875,
+            "harm_s": 0.0,
+            "harm_v": 0.0,
+            "access_two": 1.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 1.9921875,
+            "V": 0.8592929456986628
+          },
+          "symmetric": {
+            "reads": 4.98828125,
+            "second": 0.00390625,
+            "true_f": 1.68359375,
+            "false_f": 0.0546875,
+            "patients": 0.9140625,
+            "harm_n": 0.04296875,
+            "harm_s": 0.0,
+            "harm_v": 0.0,
+            "access_two": 1.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 2.55078125,
+            "V": 0.8592929456986628
+          }
+        },
+        "correlated": {
+          "screened": {
+            "reads": 4.98828125,
+            "second": 0.00390625,
+            "true_f": 1.68359375,
+            "false_f": 0.05859375,
+            "patients": 0.9140625,
+            "harm_n": 0.04296875,
+            "harm_s": 0.0,
+            "harm_v": 0.0,
+            "access_two": 1.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 2.0,
+            "V": 0.8593162069245553
+          },
+          "corroborated": {
+            "reads": 4.98828125,
+            "second": 0.00390625,
+            "true_f": 1.68359375,
+            "false_f": 0.05859375,
+            "patients": 0.9140625,
+            "harm_n": 0.04296875,
+            "harm_s": 0.0,
+            "harm_v": 0.0,
+            "access_two": 1.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 1.9921875,
+            "V": 0.8593162069245553
+          },
+          "symmetric": {
+            "reads": 4.98828125,
+            "second": 0.00390625,
+            "true_f": 1.68359375,
+            "false_f": 0.05859375,
+            "patients": 0.9140625,
+            "harm_n": 0.04296875,
+            "harm_s": 0.0,
+            "harm_v": 0.0,
+            "access_two": 1.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 2.55078125,
+            "V": 0.8593162069245553
+          }
+        },
+        "abrupt": {
+          "screened": {
+            "reads": 4.9765625,
+            "second": 0.01171875,
+            "true_f": 1.46484375,
+            "false_f": 0.18359375,
+            "patients": 0.89453125,
+            "harm_n": 0.1640625,
+            "harm_s": 0.0,
+            "harm_v": 0.0,
+            "access_two": 1.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 1.98828125,
+            "V": 0.858038706887231
+          },
+          "corroborated": {
+            "reads": 4.9765625,
+            "second": 0.01171875,
+            "true_f": 1.46484375,
+            "false_f": 0.18359375,
+            "patients": 0.89453125,
+            "harm_n": 0.1640625,
+            "harm_s": 0.0,
+            "harm_v": 0.0,
+            "access_two": 1.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 2.08984375,
+            "V": 0.858038706887231
+          },
+          "symmetric": {
+            "reads": 4.953125,
+            "second": 0.01171875,
+            "true_f": 1.3984375,
+            "false_f": 0.16796875,
+            "patients": 0.82421875,
+            "harm_n": 0.125,
+            "harm_s": 0.0,
+            "harm_v": 0.0,
+            "access_two": 1.0,
+            "lost": 0.08984375,
+            "gained": 0.01953125,
+            "primary_b": 2.57421875,
+            "V": 0.8577836625503283
+          }
+        },
+        "gradual": {
+          "screened": {
+            "reads": 4.98828125,
+            "second": 0.00390625,
+            "true_f": 1.49609375,
+            "false_f": 0.14453125,
+            "patients": 0.90625,
+            "harm_n": 0.1328125,
+            "harm_s": 0.0,
+            "harm_v": 0.0,
+            "access_two": 1.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 2.0,
+            "V": 0.8581778859151122
+          },
+          "corroborated": {
+            "reads": 4.98828125,
+            "second": 0.00390625,
+            "true_f": 1.49609375,
+            "false_f": 0.14453125,
+            "patients": 0.90625,
+            "harm_n": 0.1328125,
+            "harm_s": 0.0,
+            "harm_v": 0.0,
+            "access_two": 1.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 2.0625,
+            "V": 0.8581778859151122
+          },
+          "symmetric": {
+            "reads": 4.97265625,
+            "second": 0.0078125,
+            "true_f": 1.46875,
+            "false_f": 0.1171875,
+            "patients": 0.8515625,
+            "harm_n": 0.08984375,
+            "harm_s": 0.0,
+            "harm_v": 0.0,
+            "access_two": 1.0,
+            "lost": 0.0625,
+            "gained": 0.0078125,
+            "primary_b": 2.56640625,
+            "V": 0.8581082907577109
+          }
+        },
+        "shared": {
+          "screened": {
+            "reads": 4.953125,
+            "second": 0.015625,
+            "true_f": 1.39453125,
+            "false_f": 0.14453125,
+            "patients": 0.8046875,
+            "harm_n": 0.109375,
+            "harm_s": 0.0,
+            "harm_v": 0.0,
+            "access_two": 1.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 1.98828125,
+            "V": 0.8577141313158606
+          },
+          "corroborated": {
+            "reads": 4.953125,
+            "second": 0.015625,
+            "true_f": 1.39453125,
+            "false_f": 0.14453125,
+            "patients": 0.8046875,
+            "harm_n": 0.109375,
+            "harm_s": 0.0,
+            "harm_v": 0.0,
+            "access_two": 1.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 1.9921875,
+            "V": 0.8577141313158606
+          },
+          "symmetric": {
+            "reads": 4.953125,
+            "second": 0.015625,
+            "true_f": 1.39453125,
+            "false_f": 0.14453125,
+            "patients": 0.8046875,
+            "harm_n": 0.109375,
+            "harm_s": 0.0,
+            "harm_v": 0.0,
+            "access_two": 1.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 2.515625,
+            "V": 0.8577141313158606
+          }
+        },
+        "reversal": {
+          "screened": {
+            "reads": 4.9921875,
+            "second": 0.0,
+            "true_f": 1.734375,
+            "false_f": 0.0546875,
+            "patients": 0.96484375,
+            "harm_n": 0.046875,
+            "harm_s": 0.0,
+            "harm_v": 0.0,
+            "access_two": 1.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 2.0,
+            "V": 0.8595721635526672
+          },
+          "corroborated": {
+            "reads": 4.9921875,
+            "second": 0.0,
+            "true_f": 1.578125,
+            "false_f": 0.0546875,
+            "patients": 0.80859375,
+            "harm_n": 0.046875,
+            "harm_s": 0.0,
+            "harm_v": 0.0,
+            "access_two": 1.0,
+            "lost": 0.15625,
+            "gained": 0.0,
+            "primary_b": 2.015625,
+            "V": 0.8586421422775223
+          },
+          "symmetric": {
+            "reads": 4.98046875,
+            "second": 0.0,
+            "true_f": 1.66015625,
+            "false_f": 0.06640625,
+            "patients": 0.86328125,
+            "harm_n": 0.046875,
+            "harm_s": 0.0,
+            "harm_v": 0.0,
+            "access_two": 1.0,
+            "lost": 0.1015625,
+            "gained": 0.0,
+            "primary_b": 2.5390625,
+            "V": 0.8591999133871056
+          }
+        },
+        "mirror": {
+          "screened": {
+            "reads": 4.91796875,
+            "second": 0.0390625,
+            "true_f": 1.39453125,
+            "false_f": 0.125,
+            "patients": 0.76171875,
+            "harm_n": 0.0546875,
+            "harm_s": 0.0,
+            "harm_v": 0.0,
+            "access_two": 1.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 1.984375,
+            "V": 0.8579227588443555
+          },
+          "corroborated": {
+            "reads": 4.90625,
+            "second": 0.02734375,
+            "true_f": 1.40625,
+            "false_f": 0.1328125,
+            "patients": 0.76171875,
+            "harm_n": 0.0546875,
+            "harm_s": 0.0,
+            "harm_v": 0.0,
+            "access_two": 1.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 1.90234375,
+            "V": 0.858038706887231
+          },
+          "symmetric": {
+            "reads": 4.9296875,
+            "second": 0.02734375,
+            "true_f": 1.4765625,
+            "false_f": 0.16015625,
+            "patients": 0.828125,
+            "harm_n": 0.10546875,
+            "harm_s": 0.0,
+            "harm_v": 0.0,
+            "access_two": 1.0,
+            "lost": 0.01953125,
+            "gained": 0.0859375,
+            "primary_b": 2.44921875,
+            "V": 0.8583171101016656
+          }
+        },
+        "gradual_b": {
+          "screened": {
+            "reads": 4.9609375,
+            "second": 0.015625,
+            "true_f": 1.47265625,
+            "false_f": 0.08984375,
+            "patients": 0.796875,
+            "harm_n": 0.05078125,
+            "harm_s": 0.0,
+            "harm_v": 0.0,
+            "access_two": 1.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 1.99609375,
+            "V": 0.8582010868095921
+          },
+          "corroborated": {
+            "reads": 4.95703125,
+            "second": 0.01171875,
+            "true_f": 1.4765625,
+            "false_f": 0.08984375,
+            "patients": 0.796875,
+            "harm_n": 0.05078125,
+            "harm_s": 0.0,
+            "harm_v": 0.0,
+            "access_two": 1.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 1.95703125,
+            "V": 0.8582242889585812
+          },
+          "symmetric": {
+            "reads": 4.97265625,
+            "second": 0.0078125,
+            "true_f": 1.5078125,
+            "false_f": 0.12109375,
+            "patients": 0.8515625,
+            "harm_n": 0.09765625,
+            "harm_s": 0.0,
+            "harm_v": 0.0,
+            "access_two": 1.0,
+            "lost": 0.0078125,
+            "gained": 0.0625,
+            "primary_b": 2.51953125,
+            "V": 0.8583171101016656
+          }
+        }
+      },
+      "edb": {
+        "perfect": {
+          "screened": {
+            "reads": 47.0,
+            "second": 0.0,
+            "true_f": 15.0,
+            "false_f": 0.0,
+            "patients": 8.0,
+            "harm_n": 0.0,
+            "harm_s": 0.0,
+            "harm_v": 0.0,
+            "access_two": 14.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 23.0,
+            "V": 0.8342608931722546
+          },
+          "corroborated": {
+            "reads": 47.0,
+            "second": 0.0,
+            "true_f": 15.0,
+            "false_f": 0.0,
+            "patients": 8.0,
+            "harm_n": 0.0,
+            "harm_s": 0.0,
+            "harm_v": 0.0,
+            "access_two": 14.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 37.0,
+            "V": 0.8342608931722546
+          },
+          "symmetric": {
+            "reads": 47.0,
+            "second": 0.0,
+            "true_f": 15.0,
+            "false_f": 0.0,
+            "patients": 8.0,
+            "harm_n": 0.0,
+            "harm_s": 0.0,
+            "harm_v": 0.0,
+            "access_two": 14.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 22.76171875,
+            "V": 0.8342608931722546
+          }
+        },
+        "moderate": {
+          "screened": {
+            "reads": 47.0,
+            "second": 0.0,
+            "true_f": 13.23828125,
+            "false_f": 0.59765625,
+            "patients": 7.1640625,
+            "harm_n": 0.1953125,
+            "harm_s": 0.0,
+            "harm_v": 0.046875,
+            "access_two": 14.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 23.12109375,
+            "V": 0.8342561298539609
+          },
+          "corroborated": {
+            "reads": 47.0,
+            "second": 0.0,
+            "true_f": 13.23828125,
+            "false_f": 0.58984375,
+            "patients": 7.1640625,
+            "harm_n": 0.1953125,
+            "harm_s": 0.0,
+            "harm_v": 0.0390625,
+            "access_two": 14.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 26.39453125,
+            "V": 0.8342573661036218
+          },
+          "symmetric": {
+            "reads": 47.0,
+            "second": 0.0,
+            "true_f": 13.23828125,
+            "false_f": 0.58984375,
+            "patients": 7.1640625,
+            "harm_n": 0.1953125,
+            "harm_s": 0.0,
+            "harm_v": 0.0390625,
+            "access_two": 14.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 22.703125,
+            "V": 0.8342573661036218
+          }
+        },
+        "correlated": {
+          "screened": {
+            "reads": 47.0,
+            "second": 0.0,
+            "true_f": 13.23828125,
+            "false_f": 0.59765625,
+            "patients": 7.1640625,
+            "harm_n": 0.1953125,
+            "harm_s": 0.0,
+            "harm_v": 0.046875,
+            "access_two": 14.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 23.12109375,
+            "V": 0.8342561298539609
+          },
+          "corroborated": {
+            "reads": 47.0,
+            "second": 0.0,
+            "true_f": 13.23828125,
+            "false_f": 0.58984375,
+            "patients": 7.1640625,
+            "harm_n": 0.1953125,
+            "harm_s": 0.0,
+            "harm_v": 0.0390625,
+            "access_two": 14.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 26.39453125,
+            "V": 0.8342573661036218
+          },
+          "symmetric": {
+            "reads": 47.0,
+            "second": 0.0,
+            "true_f": 13.23828125,
+            "false_f": 0.58984375,
+            "patients": 7.1640625,
+            "harm_n": 0.1953125,
+            "harm_s": 0.0,
+            "harm_v": 0.0390625,
+            "access_two": 14.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 22.703125,
+            "V": 0.8342573661036218
+          }
+        },
+        "abrupt": {
+          "screened": {
+            "reads": 47.0,
+            "second": 0.0,
+            "true_f": 12.1015625,
+            "false_f": 1.90625,
+            "patients": 6.73046875,
+            "harm_n": 0.76953125,
+            "harm_s": 0.0,
+            "harm_v": 0.20703125,
+            "access_two": 14.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 24.25390625,
+            "V": 0.8341856685728223
+          },
+          "corroborated": {
+            "reads": 47.0,
+            "second": 0.0,
+            "true_f": 12.56640625,
+            "false_f": 1.328125,
+            "patients": 6.9296875,
+            "harm_n": 0.51953125,
+            "harm_s": 0.0,
+            "harm_v": 0.12890625,
+            "access_two": 14.0,
+            "lost": 0.06640625,
+            "gained": 0.265625,
+            "primary_b": 30.42578125,
+            "V": 0.8342152816366698
+          },
+          "symmetric": {
+            "reads": 47.0,
+            "second": 0.0,
+            "true_f": 12.4375,
+            "false_f": 1.61328125,
+            "patients": 6.8125,
+            "harm_n": 0.61328125,
+            "harm_s": 0.0,
+            "harm_v": 0.125,
+            "access_two": 14.0,
+            "lost": 0.19140625,
+            "gained": 0.2734375,
+            "primary_b": 27.57421875,
+            "V": 0.8342013032804704
+          }
+        },
+        "gradual": {
+          "screened": {
+            "reads": 47.0,
+            "second": 0.0,
+            "true_f": 12.5859375,
+            "false_f": 1.35546875,
+            "patients": 6.8984375,
+            "harm_n": 0.5078125,
+            "harm_s": 0.0,
+            "harm_v": 0.1171875,
+            "access_two": 14.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 23.5390625,
+            "V": 0.8342175783598749
+          },
+          "corroborated": {
+            "reads": 47.0,
+            "second": 0.0,
+            "true_f": 12.7890625,
+            "false_f": 1.109375,
+            "patients": 6.953125,
+            "harm_n": 0.40625,
+            "harm_s": 0.0,
+            "harm_v": 0.09765625,
+            "access_two": 14.0,
+            "lost": 0.0625,
+            "gained": 0.1171875,
+            "primary_b": 28.11328125,
+            "V": 0.834221995991474
+          },
+          "symmetric": {
+            "reads": 47.0,
+            "second": 0.0,
+            "true_f": 12.53515625,
+            "false_f": 1.28125,
+            "patients": 6.90625,
+            "harm_n": 0.4609375,
+            "harm_s": 0.0,
+            "harm_v": 0.109375,
+            "access_two": 14.0,
+            "lost": 0.140625,
+            "gained": 0.1484375,
+            "primary_b": 24.9375,
+            "V": 0.834203775793817
+          }
+        },
+        "shared": {
+          "screened": {
+            "reads": 47.0,
+            "second": 0.0,
+            "true_f": 12.203125,
+            "false_f": 1.2421875,
+            "patients": 6.65234375,
+            "harm_n": 0.47265625,
+            "harm_s": 0.0,
+            "harm_v": 0.10546875,
+            "access_two": 14.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 23.3046875,
+            "V": 0.8342017400654606
+          },
+          "corroborated": {
+            "reads": 47.0,
+            "second": 0.0,
+            "true_f": 12.203125,
+            "false_f": 1.234375,
+            "patients": 6.65234375,
+            "harm_n": 0.47265625,
+            "harm_s": 0.0,
+            "harm_v": 0.09765625,
+            "access_two": 14.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 26.35546875,
+            "V": 0.8342029763157713
+          },
+          "symmetric": {
+            "reads": 47.0,
+            "second": 0.0,
+            "true_f": 12.203125,
+            "false_f": 1.234375,
+            "patients": 6.65234375,
+            "harm_n": 0.47265625,
+            "harm_s": 0.0,
+            "harm_v": 0.09765625,
+            "access_two": 14.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 22.859375,
+            "V": 0.8342029763157713
+          }
+        },
+        "reversal": {
+          "screened": {
+            "reads": 47.0,
+            "second": 0.0,
+            "true_f": 13.5625,
+            "false_f": 0.62890625,
+            "patients": 7.21875,
+            "harm_n": 0.17578125,
+            "harm_s": 0.0,
+            "harm_v": 0.046875,
+            "access_two": 14.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 23.12109375,
+            "V": 0.8342424170119807
+          },
+          "corroborated": {
+            "reads": 47.0,
+            "second": 0.0,
+            "true_f": 13.65234375,
+            "false_f": 0.59375,
+            "patients": 7.28515625,
+            "harm_n": 0.15234375,
+            "harm_s": 0.0,
+            "harm_v": 0.0390625,
+            "access_two": 14.0,
+            "lost": 0.015625,
+            "gained": 0.08203125,
+            "primary_b": 26.26171875,
+            "V": 0.8342476343587715
+          },
+          "symmetric": {
+            "reads": 47.0,
+            "second": 0.0,
+            "true_f": 13.27734375,
+            "false_f": 0.6171875,
+            "patients": 7.2109375,
+            "harm_n": 0.17578125,
+            "harm_s": 0.0,
+            "harm_v": 0.0625,
+            "access_two": 14.0,
+            "lost": 0.22265625,
+            "gained": 0.21484375,
+            "primary_b": 22.8359375,
+            "V": 0.8342585232981904
+          }
+        },
+        "mirror": {
+          "screened": {
+            "reads": 47.0,
+            "second": 0.0,
+            "true_f": 12.31640625,
+            "false_f": 1.984375,
+            "patients": 6.58984375,
+            "harm_n": 0.7578125,
+            "harm_s": 0.0,
+            "harm_v": 0.12109375,
+            "access_two": 14.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 22.6640625,
+            "V": 0.834175383641443
+          },
+          "corroborated": {
+            "reads": 47.0,
+            "second": 0.0,
+            "true_f": 12.4375,
+            "false_f": 1.8125,
+            "patients": 6.6875,
+            "harm_n": 0.703125,
+            "harm_s": 0.0,
+            "harm_v": 0.125,
+            "access_two": 14.0,
+            "lost": 0.1171875,
+            "gained": 0.21484375,
+            "primary_b": 20.94921875,
+            "V": 0.8341942263786395
+          },
+          "symmetric": {
+            "reads": 47.0,
+            "second": 0.0,
+            "true_f": 12.58984375,
+            "false_f": 1.484375,
+            "patients": 6.8359375,
+            "harm_n": 0.59375,
+            "harm_s": 0.0,
+            "harm_v": 0.109375,
+            "access_two": 14.0,
+            "lost": 0.12109375,
+            "gained": 0.3671875,
+            "primary_b": 17.99609375,
+            "V": 0.8342121797777831
+          }
+        },
+        "gradual_b": {
+          "screened": {
+            "reads": 47.0,
+            "second": 0.0,
+            "true_f": 12.57421875,
+            "false_f": 1.265625,
+            "patients": 6.828125,
+            "harm_n": 0.41796875,
+            "harm_s": 0.0,
+            "harm_v": 0.09765625,
+            "access_two": 14.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 23.0390625,
+            "V": 0.8342082840450029
+          },
+          "corroborated": {
+            "reads": 47.0,
+            "second": 0.0,
+            "true_f": 12.4765625,
+            "false_f": 1.375,
+            "patients": 6.86328125,
+            "harm_n": 0.48046875,
+            "harm_s": 0.0,
+            "harm_v": 0.11328125,
+            "access_two": 14.0,
+            "lost": 0.07421875,
+            "gained": 0.109375,
+            "primary_b": 23.87890625,
+            "V": 0.8342040422881944
+          },
+          "symmetric": {
+            "reads": 47.0,
+            "second": 0.0,
+            "true_f": 12.66015625,
+            "false_f": 1.16796875,
+            "patients": 6.92578125,
+            "harm_n": 0.40234375,
+            "harm_s": 0.0,
+            "harm_v": 0.0859375,
+            "access_two": 14.0,
+            "lost": 0.12109375,
+            "gained": 0.21875,
+            "primary_b": 20.58984375,
+            "V": 0.8342203117618271
+          }
+        }
+      },
+      "leipzig": {
+        "perfect": {
+          "screened": {
+            "reads": 47.0,
+            "second": 0.0,
+            "true_f": 15.0,
+            "false_f": 0.0,
+            "patients": 7.0,
+            "harm_n": 0.0,
+            "harm_s": 0.0,
+            "harm_v": 0.0,
+            "access_two": 10.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 33.0,
+            "V": 0.7599604873230161
+          },
+          "corroborated": {
+            "reads": 47.0,
+            "second": 0.0,
+            "true_f": 15.0,
+            "false_f": 0.0,
+            "patients": 7.0,
+            "harm_n": 0.0,
+            "harm_s": 0.0,
+            "harm_v": 0.0,
+            "access_two": 10.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 30.0,
+            "V": 0.7599604873230161
+          },
+          "symmetric": {
+            "reads": 47.0,
+            "second": 0.0,
+            "true_f": 15.0,
+            "false_f": 0.0,
+            "patients": 7.0,
+            "harm_n": 0.0,
+            "harm_s": 0.0,
+            "harm_v": 0.0,
+            "access_two": 10.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 23.65625,
+            "V": 0.7599604873230161
+          }
+        },
+        "moderate": {
+          "screened": {
+            "reads": 46.96484375,
+            "second": 0.015625,
+            "true_f": 13.0625,
+            "false_f": 0.42578125,
+            "patients": 6.37109375,
+            "harm_n": 0.0703125,
+            "harm_s": 0.0,
+            "harm_v": 0.0546875,
+            "access_two": 10.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 27.54296875,
+            "V": 0.7596518680143131
+          },
+          "corroborated": {
+            "reads": 46.96484375,
+            "second": 0.015625,
+            "true_f": 13.0625,
+            "false_f": 0.421875,
+            "patients": 6.37109375,
+            "harm_n": 0.0703125,
+            "harm_s": 0.0,
+            "harm_v": 0.05078125,
+            "access_two": 10.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 25.65625,
+            "V": 0.7596534628004814
+          },
+          "symmetric": {
+            "reads": 46.96484375,
+            "second": 0.015625,
+            "true_f": 13.0625,
+            "false_f": 0.421875,
+            "patients": 6.37109375,
+            "harm_n": 0.0703125,
+            "harm_s": 0.0,
+            "harm_v": 0.05078125,
+            "access_two": 10.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 23.72265625,
+            "V": 0.7596534628004814
+          }
+        },
+        "correlated": {
+          "screened": {
+            "reads": 46.96484375,
+            "second": 0.015625,
+            "true_f": 13.05859375,
+            "false_f": 0.42578125,
+            "patients": 6.37109375,
+            "harm_n": 0.0703125,
+            "harm_s": 0.0,
+            "harm_v": 0.0546875,
+            "access_two": 10.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 27.54296875,
+            "V": 0.7596518680143131
+          },
+          "corroborated": {
+            "reads": 46.96484375,
+            "second": 0.015625,
+            "true_f": 13.05859375,
+            "false_f": 0.421875,
+            "patients": 6.37109375,
+            "harm_n": 0.0703125,
+            "harm_s": 0.0,
+            "harm_v": 0.05078125,
+            "access_two": 10.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 25.65625,
+            "V": 0.7596534628004814
+          },
+          "symmetric": {
+            "reads": 46.96484375,
+            "second": 0.015625,
+            "true_f": 13.05859375,
+            "false_f": 0.421875,
+            "patients": 6.37109375,
+            "harm_n": 0.0703125,
+            "harm_s": 0.0,
+            "harm_v": 0.05078125,
+            "access_two": 10.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 23.72265625,
+            "V": 0.7596534628004814
+          }
+        },
+        "abrupt": {
+          "screened": {
+            "reads": 46.95703125,
+            "second": 0.046875,
+            "true_f": 11.8828125,
+            "false_f": 1.09765625,
+            "patients": 6.04296875,
+            "harm_n": 0.17578125,
+            "harm_s": 0.0,
+            "harm_v": 0.1640625,
+            "access_two": 10.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 25.9765625,
+            "V": 0.7594236358657995
+          },
+          "corroborated": {
+            "reads": 46.96484375,
+            "second": 0.02734375,
+            "true_f": 12.12890625,
+            "false_f": 1.04296875,
+            "patients": 6.1015625,
+            "harm_n": 0.1640625,
+            "harm_s": 0.0,
+            "harm_v": 0.2109375,
+            "access_two": 10.0,
+            "lost": 0.1171875,
+            "gained": 0.17578125,
+            "primary_b": 25.3984375,
+            "V": 0.7594396442561222
+          },
+          "symmetric": {
+            "reads": 46.94140625,
+            "second": 0.03515625,
+            "true_f": 11.9140625,
+            "false_f": 1.39453125,
+            "patients": 6.09765625,
+            "harm_n": 0.28515625,
+            "harm_s": 0.0,
+            "harm_v": 0.23828125,
+            "access_two": 10.0,
+            "lost": 0.1796875,
+            "gained": 0.234375,
+            "primary_b": 24.0234375,
+            "V": 0.7593962634771799
+          }
+        },
+        "gradual": {
+          "screened": {
+            "reads": 46.95703125,
+            "second": 0.03125,
+            "true_f": 12.3984375,
+            "false_f": 0.80859375,
+            "patients": 6.23046875,
+            "harm_n": 0.16015625,
+            "harm_s": 0.0,
+            "harm_v": 0.14453125,
+            "access_two": 10.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 26.59375,
+            "V": 0.7595185047574846
+          },
+          "corroborated": {
+            "reads": 46.95703125,
+            "second": 0.0234375,
+            "true_f": 12.4140625,
+            "false_f": 0.78515625,
+            "patients": 6.2109375,
+            "harm_n": 0.15234375,
+            "harm_s": 0.0,
+            "harm_v": 0.1640625,
+            "access_two": 10.0,
+            "lost": 0.09375,
+            "gained": 0.07421875,
+            "primary_b": 24.97265625,
+            "V": 0.7595154130084583
+          },
+          "symmetric": {
+            "reads": 46.94921875,
+            "second": 0.03125,
+            "true_f": 12.28125,
+            "false_f": 0.95703125,
+            "patients": 6.19921875,
+            "harm_n": 0.2421875,
+            "harm_s": 0.0,
+            "harm_v": 0.171875,
+            "access_two": 10.0,
+            "lost": 0.12890625,
+            "gained": 0.09765625,
+            "primary_b": 23.4296875,
+            "V": 0.7594829304038723
+          }
+        },
+        "shared": {
+          "screened": {
+            "reads": 46.9140625,
+            "second": 0.0703125,
+            "true_f": 11.4609375,
+            "false_f": 0.90625,
+            "patients": 5.90234375,
+            "harm_n": 0.16015625,
+            "harm_s": 0.0,
+            "harm_v": 0.15234375,
+            "access_two": 10.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 26.08984375,
+            "V": 0.7593923010575216
+          },
+          "corroborated": {
+            "reads": 46.8984375,
+            "second": 0.0546875,
+            "true_f": 11.45703125,
+            "false_f": 0.890625,
+            "patients": 5.90234375,
+            "harm_n": 0.16015625,
+            "harm_s": 0.0,
+            "harm_v": 0.13671875,
+            "access_two": 10.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 24.62890625,
+            "V": 0.7593986798722291
+          },
+          "symmetric": {
+            "reads": 46.90234375,
+            "second": 0.05859375,
+            "true_f": 11.45703125,
+            "false_f": 0.8984375,
+            "patients": 5.90234375,
+            "harm_n": 0.16015625,
+            "harm_s": 0.0,
+            "harm_v": 0.14453125,
+            "access_two": 10.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 23.92578125,
+            "V": 0.7593954904730749
+          }
+        },
+        "reversal": {
+          "screened": {
+            "reads": 47.0,
+            "second": 0.046875,
+            "true_f": 12.91796875,
+            "false_f": 0.40625,
+            "patients": 6.28125,
+            "harm_n": 0.0625,
+            "harm_s": 0.0,
+            "harm_v": 0.04296875,
+            "access_two": 10.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 26.19921875,
+            "V": 0.7596595825656284
+          },
+          "corroborated": {
+            "reads": 47.0,
+            "second": 0.04296875,
+            "true_f": 13.09765625,
+            "false_f": 0.41015625,
+            "patients": 6.37109375,
+            "harm_n": 0.06640625,
+            "harm_s": 0.0,
+            "harm_v": 0.046875,
+            "access_two": 10.0,
+            "lost": 0.046875,
+            "gained": 0.13671875,
+            "primary_b": 23.23046875,
+            "V": 0.7596853374341989
+          },
+          "symmetric": {
+            "reads": 46.97265625,
+            "second": 0.04296875,
+            "true_f": 13.0546875,
+            "false_f": 0.390625,
+            "patients": 6.34765625,
+            "harm_n": 0.0625,
+            "harm_s": 0.0,
+            "harm_v": 0.0390625,
+            "access_two": 10.0,
+            "lost": 0.10546875,
+            "gained": 0.171875,
+            "primary_b": 23.51171875,
+            "V": 0.7596494566475177
+          }
+        },
+        "mirror": {
+          "screened": {
+            "reads": 46.9296875,
+            "second": 0.0390625,
+            "true_f": 11.765625,
+            "false_f": 1.6640625,
+            "patients": 5.99609375,
+            "harm_n": 0.32421875,
+            "harm_s": 0.0,
+            "harm_v": 0.3359375,
+            "access_two": 10.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 26.19140625,
+            "V": 0.7593554151427304
+          },
+          "corroborated": {
+            "reads": 46.9140625,
+            "second": 0.03125,
+            "true_f": 11.78125,
+            "false_f": 1.4453125,
+            "patients": 6.0703125,
+            "harm_n": 0.28515625,
+            "harm_s": 0.0,
+            "harm_v": 0.2421875,
+            "access_two": 10.0,
+            "lost": 0.18359375,
+            "gained": 0.2578125,
+            "primary_b": 23.203125,
+            "V": 0.7593790493428495
+          },
+          "symmetric": {
+            "reads": 46.953125,
+            "second": 0.04296875,
+            "true_f": 11.8046875,
+            "false_f": 1.25,
+            "patients": 6.0390625,
+            "harm_n": 0.25390625,
+            "harm_s": 0.0,
+            "harm_v": 0.2265625,
+            "access_two": 10.0,
+            "lost": 0.17578125,
+            "gained": 0.21875,
+            "primary_b": 23.1640625,
+            "V": 0.7593981192834508
+          }
+        },
+        "gradual_b": {
+          "screened": {
+            "reads": 46.95703125,
+            "second": 0.03125,
+            "true_f": 12.06640625,
+            "false_f": 1.20703125,
+            "patients": 6.15625,
+            "harm_n": 0.2890625,
+            "harm_s": 0.0,
+            "harm_v": 0.31640625,
+            "access_two": 10.0,
+            "lost": 0.0,
+            "gained": 0.0,
+            "primary_b": 27.32421875,
+            "V": 0.7594122033375331
+          },
+          "corroborated": {
+            "reads": 46.95703125,
+            "second": 0.0234375,
+            "true_f": 12.1171875,
+            "false_f": 1.03515625,
+            "patients": 6.19921875,
+            "harm_n": 0.25390625,
+            "harm_s": 0.0,
+            "harm_v": 0.203125,
+            "access_two": 10.0,
+            "lost": 0.08984375,
+            "gained": 0.1328125,
+            "primary_b": 24.69140625,
+            "V": 0.759455526244067
+          },
+          "symmetric": {
+            "reads": 46.953125,
+            "second": 0.0390625,
+            "true_f": 12.13671875,
+            "false_f": 1.0078125,
+            "patients": 6.1953125,
+            "harm_n": 0.23046875,
+            "harm_s": 0.0,
+            "harm_v": 0.23828125,
+            "access_two": 10.0,
+            "lost": 0.0859375,
+            "gained": 0.125,
+            "primary_b": 24.11328125,
+            "V": 0.7594509361263921
+          }
+        }
+      }
+    },
+    "all": {
+      "perfect": {
+        "screened": {
+          "reads": 492.0,
+          "second": 0.0,
+          "true_f": 84.0,
+          "false_f": 0.0,
+          "patients": 30.0,
+          "harm_n": 0.0,
+          "harm_s": 0.0,
+          "harm_v": 0.0,
+          "access_two": 149.0,
+          "lost": 0.0,
+          "gained": 0.0,
+          "primary_b": 253.0,
+          "V": 0.8671972102283773,
+          "pooled": {
+            "N": {
+              "precision": 0.9855380971802449,
+              "recall": 0.9872288724810808,
+              "f1": 0.9863827602845908
+            },
+            "S": {
+              "precision": 0.5434365781710915,
+              "recall": 0.4362936648904677,
+              "f1": 0.48400656814449916
+            },
+            "V": {
+              "precision": 0.8506957285502958,
+              "recall": 0.8843515348110771,
+              "f1": 0.8671972102283773
+            },
+            "F": {
+              "precision": 0.6264118158123371,
+              "recall": 0.18756503642039543,
+              "f1": 0.2886886886886887
+            }
+          },
+          "mean_abs_imbalance": 0.028455284552845628
+        },
+        "corroborated": {
+          "reads": 492.0,
+          "second": 0.0,
+          "true_f": 84.0,
+          "false_f": 0.0,
+          "patients": 30.0,
+          "harm_n": 0.0,
+          "harm_s": 0.0,
+          "harm_v": 0.0,
+          "access_two": 149.0,
+          "lost": 0.0,
+          "gained": 0.0,
+          "primary_b": 258.0,
+          "V": 0.8671972102283773,
+          "pooled": {
+            "N": {
+              "precision": 0.9855380971802449,
+              "recall": 0.9872288724810808,
+              "f1": 0.9863827602845908
+            },
+            "S": {
+              "precision": 0.5434365781710915,
+              "recall": 0.4362936648904677,
+              "f1": 0.48400656814449916
+            },
+            "V": {
+              "precision": 0.8506957285502958,
+              "recall": 0.8843515348110771,
+              "f1": 0.8671972102283773
+            },
+            "F": {
+              "precision": 0.6264118158123371,
+              "recall": 0.18756503642039543,
+              "f1": 0.2886886886886887
+            }
+          },
+          "mean_abs_imbalance": 0.04878048780487809,
+          "vs_screened": {
+            "true_f": {
+              "mean": 0.0,
+              "mcse": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            },
+            "false_f": {
+              "mean": 0.0,
+              "mcse": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            },
+            "patients": {
+              "mean": 0.0,
+              "mcse": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            },
+            "harm_v": {
+              "mean": 0.0,
+              "mcse": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "symmetric": {
+          "reads": 492.0,
+          "second": 0.0,
+          "true_f": 84.0,
+          "false_f": 0.0,
+          "patients": 30.0,
+          "harm_n": 0.0,
+          "harm_s": 0.0,
+          "harm_v": 0.0,
+          "access_two": 149.0,
+          "lost": 0.0,
+          "gained": 0.0,
+          "primary_b": 242.44140625,
+          "V": 0.8671972102283773,
+          "pooled": {
+            "N": {
+              "precision": 0.9855380971802449,
+              "recall": 0.9872288724810808,
+              "f1": 0.9863827602845908
+            },
+            "S": {
+              "precision": 0.5434365781710915,
+              "recall": 0.4362936648904677,
+              "f1": 0.48400656814449916
+            },
+            "V": {
+              "precision": 0.8506957285502958,
+              "recall": 0.8843515348110771,
+              "f1": 0.8671972102283773
+            },
+            "F": {
+              "precision": 0.6264118158123371,
+              "recall": 0.18756503642039543,
+              "f1": 0.2886886886886887
+            }
+          },
+          "mean_abs_imbalance": 0.10678671239837398,
+          "vs_screened": {
+            "true_f": {
+              "mean": 0.0,
+              "mcse": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            },
+            "false_f": {
+              "mean": 0.0,
+              "mcse": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            },
+            "patients": {
+              "mean": 0.0,
+              "mcse": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            },
+            "harm_v": {
+              "mean": 0.0,
+              "mcse": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        }
+      },
+      "moderate": {
+        "screened": {
+          "reads": 495.78515625,
+          "second": 1.6328125,
+          "true_f": 71.765625,
+          "false_f": 7.421875,
+          "patients": 27.08984375,
+          "harm_n": 3.109375,
+          "harm_s": 0.0,
+          "harm_v": 0.99609375,
+          "access_two": 149.0,
+          "lost": 0.0,
+          "gained": 0.0,
+          "primary_b": 247.8359375,
+          "V": 0.8671707892560858,
+          "pooled": {
+            "N": {
+              "precision": 0.9855369608706205,
+              "recall": 0.9872263164676521,
+              "f1": 0.9863809153379678
+            },
+            "S": {
+              "precision": 0.5434365781710915,
+              "recall": 0.4362936648904677,
+              "f1": 0.48400656814449916
+            },
+            "V": {
+              "precision": 0.8506559526440707,
+              "recall": 0.8843395675647264,
+              "f1": 0.8671707892560858
+            },
+            "F": {
+              "precision": 0.6183679589944926,
+              "recall": 0.18438231659729448,
+              "f1": 0.2840637250604311
+            }
+          },
+          "mean_abs_imbalance": 0.033470485049076855
+        },
+        "corroborated": {
+          "reads": 495.7734375,
+          "second": 1.62109375,
+          "true_f": 71.734375,
+          "false_f": 7.3359375,
+          "patients": 27.08984375,
+          "harm_n": 3.10546875,
+          "harm_s": 0.0,
+          "harm_v": 0.91796875,
+          "access_two": 149.0,
+          "lost": 0.0,
+          "gained": 0.0,
+          "primary_b": 263.16796875,
+          "V": 0.8671712706689075,
+          "pooled": {
+            "N": {
+              "precision": 0.9855369545985531,
+              "recall": 0.9872263196787243,
+              "f1": 0.9863809137993482
+            },
+            "S": {
+              "precision": 0.5434365781710915,
+              "recall": 0.4362936648904677,
+              "f1": 0.48400656814449916
+            },
+            "V": {
+              "precision": 0.8506560106782589,
+              "recall": 0.8843405061722833,
+              "f1": 0.8671712706689075
+            },
+            "F": {
+              "precision": 0.6184039210072463,
+              "recall": 0.18437418704474506,
+              "f1": 0.28405787117854364
+            }
+          },
+          "mean_abs_imbalance": 0.1167735369993399,
+          "vs_screened": {
+            "true_f": {
+              "mean": -0.03125,
+              "mcse": 0.010895841534507468,
+              "interval": [
+                -1.0,
+                0.0
+              ]
+            },
+            "false_f": {
+              "mean": -0.0859375,
+              "mcse": 0.0192177660954904,
+              "interval": [
+                -1.0,
+                0.0
+              ]
+            },
+            "patients": {
+              "mean": 0.0,
+              "mcse": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            },
+            "harm_v": {
+              "mean": -0.078125,
+              "mcse": 0.017693909927695796,
+              "interval": [
+                -1.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "symmetric": {
+          "reads": 495.7734375,
+          "second": 1.62109375,
+          "true_f": 71.74609375,
+          "false_f": 7.33203125,
+          "patients": 27.08984375,
+          "harm_n": 3.109375,
+          "harm_s": 0.0,
+          "harm_v": 0.91015625,
+          "access_two": 149.0,
+          "lost": 0.0,
+          "gained": 0.0,
+          "primary_b": 248.2421875,
+          "V": 0.867171322800819,
+          "pooled": {
+            "N": {
+              "precision": 0.9855369577114055,
+              "recall": 0.9872263164676521,
+              "f1": 0.9863809137556537
+            },
+            "S": {
+              "precision": 0.5434365781710915,
+              "recall": 0.4362936648904677,
+              "f1": 0.48400656814449916
+            },
+            "V": {
+              "precision": 0.8506560241618698,
+              "recall": 0.8843406000330389,
+              "f1": 0.867171322800819
+            },
+            "F": {
+              "precision": 0.6184099306057342,
+              "recall": 0.1843772356269511,
+              "f1": 0.28406212327587554
+            }
+          },
+          "mean_abs_imbalance": 0.10615272709121337,
+          "vs_screened": {
+            "true_f": {
+              "mean": -0.01953125,
+              "mcse": 0.008665862769678052,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            },
+            "false_f": {
+              "mean": -0.08984375,
+              "mcse": 0.018743296902316367,
+              "interval": [
+                -1.0,
+                0.0
+              ]
+            },
+            "patients": {
+              "mean": 0.0,
+              "mcse": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            },
+            "harm_v": {
+              "mean": -0.0859375,
+              "mcse": 0.01840340400032069,
+              "interval": [
+                -1.0,
+                0.0
+              ]
+            }
+          }
+        }
+      },
+      "correlated": {
+        "screened": {
+          "reads": 495.78515625,
+          "second": 1.6328125,
+          "true_f": 71.69140625,
+          "false_f": 7.5859375,
+          "patients": 27.08984375,
+          "harm_n": 3.16015625,
+          "harm_s": 0.0,
+          "harm_v": 1.05859375,
+          "access_two": 149.0,
+          "lost": 0.0,
+          "gained": 0.0,
+          "primary_b": 247.8359375,
+          "V": 0.8671706116396222,
+          "pooled": {
+            "N": {
+              "precision": 0.9855369602679094,
+              "recall": 0.9872262747237143,
+              "f1": 0.9863808941998582
+            },
+            "S": {
+              "precision": 0.5434365781710915,
+              "recall": 0.4362936648904677,
+              "f1": 0.48400656814449916
+            },
+            "V": {
+              "precision": 0.8506563055878428,
+              "recall": 0.8843388166786809,
+              "f1": 0.8671706116396222
+            },
+            "F": {
+              "precision": 0.6182547444683367,
+              "recall": 0.1843630089099896,
+              "f1": 0.28402886550487627
+            }
+          },
+          "mean_abs_imbalance": 0.033470485049076855
+        },
+        "corroborated": {
+          "reads": 495.7734375,
+          "second": 1.62109375,
+          "true_f": 71.66796875,
+          "false_f": 7.50390625,
+          "patients": 27.08984375,
+          "harm_n": 3.15625,
+          "harm_s": 0.0,
+          "harm_v": 0.984375,
+          "access_two": 149.0,
+          "lost": 0.0,
+          "gained": 0.0,
+          "primary_b": 263.16796875,
+          "V": 0.8671710869401549,
+          "pooled": {
+            "N": {
+              "precision": 0.9855369539958417,
+              "recall": 0.9872262779347863,
+              "f1": 0.9863808926612386
+            },
+            "S": {
+              "precision": 0.5434365781710915,
+              "recall": 0.4362936648904677,
+              "f1": 0.48400656814449916
+            },
+            "V": {
+              "precision": 0.8506563952810179,
+              "recall": 0.88433970835586,
+              "f1": 0.8671710869401549
+            },
+            "F": {
+              "precision": 0.6182911866948402,
+              "recall": 0.18435691174557753,
+              "f1": 0.2840254750744432
+            }
+          },
+          "mean_abs_imbalance": 0.1167735369993399,
+          "vs_screened": {
+            "true_f": {
+              "mean": -0.0234375,
+              "mcse": 0.009474047852981757,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            },
+            "false_f": {
+              "mean": -0.08203125,
+              "mcse": 0.018883245403125408,
+              "interval": [
+                -1.0,
+                0.0
+              ]
+            },
+            "patients": {
+              "mean": 0.0,
+              "mcse": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            },
+            "harm_v": {
+              "mean": -0.07421875,
+              "mcse": 0.017323092051627697,
+              "interval": [
+                -1.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "symmetric": {
+          "reads": 495.7734375,
+          "second": 1.62109375,
+          "true_f": 71.68359375,
+          "false_f": 7.5,
+          "patients": 27.08984375,
+          "harm_n": 3.16015625,
+          "harm_s": 0.0,
+          "harm_v": 0.9765625,
+          "access_two": 149.0,
+          "lost": 0.0,
+          "gained": 0.0,
+          "primary_b": 248.2421875,
+          "V": 0.8671711390721107,
+          "pooled": {
+            "N": {
+              "precision": 0.9855369571086943,
+              "recall": 0.9872262747237143,
+              "f1": 0.9863808926175441
+            },
+            "S": {
+              "precision": 0.5434365781710915,
+              "recall": 0.4362936648904677,
+              "f1": 0.48400656814449916
+            },
+            "V": {
+              "precision": 0.8506564087646125,
+              "recall": 0.8843398022166156,
+              "f1": 0.8671711390721107
+            },
+            "F": {
+              "precision": 0.6182984973911384,
+              "recall": 0.18436097652185224,
+              "f1": 0.28403107037488445
+            }
+          },
+          "mean_abs_imbalance": 0.10615272709121337,
+          "vs_screened": {
+            "true_f": {
+              "mean": -0.0078125,
+              "mcse": 0.005513429182282041,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            },
+            "false_f": {
+              "mean": -0.0859375,
+              "mcse": 0.01840340400032069,
+              "interval": [
+                -1.0,
+                0.0
+              ]
+            },
+            "patients": {
+              "mean": 0.0,
+              "mcse": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            },
+            "harm_v": {
+              "mean": -0.08203125,
+              "mcse": 0.01805380021083362,
+              "interval": [
+                -1.0,
+                0.0
+              ]
+            }
+          }
+        }
+      },
+      "abrupt": {
+        "screened": {
+          "reads": 496.04296875,
+          "second": 1.3203125,
+          "true_f": 64.4609375,
+          "false_f": 19.07421875,
+          "patients": 25.77734375,
+          "harm_n": 7.90234375,
+          "harm_s": 0.0,
+          "harm_v": 3.1328125,
+          "access_two": 149.0,
+          "lost": 0.0,
+          "gained": 0.0,
+          "primary_b": 281.4765625,
+          "V": 0.8671440404602442,
+          "pooled": {
+            "N": {
+              "precision": 0.9855356718866887,
+              "recall": 0.9872223764821282,
+              "f1": 0.9863783031197055
+            },
+            "S": {
+              "precision": 0.5434365781710915,
+              "recall": 0.4362936648904677,
+              "f1": 0.48400656814449916
+            },
+            "V": {
+              "precision": 0.8506282259245143,
+              "recall": 0.8843138966480447,
+              "f1": 0.8671440404602442
+            },
+            "F": {
+              "precision": 0.6096823149553366,
+              "recall": 0.18248203368886576,
+              "f1": 0.28089138050103196
+            }
+          },
+          "mean_abs_imbalance": 0.14456870671961478
+        },
+        "corroborated": {
+          "reads": 495.94140625,
+          "second": 1.43359375,
+          "true_f": 66.58203125,
+          "false_f": 15.0078125,
+          "patients": 26.11328125,
+          "harm_n": 6.29296875,
+          "harm_s": 0.0,
+          "harm_v": 2.3125,
+          "access_two": 149.0,
+          "lost": 0.3203125,
+          "gained": 0.65625,
+          "primary_b": 319.33984375,
+          "V": 0.8671513301047288,
+          "pooled": {
+            "N": {
+              "precision": 0.9855363196739393,
+              "recall": 0.9872236994438526,
+              "f1": 0.9863792879175254
+            },
+            "S": {
+              "precision": 0.5434365781710915,
+              "recall": 0.4362936648904677,
+              "f1": 0.48400656814449916
+            },
+            "V": {
+              "precision": 0.850633136304627,
+              "recall": 0.8843237520273923,
+              "f1": 0.8671513301047288
+            },
+            "F": {
+              "precision": 0.612561598971565,
+              "recall": 0.18303382706815816,
+              "f1": 0.2818505237840769
+            }
+          },
+          "mean_abs_imbalance": 0.2914738829879786,
+          "vs_screened": {
+            "true_f": {
+              "mean": 2.12109375,
+              "mcse": 0.20833012597102157,
+              "interval": [
+                -3.625,
+                10.0
+              ]
+            },
+            "false_f": {
+              "mean": -4.06640625,
+              "mcse": 0.2238078128615845,
+              "interval": [
+                -11.0,
+                3.0
+              ]
+            },
+            "patients": {
+              "mean": 0.3359375,
+              "mcse": 0.05898308152555273,
+              "interval": [
+                -1.0,
+                2.0
+              ]
+            },
+            "harm_v": {
+              "mean": -0.8203125,
+              "mcse": 0.09159988445800894,
+              "interval": [
+                -4.0,
+                2.0
+              ]
+            }
+          }
+        },
+        "symmetric": {
+          "reads": 496.11328125,
+          "second": 1.48828125,
+          "true_f": 65.5,
+          "false_f": 16.28515625,
+          "patients": 25.9140625,
+          "harm_n": 6.6171875,
+          "harm_s": 0.0,
+          "harm_v": 2.45703125,
+          "access_two": 149.0,
+          "lost": 0.734375,
+          "gained": 0.87109375,
+          "primary_b": 308.58984375,
+          "V": 0.8671482107603732,
+          "pooled": {
+            "N": {
+              "precision": 0.9855362115714321,
+              "recall": 0.9872234329248644,
+              "f1": 0.9863791007421342
+            },
+            "S": {
+              "precision": 0.5434365781710915,
+              "recall": 0.4362936648904677,
+              "f1": 0.48400656814449916
+            },
+            "V": {
+              "precision": 0.8506287396726272,
+              "recall": 0.8843220156034121,
+              "f1": 0.8671482107603732
+            },
+            "F": {
+              "precision": 0.6115155616157014,
+              "recall": 0.18275234131113424,
+              "f1": 0.2814060601508583
+            }
+          },
+          "mean_abs_imbalance": 0.25237520453794315,
+          "vs_screened": {
+            "true_f": {
+              "mean": 1.0390625,
+              "mcse": 0.25616208962520576,
+              "interval": [
+                -6.0,
+                9.625
+              ]
+            },
+            "false_f": {
+              "mean": -2.7890625,
+              "mcse": 0.25523349840914605,
+              "interval": [
+                -11.0,
+                5.0
+              ]
+            },
+            "patients": {
+              "mean": 0.13671875,
+              "mcse": 0.08211873835975438,
+              "interval": [
+                -2.0,
+                3.0
+              ]
+            },
+            "harm_v": {
+              "mean": -0.67578125,
+              "mcse": 0.10847157307464472,
+              "interval": [
+                -4.0,
+                3.0
+              ]
+            }
+          }
+        }
+      },
+      "gradual": {
+        "screened": {
+          "reads": 496.609375,
+          "second": 1.19921875,
+          "true_f": 67.296875,
+          "false_f": 15.79296875,
+          "patients": 26.3359375,
+          "harm_n": 6.9296875,
+          "harm_s": 0.0,
+          "harm_v": 2.31640625,
+          "access_two": 149.0,
+          "lost": 0.0,
+          "gained": 0.0,
+          "primary_b": 259.94921875,
+          "V": 0.8671562124403317,
+          "pooled": {
+            "N": {
+              "precision": 0.9855360720157922,
+              "recall": 0.9872231760390927,
+              "f1": 0.9863789026216276
+            },
+            "S": {
+              "precision": 0.5434365781710915,
+              "recall": 0.4362936648904677,
+              "f1": 0.48400656814449916
+            },
+            "V": {
+              "precision": 0.8506425759829143,
+              "recall": 0.8843237050970145,
+              "f1": 0.8671562124403317
+            },
+            "F": {
+              "precision": 0.6123842226999928,
+              "recall": 0.18321979058272633,
+              "f1": 0.28205214444886806
+            }
+          },
+          "mean_abs_imbalance": 0.06792576421949528
+        },
+        "corroborated": {
+          "reads": 496.4453125,
+          "second": 1.32421875,
+          "true_f": 68.53125,
+          "false_f": 13.546875,
+          "patients": 26.4375,
+          "harm_n": 5.78125,
+          "harm_s": 0.0,
+          "harm_v": 1.94140625,
+          "access_two": 149.0,
+          "lost": 0.2578125,
+          "gained": 0.359375,
+          "primary_b": 294.7109375,
+          "V": 0.8671593133938246,
+          "pooled": {
+            "N": {
+              "precision": 0.9855363731359618,
+              "recall": 0.9872241200943038,
+              "f1": 0.9863795246598308
+            },
+            "S": {
+              "precision": 0.5434365781710915,
+              "recall": 0.4362936648904677,
+              "f1": 0.48400656814449916
+            },
+            "V": {
+              "precision": 0.8506443752665965,
+              "recall": 0.8843282104132877,
+              "f1": 0.8671593133938246
+            },
+            "F": {
+              "precision": 0.6139976339728859,
+              "recall": 0.18354090790842872,
+              "f1": 0.2826037295380793
+            }
+          },
+          "mean_abs_imbalance": 0.1997708242585895,
+          "vs_screened": {
+            "true_f": {
+              "mean": 1.234375,
+              "mcse": 0.1743307186026875,
+              "interval": [
+                -4.0,
+                7.0
+              ]
+            },
+            "false_f": {
+              "mean": -2.24609375,
+              "mcse": 0.18339025800254213,
+              "interval": [
+                -8.0,
+                4.0
+              ]
+            },
+            "patients": {
+              "mean": 0.1015625,
+              "mcse": 0.04587109212264855,
+              "interval": [
+                -1.0,
+                2.0
+              ]
+            },
+            "harm_v": {
+              "mean": -0.375,
+              "mcse": 0.0730128916900377,
+              "interval": [
+                -3.0,
+                2.0
+              ]
+            }
+          }
+        },
+        "symmetric": {
+          "reads": 496.4765625,
+          "second": 1.37890625,
+          "true_f": 67.44140625,
+          "false_f": 14.4453125,
+          "patients": 26.296875,
+          "harm_n": 6.2109375,
+          "harm_s": 0.0,
+          "harm_v": 1.98828125,
+          "access_two": 149.0,
+          "lost": 0.515625,
+          "gained": 0.4765625,
+          "primary_b": 281.4765625,
+          "V": 0.8671565264332811,
+          "pooled": {
+            "N": {
+              "precision": 0.9855363775135394,
+              "recall": 0.9872237668763677,
+              "f1": 0.9863793505454236
+            },
+            "S": {
+              "precision": 0.5434365781710915,
+              "recall": 0.4362936648904677,
+              "f1": 0.48400656814449916
+            },
+            "V": {
+              "precision": 0.8506395327237009,
+              "recall": 0.8843276472487536,
+              "f1": 0.8671565264332811
+            },
+            "F": {
+              "precision": 0.6131513183618652,
+              "recall": 0.18325738976326744,
+              "f1": 0.2821780048021443
+            }
+          },
+          "mean_abs_imbalance": 0.16449434063579704,
+          "vs_screened": {
+            "true_f": {
+              "mean": 0.14453125,
+              "mcse": 0.19116725525430464,
+              "interval": [
+                -5.0,
+                6.625
+              ]
+            },
+            "false_f": {
+              "mean": -1.34765625,
+              "mcse": 0.19972632139550398,
+              "interval": [
+                -8.0,
+                5.0
+              ]
+            },
+            "patients": {
+              "mean": -0.0390625,
+              "mcse": 0.0659128694355692,
+              "interval": [
+                -2.0,
+                2.0
+              ]
+            },
+            "harm_v": {
+              "mean": -0.328125,
+              "mcse": 0.07430617593351677,
+              "interval": [
+                -3.0,
+                2.0
+              ]
+            }
+          }
+        }
+      },
+      "shared": {
+        "screened": {
+          "reads": 495.60546875,
+          "second": 1.75390625,
+          "true_f": 62.98046875,
+          "false_f": 15.4140625,
+          "patients": 25.08203125,
+          "harm_n": 6.59375,
+          "harm_s": 0.0,
+          "harm_v": 2.3671875,
+          "access_two": 149.0,
+          "lost": 0.0,
+          "gained": 0.0,
+          "primary_b": 248.21875,
+          "V": 0.8671469746469249,
+          "pooled": {
+            "N": {
+              "precision": 0.9855352577663199,
+              "recall": 0.9872234521912973,
+              "f1": 0.9863786326399838
+            },
+            "S": {
+              "precision": 0.5434365781710915,
+              "recall": 0.4362936648904677,
+              "f1": 0.48400656814449916
+            },
+            "V": {
+              "precision": 0.8506253620393524,
+              "recall": 0.8843230950021025,
+              "f1": 0.8671469746469249
+            },
+            "F": {
+              "precision": 0.6111260789643307,
+              "recall": 0.18209689613683663,
+              "f1": 0.2805873395522534
+            }
+          },
+          "mean_abs_imbalance": 0.052681143783924904
+        },
+        "corroborated": {
+          "reads": 495.56640625,
+          "second": 1.71484375,
+          "true_f": 62.9296875,
+          "false_f": 15.17578125,
+          "patients": 25.08203125,
+          "harm_n": 6.58984375,
+          "harm_s": 0.0,
+          "harm_v": 2.17578125,
+          "access_two": 149.0,
+          "lost": 0.0,
+          "gained": 0.0,
+          "primary_b": 258.6796875,
+          "V": 0.8671480124634527,
+          "pooled": {
+            "N": {
+              "precision": 0.9855352546534747,
+              "recall": 0.9872234554023694,
+              "f1": 0.9863786326836855
+            },
+            "S": {
+              "precision": 0.5434365781710915,
+              "recall": 0.4362936648904677,
+              "f1": 0.48400656814449916
+            },
+            "V": {
+              "precision": 0.8506252316627911,
+              "recall": 0.8843253945906169,
+              "f1": 0.8671480124634527
+            },
+            "F": {
+              "precision": 0.6112360010506674,
+              "recall": 0.1820836856139438,
+              "f1": 0.2805832395743538
+            }
+          },
+          "mean_abs_imbalance": 0.12776918499116868,
+          "vs_screened": {
+            "true_f": {
+              "mean": -0.05078125,
+              "mcse": 0.015820998041004883,
+              "interval": [
+                -1.0,
+                0.0
+              ]
+            },
+            "false_f": {
+              "mean": -0.23828125,
+              "mcse": 0.03190846564775361,
+              "interval": [
+                -2.0,
+                0.0
+              ]
+            },
+            "patients": {
+              "mean": 0.0,
+              "mcse": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            },
+            "harm_v": {
+              "mean": -0.19140625,
+              "mcse": 0.028120531712049514,
+              "interval": [
+                -1.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "symmetric": {
+          "reads": 495.58203125,
+          "second": 1.73046875,
+          "true_f": 62.9453125,
+          "false_f": 15.15625,
+          "patients": 25.08203125,
+          "harm_n": 6.5859375,
+          "harm_s": 0.0,
+          "harm_v": 2.1640625,
+          "access_two": 149.0,
+          "lost": 0.0,
+          "gained": 0.0,
+          "primary_b": 248.67578125,
+          "V": 0.8671480707096118,
+          "pooled": {
+            "N": {
+              "precision": 0.9855352578590557,
+              "recall": 0.9872234586134416,
+              "f1": 0.9863786358920098
+            },
+            "S": {
+              "precision": 0.5434365781710915,
+              "recall": 0.4362936648904677,
+              "f1": 0.48400656814449916
+            },
+            "V": {
+              "precision": 0.8506252134931219,
+              "recall": 0.8843255353817505,
+              "f1": 0.8671480707096118
+            },
+            "F": {
+              "precision": 0.6112517312192559,
+              "recall": 0.18208775039021852,
+              "f1": 0.280589722911659
+            }
+          },
+          "mean_abs_imbalance": 0.13785236187321676,
+          "vs_screened": {
+            "true_f": {
+              "mean": -0.03515625,
+              "mcse": 0.013938983011533995,
+              "interval": [
+                -1.0,
+                0.0
+              ]
+            },
+            "false_f": {
+              "mean": -0.2578125,
+              "mcse": 0.03250762895942621,
+              "interval": [
+                -2.0,
+                0.0
+              ]
+            },
+            "patients": {
+              "mean": 0.0,
+              "mcse": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            },
+            "harm_v": {
+              "mean": -0.203125,
+              "mcse": 0.028610997088737832,
+              "interval": [
+                -1.0,
+                0.0
+              ]
+            }
+          }
+        }
+      },
+      "reversal": {
+        "screened": {
+          "reads": 497.125,
+          "second": 2.5234375,
+          "true_f": 72.41015625,
+          "false_f": 7.80078125,
+          "patients": 26.96875,
+          "harm_n": 3.234375,
+          "harm_s": 0.0,
+          "harm_v": 1.01171875,
+          "access_two": 149.0,
+          "lost": 0.0,
+          "gained": 0.0,
+          "primary_b": 248.2109375,
+          "V": 0.8671695277035373,
+          "pooled": {
+            "N": {
+              "precision": 0.9855370225713327,
+              "recall": 0.9872262137133434,
+              "f1": 0.986380894951977
+            },
+            "S": {
+              "precision": 0.5434365781710915,
+              "recall": 0.4362936648904677,
+              "f1": 0.48400656814449916
+            },
+            "V": {
+              "precision": 0.8506536984225052,
+              "recall": 0.884339379843215,
+              "f1": 0.8671695277035373
+            },
+            "F": {
+              "precision": 0.6183781317461506,
+              "recall": 0.18454998861862643,
+              "f1": 0.2842637448640188
+            }
+          },
+          "mean_abs_imbalance": 0.033856838213684064
+        },
+        "corroborated": {
+          "reads": 497.12890625,
+          "second": 2.67578125,
+          "true_f": 72.65234375,
+          "false_f": 7.3828125,
+          "patients": 26.94921875,
+          "harm_n": 2.9765625,
+          "harm_s": 0.0,
+          "harm_v": 0.84375,
+          "access_two": 149.0,
+          "lost": 0.359375,
+          "gained": 0.33984375,
+          "primary_b": 274.05078125,
+          "V": 0.8671726438672048,
+          "pooled": {
+            "N": {
+              "precision": 0.9855373225975359,
+              "recall": 0.9872264256441051,
+              "f1": 0.9863811510060774
+            },
+            "S": {
+              "precision": 0.5434365781710915,
+              "recall": 0.4362936648904677,
+              "f1": 0.48400656814449916
+            },
+            "V": {
+              "precision": 0.8506578284184279,
+              "recall": 0.8843413978494624,
+              "f1": 0.8671726438672048
+            },
+            "F": {
+              "precision": 0.6186840393541774,
+              "recall": 0.1846129926508845,
+              "f1": 0.2843708054676158
+            }
+          },
+          "mean_abs_imbalance": 0.13552980711500015,
+          "vs_screened": {
+            "true_f": {
+              "mean": 0.2421875,
+              "mcse": 0.16820602114195218,
+              "interval": [
+                -5.0,
+                6.0
+              ]
+            },
+            "false_f": {
+              "mean": -0.41796875,
+              "mcse": 0.08523659975237641,
+              "interval": [
+                -3.625,
+                2.0
+              ]
+            },
+            "patients": {
+              "mean": -0.01953125,
+              "mcse": 0.05026009918115716,
+              "interval": [
+                -1.0,
+                1.625
+              ]
+            },
+            "harm_v": {
+              "mean": -0.16796875,
+              "mcse": 0.03790171753692403,
+              "interval": [
+                -1.0,
+                1.0
+              ]
+            }
+          }
+        },
+        "symmetric": {
+          "reads": 496.484375,
+          "second": 2.61328125,
+          "true_f": 71.75,
+          "false_f": 7.109375,
+          "patients": 27.0,
+          "harm_n": 3.015625,
+          "harm_s": 0.0,
+          "harm_v": 0.87890625,
+          "access_two": 149.0,
+          "lost": 0.78125,
+          "gained": 0.8125,
+          "primary_b": 257.61328125,
+          "V": 0.8671722296938331,
+          "pooled": {
+            "N": {
+              "precision": 0.9855367155646338,
+              "recall": 0.9872263935333836,
+              "f1": 0.9863808309416925
+            },
+            "S": {
+              "precision": 0.5434365781710915,
+              "recall": 0.4362936648904677,
+              "f1": 0.48400656814449916
+            },
+            "V": {
+              "precision": 0.8506574221327551,
+              "recall": 0.8843409754760617,
+              "f1": 0.8671722296938331
+            },
+            "F": {
+              "precision": 0.6185313970137042,
+              "recall": 0.18437825182101977,
+              "f1": 0.28407614192534236
+            }
+          },
+          "mean_abs_imbalance": 0.11005790962000442,
+          "vs_screened": {
+            "true_f": {
+              "mean": -0.66015625,
+              "mcse": 0.25597736554032363,
+              "interval": [
+                -10.0,
+                6.0
+              ]
+            },
+            "false_f": {
+              "mean": -0.69140625,
+              "mcse": 0.1320685895396179,
+              "interval": [
+                -5.0,
+                3.0
+              ]
+            },
+            "patients": {
+              "mean": 0.03125,
+              "mcse": 0.07707008365194401,
+              "interval": [
+                -2.0,
+                2.0
+              ]
+            },
+            "harm_v": {
+              "mean": -0.1328125,
+              "mcse": 0.049116641476952494,
+              "interval": [
+                -2.0,
+                1.0
+              ]
+            }
+          }
+        }
+      },
+      "mirror": {
+        "screened": {
+          "reads": 496.51953125,
+          "second": 1.3046875,
+          "true_f": 65.19140625,
+          "false_f": 19.99609375,
+          "patients": 25.3046875,
+          "harm_n": 8.0625,
+          "harm_s": 0.0,
+          "harm_v": 3.04296875,
+          "access_two": 149.0,
+          "lost": 0.0,
+          "gained": 0.0,
+          "primary_b": 214.62109375,
+          "V": 0.8671462162512468,
+          "pooled": {
+            "N": {
+              "precision": 0.9855361912571786,
+              "recall": 0.9872222448281701,
+              "f1": 0.9863784975346304
+            },
+            "S": {
+              "precision": 0.5434365781710915,
+              "recall": 0.4362936648904677,
+              "f1": 0.48400656814449916
+            },
+            "V": {
+              "precision": 0.850631414594315,
+              "recall": 0.8843149760467351,
+              "f1": 0.8671462162512468
+            },
+            "F": {
+              "precision": 0.6094419582316246,
+              "recall": 0.18267206197970864,
+              "f1": 0.28109089430690903
+            }
+          },
+          "mean_abs_imbalance": 0.13880093611967342
+        },
+        "corroborated": {
+          "reads": 496.33984375,
+          "second": 1.4453125,
+          "true_f": 64.875,
+          "false_f": 16.86328125,
+          "patients": 25.640625,
+          "harm_n": 6.8359375,
+          "harm_s": 0.0,
+          "harm_v": 2.53515625,
+          "access_two": 149.0,
+          "lost": 0.39453125,
+          "gained": 0.73046875,
+          "primary_b": 194.0703125,
+          "V": 0.8671468514235561,
+          "pooled": {
+            "N": {
+              "precision": 0.9855360099441837,
+              "recall": 0.9872232531048242,
+              "f1": 0.9863789099996995
+            },
+            "S": {
+              "precision": 0.5434365781710915,
+              "recall": 0.4362936648904677,
+              "f1": 0.48400656814449916
+            },
+            "V": {
+              "precision": 0.8506269920430007,
+              "recall": 0.8843210769958552,
+              "f1": 0.8671468514235561
+            },
+            "F": {
+              "precision": 0.6109964397079677,
+              "recall": 0.18258975026014568,
+              "f1": 0.28115833855576183
+            }
+          },
+          "mean_abs_imbalance": 0.21832203253924273,
+          "vs_screened": {
+            "true_f": {
+              "mean": -0.31640625,
+              "mcse": 0.19885437409794643,
+              "interval": [
+                -7.0,
+                6.0
+              ]
+            },
+            "false_f": {
+              "mean": -3.1328125,
+              "mcse": 0.22752815675655247,
+              "interval": [
+                -10.0,
+                4.0
+              ]
+            },
+            "patients": {
+              "mean": 0.3359375,
+              "mcse": 0.06226787470257428,
+              "interval": [
+                -1.0,
+                2.0
+              ]
+            },
+            "harm_v": {
+              "mean": -0.5078125,
+              "mcse": 0.08924935249600348,
+              "interval": [
+                -3.625,
+                2.0
+              ]
+            }
+          }
+        },
+        "symmetric": {
+          "reads": 496.22265625,
+          "second": 1.44140625,
+          "true_f": 65.7890625,
+          "false_f": 15.99609375,
+          "patients": 25.81640625,
+          "harm_n": 6.74609375,
+          "harm_s": 0.0,
+          "harm_v": 2.37109375,
+          "access_two": 149.0,
+          "lost": 0.5546875,
+          "gained": 1.06640625,
+          "primary_b": 186.74609375,
+          "V": 0.867149921521477,
+          "pooled": {
+            "N": {
+              "precision": 0.9855361152648092,
+              "recall": 0.9872233269594836,
+              "f1": 0.9863789996143191
+            },
+            "S": {
+              "precision": 0.5434365781710915,
+              "recall": 0.4362936648904677,
+              "f1": 0.48400656814449916
+            },
+            "V": {
+              "precision": 0.8506310767836495,
+              "recall": 0.8843230480717247,
+              "f1": 0.867149921521477
+            },
+            "F": {
+              "precision": 0.6117671861239284,
+              "recall": 0.18282753967221643,
+              "f1": 0.28152185223521753
+            }
+          },
+          "mean_abs_imbalance": 0.24650355920696504,
+          "vs_screened": {
+            "true_f": {
+              "mean": 0.59765625,
+              "mcse": 0.26160440690684494,
+              "interval": [
+                -8.0,
+                10.0
+              ]
+            },
+            "false_f": {
+              "mean": -4.0,
+              "mcse": 0.2513444242624911,
+              "interval": [
+                -12.0,
+                3.0
+              ]
+            },
+            "patients": {
+              "mean": 0.51171875,
+              "mcse": 0.08430483136664577,
+              "interval": [
+                -2.0,
+                3.0
+              ]
+            },
+            "harm_v": {
+              "mean": -0.671875,
+              "mcse": 0.0957457106882396,
+              "interval": [
+                -4.0,
+                2.0
+              ]
+            }
+          }
+        }
+      },
+      "gradual_b": {
+        "screened": {
+          "reads": 496.765625,
+          "second": 1.28515625,
+          "true_f": 67.0703125,
+          "false_f": 16.28125,
+          "patients": 25.9765625,
+          "harm_n": 6.87890625,
+          "harm_s": 0.0,
+          "harm_v": 2.39453125,
+          "access_two": 149.0,
+          "lost": 0.0,
+          "gained": 0.0,
+          "primary_b": 237.30859375,
+          "V": 0.8671543742195852,
+          "pooled": {
+            "N": {
+              "precision": 0.9855363506299049,
+              "recall": 0.9872232177830306,
+              "f1": 0.9863790630033272
+            },
+            "S": {
+              "precision": 0.5434365781710915,
+              "recall": 0.4362936648904677,
+              "f1": 0.48400656814449916
+            },
+            "V": {
+              "precision": 0.8506399067059752,
+              "recall": 0.8843227664894575,
+              "f1": 0.8671543742195852
+            },
+            "F": {
+              "precision": 0.6120479472987198,
+              "recall": 0.18316085132674298,
+              "f1": 0.2819466365910239
+            }
+          },
+          "mean_abs_imbalance": 0.06367289539091861
+        },
+        "corroborated": {
+          "reads": 496.5,
+          "second": 1.375,
+          "true_f": 66.77734375,
+          "false_f": 14.99609375,
+          "patients": 26.1640625,
+          "harm_n": 6.51171875,
+          "harm_s": 0.0,
+          "harm_v": 2.03125,
+          "access_two": 149.0,
+          "lost": 0.23828125,
+          "gained": 0.42578125,
+          "primary_b": 227.35546875,
+          "V": 0.8671546634291957,
+          "pooled": {
+            "N": {
+              "precision": 0.9855362633707919,
+              "recall": 0.9872235196238124,
+              "f1": 0.9863791699614902
+            },
+            "S": {
+              "precision": 0.5434365781710915,
+              "recall": 0.4362936648904677,
+              "f1": 0.48400656814449916
+            },
+            "V": {
+              "precision": 0.8506364249603232,
+              "recall": 0.8843271310145973,
+              "f1": 0.8671546634291957
+            },
+            "F": {
+              "precision": 0.6126337193882062,
+              "recall": 0.1830846367715921,
+              "f1": 0.2819183976841529
+            }
+          },
+          "mean_abs_imbalance": 0.13089146791995665,
+          "vs_screened": {
+            "true_f": {
+              "mean": -0.29296875,
+              "mcse": 0.16729480333130656,
+              "interval": [
+                -6.0,
+                5.0
+              ]
+            },
+            "false_f": {
+              "mean": -1.28515625,
+              "mcse": 0.19546730997024458,
+              "interval": [
+                -7.0,
+                6.0
+              ]
+            },
+            "patients": {
+              "mean": 0.1875,
+              "mcse": 0.0477752602315893,
+              "interval": [
+                -1.0,
+                2.0
+              ]
+            },
+            "harm_v": {
+              "mean": -0.36328125,
+              "mcse": 0.0766180489512224,
+              "interval": [
+                -3.0,
+                2.0
+              ]
+            }
+          }
+        },
+        "symmetric": {
+          "reads": 496.55078125,
+          "second": 1.3515625,
+          "true_f": 67.671875,
+          "false_f": 14.51171875,
+          "patients": 26.296875,
+          "harm_n": 6.3359375,
+          "harm_s": 0.0,
+          "harm_v": 2.046875,
+          "access_two": 149.0,
+          "lost": 0.359375,
+          "gained": 0.6796875,
+          "primary_b": 218.2265625,
+          "V": 0.8671568537442883,
+          "pooled": {
+            "N": {
+              "precision": 0.985536360233782,
+              "recall": 0.987223664122059,
+              "f1": 0.9863792906014549
+            },
+            "S": {
+              "precision": 0.5434365781710915,
+              "recall": 0.4362936648904677,
+              "f1": 0.48400656814449916
+            },
+            "V": {
+              "precision": 0.8506408139912718,
+              "recall": 0.8843269432930858,
+              "f1": 0.8671568537442883
+            },
+            "F": {
+              "precision": 0.6131934695486946,
+              "recall": 0.18331734521331947,
+              "f1": 0.28225354096013705
+            }
+          },
+          "mean_abs_imbalance": 0.14761979883185344,
+          "vs_screened": {
+            "true_f": {
+              "mean": 0.6015625,
+              "mcse": 0.2031974559686522,
+              "interval": [
+                -5.625,
+                7.0
+              ]
+            },
+            "false_f": {
+              "mean": -1.76953125,
+              "mcse": 0.21999478964661992,
+              "interval": [
+                -9.0,
+                5.0
+              ]
+            },
+            "patients": {
+              "mean": 0.3203125,
+              "mcse": 0.05775285078588813,
+              "interval": [
+                -1.0,
+                2.0
+              ]
+            },
+            "harm_v": {
+              "mean": -0.34765625,
+              "mcse": 0.07589928522322087,
+              "interval": [
+                -3.0,
+                2.0
+              ]
+            }
+          }
+        }
+      }
+    },
+    "dependence": {
+      "abrupt": {
+        "screened": {
+          "harm_v": {
+            "mean": 3.087890625,
+            "worst": 3.1328125,
+            "gap": 0.08984375,
+            "mean_paired_gap": 1.45703125
+          },
+          "false_f": {
+            "mean": 19.53515625,
+            "worst": 19.99609375,
+            "gap": 0.921875,
+            "mean_paired_gap": 3.828125
+          },
+          "true_f": {
+            "mean": 64.826171875,
+            "worst": 64.4609375,
+            "gap": 0.73046875,
+            "mean_paired_gap": 3.73046875
+          },
+          "patients": {
+            "mean": 25.541015625,
+            "worst": 25.3046875,
+            "gap": 0.47265625,
+            "mean_paired_gap": 1.23828125
+          },
+          "V": {
+            "mean": 0.8671451283557454,
+            "worst": 0.8671440404602442,
+            "gap": 2.1757910025899108e-06
+          }
+        },
+        "corroborated": {
+          "harm_v": {
+            "mean": 2.423828125,
+            "worst": 2.53515625,
+            "gap": 0.22265625,
+            "mean_paired_gap": 1.26953125
+          },
+          "false_f": {
+            "mean": 15.935546875,
+            "worst": 16.86328125,
+            "gap": 1.85546875,
+            "mean_paired_gap": 3.59765625
+          },
+          "true_f": {
+            "mean": 65.728515625,
+            "worst": 64.875,
+            "gap": 1.70703125,
+            "mean_paired_gap": 4.33984375
+          },
+          "patients": {
+            "mean": 25.876953125,
+            "worst": 25.640625,
+            "gap": 0.47265625,
+            "mean_paired_gap": 1.14453125
+          },
+          "V": {
+            "mean": 0.8671490907641424,
+            "worst": 0.8671468514235561,
+            "gap": 4.47868117270378e-06
+          },
+          "vs_screened": {
+            "true_f": {
+              "mean": 0.90234375,
+              "mcse": 0.1157124797417464,
+              "interval": [
+                -2.5,
+                5.0
+              ]
+            },
+            "false_f": {
+              "mean": -3.599609375,
+              "mcse": 0.1445078043880921,
+              "interval": [
+                -8.0,
+                1.0
+              ]
+            },
+            "patients": {
+              "mean": 0.3359375,
+              "mcse": 0.03964637169531332,
+              "interval": [
+                -0.5,
+                1.5
+              ]
+            },
+            "harm_v": {
+              "mean": -0.6640625,
+              "mcse": 0.059306833289912306,
+              "interval": [
+                -2.5,
+                1.0
+              ]
+            }
+          }
+        },
+        "symmetric": {
+          "harm_v": {
+            "mean": 2.4140625,
+            "worst": 2.45703125,
+            "gap": 0.0859375,
+            "mean_paired_gap": 1.359375
+          },
+          "false_f": {
+            "mean": 16.140625,
+            "worst": 16.28515625,
+            "gap": 0.2890625,
+            "mean_paired_gap": 3.25
+          },
+          "true_f": {
+            "mean": 65.64453125,
+            "worst": 65.5,
+            "gap": 0.2890625,
+            "mean_paired_gap": 4.09375
+          },
+          "patients": {
+            "mean": 25.865234375,
+            "worst": 25.81640625,
+            "gap": 0.09765625,
+            "mean_paired_gap": 1.16015625
+          },
+          "V": {
+            "mean": 0.8671490661409251,
+            "worst": 0.8671482107603732,
+            "gap": 1.7107611037792125e-06
+          },
+          "vs_screened": {
+            "true_f": {
+              "mean": 0.818359375,
+              "mcse": 0.12288677629283602,
+              "interval": [
+                -3.0,
+                4.8125
+              ]
+            },
+            "false_f": {
+              "mean": -3.39453125,
+              "mcse": 0.15194573131805378,
+              "interval": [
+                -8.625,
+                1.3125
+              ]
+            },
+            "patients": {
+              "mean": 0.32421875,
+              "mcse": 0.03944891594466898,
+              "interval": [
+                -0.5,
+                2.0
+              ]
+            },
+            "harm_v": {
+              "mean": -0.673828125,
+              "mcse": 0.06088786609082352,
+              "interval": [
+                -2.5,
+                1.0
+              ]
+            }
+          }
+        }
+      },
+      "gradual": {
+        "screened": {
+          "harm_v": {
+            "mean": 2.35546875,
+            "worst": 2.39453125,
+            "gap": 0.078125,
+            "mean_paired_gap": 1.1171875
+          },
+          "false_f": {
+            "mean": 16.037109375,
+            "worst": 16.28125,
+            "gap": 0.48828125,
+            "mean_paired_gap": 2.83203125
+          },
+          "true_f": {
+            "mean": 67.18359375,
+            "worst": 67.0703125,
+            "gap": 0.2265625,
+            "mean_paired_gap": 2.8828125
+          },
+          "patients": {
+            "mean": 26.15625,
+            "worst": 25.9765625,
+            "gap": 0.359375,
+            "mean_paired_gap": 0.859375
+          },
+          "V": {
+            "mean": 0.8671552933299584,
+            "worst": 0.8671543742195852,
+            "gap": 1.8382207465084122e-06
+          }
+        },
+        "corroborated": {
+          "harm_v": {
+            "mean": 1.986328125,
+            "worst": 2.03125,
+            "gap": 0.08984375,
+            "mean_paired_gap": 0.98046875
+          },
+          "false_f": {
+            "mean": 14.271484375,
+            "worst": 14.99609375,
+            "gap": 1.44921875,
+            "mean_paired_gap": 3.41015625
+          },
+          "true_f": {
+            "mean": 67.654296875,
+            "worst": 66.77734375,
+            "gap": 1.75390625,
+            "mean_paired_gap": 3.54296875
+          },
+          "patients": {
+            "mean": 26.30078125,
+            "worst": 26.1640625,
+            "gap": 0.2734375,
+            "mean_paired_gap": 0.890625
+          },
+          "V": {
+            "mean": 0.8671569884115101,
+            "worst": 0.8671546634291957,
+            "gap": 4.649964628899994e-06
+          },
+          "vs_screened": {
+            "true_f": {
+              "mean": 0.470703125,
+              "mcse": 0.08102157496775671,
+              "interval": [
+                -1.5,
+                3.5
+              ]
+            },
+            "false_f": {
+              "mean": -1.765625,
+              "mcse": 0.12603356399170412,
+              "interval": [
+                -6.0,
+                2.0
+              ]
+            },
+            "patients": {
+              "mean": 0.14453125,
+              "mcse": 0.026875810450046222,
+              "interval": [
+                -0.5,
+                1.0
+              ]
+            },
+            "harm_v": {
+              "mean": -0.369140625,
+              "mcse": 0.048391120416813524,
+              "interval": [
+                -2.0,
+                1.0
+              ]
+            }
+          }
+        },
+        "symmetric": {
+          "harm_v": {
+            "mean": 2.017578125,
+            "worst": 2.046875,
+            "gap": 0.05859375,
+            "mean_paired_gap": 1.01953125
+          },
+          "false_f": {
+            "mean": 14.478515625,
+            "worst": 14.51171875,
+            "gap": 0.06640625,
+            "mean_paired_gap": 3.05078125
+          },
+          "true_f": {
+            "mean": 67.556640625,
+            "worst": 67.44140625,
+            "gap": 0.23046875,
+            "mean_paired_gap": 3.09765625
+          },
+          "patients": {
+            "mean": 26.296875,
+            "worst": 26.296875,
+            "gap": 0.0,
+            "mean_paired_gap": 0.875
+          },
+          "V": {
+            "mean": 0.8671566900887847,
+            "worst": 0.8671565264332811,
+            "gap": 3.2731100718663697e-07
+          },
+          "vs_screened": {
+            "true_f": {
+              "mean": 0.373046875,
+              "mcse": 0.08450077077158004,
+              "interval": [
+                -2.0,
+                3.8125
+              ]
+            },
+            "false_f": {
+              "mean": -1.55859375,
+              "mcse": 0.12362113845291926,
+              "interval": [
+                -5.0,
+                2.0
+              ]
+            },
+            "patients": {
+              "mean": 0.140625,
+              "mcse": 0.027933717722213664,
+              "interval": [
+                -0.8125,
+                1.0
+              ]
+            },
+            "harm_v": {
+              "mean": -0.337890625,
+              "mcse": 0.04454330842714451,
+              "interval": [
+                -1.5,
+                1.0
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

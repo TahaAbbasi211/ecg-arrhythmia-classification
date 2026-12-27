@@ -303,3 +303,13 @@ F/V answers and checked the screened queue on three derived timelines.
 Full tests passed 418 with one Dash warning. Locked tests passed 391
 with 27 optional skips. Ruff and deployment asset verification passed.
 No changes to production inference or the default research queue.
+
+## Distributionally robust reviewer allocation
+
+Added four optional [weighted reviewer queues](../research/reviewer_weighting.md)
+and replayed mirrored changes in reviewer quality at the original 499-read
+cap. Cross-checked the allocation solver against linear programming
+and exercised 16-slot coordinator replays on four derived SVDB timelines.
+All 450 tests passed with one Dash warning. The locked environment passed
+423 tests with 27 optional skips. Ruff and deployment asset checks passed.
+Production inference and default research routing are unchanged.

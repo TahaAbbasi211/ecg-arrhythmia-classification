@@ -274,3 +274,16 @@ When only B deteriorated, Residual2 had fewer errors. With stable moderate
 errors Screened lost 0.13 recoveries and V F1 fell slightly. The
 [study](../research/reviewer_drift.md) distinguishes the original policies
 from exploratory variants and the fresh matched comparison.
+
+## Adaptive reviewer weights, ambiguity and V risk
+
+Commit acc1e1e froze an allocation policy and development cutoffs.
+In the first two error streams the mean V harm fell under abrupt drift
+but the mean V F1 also fell. Two further streams tested shared historical
+rates and corroborating original-class evidence. An exploratory seeded
+tie policy in stream 17 reduced mean false F from 19.54 to 16.14 and
+incorrect V changes from 3.09 to 2.41 with A-only and B-only abrupt
+drift equally weighted. Pooled V F1 held across nine scenarios, but
+there were cohort-specific losses and some V precision tradeoffs.
+See the [full study](../research/reviewer_weighting.md) for role gaps,
+paired variability, development assumptions and reproducible commands.

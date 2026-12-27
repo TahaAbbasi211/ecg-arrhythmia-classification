@@ -83,14 +83,16 @@ def timeline(name, budget, cfg, parent):
     return readers, rates, change
 
 
-def simulate(data, env, policy, u, rule, reference):
+def simulate(data, env, policy, u, rule, reference, *, queue_factory=None):
     cache, predict, records, before = data
     readers, rates, change = env
     budget = len(rates)
     cases, monitors = [], {}
     selector = "conservative" if policy == "conservative" else "redundant"
     streams = {k: cache.stream(k, selector) for k in records}
-    if policy in ("conservative", "residual2"):
+    if queue_factory is not None:
+        queue = queue_factory(streams, cache.graphs, predict, budget, readers, cases)
+    elif policy in ("conservative", "residual2"):
         queue = route(
             streams,
             cache.graphs,

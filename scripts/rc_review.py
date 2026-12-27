@@ -7,12 +7,18 @@ from pathlib import Path
 import numpy as np
 from scripts.cb_review import load_batch, table
 from scripts.cr_report import Cache, frozen
+from scripts.dro_report import read
 from scripts.rc_report import settings, predictor
+from scripts.verify_assets import digest
+from src.research import REPORT
 from src.reviewer_consensus import reliability, route
 from src.reviewer_drift import guarded_queue
+from src.reviewer_weighting import POOLED, weighted_queue
 
 LABELS = "NSVFQX"
 MONITORED = ("guarded", "balanced", "screened", "lock_v")
+WEIGHTED = ("robust", *POOLED)
+WEIGHTED_FIELDS = ["target_share", "drift_score", "needs_confirmation"]
 COLUMNS = [
     "patient",
     "peak_360hz",
@@ -29,7 +35,7 @@ COLUMNS = [
 ]
 
 
-def review(timelines, budget, readers, answers, mode):
+def review(timelines, budget, readers, answers, mode, tie_seed=0):
     cfg = settings()
     parent, cb, _, _ = frozen()
     graphs = {}
@@ -46,9 +52,15 @@ def review(timelines, budget, readers, answers, mode):
     monitors = {}
     streams = {k: cache.stream(k, "redundant") for k in graphs}
     predict = predictor(cache, cfg["model"])
-    if mode in MONITORED:
+    if mode in WEIGHTED:
+        from scripts.rw_report import frozen as weighting_settings
+
+        if digest(REPORT / "rw-frozen.json") != read("rw-summary")["frozen"]:
+            raise ValueError("Changed reviewer calibration")
+        limits = weighting_settings()[1]
+        queue = weighted_queue(streams, graphs, predict, budget, readers, cases, limits, mode, tie_seed)
+    elif mode in MONITORED:
         from scripts.rd_freeze import protocol
-        from scripts.dro_report import read
 
         if protocol() != read("rd-frozen"):
             raise ValueError("Changed reviewer protocol")
@@ -94,6 +106,7 @@ def review(timelines, budget, readers, answers, mode):
                 *request,
                 decision,
                 *([int(monitors[c.reader].alarm_at == step)] if mode in MONITORED else []),
+                *([c.share, c.suspicion, int(c.needs_confirmation)] if mode in WEIGHTED else []),
             ]
         )
     return rows
@@ -106,11 +119,17 @@ def main():
     parser.add_argument("--budget", type=int, required=True)
     parser.add_argument(
         "--mode",
-        choices=("adaptive", "deferred", "single", *MONITORED),
+        choices=("adaptive", "deferred", "single", *MONITORED, *WEIGHTED),
         default="adaptive",
-        help="Guarded, balanced, screened and lock_v monitor drift and may accept a split vote outside V. Lock_v preserves every V.",
+        help="Monitored and weighted modes can accept a split vote outside V. Lock_v preserves every V.",
     )
     parser.add_argument("--answers", type=Path)
+    parser.add_argument(
+        "--tie-seed",
+        type=int,
+        default=0,
+        help="Reproducible tie breaks in symmetric mode. Keep fixed within a batch.",
+    )
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
     readers = reliability(
@@ -125,13 +144,12 @@ def main():
                 args.answers, ["patient", "peak_360hz", "read", "reader", "label"]
             )
         ]
-    rows = review(load_batch(args.batch), args.budget, readers, answers, args.mode)
+    rows = review(load_batch(args.batch), args.budget, readers, answers, args.mode, args.tie_seed)
     with args.output.open("x", encoding="utf8", newline="") as stream:
         writer = csv.writer(stream)
-        if args.mode in MONITORED:
-            writer.writerow(
-                ["lower_posterior" if k == "posterior" else k for k in COLUMNS] + ["drift_alarm"]
-            )
+        if args.mode in MONITORED or args.mode in WEIGHTED:
+            extra = WEIGHTED_FIELDS if args.mode in WEIGHTED else ["drift_alarm"]
+            writer.writerow(["lower_posterior" if k == "posterior" else k for k in COLUMNS] + extra)
         else:
             writer.writerow(COLUMNS)
         writer.writerows(rows)
