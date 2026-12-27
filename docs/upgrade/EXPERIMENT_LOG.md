@@ -209,3 +209,17 @@ and preserved access to earlier referrals. This exploratory policy found
 nine SVDB F in five patients with 253 requests versus 339 for extended.
 Long-Term ECG lost two hits. See the [paired results](../research/graph_review.md)
 for workload, concentration and the perfect-answer assumption.
+
+## Diversity-aware active review and hierarchical patient priors
+
+Commit 8020aff fixed the primary facility-location policy before scoring.
+It found 27 F in 439 queries across ten previous records with recoveries,
+below graph coverage at 33 in 421 across 14. After error inspection,
+daefd8c added a cross-class probe and two budgets before Leipzig scoring.
+Outreach found 26 F in Long-Term ECG in 48 requests. At 29 matched
+requests this fell to ten versus nine with graph coverage. Removing the
+probe lost the third contributing patient. Across the 24 additional
+European and Leipzig patients, Outreach gained five hits for five more
+requests but reached three fewer patients. The [paired analysis](../research/diverse_review.md)
+documents the negative primary result, reuse of earlier cohorts and
+component controls. No deployment change qualified.

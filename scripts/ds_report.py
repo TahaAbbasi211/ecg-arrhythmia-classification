@@ -10,7 +10,7 @@ from scripts.gr_report import frozen as graph_frozen, load_patient, COHORTS
 from scripts.mt_report import assess
 from scripts.verify_assets import digest
 from scripts.vft_metrics import summary
-from src.diverse_review import CAP, MODES, EXPLORATORY
+from src.diverse_review import CAP, MODES, EXPLORATORY, CONTROLS
 from src.research import CFG, REPORT, save
 
 
@@ -63,11 +63,58 @@ def paired(old, new):
     )
 
 
+def equal_prefix(graphs, previous, current):
+    """Truncate both traces at their shorter patient-specific length for a paired diagnostic."""
+    costs = []
+    hits = []
+    for k, (g, y) in graphs.items():
+        old, new = previous[k], current[k]
+        n = min(len(old), len(new))
+        costs.append(n)
+        row = []
+        for trace in (old, new):
+            ids = np.searchsorted(g["ids"], trace[:n])
+            np.testing.assert_array_equal(g["ids"][ids], trace[:n])
+            row.append(int((y[ids] == 3).sum()))
+        hits.append(row)
+    paired_hits = np.asarray(hits)
+    return dict(
+        requests_each=sum(costs),
+        correct=paired_hits.sum(0).tolist(),
+        patients=(paired_hits > 0).sum(0).tolist(),
+    )
+
+
+def aggregate(cohorts, names):
+    """Paired bootstrap within each database, preserving cohort sizes."""
+    rng = np.random.default_rng(CFG["seed"])
+    metrics = {}
+    for db in names:
+        c = cohorts[db]
+        draws = rng.integers(0, c["patients"], (CFG["bootstrap"], c["patients"]))
+        for mode, r in c["perfect_confirmation"].items():
+            counts = np.array(
+                [[len(q), r["hits"].get(k, 0), int(k in r["hits"])] for k, q in r["requests"].items()]
+            )
+            metrics.setdefault(mode, []).append((counts.sum(0), counts[draws].sum(1)))
+    totals = {k: (sum(a for a, _ in v), sum(b for _, b in v)) for k, v in metrics.items()}
+    return {
+        k: dict(
+            requests=int(a[0]),
+            correct=int(a[1]),
+            patients=int(a[2]),
+            vs_coverage=(a - totals["coverage"][0]).tolist(),
+            interval=np.percentile(b - totals["coverage"][1], [2.5, 97.5], axis=0).tolist(),
+        )
+        for k, (a, b) in totals.items()
+    }
+
+
 def report(db, cfg, graph_cfg, sources):
     graphs, before = inputs(db, sources)
     result = {}
     stats = {}
-    for mode in ("coverage", "graph", *MODES, *EXPLORATORY):
+    for mode in ("coverage", "graph", *MODES, *EXPLORATORY, *CONTROLS):
         queues = []
         trace = {}
         patient = []
@@ -100,8 +147,11 @@ def report(db, cfg, graph_cfg, sources):
                 result[mode][k] != old[k] for k in ("selected", "correct", "patients", "after")
             ) or result[mode]["hits"] != {k: len(v) for k, v in old["hits"].items()}:
                 raise ValueError("Comparator drift")
-    for mode in (*MODES, *EXPLORATORY):
+    for mode in (*MODES, *EXPLORATORY, *CONTROLS):
         result[mode]["vs_coverage"] = paired(stats["coverage"], stats[mode])
+        result[mode]["equal_prefix"] = equal_prefix(
+            graphs, result["coverage"]["requests"], result[mode]["requests"]
+        )
     return dict(patients=len(graphs), automatic=summary(before.sum(0)), perfect_confirmation=result)
 
 
@@ -111,11 +161,13 @@ if __name__ == "__main__":
     args = parser.parse_args()
     settings = frozen()
     result = {db: report(db, *settings) for db in (*COHORTS, *FILES)}
+    totals = {"previous": aggregate(result, COHORTS), "external": aggregate(result, FILES)}
     if args.write:
+        save(REPORT / "ds-totals.json", totals)
         save(REPORT / "ds-summary.json", result)
     expected = read("ds-summary")
     for db, cohort in result.items():
         for k, r in cohort["perfect_confirmation"].items():
             print(db, k, r["selected"], r["correct"], r["patients"], r["outside_largest"])
-    if result != expected:
+    if result != expected or totals != read("ds-totals"):
         raise ValueError("Summary drift")

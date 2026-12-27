@@ -247,3 +247,15 @@ records. Exploratory coverage found 33 in 421 requests across the original
 on two-lead 873 and single-lead slp61. Full tests passed 330 with one Dash
 warning. Locked tests passed 303 with 27 optional skips. Ruff, report
 replay and deployment asset checks passed.
+
+## Diverse active review with hierarchical priors
+
+Added [diversity-aware review](../research/diverse_review.md) with a
+submodular coverage score and patient-specific Bayesian updates. Verified
+the primary comparison and exploratory policies across six prior cohorts
+and 24 additional F-positive patients. These patients were outside graph
+development but appeared in earlier project studies. No policy met all
+goals externally. The default and automatic classifier remain unchanged.
+Replayed Outreach on two-lead 873 and single-lead slp61. Full tests
+passed 344 with one Dash warning. Locked tests passed 317 with 27 optional
+skips. Ruff, report replay and deployment asset checks passed.

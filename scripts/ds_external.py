@@ -5,7 +5,6 @@ from concurrent.futures import ThreadPoolExecutor
 from hashlib import sha256
 import json
 from pathlib import Path
-from scripts.ds_freeze import FILES
 import numpy as np
 from threadpoolctl import threadpool_limits
 import torch
@@ -13,6 +12,7 @@ import wfdb
 from scripts.cp_cache import SOURCE, FILE, decode, signal_file, checksum
 from scripts.cp_fetch import DB, acquire, fetch
 from scripts.dc_study import signals
+from scripts.ds_freeze import FILES
 from scripts.mlf_freeze import events
 from scripts.p_external import patient_map
 from scripts.r_signals import blocks
@@ -54,17 +54,21 @@ def recordings(db):
         for k, row in json.loads(FILE.read_text()).items():
             if not row["n_f"]:
                 continue
-            path = SOURCE / k
-            for ext in ("atr", "hea"):
-                if checksum(path.with_suffix("." + ext)) != row["files"][ext]:
-                    raise ValueError("Changed metadata")
-            if checksum(signal_file(k)) != row["files"]["dat"]:
-                raise ValueError("Changed signal")
-            h = wfdb.rdheader(str(path))
-            ann = wfdb.rdann(str(path), "atr")
-            if row["end"] != h.sig_len or ann.symbol.count("F") != row["n_f"]:
-                raise ValueError("Incomplete Leipzig record")
-            yield k, k, decode(signal_file(k), h, h.sig_len), h.fs, ann
+            yield leipzig_record(k, row)
+
+
+def leipzig_record(k, row):
+    path = SOURCE / k
+    for ext in ("atr", "hea"):
+        if checksum(path.with_suffix("." + ext)) != row["files"][ext]:
+            raise ValueError("Changed metadata")
+    if checksum(signal_file(k)) != row["files"]["dat"]:
+        raise ValueError("Changed signal")
+    h = wfdb.rdheader(str(path))
+    ann = wfdb.rdann(str(path), "atr")
+    if row["end"] != h.sig_len or ann.symbol.count("F") != row["n_f"]:
+        raise ValueError("Incomplete Leipzig record")
+    return k, k, decode(signal_file(k), h, h.sig_len), h.fs, ann
 
 
 def prepare(signal, fs, ann, bundle, nets):
@@ -105,6 +109,10 @@ def study(db):
         records[unit] = dict(meta, record=k)
         arrays.update({unit + "_" + name: v for name, v in g.items()})
         print(db, k, meta["events"], flush=True)
+    archive(db, records, arrays)
+
+
+def archive(db, records, arrays):
     if len(records) != {"edb": 14, "leipzig": 10}[db]:
         raise ValueError("Incomplete cohort")
     file = REPORT / f"ds-{db}.npz"

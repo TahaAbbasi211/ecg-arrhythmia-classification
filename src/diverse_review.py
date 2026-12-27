@@ -6,6 +6,7 @@ from src.graph_review import tier, score, transition, diffuse
 
 MODES = ("diverse", "lean", "broad", "extended", "adaptive", "no_facility", "no_hierarchy", "no_graph")
 EXPLORATORY = ("outreach", "capped")
+CONTROLS = ("outreach_no_facility", "outreach_no_hierarchy", "outreach_no_probe")
 ODDS = np.array([0.025, 0.25, 1, 4, 16])
 CAP = 12
 
@@ -73,7 +74,7 @@ def gains(matrix, covered):
     return np.maximum(matrix - covered, 0).sum(1)
 
 
-def outreach(graph, p, gain, history, linked, pos, neg, initial, rates):
+def outreach(graph, p, gain, history, linked, pos, neg, initial, rates, probe):
     """Exploratory alternative. Reserve a check for a different morphology after repeated N/V."""
     base = graph["base"]
     teacher, _, delta, _ = graph["scores"].T
@@ -100,7 +101,7 @@ def outreach(graph, p, gain, history, linked, pos, neg, initial, rates):
     for i, y in history:
         if y not in (3, 4):
             utility[base == base[i]] *= 0.8
-    if n == 2 and history[0][1] == history[1][1] and history[0][1] in (0, 2):
+    if probe and n == 2 and history[0][1] == history[1][1] and history[0][1] in (0, 2):
         other = (base == 2 - history[0][1]) & (teacher >= 0.2)
         if other.any():
             eligible |= other
@@ -111,7 +112,7 @@ def outreach(graph, p, gain, history, linked, pos, neg, initial, rates):
 
 def sequence(graph, cfg, mode="diverse"):
     """Update posterior and coverage only after a requested answer arrives."""
-    if mode not in (*MODES, *EXPLORATORY):
+    if mode not in (*MODES, *EXPLORATORY, *CONTROLS):
         raise ValueError("Unknown selector")
     if not len(graph["ids"]):
         return
@@ -120,9 +121,9 @@ def sequence(graph, cfg, mode="diverse"):
         limit, cap = 2, 5
     if mode == "broad":
         limit, floor = 4, 0.0
-    # Extra slots only on long timelines. Require multiple hits before exceeding six.
+    # Extended is an unrestricted length control. Adaptive requires a long timeline.
     long_span = len(graph["ids"]) and graph["ids"][-1] >= 10000
-    if mode == "outreach" or mode == "extended" or (mode == "adaptive" and long_span):
+    if mode in (*CONTROLS, "outreach", "extended") or (mode == "adaptive" and long_span):
         cap = CAP
     if mode == "no_facility":
         strength = 0
@@ -140,7 +141,9 @@ def sequence(graph, cfg, mode="diverse"):
     history = []
     teacher, _, delta, _ = graph["scores"].T
     while len(history) < cap:
-        p = predictive(cfg["model"], hits, failures, mode == "no_hierarchy")[strata]
+        p = predictive(cfg["model"], hits, failures, mode in ("no_hierarchy", "outreach_no_hierarchy"))[
+            strata
+        ]
         pos, neg = diffuse(edges, weights, history, 1).T
         if mode == "no_graph":
             pos[:] = 0
@@ -148,7 +151,9 @@ def sequence(graph, cfg, mode="diverse"):
         # A verified hit opens graph neighbours. Keep a separate route for contested seeds.
         linked = (pos > 0.025) & (pos > neg)
         gain = gains(mat, covered) / normalizer
-        if mode in EXPLORATORY:
+        if mode == "outreach_no_facility":
+            gain.fill(0)
+        if mode in (*EXPLORATORY, *CONTROLS):
             utility = outreach(
                 graph,
                 p,
@@ -159,6 +164,7 @@ def sequence(graph, cfg, mode="diverse"):
                 neg,
                 initial,
                 np.array(cfg["model"]["rates"])[strata],
+                mode != "outreach_no_probe",
             )
             if utility is None:
                 return

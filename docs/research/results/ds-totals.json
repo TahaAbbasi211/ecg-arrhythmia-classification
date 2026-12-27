@@ -1,0 +1,666 @@
+{
+  "previous": {
+    "coverage": {
+      "requests": 421,
+      "correct": 33,
+      "patients": 14,
+      "vs_coverage": [
+        0,
+        0,
+        0
+      ],
+      "interval": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "graph": {
+      "requests": 399,
+      "correct": 35,
+      "patients": 11,
+      "vs_coverage": [
+        -22,
+        2,
+        -3
+      ],
+      "interval": [
+        [
+          -37.0,
+          -4.0,
+          -6.0
+        ],
+        [
+          -6.0,
+          10.0,
+          -1.0
+        ]
+      ]
+    },
+    "diverse": {
+      "requests": 439,
+      "correct": 27,
+      "patients": 10,
+      "vs_coverage": [
+        18,
+        -6,
+        -4
+      ],
+      "interval": [
+        [
+          -3.0,
+          -14.0,
+          -8.0
+        ],
+        [
+          39.0,
+          0.0,
+          -1.0
+        ]
+      ]
+    },
+    "lean": {
+      "requests": 331,
+      "correct": 25,
+      "patients": 10,
+      "vs_coverage": [
+        -90,
+        -8,
+        -4
+      ],
+      "interval": [
+        [
+          -118.0,
+          -16.0,
+          -8.0
+        ],
+        [
+          -63.0,
+          -2.0,
+          -1.0
+        ]
+      ]
+    },
+    "broad": {
+      "requests": 548,
+      "correct": 28,
+      "patients": 13,
+      "vs_coverage": [
+        127,
+        -5,
+        -1
+      ],
+      "interval": [
+        [
+          111.0,
+          -12.0,
+          -3.0
+        ],
+        [
+          142.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "extended": {
+      "requests": 462,
+      "correct": 47,
+      "patients": 10,
+      "vs_coverage": [
+        41,
+        14,
+        -4
+      ],
+      "interval": [
+        [
+          15.975000000000001,
+          -4.0,
+          -8.0
+        ],
+        [
+          69.02499999999986,
+          37.0,
+          -1.0
+        ]
+      ]
+    },
+    "adaptive": {
+      "requests": 451,
+      "correct": 39,
+      "patients": 10,
+      "vs_coverage": [
+        30,
+        6,
+        -4
+      ],
+      "interval": [
+        [
+          9.0,
+          -8.0,
+          -8.0
+        ],
+        [
+          51.0,
+          22.0,
+          -1.0
+        ]
+      ]
+    },
+    "no_facility": {
+      "requests": 436,
+      "correct": 27,
+      "patients": 10,
+      "vs_coverage": [
+        15,
+        -6,
+        -4
+      ],
+      "interval": [
+        [
+          -6.0,
+          -14.0,
+          -8.0
+        ],
+        [
+          35.0,
+          0.0,
+          -1.0
+        ]
+      ]
+    },
+    "no_hierarchy": {
+      "requests": 450,
+      "correct": 31,
+      "patients": 13,
+      "vs_coverage": [
+        29,
+        -2,
+        -1
+      ],
+      "interval": [
+        [
+          9.0,
+          -10.0,
+          -3.0
+        ],
+        [
+          48.0,
+          4.0,
+          0.0
+        ]
+      ]
+    },
+    "no_graph": {
+      "requests": 433,
+      "correct": 20,
+      "patients": 10,
+      "vs_coverage": [
+        12,
+        -13,
+        -4
+      ],
+      "interval": [
+        [
+          -10.0,
+          -24.0,
+          -8.0
+        ],
+        [
+          35.0,
+          -4.0,
+          -1.0
+        ]
+      ]
+    },
+    "outreach": {
+      "requests": 391,
+      "correct": 51,
+      "patients": 15,
+      "vs_coverage": [
+        -30,
+        18,
+        1
+      ],
+      "interval": [
+        [
+          -53.0,
+          2.0,
+          0.0
+        ],
+        [
+          -5.0,
+          37.0,
+          3.0
+        ]
+      ]
+    },
+    "capped": {
+      "requests": 373,
+      "correct": 36,
+      "patients": 15,
+      "vs_coverage": [
+        -48,
+        3,
+        1
+      ],
+      "interval": [
+        [
+          -65.025,
+          -2.0,
+          0.0
+        ],
+        [
+          -30.0,
+          10.0,
+          3.0
+        ]
+      ]
+    },
+    "outreach_no_facility": {
+      "requests": 392,
+      "correct": 51,
+      "patients": 15,
+      "vs_coverage": [
+        -29,
+        18,
+        1
+      ],
+      "interval": [
+        [
+          -52.0,
+          2.0,
+          0.0
+        ],
+        [
+          -3.0,
+          37.0,
+          3.0
+        ]
+      ]
+    },
+    "outreach_no_hierarchy": {
+      "requests": 391,
+      "correct": 51,
+      "patients": 15,
+      "vs_coverage": [
+        -30,
+        18,
+        1
+      ],
+      "interval": [
+        [
+          -53.0,
+          2.0,
+          0.0
+        ],
+        [
+          -5.0,
+          37.0,
+          3.0
+        ]
+      ]
+    },
+    "outreach_no_probe": {
+      "requests": 370,
+      "correct": 42,
+      "patients": 14,
+      "vs_coverage": [
+        -51,
+        9,
+        0
+      ],
+      "interval": [
+        [
+          -68.0,
+          0.0,
+          0.0
+        ],
+        [
+          -33.0,
+          21.0,
+          0.0
+        ]
+      ]
+    }
+  },
+  "external": {
+    "coverage": {
+      "requests": 94,
+      "correct": 30,
+      "patients": 13,
+      "vs_coverage": [
+        0,
+        0,
+        0
+      ],
+      "interval": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "graph": {
+      "requests": 97,
+      "correct": 36,
+      "patients": 13,
+      "vs_coverage": [
+        3,
+        6,
+        0
+      ],
+      "interval": [
+        [
+          -4.0,
+          0.0,
+          0.0
+        ],
+        [
+          11.0,
+          13.0,
+          0.0
+        ]
+      ]
+    },
+    "diverse": {
+      "requests": 108,
+      "correct": 26,
+      "patients": 12,
+      "vs_coverage": [
+        14,
+        -4,
+        -1
+      ],
+      "interval": [
+        [
+          1.0,
+          -12.024999999999999,
+          -4.0
+        ],
+        [
+          27.0,
+          3.0,
+          2.0
+        ]
+      ]
+    },
+    "lean": {
+      "requests": 91,
+      "correct": 18,
+      "patients": 10,
+      "vs_coverage": [
+        -3,
+        -12,
+        -3
+      ],
+      "interval": [
+        [
+          -20.025,
+          -24.0,
+          -7.0
+        ],
+        [
+          14.0,
+          -1.0,
+          1.0
+        ]
+      ]
+    },
+    "broad": {
+      "requests": 119,
+      "correct": 27,
+      "patients": 14,
+      "vs_coverage": [
+        25,
+        -3,
+        1
+      ],
+      "interval": [
+        [
+          13.0,
+          -11.0,
+          0.0
+        ],
+        [
+          37.0,
+          4.0,
+          3.0
+        ]
+      ]
+    },
+    "extended": {
+      "requests": 127,
+      "correct": 39,
+      "patients": 12,
+      "vs_coverage": [
+        33,
+        9,
+        -1
+      ],
+      "interval": [
+        [
+          14.0,
+          -6.0,
+          -4.0
+        ],
+        [
+          55.0,
+          27.0,
+          2.0
+        ]
+      ]
+    },
+    "adaptive": {
+      "requests": 120,
+      "correct": 38,
+      "patients": 12,
+      "vs_coverage": [
+        26,
+        8,
+        -1
+      ],
+      "interval": [
+        [
+          8.0,
+          -7.0,
+          -4.0
+        ],
+        [
+          46.0,
+          26.0,
+          2.0
+        ]
+      ]
+    },
+    "no_facility": {
+      "requests": 106,
+      "correct": 23,
+      "patients": 11,
+      "vs_coverage": [
+        12,
+        -7,
+        -2
+      ],
+      "interval": [
+        [
+          -2.0,
+          -15.0,
+          -5.0
+        ],
+        [
+          25.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "no_hierarchy": {
+      "requests": 110,
+      "correct": 27,
+      "patients": 13,
+      "vs_coverage": [
+        16,
+        -3,
+        0
+      ],
+      "interval": [
+        [
+          2.0,
+          -11.0,
+          -3.0
+        ],
+        [
+          30.0,
+          4.0,
+          3.0
+        ]
+      ]
+    },
+    "no_graph": {
+      "requests": 99,
+      "correct": 18,
+      "patients": 11,
+      "vs_coverage": [
+        5,
+        -12,
+        -2
+      ],
+      "interval": [
+        [
+          -11.024999999999999,
+          -24.0,
+          -6.0
+        ],
+        [
+          20.0,
+          -2.0,
+          1.0
+        ]
+      ]
+    },
+    "outreach": {
+      "requests": 99,
+      "correct": 35,
+      "patients": 10,
+      "vs_coverage": [
+        5,
+        5,
+        -3
+      ],
+      "interval": [
+        [
+          -13.0,
+          -11.0,
+          -6.0
+        ],
+        [
+          28.0,
+          24.0,
+          0.0
+        ]
+      ]
+    },
+    "capped": {
+      "requests": 87,
+      "correct": 23,
+      "patients": 10,
+      "vs_coverage": [
+        -7,
+        -7,
+        -3
+      ],
+      "interval": [
+        [
+          -20.0,
+          -15.0,
+          -6.0
+        ],
+        [
+          5.0,
+          -1.0,
+          0.0
+        ]
+      ]
+    },
+    "outreach_no_facility": {
+      "requests": 99,
+      "correct": 35,
+      "patients": 10,
+      "vs_coverage": [
+        5,
+        5,
+        -3
+      ],
+      "interval": [
+        [
+          -13.0,
+          -11.0,
+          -6.0
+        ],
+        [
+          28.0,
+          24.0,
+          0.0
+        ]
+      ]
+    },
+    "outreach_no_hierarchy": {
+      "requests": 99,
+      "correct": 35,
+      "patients": 10,
+      "vs_coverage": [
+        5,
+        5,
+        -3
+      ],
+      "interval": [
+        [
+          -13.0,
+          -11.0,
+          -6.0
+        ],
+        [
+          28.0,
+          24.0,
+          0.0
+        ]
+      ]
+    },
+    "outreach_no_probe": {
+      "requests": 96,
+      "correct": 35,
+      "patients": 10,
+      "vs_coverage": [
+        2,
+        5,
+        -3
+      ],
+      "interval": [
+        [
+          -14.0,
+          -10.0,
+          -6.0
+        ],
+        [
+          23.0,
+          24.0,
+          0.0
+        ]
+      ]
+    }
+  }
+}
