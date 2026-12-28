@@ -430,3 +430,14 @@ fixed the exploratory review flags after historical inspection and
 before external scoring. On 18 additional hours these flags identified
 two S in Long-Term AF record 22. Neither NSRDB recording contributed a
 candidate. See the [LOPO study](../research/encoder_lopo.md).
+
+## Multiscale attention, cross-patient positives and calibrated S scores
+
+Commit `85daeb6` fixed three seeds per variant and disjoint patient
+partitions. Initial decisions cost two true V in Long-Term AF 121.
+Commit `f3f338b` fixed a subsequent morphology guard before scoring
+LTSTDB, NSRDB and 100 additional intervals in returning patients.
+The guard made zero changes in these 374 windows. It corrected four S
+in 852 and three in other historical test groups used during revision.
+The paired log loss improved on average in historical test groups
+and worsened in LTSTDB. See the [comparisons and bootstrap intervals](../research/multiscale_transformer.md).

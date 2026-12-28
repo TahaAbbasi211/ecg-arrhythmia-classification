@@ -1,0 +1,87 @@
+{
+  "seed": 61,
+  "draws": 10000,
+  "groups": {
+    "independent": {
+      "patients": 65,
+      "nll": {
+        "delta": -0.054134947399115195,
+        "interval": [
+          -0.1084036161500825,
+          -0.005062984987156546
+        ],
+        "improved": 26
+      },
+      "brier": {
+        "delta": -0.016103323061878137,
+        "interval": [
+          -0.031888328006545785,
+          -0.0015763301413686463
+        ],
+        "improved": 27
+      }
+    },
+    "ltstdb_all": {
+      "patients": 19,
+      "nll": {
+        "delta": 0.020966208741790757,
+        "interval": [
+          -0.027065347466274668,
+          0.060624200772726775
+        ],
+        "improved": 4
+      },
+      "brier": {
+        "delta": 0.009443198359808135,
+        "interval": [
+          -0.0008210877947534087,
+          0.021499620152760905
+        ],
+        "improved": 3
+      }
+    },
+    "additional": {
+      "patients": 8,
+      "nll": {
+        "delta": -0.03444380192925624,
+        "interval": [
+          -0.17608757701146488,
+          0.0495188010937986
+        ],
+        "improved": 3
+      },
+      "brier": {
+        "delta": -0.007619688563672107,
+        "interval": [
+          -0.030096981370143064,
+          0.009267742910056484
+        ],
+        "improved": 3
+      }
+    },
+    "unseen_windows": {
+      "patients": 27,
+      "nll": {
+        "delta": 0.004548427802221274,
+        "interval": [
+          -0.049745507098902644,
+          0.04627940111071186
+        ],
+        "improved": 7
+      },
+      "brier": {
+        "delta": 0.004387528160258434,
+        "interval": [
+          -0.006099472192245784,
+          0.01459308023433846
+        ],
+        "improved": 6
+      }
+    }
+  },
+  "sources": {
+    "docs/research/results/mst-records.json": "de0ca2fc0cb1e706fe43a4fa85e2b6ec0bba565c0ea13d436c790cc28a0a0f25",
+    "docs/research/results/mst-summary.json": "7df2e3ae9f637e9ed4371dd0b57e91360d82e2f984733f1876cd8a68faf0c0fa",
+    "scripts/mst_uncertainty.py": "08d3085bc2c98600b3b53773302383e437d8bf6d01a720138013d7d3d6a32194"
+  }
+}

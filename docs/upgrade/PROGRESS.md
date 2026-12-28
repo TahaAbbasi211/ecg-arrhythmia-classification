@@ -469,3 +469,18 @@ The prior suite passed 534 tests with one Dash warning and the locked
 environment passed 506 with 28 skips. Seven additional encoder tests
 passed separately in both environments. Ruff, deployment asset checks
 and CSV replay of 2,670 decisions and 88 candidate scores in 852 passed.
+
+## Multiscale ECG Transformer and patient calibration
+
+The [offline study](../research/multiscale_transformer.md) adds an
+automatic research CSV and paired evaluation for 1,244 windows. The
+revised rule recovered the four previously flagged S beats in SVDB
+852, leaving 60 S called V. It preserved N, F and V recall in this
+replay. It made no changes in 374 windows scored after the revision.
+The production classifier remains unchanged.
+
+The full suite passed 547 tests with one Dash warning and the locked
+environment passed 518 with 29 skips. After adding a paired bootstrap
+check, all seven targeted tests passed with Torch, and six passed with
+one skip in the locked environment. Ruff, production asset verification
+and replay of all 2,670 positions and decisions in 852 passed.
