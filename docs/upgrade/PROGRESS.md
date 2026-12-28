@@ -497,3 +497,18 @@ in SVDB compared with 15 for the incoming score. Production is unchanged.
 All 556 tests passed with one Dash warning. The locked environment
 passed 527 tests with 29 skips. Ruff, production asset checks and replay
 of 2,670 positions and 84 adaptive scores in 852 passed.
+
+## Morphology retrieval and patient risk control
+
+The [recalibration study](../research/morphology_risk.md) adds an
+offline audit with query-specific donor prototypes. In 852 the revised
+rule reduced S called V from 56 to 53. SVDB test Brier score fell from
+0.1663 to 0.0979. The original patient threshold left three incorrect
+N changes in 852. We kept both the original and revised results. The
+revised decisions were unchanged across 104 further windows. No
+production assets changed.
+
+The full suite passed 564 tests with one Dash warning. The locked
+suite passed 535 with 29 skips. Ruff and production asset checks
+passed. CSV replay matched the 2,670 positions and prior decisions
+plus all 80 scores, margins, ranks, flags and final decisions in 852.

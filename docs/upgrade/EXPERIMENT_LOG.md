@@ -453,3 +453,15 @@ with 12 nonempty SVDB folds and 19 nonempty LTSTDB folds. SVDB log
 loss worsened under the joint calibration. At one review per group
 the joint score retrieved six LTSTDB S compared with three for the
 incoming Transformer. See the [paired report](../research/cross_patient_retrieval.md).
+
+## Adaptive prototypes and conformal calibration
+
+Commit `c2a6b28` froze score fitting and a separate 20-group risk
+threshold. The initial rule made zero changes across 238 held-out
+historical groups. After inspecting error patterns, commit `354937c`
+fixed a stricter morphology check and a separate exploratory route.
+The latter recovered one S each in SVDB 844 and LTSTDB s20611. Those
+changes are outside the conformal risk claim. The combined policy
+changed seven S correctly over 1,348 windows at both tolerances.
+A paired bootstrap found broad uncertainty and LTSTDB ECE increased.
+See the [calibration and risk analysis](../research/morphology_risk.md).
