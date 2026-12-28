@@ -423,3 +423,18 @@ The existing suite passed 512 tests with one Dash warning and the
 locked suite passed 484 with 28 skips. Seven additional graph tests
 passed separately in both environments. Ruff, deployment asset checks
 and CSV replay of 2,670 decisions in 852 passed.
+
+## Patient percentiles and graph attention
+
+The optional `--attention-audit` CSV mode recovered eight of the 80
+remaining S beats called V in SVDB 852. In 1,058 windows, including
+development, the revised gate corrected 77 errors across 13 groups and
+preserved all 73,246 correct V calls at 100 ms. One of 18 historical
+SVDB test groups and one of 80 LTSTDB patients benefited on replay.
+The second LTSTDB intervals had no changes. The
+[study](../research/percentile_gat.md) details the limits of patient
+generalization. The production pipeline remains unchanged.
+
+The full suite passed 526 tests with one Dash warning. The locked
+environment passed 498 with 28 skips. Ruff, deployment asset verification
+and replay of all 2,670 decisions in the 852 CSV passed.

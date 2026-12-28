@@ -1,0 +1,781 @@
+{
+  "train_subjects": [
+    "af-23",
+    "af-25",
+    "af-30",
+    "af-34",
+    "af-38",
+    "af-39",
+    "af-42",
+    "af-43",
+    "af-47",
+    "af-48",
+    "af-51",
+    "af-53",
+    "af-54",
+    "af-55",
+    "af-58",
+    "af-60",
+    "af-62",
+    "af-64",
+    "af-65",
+    "af-69",
+    "af-70",
+    "af-71",
+    "af-72",
+    "af-74",
+    "af-75",
+    "mitdb-100",
+    "mitdb-221",
+    "mitdb-234"
+  ],
+  "candidates": 6796,
+  "groups": {
+    "fit": {
+      "36": {
+        "N": {
+          "precision": 0.9444165943242814,
+          "recall": 0.9857826558611448,
+          "f1": 0.964656367473867,
+          "support": 78355,
+          "predicted": 81787
+        },
+        "S": {
+          "precision": 0.711864406779661,
+          "recall": 0.3737360118646353,
+          "f1": 0.4901423393157104,
+          "support": 7417,
+          "predicted": 3894
+        },
+        "V": {
+          "precision": 0.7640692640692641,
+          "recall": 0.741250583294447,
+          "f1": 0.7524869729985789,
+          "support": 4286,
+          "predicted": 4158
+        },
+        "F": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 18,
+          "predicted": 2
+        },
+        "false_v": 981,
+        "unmatched_v": 19,
+        "extra": 2152,
+        "missed": 207,
+        "s_as_v": 776,
+        "v_as_s": 338,
+        "moves": [
+          2,
+          13,
+          14,
+          0,
+          0,
+          0
+        ],
+        "correct": 13,
+        "wrong": 16,
+        "outside": 0,
+        "helped": 4,
+        "largest": 10,
+        "remaining": 3,
+        "regressions": 1,
+        "lost_v": 14,
+        "changes": {
+          "841": [
+            2,
+            10,
+            14,
+            0,
+            0,
+            0
+          ],
+          "870": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "878": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "886": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "54": {
+        "N": {
+          "precision": 0.9444288212063042,
+          "recall": 0.9857954182885584,
+          "f1": 0.9646688563899539,
+          "support": 78355,
+          "predicted": 81787
+        },
+        "S": {
+          "precision": 0.711864406779661,
+          "recall": 0.3737360118646353,
+          "f1": 0.4901423393157104,
+          "support": 7417,
+          "predicted": 3894
+        },
+        "V": {
+          "precision": 0.7650312650312651,
+          "recall": 0.742183854409706,
+          "f1": 0.7534343912837518,
+          "support": 4286,
+          "predicted": 4158
+        },
+        "F": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 18,
+          "predicted": 2
+        },
+        "false_v": 977,
+        "unmatched_v": 14,
+        "extra": 2142,
+        "missed": 197,
+        "s_as_v": 776,
+        "v_as_s": 338,
+        "moves": [
+          2,
+          13,
+          14,
+          0,
+          0,
+          0
+        ],
+        "correct": 13,
+        "wrong": 16,
+        "outside": 0,
+        "helped": 4,
+        "largest": 10,
+        "remaining": 3,
+        "regressions": 1,
+        "lost_v": 14,
+        "changes": {
+          "841": [
+            2,
+            10,
+            14,
+            0,
+            0,
+            0
+          ],
+          "870": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "878": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "886": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "calibrate": {
+      "36": {
+        "N": {
+          "precision": 0.9873966597574632,
+          "recall": 0.9933606577023562,
+          "f1": 0.9903696800248525,
+          "support": 41721,
+          "predicted": 41973
+        },
+        "S": {
+          "precision": 0.8960321446509292,
+          "recall": 0.7911308203991131,
+          "f1": 0.8403203014601979,
+          "support": 2255,
+          "predicted": 1991
+        },
+        "V": {
+          "precision": 0.9646887513651256,
+          "recall": 0.932441942294159,
+          "f1": 0.9482912864555376,
+          "support": 2842,
+          "predicted": 2747
+        },
+        "F": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 3,
+          "predicted": 10
+        },
+        "false_v": 97,
+        "unmatched_v": 4,
+        "extra": 91,
+        "missed": 72,
+        "s_as_v": 50,
+        "v_as_s": 42,
+        "moves": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "correct": 0,
+        "wrong": 0,
+        "outside": 0,
+        "helped": 0,
+        "largest": 0,
+        "remaining": 0,
+        "regressions": 0,
+        "lost_v": 0,
+        "changes": {}
+      },
+      "54": {
+        "N": {
+          "precision": 0.9873966597574632,
+          "recall": 0.9933606577023562,
+          "f1": 0.9903696800248525,
+          "support": 41721,
+          "predicted": 41973
+        },
+        "S": {
+          "precision": 0.8960321446509292,
+          "recall": 0.7911308203991131,
+          "f1": 0.8403203014601979,
+          "support": 2255,
+          "predicted": 1991
+        },
+        "V": {
+          "precision": 0.9646887513651256,
+          "recall": 0.932441942294159,
+          "f1": 0.9482912864555376,
+          "support": 2842,
+          "predicted": 2747
+        },
+        "F": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 3,
+          "predicted": 10
+        },
+        "false_v": 97,
+        "unmatched_v": 4,
+        "extra": 88,
+        "missed": 69,
+        "s_as_v": 50,
+        "v_as_s": 42,
+        "moves": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "correct": 0,
+        "wrong": 0,
+        "outside": 0,
+        "helped": 0,
+        "largest": 0,
+        "remaining": 0,
+        "regressions": 0,
+        "lost_v": 0,
+        "changes": {}
+      }
+    },
+    "target": {
+      "36": {
+        "N": {
+          "precision": 0.9767950963222417,
+          "recall": 0.9558697514995715,
+          "f1": 0.9662191424859247,
+          "support": 2334,
+          "predicted": 2284
+        },
+        "S": {
+          "precision": 0.8042553191489362,
+          "recall": 0.5887850467289719,
+          "f1": 0.6798561151079137,
+          "support": 321,
+          "predicted": 235
+        },
+        "V": {
+          "precision": 0.06976744186046512,
+          "recall": 1.0,
+          "f1": 0.13043478260869565,
+          "support": 9,
+          "predicted": 129
+        },
+        "F": {
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "support": 0,
+          "predicted": 1
+        },
+        "false_v": 120,
+        "unmatched_v": 0,
+        "extra": 9,
+        "missed": 3,
+        "s_as_v": 75,
+        "v_as_s": 0,
+        "moves": [
+          1,
+          5,
+          0,
+          0,
+          0,
+          0
+        ],
+        "correct": 5,
+        "wrong": 1,
+        "outside": 0,
+        "helped": 1,
+        "largest": 5,
+        "remaining": 0,
+        "regressions": 0,
+        "lost_v": 0,
+        "changes": {
+          "852": [
+            1,
+            5,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "54": {
+        "N": {
+          "precision": 0.9767950963222417,
+          "recall": 0.9558697514995715,
+          "f1": 0.9662191424859247,
+          "support": 2334,
+          "predicted": 2284
+        },
+        "S": {
+          "precision": 0.8042553191489362,
+          "recall": 0.5887850467289719,
+          "f1": 0.6798561151079137,
+          "support": 321,
+          "predicted": 235
+        },
+        "V": {
+          "precision": 0.06976744186046512,
+          "recall": 1.0,
+          "f1": 0.13043478260869565,
+          "support": 9,
+          "predicted": 129
+        },
+        "F": {
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "support": 0,
+          "predicted": 1
+        },
+        "false_v": 120,
+        "unmatched_v": 0,
+        "extra": 9,
+        "missed": 3,
+        "s_as_v": 75,
+        "v_as_s": 0,
+        "moves": [
+          1,
+          5,
+          0,
+          0,
+          0,
+          0
+        ],
+        "correct": 5,
+        "wrong": 1,
+        "outside": 0,
+        "helped": 1,
+        "largest": 5,
+        "remaining": 0,
+        "regressions": 0,
+        "lost_v": 0,
+        "changes": {
+          "852": [
+            1,
+            5,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "test": {
+      "36": {
+        "N": {
+          "precision": 0.9654067115417807,
+          "recall": 0.980590548223096,
+          "f1": 0.9729393931863927,
+          "support": 39929,
+          "predicted": 40557
+        },
+        "S": {
+          "precision": 0.6317804722399489,
+          "recall": 0.4489795918367347,
+          "f1": 0.5249204665959704,
+          "support": 2205,
+          "predicted": 1567
+        },
+        "V": {
+          "precision": 0.9354175236528177,
+          "recall": 0.8104062722736992,
+          "f1": 0.8684361275539431,
+          "support": 2806,
+          "predicted": 2431
+        },
+        "F": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 2,
+          "predicted": 2
+        },
+        "false_v": 157,
+        "unmatched_v": 6,
+        "extra": 1908,
+        "missed": 103,
+        "s_as_v": 95,
+        "v_as_s": 59,
+        "moves": [
+          0,
+          6,
+          0,
+          0,
+          0,
+          0
+        ],
+        "correct": 6,
+        "wrong": 0,
+        "outside": 0,
+        "helped": 1,
+        "largest": 6,
+        "remaining": 0,
+        "regressions": 0,
+        "lost_v": 0,
+        "changes": {
+          "892": [
+            0,
+            6,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "54": {
+        "N": {
+          "precision": 0.9654067115417807,
+          "recall": 0.980590548223096,
+          "f1": 0.9729393931863927,
+          "support": 39929,
+          "predicted": 40557
+        },
+        "S": {
+          "precision": 0.6317804722399489,
+          "recall": 0.4489795918367347,
+          "f1": 0.5249204665959704,
+          "support": 2205,
+          "predicted": 1567
+        },
+        "V": {
+          "precision": 0.9354175236528177,
+          "recall": 0.8104062722736992,
+          "f1": 0.8684361275539431,
+          "support": 2806,
+          "predicted": 2431
+        },
+        "F": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 2,
+          "predicted": 2
+        },
+        "false_v": 157,
+        "unmatched_v": 5,
+        "extra": 1892,
+        "missed": 87,
+        "s_as_v": 95,
+        "v_as_s": 59,
+        "moves": [
+          0,
+          6,
+          0,
+          0,
+          0,
+          0
+        ],
+        "correct": 6,
+        "wrong": 0,
+        "outside": 0,
+        "helped": 1,
+        "largest": 6,
+        "remaining": 0,
+        "regressions": 0,
+        "lost_v": 0,
+        "changes": {
+          "892": [
+            0,
+            6,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "all": {
+      "36": {
+        "N": {
+          "precision": 0.9607985546305244,
+          "recall": 0.9860230751698607,
+          "f1": 0.9732474007417766,
+          "support": 162339,
+          "predicted": 166601
+        },
+        "S": {
+          "precision": 0.746064784701444,
+          "recall": 0.470159042465978,
+          "f1": 0.5768166960020116,
+          "support": 12198,
+          "predicted": 7687
+        },
+        "V": {
+          "precision": 0.8568409931325938,
+          "recall": 0.8156492004425224,
+          "f1": 0.8357378400659522,
+          "support": 9943,
+          "predicted": 9465
+        },
+        "F": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 23,
+          "predicted": 15
+        },
+        "false_v": 1355,
+        "unmatched_v": 29,
+        "extra": 4160,
+        "missed": 385,
+        "s_as_v": 996,
+        "v_as_s": 439,
+        "moves": [
+          3,
+          24,
+          14,
+          0,
+          0,
+          0
+        ],
+        "correct": 24,
+        "wrong": 17,
+        "outside": 0,
+        "helped": 6,
+        "largest": 10,
+        "remaining": 14,
+        "regressions": 1,
+        "lost_v": 14,
+        "changes": {
+          "841": [
+            2,
+            10,
+            14,
+            0,
+            0,
+            0
+          ],
+          "870": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "878": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "886": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "852": [
+            1,
+            5,
+            0,
+            0,
+            0,
+            0
+          ],
+          "892": [
+            0,
+            6,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "54": {
+        "N": {
+          "precision": 0.9608045569954562,
+          "recall": 0.9860292351191026,
+          "f1": 0.9732534808779717,
+          "support": 162339,
+          "predicted": 166601
+        },
+        "S": {
+          "precision": 0.746064784701444,
+          "recall": 0.470159042465978,
+          "f1": 0.5768166960020116,
+          "support": 12198,
+          "predicted": 7687
+        },
+        "V": {
+          "precision": 0.8572636027469624,
+          "recall": 0.8160514935130242,
+          "f1": 0.8361500412201154,
+          "support": 9943,
+          "predicted": 9465
+        },
+        "F": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 23,
+          "predicted": 15
+        },
+        "false_v": 1351,
+        "unmatched_v": 23,
+        "extra": 4131,
+        "missed": 356,
+        "s_as_v": 996,
+        "v_as_s": 439,
+        "moves": [
+          3,
+          24,
+          14,
+          0,
+          0,
+          0
+        ],
+        "correct": 24,
+        "wrong": 17,
+        "outside": 0,
+        "helped": 6,
+        "largest": 10,
+        "remaining": 14,
+        "regressions": 1,
+        "lost_v": 14,
+        "changes": {
+          "841": [
+            2,
+            10,
+            14,
+            0,
+            0,
+            0
+          ],
+          "870": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "878": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "886": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "852": [
+            1,
+            5,
+            0,
+            0,
+            0,
+            0
+          ],
+          "892": [
+            0,
+            6,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    }
+  },
+  "sources": {
+    "scripts/gat_transfer.py": "6ad0678ca3e25e43955ca8ba88a92ecedee0241744d1de80c0a48dae82458ee9",
+    "src/gat_guard.py": "deeda410b17dde17de78f5104ce2bca472f4eae5e8f11e95c96d0a58582c386e",
+    "docs/research/results/gat-frozen.json": "c2fc9f8cb8721c5c3491401ff84ad8339bb25f9e0ebd07ab4409a64f6e52680e",
+    "scripts/gat_report.py": "299754771070ae30f26945b3a9b3473bcd56768004e2b1ffa8c995e09667371a"
+  }
+}

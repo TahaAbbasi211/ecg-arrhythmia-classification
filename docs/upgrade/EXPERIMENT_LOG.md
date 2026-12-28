@@ -396,3 +396,14 @@ replay. A subsequent evaluation on new LTSTDB blocks covered 80
 patient groups and preserved all 699 correct V calls. No S met the
 eligibility checks in that cohort. See the [paired results and
 selection counts](../research/beat_graph.md).
+
+## Percentiles, graph attention and disagreement
+
+Commit `6a1c01b` locked ten GAT models and the initial decision rule.
+Three lost V and two incorrect N changes on historical evaluation led
+to revised rhythm, morphology and agreement checks in `5e7335e`.
+The revised gate preserved V and recovered eight S in 852, six in 892
+and two in LTSTDB s30771. A subsequent 86-window temporal replication
+recovered no additional S. Removing SVDB from GAT fitting cost 14 V
+in 841, so this transfer model was rejected. See the [paired replay,
+controls and replication](../research/percentile_gat.md).
