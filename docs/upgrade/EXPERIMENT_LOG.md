@@ -418,3 +418,15 @@ A subsequent veto on ambiguous recurrent V shapes blocked all 30 errors
 in the same folds and retained eight S recoveries. A fit without SVDB
 recovered nine S across three IDs. All refits affect the last layer
 only. See the [paired counts and controls](../research/domain_graph.md).
+
+## Hard negative mining and patient-exclusive calibration
+
+Commit `8327930` fixed masked ECG encoding, morphology-aware mining and
+three-way calibration inside each outer patient split. The locked policy
+made no changes. The 0.75 confidence comparison lost four V and changed
+four N. At ten reviews per group the mined ranker retrieved 295 S from
+1,335 candidates, compared with 301 without mining. Commit `efe5f8b`
+fixed the exploratory review flags after historical inspection and
+before external scoring. On 18 additional hours these flags identified
+two S in Long-Term AF record 22. Neither NSRDB recording contributed a
+candidate. See the [LOPO study](../research/encoder_lopo.md).

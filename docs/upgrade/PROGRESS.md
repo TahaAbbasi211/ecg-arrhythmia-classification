@@ -453,3 +453,19 @@ The full suite passed 534 tests with one Dash warning and the locked
 suite passed 506 with 28 skips. After the final transfer safeguard,
 all 22 graph tests passed again in each environment. Ruff, deployment
 asset verification and replay of the 2,670 decisions in 852 passed.
+
+## Masked ECG encoding and LOPO validation
+
+The [encoder study](../research/encoder_lopo.md) adds an optional
+`--encoder-audit` CSV mode. A compact encoder learned from 51,339
+unlabeled detections in MIT-BIH DS1. The patient-exclusive evaluation
+scored 28,033 candidates across 155 nonempty folds. The locked rule
+abstained on every candidate. A retrospective rule flagged four of
+the 64 remaining S errors in 852 and three elsewhere. It subsequently
+flagged two true S in one additional Long-Term AF interval. These are
+review proposals only. Production assets remain unchanged.
+
+The prior suite passed 534 tests with one Dash warning and the locked
+environment passed 506 with 28 skips. Seven additional encoder tests
+passed separately in both environments. Ruff, deployment asset checks
+and CSV replay of 2,670 decisions and 88 candidate scores in 852 passed.
