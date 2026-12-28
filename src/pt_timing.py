@@ -208,6 +208,14 @@ def routes(x, control=None):
         changed &= (
             (f["p_delta"] <= 4) & (f["p_to_r"] >= 45) & (f["p_to_r"] <= 62) & (f["p_similarity"] > 0.72)
         )
+    if control != "initial":
+        # A long return interval can mimic an early S with a pause.
+        # For altered QRS morphology require stronger evidence of both
+        # prematurity and an atrial deflection above the T estimate.
+        early &= f["coupling"] + f["pause"] <= 2.10
+        changed &= f["coupling"] < 0.65
+        if control != "without_p":
+            changed &= f["residual"] >= 0.035
     return early & same, early & changed
 
 
