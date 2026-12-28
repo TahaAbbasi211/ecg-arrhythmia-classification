@@ -384,3 +384,15 @@ including 14 in 852. Removing T subtraction recovered only 16 in SVDB.
 On 16 additional NSRDB waveforms no beats met the eligibility criteria.
 The new cohort had only one S called V and no correct V to protect.
 Independent benefit remains unconfirmed.
+
+## Tracking QRS morphology with a temporal graph
+
+Commit 273cf34 fixed three model families with three seeds each.
+Record 852 was excluded from weight fitting and used for policy
+selection. In 178 separate historical groups the first ensemble
+recovered six S beats and introduced one N error in AF 203. Commit
+8a51c91 added a local rhythm check that prevented this error on
+replay. A subsequent evaluation on new LTSTDB blocks covered 80
+patient groups and preserved all 699 correct V calls. No S met the
+eligibility checks in that cohort. See the [paired results and
+selection counts](../research/beat_graph.md).

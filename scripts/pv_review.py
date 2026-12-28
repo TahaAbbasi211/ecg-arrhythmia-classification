@@ -77,6 +77,43 @@ def timing_audit(signal, fs, rows):
         yield (*row, *evidence.get(i, [""] * len(cols)), LABELS[labels[i]] if keep[i] else "EXCLUDED")
 
 
+GRAPH_FIELDS = [
+    "qrs_cluster",
+    "cluster_mass",
+    "previous_qrs_distance",
+    "next_qrs_distance",
+    "graph_margin",
+    "ensemble_margin",
+    "graph_decision",
+]
+
+
+def graph_audit(signal, fs, rows):
+    """Append temporal graph evidence after all earlier decisions."""
+    from scripts.tg_freeze import protocol as graph_protocol
+    from src.beat_graph import FIELDS, graph
+    from src.graph_guard import guarded
+    from src.graph_scores import scores
+
+    cfg = read("tg-frozen")
+    if cfg["protocol"] != graph_protocol():
+        raise ValueError("Changed temporal graph inputs")
+    p = np.array([r[0] for r in rows], int)
+    base = np.array([LABELS.index(r[1]) for r in rows], int)
+    keep = np.array([r[-1] != "EXCLUDED" for r in rows], bool)
+    prior = np.array([LABELS.index(r[-1]) if keep[i] else base[i] for i, r in enumerate(rows)], int)
+    idx, x, groups = graph(signal, fs, p, base, prior, keep, fast_filtfilt_sos)
+    values = scores(x, cfg["models"])
+    result = guarded(prior, keep, idx, x, values, cfg["limits"])
+    cols = [FIELDS.index(k) for k in ("mass", "previous_error", "next_error")]
+    details = {
+        i: [groups[j], *x[j, 0, 0, cols], values["graph"][j], values["full"][j]]
+        for j, i in enumerate(idx)
+    }
+    for i, r in enumerate(rows):
+        yield (*r, *details.get(i, [""] * 6), LABELS[result[i]] if keep[i] else "EXCLUDED")
+
+
 def sv_audit(signal, fs, peaks, x, base, prior, keep):
     from scripts.svc_train import protocol as sv_protocol
     from src.sv_clusters import FIELDS, features
@@ -253,8 +290,14 @@ def main():
         action="store_true",
         help="Append P-region timing, altered QRS evidence and the guarded offline decision",
     )
+    parser.add_argument(
+        "--graph-audit",
+        action="store_true",
+        help="Append QRS tracking, temporal graph scores and the protected decision",
+    )
     args = parser.parse_args()
-    sv = args.sv_audit or args.pt_audit
+    timing = args.pt_audit or args.graph_audit
+    sv = args.sv_audit or timing
     rhythm = args.rhythm_audit or sv
     beats = args.beat_audit or rhythm
     qrs = args.qrs_audit or beats
@@ -266,8 +309,10 @@ def main():
     from scripts.tcp_external import models
 
     rows = list(audit(signal, args.fs, models(), args.burst_audit, qrs, beats, rhythm, sv))
-    if args.pt_audit:
+    if timing:
         rows = list(timing_audit(signal, args.fs, rows))
+    if args.graph_audit:
+        rows = list(graph_audit(signal, args.fs, rows))
     header = (
         ["peak_360hz", "original", "keep", "validated", *COLUMNS]
         + (["burst_flag"] if args.burst_audit else [])
@@ -275,7 +320,8 @@ def main():
         + (BEAT_FIELDS if beats else [])
         + (RHYTHM_FIELDS if rhythm else [])
         + (SV_FIELDS if sv else [])
-        + (PT_FIELDS if args.pt_audit else [])
+        + (PT_FIELDS if timing else [])
+        + (GRAPH_FIELDS if args.graph_audit else [])
     )
     with args.output.open("x", encoding="utf8", newline="") as stream:
         writer = csv.writer(stream)

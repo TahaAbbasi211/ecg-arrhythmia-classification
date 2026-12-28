@@ -408,3 +408,18 @@ The deployment and default CSV remain unchanged.
 All 512 tests passed with one Dash warning. The locked environment
 passed 484 tests with 28 skips. Ruff and asset verification passed.
 All 2,670 decisions in the final 852 CSV matched the research replay.
+
+## Temporal QRS graph audit
+
+The [graph study](../research/beat_graph.md) adds an optional
+`--graph-audit` CSV mode. It recovered 16 of 96 remaining S beats
+called V in 852 and 33 across SVDB. The final replay made 47 correct
+changes in 972 windows and preserved all 72,635 correct V calls at
+100 ms. The 18 separate SVDB IDs and 80 LTSTDB patients had no
+changes. Independent improvement remains unconfirmed. The production
+pipeline and default CSV are unchanged.
+
+The existing suite passed 512 tests with one Dash warning and the
+locked suite passed 484 with 28 skips. Seven additional graph tests
+passed separately in both environments. Ruff, deployment asset checks
+and CSV replay of 2,670 decisions in 852 passed.
