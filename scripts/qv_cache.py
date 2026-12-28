@@ -4,6 +4,7 @@ import argparse
 from concurrent.futures import ProcessPoolExecutor
 from hashlib import sha256
 import json
+from pathlib import Path
 import numpy as np
 import wfdb
 from scripts.pv_cache import cache_file
@@ -14,12 +15,15 @@ from scripts.pv_replication import DIR, REPEAT, MANIFEST as SECOND
 from scripts.qv_temporal import INITIAL, FINAL, LATER, CHECK, recording as later, sources
 from scripts.train_v3 import fast_filtfilt_sos
 from src.qrs_validation import features
+from src.datasets import spec
 
 PREVIOUS = (DEV, HOLD, FOLLOW, REPEAT, *CONTROLS)
 WINDOWS = {w.name: w for w in (INITIAL, FINAL, LATER, CHECK)}
 
 
 def keys(db):
+    if db == "edb":
+        return spec(db)["records"]
     if db in WINDOWS:
         return list(sources())
     if db == REPEAT:
@@ -28,6 +32,8 @@ def keys(db):
 
 
 def pair(db, key):
+    if db == "edb":
+        return european(key)
     if db in WINDOWS:
         return later(key, WINDOWS[db])
     if db in (FOLLOW, REPEAT):
@@ -41,6 +47,17 @@ def pair(db, key):
         r = wfdb.rdrecord(str(path), sampfrom=start * 128, sampto=3600 * 128)
         return r.p_signal, r.fs
     return recording(db, key)[:2]
+
+
+def european(key, window=None):
+    cfg = spec("edb")
+    stop = 1800 * cfg["fs"]
+    if window is not None and (window.start != 0 or window.end != stop):
+        raise ValueError("Unexpected European ST-T window")
+    r = wfdb.rdrecord(str(Path(cfg["path"]) / key), sampto=stop)
+    if r.fs != cfg["fs"] or r.p_signal.shape != (stop, 2):
+        raise ValueError("Expected a complete half-hour on both channels")
+    return r.p_signal, r.fs
 
 
 def target(db, key):

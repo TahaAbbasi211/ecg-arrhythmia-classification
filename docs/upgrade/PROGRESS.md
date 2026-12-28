@@ -355,3 +355,15 @@ The deployed pipeline and default research outputs remain unchanged.
 All 485 tests passed with one Dash warning. The locked environment
 passed 458 tests with 27 optional skips. Ruff and deployment asset
 verification passed.
+
+## Reclassification with patient-specific normal templates
+
+Added [offline beat reclassification](../research/beat_reclassification.md)
+and optional CSV evidence with `--beat-audit`. The two additional
+Long-Term AF windows and European ST-T control cover 101 hours.
+The revised rule retained all correct V detections and preserved N, S
+and F metrics in every evaluated window. S recovery remains unconfirmed
+in the last temporal block. The production pipeline is unchanged.
+The main environment passed 491 tests with one Dash warning. The
+locked environment passed 464 with 27 optional skips. Ruff and
+deployment asset verification passed.

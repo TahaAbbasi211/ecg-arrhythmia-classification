@@ -27,7 +27,31 @@ QRS_FIELDS = [
 ]
 
 
-def template_audit(signal, fs, peaks, base, x):
+BEAT_FIELDS = ["normal_anchors", "shape_error", "slope_error", "n_votes", "s_votes", "beat_decision"]
+
+
+def beat_audit(signal, fs, peaks, base, x, keep):
+    from scripts.br_freeze import protocol as beat_protocol
+    from src.beat_reclassification import FIELDS, features
+    from src.beat_protection import protected
+
+    cfg = read("br-frozen")
+    report = read("br-summary")
+    if (
+        cfg["protocol"] != beat_protocol()
+        or report["frozen"] != digest(REPORT / "br-frozen.json")
+        or report["safeguard"] != digest(Path("src/beat_protection.py"))
+    ):
+        raise ValueError("Changed beat reclassification protocol")
+    z = features(signal, fs, peaks, base, x, keep, fast_filtfilt_sos)
+    labels = protected(base, keep, x, z, cfg["limits"])
+    cols = [FIELDS.index(k) for k in ("anchors", "error", "slope_error", "normal_votes", "s_votes")]
+    for i, label in enumerate(labels):
+        values = z[i, cols].tolist() if z[i, 0] else [""] * len(cols)
+        yield [*values, LABELS[label] if keep[i] else "EXCLUDED"]
+
+
+def template_audit(signal, fs, peaks, base, x, beats=False):
     from scripts.qv_freeze import protocol as template_protocol
     from src.qrs_validation import COLUMNS as fields, features, evidence
     from src.qrs_protection import revised
@@ -58,13 +82,16 @@ def template_audit(signal, fs, peaks, base, x):
                 "EXCLUDED" if removed else LABELS[base[i]],
             ]
         )
+    if beats:
+        for row, details in zip(result, beat_audit(signal, fs, peaks, base, x, ~mask), strict=True):
+            row.extend(details)
     return result
 
 
 LABELS = ("N", "S", "V", "F", "X", "MISSED", "REVIEW")
 
 
-def audit(signal, fs, bundle, exploratory=False, qrs=False):
+def audit(signal, fs, bundle, exploratory=False, qrs=False, beats=False):
     from scripts.rs_full import segment
 
     if read("pv-frozen")["protocol"] != protocol():
@@ -79,7 +106,9 @@ def audit(signal, fs, bundle, exploratory=False, qrs=False):
         if digest(REPORT / "pv-risk.json") != read("pv-summary")["risk"]:
             raise ValueError("Changed supplemental noise classifier")
         extra = sustained(peaks, veto(base, x, read("pv-risk")["model"]) & ~removed)
-    extra_fields = template_audit(signal, fs, peaks, base, x) if qrs else [()] * len(peaks)
+    extra_fields = (
+        template_audit(signal, fs, peaks, base, x, beats) if qrs or beats else [()] * len(peaks)
+    )
     for p, label, rejected, features, flag, details in zip(
         peaks, base, removed, x, extra, extra_fields, strict=True
     ):
@@ -113,6 +142,11 @@ def main():
         action="store_true",
         help="Append morphology and timing evidence and the protected QRS decision",
     )
+    parser.add_argument(
+        "--beat-audit",
+        action="store_true",
+        help="Include QRS validation and append the offline N/S override and its template evidence",
+    )
     args = parser.parse_args()
     with args.input.open(encoding="utf-8-sig", newline="") as stream:
         reader = csv.DictReader(stream)
@@ -121,18 +155,22 @@ def main():
         signal = np.asarray([[float(r[k]) for k in args.leads] for r in reader], float)
     from scripts.tcp_external import models
 
-    rows = list(audit(signal, args.fs, models(), args.burst_audit, args.qrs_audit))
+    rows = list(audit(signal, args.fs, models(), args.burst_audit, args.qrs_audit, args.beat_audit))
     with args.output.open("x", encoding="utf8", newline="") as stream:
         writer = csv.writer(stream)
         writer.writerow(
             ["peak_360hz", "original", "keep", "validated", *COLUMNS]
             + (["burst_flag"] if args.burst_audit else [])
-            + (QRS_FIELDS if args.qrs_audit else [])
+            + (QRS_FIELDS if args.qrs_audit or args.beat_audit else [])
+            + (BEAT_FIELDS if args.beat_audit else [])
         )
         writer.writerows(rows)
     print(len(rows), "detections,", sum(r[2] == 0 for r in rows), "excluded. Research only.")
-    if args.qrs_audit:
-        print(sum(r[-2] == 0 for r in rows), "total exclusions with QRS validation.")
+    if args.qrs_audit or args.beat_audit:
+        end = -len(BEAT_FIELDS) if args.beat_audit else 0
+        print(sum(r[end - 2] == 0 for r in rows), "total exclusions with QRS validation.")
+        if args.beat_audit:
+            print(sum(r[end - 1] != r[-1] for r in rows), "reclassified V calls.")
 
 
 if __name__ == "__main__":

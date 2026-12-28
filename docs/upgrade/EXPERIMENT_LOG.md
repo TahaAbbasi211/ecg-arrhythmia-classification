@@ -335,3 +335,15 @@ annotated intervals. False V fell from 2,587 to 2,575. There were no
 additional missed references. The 150 ms sensitivity check reproduced
 this decrease. See [the full study](../research/qrs_validation.md)
 for class tradeoffs, calibration reuse and the temporal split.
+
+## Reclassifying N and S beats called V
+
+Commit 267c809 froze a morphology and RR rule with zero calibration
+errors at thresholds widened by 10%. The first policy made 21 N/S
+errors in a separate set of 28 AF identifiers. Commit 5cdcacb added
+rhythm constraints before the final test. In minutes 150–180 of 56 AF
+recordings the revised policy reduced false V from 1,820 to 1,810.
+All ten corrections were N. In 90 European ST-T recordings false V
+fell from 758 to 689 and V recall remained 94.51%. Correct F stayed
+at zero out of 50. See the [study](../research/beat_reclassification.md)
+for the original failure, class metrics and grouped uncertainty.

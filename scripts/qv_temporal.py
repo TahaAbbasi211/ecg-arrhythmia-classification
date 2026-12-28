@@ -124,7 +124,7 @@ def recording(key, window=INITIAL):
     return r.p_signal, r.fs
 
 
-def generate(keys, window):
+def generate(keys, window, reader=recording):
     import torch
     from scripts.rs_full import segment
     from scripts.tcp_external import models
@@ -133,7 +133,7 @@ def generate(keys, window):
     with threadpool_limits(1):
         bundle = models()
         for key in keys:
-            signal, fs = recording(key, window)
+            signal, fs = reader(key, window)
             p, x = extract(signal, fs, fast_filtfilt_sos)
             data, primary = segment(*signal.T, fs, bundle)
             np.testing.assert_array_equal(p, primary)
