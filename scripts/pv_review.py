@@ -114,7 +114,34 @@ DOMAIN_FIELDS = [
 ]
 
 
-def domain_audit(signal, fs, p, keep, prior, idx, x):
+ENCODER_FIELDS = [
+    "encoder_score",
+    "encoder_margin",
+    "encoder_rank",
+    "exploratory_proposal",
+    "encoder_decision",
+]
+
+
+def encoder_audit(signal, fs, p, keep, prior, idx, x, heads):
+    from scripts.encoder_export import predict
+    from src.encoder_features import features
+    from src.encoder_exploratory import propose
+    from src.encoder_rank import revise, rank
+
+    valid = prior[idx] == 2
+    idx = idx[valid]
+    h = features(signal, fs, p, keep, prior, idx, x[valid, 0, 0], read("encoder-ssl"), fast_filtfilt_sos)
+    score, margin = predict(h, heads)
+    result = revise(prior, keep, idx, margin > 0)
+    proposed = propose(h, score)
+    order = rank(score, len(idx))
+    details = {idx[j]: [score[j], margin[j], r + 1, int(proposed[j])] for r, j in enumerate(order)}
+    for i, c in enumerate(result):
+        yield [*details.get(i, [""] * (len(ENCODER_FIELDS) - 1)), LABELS[c] if keep[i] else "EXCLUDED"]
+
+
+def domain_audit(signal, fs, p, keep, prior, idx, x, heads=None):
     from scripts.dig_freeze import protocol as domain_protocol
     from src.domain_graph import prototypes, attach, scores, PROTOTYPES
     from src.domain_guard import guarded
@@ -128,13 +155,18 @@ def domain_audit(signal, fs, p, keep, prior, idx, x):
     nodes = attach(x[valid], proto)
     stats = scores(nodes, cfg["models"]["full"])
     result, ok = guarded(prior, keep, idx, nodes, stats, cfg["limit"])
+    extra = encoder_audit(signal, fs, p, keep, result, idx, nodes, heads) if heads is not None else None
     cols = [PROTOTYPES.index(f"{c}_nearest_proto") for c in "nsv"]
     details = {i: [*proto[j, cols], *(v[j] for v in stats), int(ok[j])] for j, i in enumerate(idx)}
     for i, r in enumerate(result):
-        yield [*details.get(i, [""] * (len(DOMAIN_FIELDS) - 1)), LABELS[r] if keep[i] else "EXCLUDED"]
+        yield [
+            *details.get(i, [""] * (len(DOMAIN_FIELDS) - 1)),
+            LABELS[r] if keep[i] else "EXCLUDED",
+            *(next(extra) if extra else ()),
+        ]
 
 
-def attention_audit(p, base, keep, prior, idx, x, domain_input=None):
+def attention_audit(p, base, keep, prior, idx, x, domain_input=None, heads=None):
     from scripts.gat_freeze import protocol as attention_protocol
     from src.percentile_gat import augment, COLUMNS as names
     from src.gat_gate import ensembles
@@ -149,7 +181,9 @@ def attention_audit(p, base, keep, prior, idx, x, domain_input=None):
     stats = ensembles(nodes, cfg["models"])
     result, score, eligible = guarded(prior, keep, idx, nodes, stats, cfg["limit"])
     extra = (
-        domain_audit(*domain_input, p, keep, result, idx, nodes) if domain_input is not None else None
+        domain_audit(*domain_input, p, keep, result, idx, nodes, heads)
+        if domain_input is not None
+        else None
     )
     cols = [names.index(k) for k in ("n_early", "s_early", "width_rank")]
     details = {
@@ -172,7 +206,7 @@ def attention_audit(p, base, keep, prior, idx, x, domain_input=None):
         ]
 
 
-def graph_audit(signal, fs, rows, attention=False, domain=False):
+def graph_audit(signal, fs, rows, attention=False, domain=False, heads=None):
     """Append temporal graph evidence after all earlier decisions."""
     from scripts.tg_freeze import protocol as graph_protocol
     from src.beat_graph import FIELDS, graph
@@ -189,8 +223,9 @@ def graph_audit(signal, fs, rows, attention=False, domain=False):
     idx, x, groups = graph(signal, fs, p, base, prior, keep, fast_filtfilt_sos)
     values = scores(x, cfg["models"])
     result = guarded(prior, keep, idx, x, values, cfg["limits"])
+    domain = domain or heads is not None
     extra = (
-        attention_audit(p, base, keep, result, idx, x, (signal, fs) if domain else None)
+        attention_audit(p, base, keep, result, idx, x, (signal, fs) if domain else None, heads)
         if attention or domain
         else None
     )
@@ -399,8 +434,23 @@ def main():
         action="store_true",
         help="Append patient prototype distances and domain-aligned graph decisions",
     )
+    parser.add_argument(
+        "--encoder-audit",
+        action="store_true",
+        help="Append SSL review ranks using the ensemble fitted without SVDB 852",
+    )
     args = parser.parse_args()
-    attention = args.attention_audit or args.domain_audit
+    heads = None
+    if args.encoder_audit:
+        from scripts.encoder_lopo import protocol as encoder_protocol
+
+        if read("encoder-folds")["protocol"] != encoder_protocol() or any(
+            digest(Path(p)) != sha for p, sha in read("encoder-review-sources").items()
+        ):
+            raise ValueError("Changed encoder inputs")
+        heads = read("encoder-review")["models"]
+    domain = args.domain_audit or args.encoder_audit
+    attention = args.attention_audit or domain
     graph_mode = args.graph_audit or attention
     timing = args.pt_audit or graph_mode
     sv = args.sv_audit or timing
@@ -418,7 +468,7 @@ def main():
     if timing:
         rows = list(timing_audit(signal, args.fs, rows))
     if graph_mode:
-        rows = list(graph_audit(signal, args.fs, rows, attention, args.domain_audit))
+        rows = list(graph_audit(signal, args.fs, rows, attention, domain, heads))
     header = (
         ["peak_360hz", "original", "keep", "validated", *COLUMNS]
         + (["burst_flag"] if args.burst_audit else [])
@@ -429,7 +479,8 @@ def main():
         + (PT_FIELDS if timing else [])
         + (GRAPH_FIELDS if graph_mode else [])
         + (ATTENTION_FIELDS if attention else [])
-        + (DOMAIN_FIELDS if args.domain_audit else [])
+        + (DOMAIN_FIELDS if domain else [])
+        + (ENCODER_FIELDS if args.encoder_audit else [])
     )
     with args.output.open("x", encoding="utf8", newline="") as stream:
         writer = csv.writer(stream)

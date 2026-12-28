@@ -1,0 +1,74 @@
+{
+  "nsrdb-16265": {
+    "hour": 13,
+    "segment": "94c7336628f041fc4fca8491e7ead90edd3954c59519c71213c699ff3c8841a2"
+  },
+  "nsrdb-16786": {
+    "hour": 13,
+    "segment": "c05dc8023a96f3d7ad98a2e8f5342fcced8c88587bec9e191d5e33206149ad5d"
+  },
+  "ltafdb-204": {
+    "hour": 1,
+    "segment": "5b461f8e0fecb13735fffea9161b4f1888f71a31274fcc18c96b3f212da95206"
+  },
+  "ltafdb-205": {
+    "hour": 1,
+    "segment": "df233a628a270564ec18ed016a6a9dc78f91673bbb29f7260e0d4dc1f8951b99"
+  },
+  "ltafdb-206": {
+    "hour": 1,
+    "segment": "52d163824701cf16f6875286b78a9f6f1f3a13b3bf17df71aa6b180f191a6c4b"
+  },
+  "ltafdb-207": {
+    "hour": 1,
+    "segment": "bc7fc1c27b5d99e3075518beca588bbbabed1095bfc7a75021ed450ff6099661"
+  },
+  "ltafdb-208": {
+    "hour": 1,
+    "segment": "25e8bc3916585e132540f55c6a992a91e9bb84a85eba96eaa5ef46e655b17a8a"
+  },
+  "ltafdb-21": {
+    "hour": 1,
+    "segment": "a1809745b8310d909ed61dfb03efe29684210d768af455f3ea421c3d743b6425"
+  },
+  "ltafdb-22": {
+    "hour": 4,
+    "segment": "c777cc59682682f275a14f7e0c736f1efef656f3d5a3523e9e34a17c0a57fd2d"
+  },
+  "ltafdb-23": {
+    "hour": 3,
+    "segment": "6cddd13ad2600293c847c2693a58e84a7395cc7d41e625ea0e3aaf21bb2926c3"
+  },
+  "ltafdb-24": {
+    "hour": 22,
+    "segment": "6b663e6f0d4f12336a6d3cde8c21da67153dac43856fa89e895093dd3c0d2b3d"
+  },
+  "ltafdb-25": {
+    "hour": 1,
+    "segment": "4624ab0deca377052f42be4d5f9845b521ac430ab8b80ece7084efd5a53c7bf4"
+  },
+  "ltafdb-26": {
+    "hour": 1,
+    "segment": "abb68cd0579ecbe91d72554df372252fa4935f6aca685543e3db2e1545ce86df"
+  },
+  "ltafdb-28": {
+    "hour": 13,
+    "segment": "cb7e06842023deaab01300dd41c3f0bf2f86f3d6b0ec41ae351ce7a9202f23e1"
+  },
+  "ltafdb-30": {
+    "hour": 3,
+    "segment": "1b908e8cba8a2816f13d8834ceed98413da08da4a65fba685828c77d91140d61"
+  },
+  "ltafdb-32": {
+    "hour": 13,
+    "segment": "04459f03b1a845036a13d5bf8a9a6840d16c68a092e6a7069d817710917583f3"
+  },
+  "ltafdb-33": {
+    "hour": 1,
+    "segment": "b8fc0f3ae7ef94f9bb2926952eadc3f68f5b9e488654aef1b1e52265978febaa"
+  },
+  "ltafdb-34": {
+    "hour": 1,
+    "segment": "f03a84f1e54034cc887638a1a110b0cdc7ab112157692e4e1ce22ea1cb94205e"
+  }
+}
