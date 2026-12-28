@@ -88,7 +88,52 @@ GRAPH_FIELDS = [
 ]
 
 
-def graph_audit(signal, fs, rows):
+ATTENTION_FIELDS = [
+    "n_coupling_percentile",
+    "s_coupling_percentile",
+    "width_percentile",
+    "gat_mean",
+    "gat_std",
+    "gat_regularized_mean",
+    "gat_regularized_std",
+    "gat_gate_score",
+    "gat_eligible",
+    "gat_decision",
+]
+
+
+def attention_audit(p, base, keep, prior, idx, x):
+    from scripts.gat_freeze import protocol as attention_protocol
+    from src.percentile_gat import augment, COLUMNS as names
+    from src.gat_gate import ensembles
+    from src.gat_guard import guarded
+
+    cfg = read("gat-frozen")
+    if cfg["protocol"] != attention_protocol():
+        raise ValueError("Changed attention inputs")
+    valid = prior[idx] == 2
+    nodes = augment(p, base, keep, x)[valid]
+    idx = idx[valid]
+    stats = ensembles(nodes, cfg["models"])
+    result, score, eligible = guarded(prior, keep, idx, nodes, stats, cfg["limit"])
+    cols = [names.index(k) for k in ("n_early", "s_early", "width_rank")]
+    details = {
+        i: [
+            *(100 * nodes[j, 0, 0, cols]),
+            stats[0][0][j],
+            stats[0][1][j],
+            stats[1][0][j],
+            stats[1][1][j],
+            score[j] if np.isfinite(score[j]) else "",
+            int(eligible[j]),
+        ]
+        for j, i in enumerate(idx)
+    }
+    for i, r in enumerate(result):
+        yield [*details.get(i, [""] * (len(ATTENTION_FIELDS) - 1)), LABELS[r] if keep[i] else "EXCLUDED"]
+
+
+def graph_audit(signal, fs, rows, attention=False):
     """Append temporal graph evidence after all earlier decisions."""
     from scripts.tg_freeze import protocol as graph_protocol
     from src.beat_graph import FIELDS, graph
@@ -105,13 +150,19 @@ def graph_audit(signal, fs, rows):
     idx, x, groups = graph(signal, fs, p, base, prior, keep, fast_filtfilt_sos)
     values = scores(x, cfg["models"])
     result = guarded(prior, keep, idx, x, values, cfg["limits"])
+    extra = attention_audit(p, base, keep, result, idx, x) if attention else None
     cols = [FIELDS.index(k) for k in ("mass", "previous_error", "next_error")]
     details = {
         i: [groups[j], *x[j, 0, 0, cols], values["graph"][j], values["full"][j]]
         for j, i in enumerate(idx)
     }
     for i, r in enumerate(rows):
-        yield (*r, *details.get(i, [""] * 6), LABELS[result[i]] if keep[i] else "EXCLUDED")
+        yield (
+            *r,
+            *details.get(i, [""] * 6),
+            LABELS[result[i]] if keep[i] else "EXCLUDED",
+            *(next(extra) if extra else ()),
+        )
 
 
 def sv_audit(signal, fs, peaks, x, base, prior, keep):
@@ -295,8 +346,14 @@ def main():
         action="store_true",
         help="Append QRS tracking, temporal graph scores and the protected decision",
     )
+    parser.add_argument(
+        "--attention-audit",
+        action="store_true",
+        help="Append recording percentiles, attention uncertainty and the final research decision",
+    )
     args = parser.parse_args()
-    timing = args.pt_audit or args.graph_audit
+    graph_mode = args.graph_audit or args.attention_audit
+    timing = args.pt_audit or graph_mode
     sv = args.sv_audit or timing
     rhythm = args.rhythm_audit or sv
     beats = args.beat_audit or rhythm
@@ -311,8 +368,8 @@ def main():
     rows = list(audit(signal, args.fs, models(), args.burst_audit, qrs, beats, rhythm, sv))
     if timing:
         rows = list(timing_audit(signal, args.fs, rows))
-    if args.graph_audit:
-        rows = list(graph_audit(signal, args.fs, rows))
+    if graph_mode:
+        rows = list(graph_audit(signal, args.fs, rows, args.attention_audit))
     header = (
         ["peak_360hz", "original", "keep", "validated", *COLUMNS]
         + (["burst_flag"] if args.burst_audit else [])
@@ -321,7 +378,8 @@ def main():
         + (RHYTHM_FIELDS if rhythm else [])
         + (SV_FIELDS if sv else [])
         + (PT_FIELDS if timing else [])
-        + (GRAPH_FIELDS if args.graph_audit else [])
+        + (GRAPH_FIELDS if graph_mode else [])
+        + (ATTENTION_FIELDS if args.attention_audit else [])
     )
     with args.output.open("x", encoding="utf8", newline="") as stream:
         writer = csv.writer(stream)
