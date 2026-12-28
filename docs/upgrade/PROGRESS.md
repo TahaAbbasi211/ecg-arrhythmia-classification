@@ -395,3 +395,16 @@ default CSV remain unchanged.
 The main suite passed 505 tests with one Dash warning. The locked
 suite passed 477 with 28 skips. Ruff and deployment asset verification
 passed. CSV replay matched all 9,733 decisions in three SVDB recordings.
+
+## Residual P timing and altered QRS morphology
+
+The [timing audit](../research/pt_timing.md) adds an optional
+`--pt-audit` CSV mode. It recovered 14 of 110 S beats called V in
+SVDB 852 and 24 of 1,077 across SVDB. All 27 changes across 886
+windows were correct at both matching tolerances. The extra 114 hours
+of long-term recordings and 16 new NSRDB hours had no final changes.
+The deployment and default CSV remain unchanged.
+
+All 512 tests passed with one Dash warning. The locked environment
+passed 484 tests with 28 skips. Ruff and asset verification passed.
+All 2,670 decisions in the final 852 CSV matched the research replay.

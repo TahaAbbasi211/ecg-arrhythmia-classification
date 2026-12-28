@@ -371,3 +371,16 @@ recovered two S beats and the fixed cutoff recovered five. Gains
 were confined to three recordings and the bootstrap interval included
 zero. The [study](../research/sv_clusters.md) documents the previous
 use of these recordings and the separate AF and INCART results.
+
+## Residual P timing and altered QRS morphology
+
+The [timing study](../research/pt_timing.md) used SVDB 852 in development.
+The first rule in c41e530 introduced four V errors and one N error
+in historical replay. The revised rule in 35e339c lost 13 correct V
+calls in the separate Long-Term AF record 01. Limiting the normal-like
+route to a coupling interval of at most 450 ms in fb0baad removed
+those losses. The final replay recovered 24 S across three SVDB IDs,
+including 14 in 852. Removing T subtraction recovered only 16 in SVDB.
+On 16 additional NSRDB waveforms no beats met the eligibility criteria.
+The new cohort had only one S called V and no correct V to protect.
+Independent benefit remains unconfirmed.

@@ -38,6 +38,43 @@ RHYTHM_FIELDS = [
 
 
 SV_FIELDS = ["s_cluster_distance", "s_cluster_width", "s_cluster_mass", "sv_margin", "sv_decision"]
+PT_FIELDS = [
+    "p_to_r_360hz",
+    "p_delta_360hz",
+    "p_similarity",
+    "p_support",
+    "residual_to_qrs",
+    "qrs_width_ratio",
+    "altered_qrs",
+    "pt_decision",
+]
+
+
+def timing_audit(signal, fs, rows):
+    """Append residual evidence to rows ending with the guarded S/V decision."""
+    from src.pt_timing import FIELDS, features, revise
+
+    p = np.array([r[0] for r in rows], int)
+    base = np.array([LABELS.index(r[1]) for r in rows], int)
+    keep = np.array([r[-1] != "EXCLUDED" for r in rows], bool)
+    prior = np.array([LABELS.index(r[-1]) if keep[i] else base[i] for i, r in enumerate(rows)], int)
+    idx, x = features(signal, fs, p, base, prior, keep, fast_filtfilt_sos)
+    labels = revise(prior, keep, idx, x)
+    cols = [
+        FIELDS.index(k)
+        for k in (
+            "p_to_r",
+            "p_delta",
+            "p_similarity",
+            "p_support",
+            "residual",
+            "width_ratio",
+            "aberrant",
+        )
+    ]
+    evidence = dict(zip(idx, x[:, cols], strict=True))
+    for i, row in enumerate(rows):
+        yield (*row, *evidence.get(i, [""] * len(cols)), LABELS[labels[i]] if keep[i] else "EXCLUDED")
 
 
 def sv_audit(signal, fs, peaks, x, base, prior, keep):
@@ -211,8 +248,14 @@ def main():
         action="store_true",
         help="Include all earlier decisions and the guarded S/V cluster score",
     )
+    parser.add_argument(
+        "--pt-audit",
+        action="store_true",
+        help="Append P-region timing, altered QRS evidence and the guarded offline decision",
+    )
     args = parser.parse_args()
-    rhythm = args.rhythm_audit or args.sv_audit
+    sv = args.sv_audit or args.pt_audit
+    rhythm = args.rhythm_audit or sv
     beats = args.beat_audit or rhythm
     qrs = args.qrs_audit or beats
     with args.input.open(encoding="utf-8-sig", newline="") as stream:
@@ -222,14 +265,17 @@ def main():
         signal = np.asarray([[float(r[k]) for k in args.leads] for r in reader], float)
     from scripts.tcp_external import models
 
-    rows = list(audit(signal, args.fs, models(), args.burst_audit, qrs, beats, rhythm, args.sv_audit))
+    rows = list(audit(signal, args.fs, models(), args.burst_audit, qrs, beats, rhythm, sv))
+    if args.pt_audit:
+        rows = list(timing_audit(signal, args.fs, rows))
     header = (
         ["peak_360hz", "original", "keep", "validated", *COLUMNS]
         + (["burst_flag"] if args.burst_audit else [])
         + (QRS_FIELDS if qrs else [])
         + (BEAT_FIELDS if beats else [])
         + (RHYTHM_FIELDS if rhythm else [])
-        + (SV_FIELDS if args.sv_audit else [])
+        + (SV_FIELDS if sv else [])
+        + (PT_FIELDS if args.pt_audit else [])
     )
     with args.output.open("x", encoding="utf8", newline="") as stream:
         writer = csv.writer(stream)
