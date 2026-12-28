@@ -12,13 +12,13 @@ from scripts.pv_base import CACHE, DEV, HOLD, CONTROLS, metadata, recording
 from scripts.pv_followup import FOLLOW
 from scripts.pv_fetch import FOLDER, MANIFEST as FIRST
 from scripts.pv_replication import DIR, REPEAT, MANIFEST as SECOND
-from scripts.qv_temporal import INITIAL, FINAL, LATER, CHECK, recording as later, sources
+from scripts.qv_temporal import INITIAL, FINAL, LATER, CHECK, RHYTHM, recording as later, sources
 from scripts.train_v3 import fast_filtfilt_sos
 from src.qrs_validation import features
 from src.datasets import spec
 
 PREVIOUS = (DEV, HOLD, FOLLOW, REPEAT, *CONTROLS)
-WINDOWS = {w.name: w for w in (INITIAL, FINAL, LATER, CHECK)}
+WINDOWS = {w.name: w for w in (INITIAL, FINAL, LATER, CHECK, RHYTHM)}
 
 
 def keys(db):
@@ -83,6 +83,7 @@ if __name__ == "__main__":
         ("--confirmation", FINAL),
         ("--later", LATER),
         ("--check", CHECK),
+        ("--rhythm", RHYTHM),
     ):
         group.add_argument(flag, dest="window", action="store_const", const=block)
     args = parser.parse_args()
