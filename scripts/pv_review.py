@@ -102,7 +102,39 @@ ATTENTION_FIELDS = [
 ]
 
 
-def attention_audit(p, base, keep, prior, idx, x):
+DOMAIN_FIELDS = [
+    "domain_n_distance",
+    "domain_s_distance",
+    "domain_v_distance",
+    "domain_mean",
+    "domain_std",
+    "domain_min",
+    "domain_eligible",
+    "domain_decision",
+]
+
+
+def domain_audit(signal, fs, p, keep, prior, idx, x):
+    from scripts.dig_freeze import protocol as domain_protocol
+    from src.domain_graph import prototypes, attach, scores, PROTOTYPES
+    from src.domain_guard import guarded
+
+    cfg = read("dig-frozen")
+    if cfg["protocol"] != domain_protocol():
+        raise ValueError("Changed domain graph inputs")
+    valid = prior[idx] == 2
+    idx = idx[valid]
+    proto = prototypes(signal, fs, p, prior, keep, idx, fast_filtfilt_sos)
+    nodes = attach(x[valid], proto)
+    stats = scores(nodes, cfg["models"]["full"])
+    result, ok = guarded(prior, keep, idx, nodes, stats, cfg["limit"])
+    cols = [PROTOTYPES.index(f"{c}_nearest_proto") for c in "nsv"]
+    details = {i: [*proto[j, cols], *(v[j] for v in stats), int(ok[j])] for j, i in enumerate(idx)}
+    for i, r in enumerate(result):
+        yield [*details.get(i, [""] * (len(DOMAIN_FIELDS) - 1)), LABELS[r] if keep[i] else "EXCLUDED"]
+
+
+def attention_audit(p, base, keep, prior, idx, x, domain_input=None):
     from scripts.gat_freeze import protocol as attention_protocol
     from src.percentile_gat import augment, COLUMNS as names
     from src.gat_gate import ensembles
@@ -116,6 +148,9 @@ def attention_audit(p, base, keep, prior, idx, x):
     idx = idx[valid]
     stats = ensembles(nodes, cfg["models"])
     result, score, eligible = guarded(prior, keep, idx, nodes, stats, cfg["limit"])
+    extra = (
+        domain_audit(*domain_input, p, keep, result, idx, nodes) if domain_input is not None else None
+    )
     cols = [names.index(k) for k in ("n_early", "s_early", "width_rank")]
     details = {
         i: [
@@ -130,10 +165,14 @@ def attention_audit(p, base, keep, prior, idx, x):
         for j, i in enumerate(idx)
     }
     for i, r in enumerate(result):
-        yield [*details.get(i, [""] * (len(ATTENTION_FIELDS) - 1)), LABELS[r] if keep[i] else "EXCLUDED"]
+        yield [
+            *details.get(i, [""] * (len(ATTENTION_FIELDS) - 1)),
+            LABELS[r] if keep[i] else "EXCLUDED",
+            *(next(extra) if extra else ()),
+        ]
 
 
-def graph_audit(signal, fs, rows, attention=False):
+def graph_audit(signal, fs, rows, attention=False, domain=False):
     """Append temporal graph evidence after all earlier decisions."""
     from scripts.tg_freeze import protocol as graph_protocol
     from src.beat_graph import FIELDS, graph
@@ -150,7 +189,11 @@ def graph_audit(signal, fs, rows, attention=False):
     idx, x, groups = graph(signal, fs, p, base, prior, keep, fast_filtfilt_sos)
     values = scores(x, cfg["models"])
     result = guarded(prior, keep, idx, x, values, cfg["limits"])
-    extra = attention_audit(p, base, keep, result, idx, x) if attention else None
+    extra = (
+        attention_audit(p, base, keep, result, idx, x, (signal, fs) if domain else None)
+        if attention or domain
+        else None
+    )
     cols = [FIELDS.index(k) for k in ("mass", "previous_error", "next_error")]
     details = {
         i: [groups[j], *x[j, 0, 0, cols], values["graph"][j], values["full"][j]]
@@ -351,8 +394,14 @@ def main():
         action="store_true",
         help="Append recording percentiles, attention uncertainty and the final research decision",
     )
+    parser.add_argument(
+        "--domain-audit",
+        action="store_true",
+        help="Append patient prototype distances and domain-aligned graph decisions",
+    )
     args = parser.parse_args()
-    graph_mode = args.graph_audit or args.attention_audit
+    attention = args.attention_audit or args.domain_audit
+    graph_mode = args.graph_audit or attention
     timing = args.pt_audit or graph_mode
     sv = args.sv_audit or timing
     rhythm = args.rhythm_audit or sv
@@ -369,7 +418,7 @@ def main():
     if timing:
         rows = list(timing_audit(signal, args.fs, rows))
     if graph_mode:
-        rows = list(graph_audit(signal, args.fs, rows, args.attention_audit))
+        rows = list(graph_audit(signal, args.fs, rows, attention, args.domain_audit))
     header = (
         ["peak_360hz", "original", "keep", "validated", *COLUMNS]
         + (["burst_flag"] if args.burst_audit else [])
@@ -379,7 +428,8 @@ def main():
         + (SV_FIELDS if sv else [])
         + (PT_FIELDS if timing else [])
         + (GRAPH_FIELDS if graph_mode else [])
-        + (ATTENTION_FIELDS if args.attention_audit else [])
+        + (ATTENTION_FIELDS if attention else [])
+        + (DOMAIN_FIELDS if args.domain_audit else [])
     )
     with args.output.open("x", encoding="utf8", newline="") as stream:
         writer = csv.writer(stream)

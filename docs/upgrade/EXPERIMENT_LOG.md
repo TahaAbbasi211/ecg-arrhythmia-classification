@@ -407,3 +407,14 @@ and two in LTSTDB s30771. A subsequent 86-window temporal replication
 recovered no additional S. Removing SVDB from GAT fitting cost 14 V
 in 841, so this transfer model was rejected. See the [paired replay,
 controls and replication](../research/percentile_gat.md).
+
+## Conditional graph alignment and paired consistency
+
+Commit `e84f545` locked four three-seed variants. The initial gate
+changed six true V beats. Commit `359e980` revised the gate before
+testing the third LTSTDB intervals. None of those intervals changed.
+A separate three-fold refit lost 29 V in 880 and one N in 852.
+A subsequent veto on ambiguous recurrent V shapes blocked all 30 errors
+in the same folds and retained eight S recoveries. A fit without SVDB
+recovered nine S across three IDs. All refits affect the last layer
+only. See the [paired counts and controls](../research/domain_graph.md).

@@ -438,3 +438,18 @@ generalization. The production pipeline remains unchanged.
 The full suite passed 526 tests with one Dash warning. The locked
 environment passed 498 with 28 skips. Ruff, deployment asset verification
 and replay of all 2,670 decisions in the 852 CSV passed.
+
+## Domain alignment and patient prototypes
+
+The optional `--domain-audit` CSV mode recovered eight of 72 residual
+S beats called V in SVDB 852. In 1,144 windows, including development,
+the final replay recovered 51 S and preserved 74,034 true V calls at
+100 ms. Two of 18 historical SVDB test groups and three of 80 LTSTDB
+patients benefited. The third LTSTDB intervals had no changes. The
+[study](../research/domain_graph.md) records the historical rule changes
+and the limits of generalization. Production assets remain unchanged.
+
+The full suite passed 534 tests with one Dash warning and the locked
+suite passed 506 with 28 skips. After the final transfer safeguard,
+all 22 graph tests passed again in each environment. Ruff, deployment
+asset verification and replay of the 2,670 decisions in 852 passed.

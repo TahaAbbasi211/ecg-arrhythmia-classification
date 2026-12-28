@@ -4,7 +4,7 @@ from src.domain_graph import FIELDS
 from src.domain_gate import decide
 
 
-def guarded(prior, keep, idx, x, stats, limit):
+def guarded(prior, keep, idx, x, stats, limit, *, stress_veto=True):
     _, original = decide(prior, keep, idx, x, stats, limit)
     f = dict(zip(FIELDS, x[:, 0, 0].T, strict=True))
     sn = f["s_nearest_proto"]
@@ -43,6 +43,12 @@ def guarded(prior, keep, idx, x, stats, limit):
         & (f["s_support"] > f["v_support"])
     )
     ok = early | rare_v | narrow | recurrent
+    if stress_veto:
+        # Added after refitting on different subjects. With a recurrent V
+        # shape, abstain on extreme timing or overlapping S/V rhythms.
+        conflict = (f["cluster_v"] > 0.20) & (vn < 0.15)
+        tied = (f["s_support"] < f["v_support"]) & (f["s_timing"] < 0.02) & (f["v_timing_proto"] < 0.10)
+        ok &= ~(conflict & ((f["n_early"] < 0.001) | tied))
     out = prior.copy()
     out[idx[ok & (stats[2] > limit)]] = 1
     return out, ok
