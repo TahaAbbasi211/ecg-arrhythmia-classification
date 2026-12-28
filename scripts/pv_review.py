@@ -37,7 +37,30 @@ RHYTHM_FIELDS = [
 ] + ["rhythm_decision"]
 
 
-def rhythm_audit(signal, fs, peaks, base, x, keep, z, prior):
+SV_FIELDS = ["s_cluster_distance", "s_cluster_width", "s_cluster_mass", "sv_margin", "sv_decision"]
+
+
+def sv_audit(signal, fs, peaks, x, base, prior, keep):
+    from scripts.svc_train import protocol as sv_protocol
+    from src.sv_clusters import FIELDS, features
+    from src.sv_safety import guarded
+
+    cfg = read("svc-frozen")
+    if cfg["protocol"] != sv_protocol():
+        raise ValueError("Changed S/V policy inputs")
+    idx, candidates = features(signal, fs, peaks, x, base, prior, keep, fast_filtfilt_sos)
+    labels, scores = guarded(prior, keep, idx, candidates, cfg["contrast"])
+    where = {i: j for j, i in enumerate(idx)}
+    fields = [FIELDS.index(k) for k in ("S_pre", "S_width", "S_mass")]
+    for i, label in enumerate(labels):
+        details = [""] * 4
+        if i in where:
+            j = where[i]
+            details = [*candidates[j, fields], scores[j] if np.isfinite(scores[j]) else ""]
+        yield [*details, LABELS[label] if keep[i] else "EXCLUDED"]
+
+
+def rhythm_audit(signal, fs, peaks, base, x, keep, z, prior, sv=False):
     from scripts.pr_freeze import protocol as rhythm_protocol
     from src.p_rhythm import features, revise, uncertainty
 
@@ -46,16 +69,17 @@ def rhythm_audit(signal, fs, peaks, base, x, keep, z, prior):
         raise ValueError("Changed rhythm protocol")
     f = features(signal, fs, peaks, x, base, keep, z, prior, fast_filtfilt_sos)
     labels = revise(prior, keep, np.arange(len(peaks)), f, z, cfg["limits"])
+    extra = sv_audit(signal, fs, peaks, x, base, labels, keep) if sv else None
     risks = [uncertainty(f, z, j) for j in (0, 1)]
     for i, label in enumerate(labels):
         values = []
         for j, risk in enumerate(risks):
             values.extend(f[i, j, [2, 3, 4, 9]].tolist() if f[i, j, 0] else [""] * 4)
             values.append(risk[i] if np.isfinite(risk[i]) else "")
-        yield [*values, LABELS[label] if keep[i] else "EXCLUDED"]
+        yield [*values, LABELS[label] if keep[i] else "EXCLUDED", *(next(extra) if extra else ())]
 
 
-def beat_audit(signal, fs, peaks, base, x, keep, rhythm=False):
+def beat_audit(signal, fs, peaks, base, x, keep, rhythm=False, sv=False):
     from scripts.br_freeze import protocol as beat_protocol
     from src.beat_reclassification import FIELDS, features
     from src.beat_protection import protected
@@ -70,14 +94,14 @@ def beat_audit(signal, fs, peaks, base, x, keep, rhythm=False):
         raise ValueError("Changed beat reclassification protocol")
     z = features(signal, fs, peaks, base, x, keep, fast_filtfilt_sos)
     labels = protected(base, keep, x, z, cfg["limits"])
-    extra = rhythm_audit(signal, fs, peaks, base, x, keep, z, labels) if rhythm else None
+    extra = rhythm_audit(signal, fs, peaks, base, x, keep, z, labels, sv) if rhythm or sv else None
     cols = [FIELDS.index(k) for k in ("anchors", "error", "slope_error", "normal_votes", "s_votes")]
     for i, label in enumerate(labels):
         values = z[i, cols].tolist() if z[i, 0] else [""] * len(cols)
         yield [*values, LABELS[label] if keep[i] else "EXCLUDED", *(next(extra) if extra else ())]
 
 
-def template_audit(signal, fs, peaks, base, x, beats=False, rhythm=False):
+def template_audit(signal, fs, peaks, base, x, beats=False, rhythm=False, sv=False):
     from scripts.qv_freeze import protocol as template_protocol
     from src.qrs_validation import COLUMNS as fields, features, evidence
     from src.qrs_protection import revised
@@ -108,9 +132,9 @@ def template_audit(signal, fs, peaks, base, x, beats=False, rhythm=False):
                 "EXCLUDED" if removed else LABELS[base[i]],
             ]
         )
-    if beats or rhythm:
+    if beats or rhythm or sv:
         for row, details in zip(
-            result, beat_audit(signal, fs, peaks, base, x, ~mask, rhythm), strict=True
+            result, beat_audit(signal, fs, peaks, base, x, ~mask, rhythm, sv), strict=True
         ):
             row.extend(details)
     return result
@@ -119,7 +143,7 @@ def template_audit(signal, fs, peaks, base, x, beats=False, rhythm=False):
 LABELS = ("N", "S", "V", "F", "X", "MISSED", "REVIEW")
 
 
-def audit(signal, fs, bundle, exploratory=False, qrs=False, beats=False, rhythm=False):
+def audit(signal, fs, bundle, exploratory=False, qrs=False, beats=False, rhythm=False, sv=False):
     from scripts.rs_full import segment
 
     if read("pv-frozen")["protocol"] != protocol():
@@ -135,8 +159,8 @@ def audit(signal, fs, bundle, exploratory=False, qrs=False, beats=False, rhythm=
             raise ValueError("Changed supplemental noise classifier")
         extra = sustained(peaks, veto(base, x, read("pv-risk")["model"]) & ~removed)
     extra_fields = (
-        template_audit(signal, fs, peaks, base, x, beats, rhythm)
-        if qrs or beats or rhythm
+        template_audit(signal, fs, peaks, base, x, beats, rhythm, sv)
+        if qrs or beats or rhythm or sv
         else [()] * len(peaks)
     )
     for p, label, rejected, features, flag, details in zip(
@@ -182,8 +206,14 @@ def main():
         action="store_true",
         help="Include both prior audits and the patient-relative rhythm decision",
     )
+    parser.add_argument(
+        "--sv-audit",
+        action="store_true",
+        help="Include all earlier decisions and the guarded S/V cluster score",
+    )
     args = parser.parse_args()
-    beats = args.beat_audit or args.rhythm_audit
+    rhythm = args.rhythm_audit or args.sv_audit
+    beats = args.beat_audit or rhythm
     qrs = args.qrs_audit or beats
     with args.input.open(encoding="utf-8-sig", newline="") as stream:
         reader = csv.DictReader(stream)
@@ -192,13 +222,14 @@ def main():
         signal = np.asarray([[float(r[k]) for k in args.leads] for r in reader], float)
     from scripts.tcp_external import models
 
-    rows = list(audit(signal, args.fs, models(), args.burst_audit, qrs, beats, args.rhythm_audit))
+    rows = list(audit(signal, args.fs, models(), args.burst_audit, qrs, beats, rhythm, args.sv_audit))
     header = (
         ["peak_360hz", "original", "keep", "validated", *COLUMNS]
         + (["burst_flag"] if args.burst_audit else [])
         + (QRS_FIELDS if qrs else [])
         + (BEAT_FIELDS if beats else [])
-        + (RHYTHM_FIELDS if args.rhythm_audit else [])
+        + (RHYTHM_FIELDS if rhythm else [])
+        + (SV_FIELDS if args.sv_audit else [])
     )
     with args.output.open("x", encoding="utf8", newline="") as stream:
         writer = csv.writer(stream)

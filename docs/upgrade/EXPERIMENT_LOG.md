@@ -359,3 +359,15 @@ coverage rising from nine to 12. During two later hours of 56 AF
 recordings it recovered 95 N and four S. Coverage rose from seven to
 15 patients. Removing the patient-relative rank lost a true V in the
 historical held-out comparison. See the [paired results and limitations](../research/p_rhythm.md).
+
+## Patient-balanced contrastive S/V learning
+
+Commit 2751ac3 froze the encoders and adaptive cutoffs. The initial
+historical evaluation lost eight correct V calls. Commit 672885f
+added coupling and pause checks before two additional controls.
+In retrospective SVDB rotations the guarded model reduced S called V
+from 1,086 to 1,081, with V recall unchanged. The binary control
+recovered two S beats and the fixed cutoff recovered five. Gains
+were confined to three recordings and the bootstrap interval included
+zero. The [study](../research/sv_clusters.md) documents the previous
+use of these recordings and the separate AF and INCART results.

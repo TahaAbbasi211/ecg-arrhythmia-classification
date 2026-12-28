@@ -382,3 +382,16 @@ All seven tests of the final rhythm module passed on rerun. Dash
 emitted a deprecation warning. The locked suite passed 471 tests with
 27 skips. Ruff, deployment asset verification and independent replay
 of the frozen calibration and grouped summaries passed.
+
+## Patient-specific S/V morphology clusters
+
+The [offline S/V study](../research/sv_clusters.md) added an optional
+`--sv-audit` CSV mode. Four SVDB rotations recovered five S beats in
+three recordings with no other changes. The sixth Long-Term AF hour
+added one S correction and preserved 3,099 correct V calls. INCART
+had no S beats called V and no changes. The production pipeline and
+default CSV remain unchanged.
+
+The main suite passed 505 tests with one Dash warning. The locked
+suite passed 477 with 28 skips. Ruff and deployment asset verification
+passed. CSV replay matched all 9,733 decisions in three SVDB recordings.
