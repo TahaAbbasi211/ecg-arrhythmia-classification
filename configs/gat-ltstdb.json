@@ -1,0 +1,432 @@
+{
+  "s20011": {
+    "patient": "s2001",
+    "start": 13050000,
+    "segment": "c6f7d587f8f299765fbedde88a48850b5e2a189af2e4bca620fd8417bb302f4d"
+  },
+  "s20021": {
+    "patient": "s2002",
+    "start": 8400000,
+    "segment": "13ca2530568873f7833b5539d0063088c5362b84de8931678eed005fa9d44aed"
+  },
+  "s20031": {
+    "patient": "s2003",
+    "start": 2850000,
+    "segment": "0f43543afc421fcfd9a4498e223df970acc20b260a4a958da7184e37c71f3a1d"
+  },
+  "s20041": {
+    "patient": "s2004",
+    "start": 750000,
+    "segment": "29d74000f54d32fa70b499cff9500505e241242b723763590c8cd2994a524e1f"
+  },
+  "s20051": {
+    "patient": "s2005",
+    "start": 5850000,
+    "segment": "65a07f53151d05f7285f7198cdc61a67ad1df0fc69db20b303ad722727cd241e"
+  },
+  "s20061": {
+    "patient": "s2006",
+    "start": 7050000,
+    "segment": "136ca6f106ff057b4380fa0b0ad0c927eee75921bf9ba50eaece64081a65ca82"
+  },
+  "s20071": {
+    "patient": "s2007",
+    "start": 18450000,
+    "segment": "a0a504d57240a7eaf81e1460244599cc042d28eaacfc2bd2d239b7bbe31d70ed"
+  },
+  "s20081": {
+    "patient": "s2008",
+    "start": 17850000,
+    "segment": "c2cff1d4a4622916ed92c86502c3348872f23581d32e263b9d812c957a369e8c"
+  },
+  "s20091": {
+    "patient": "s2009",
+    "start": 3600000,
+    "segment": "87d9ed17732698a924ea0e237289841645a9f16284d1f12a33abaf822a7decf9"
+  },
+  "s20101": {
+    "patient": "s2010",
+    "start": 12450000,
+    "segment": "7ddc3fc54baa9e3318cc0990b4545867461f88ddc543ff88e218ee8d7d722d3c"
+  },
+  "s20111": {
+    "patient": "s2011",
+    "start": 10050000,
+    "segment": "f8524fd6627e74a198725a90d53c8168324689376b23b9a5015f9136c304c8e5"
+  },
+  "s20121": {
+    "patient": "s2012",
+    "start": 5850000,
+    "segment": "848a562d33d551712c910d62b12ef12b25d3fb8cf95e4d35256f4b253ff1ca77"
+  },
+  "s20131": {
+    "patient": "s2013",
+    "start": 7350000,
+    "segment": "bf8d38584ec2953df8076a94db442277451ffd3194336eaf61a67ca37205a876"
+  },
+  "s20141": {
+    "patient": "s2014",
+    "start": 14700000,
+    "segment": "a983d010fceb55300e12056e3149942a767fa53a62a23f87aec7360762401208"
+  },
+  "s20151": {
+    "patient": "s2015",
+    "start": 1650000,
+    "segment": "af45773723a6276706aa7445eaf577082c1ecbe00bd28294590178ddc21d0ee6"
+  },
+  "s20161": {
+    "patient": "s2016",
+    "start": 6750000,
+    "segment": "f8c4ed4b8af2ea69a0accc112b9befd07dd57502e90b0c3ef0bbf2cbfa6f8847"
+  },
+  "s20171": {
+    "patient": "s2017",
+    "start": 18750000,
+    "segment": "f3698c66cbba1cd99e6f58029adfea2c7716d656b9401ff3b18f548286362018"
+  },
+  "s20181": {
+    "patient": "s2018",
+    "start": 16800000,
+    "segment": "f7aeea66a40d2d903dafc5a042306926bbf207e2b8a75f6ab09e1519616fc4bf"
+  },
+  "s20191": {
+    "patient": "s2019",
+    "start": 2400000,
+    "segment": "0acd7dc3a78d76451b93e8411235926ba71125d215f4fe919024c619ac6c035b"
+  },
+  "s20201": {
+    "patient": "s2020",
+    "start": 2100000,
+    "segment": "b365f48210f43003b360035b218e53f47a9c41620a175ba0f32c3db894c24d71"
+  },
+  "s20211": {
+    "patient": "s2021",
+    "start": 9600000,
+    "segment": "98d8523ea276601993b8f9ba46f1d82a6750e13a31f0cfd51e879a244e6c6009"
+  },
+  "s20221": {
+    "patient": "s2022",
+    "start": 300000,
+    "segment": "9dcecc8f1177ef6eb95185a0954f22cfbe4831740e8494a3135ebe9484d21d15"
+  },
+  "s20231": {
+    "patient": "s2023",
+    "start": 12600000,
+    "segment": "23a6828af414b3f81e55ccc28d213271de2be34a6e2431645e086f402cfcff9a"
+  },
+  "s20241": {
+    "patient": "s2024",
+    "start": 17100000,
+    "segment": "9ba1b71e1447d74a4a78d990a91085902ac48bab8130d8caae07b948cca409b4"
+  },
+  "s20251": {
+    "patient": "s2025",
+    "start": 1050000,
+    "segment": "b80e7d077e6752a3fa29379f1cb3d35ff5194b3d4afde60307f271c6fe6546f6"
+  },
+  "s20261": {
+    "patient": "s2026",
+    "start": 900000,
+    "segment": "3ea9a44c5b791dcb2e6dee264e268faabc1627a6221b3837c14338139999cc89"
+  },
+  "s20271": {
+    "patient": "s2027",
+    "start": 9750000,
+    "segment": "3ae7c1af2284c81db8d42530a9ea47414c0abf9394e28fea9744a98ae7136a90"
+  },
+  "s20272": {
+    "patient": "s2027",
+    "start": 7200000,
+    "segment": "6a089df6bfb57e5e60d65b7d716c191aa7d2afa0cb055497d73fdabb80ecde67"
+  },
+  "s20273": {
+    "patient": "s2027",
+    "start": 8850000,
+    "segment": "f23ff0e0edb130d2365ec28dfc31f91b76a8de9da2936af85a52c8c8b866e8a6"
+  },
+  "s20274": {
+    "patient": "s2027",
+    "start": 19050000,
+    "segment": "a81d0955ac636abbcbdc1f6da369cf99a6cdcbd9538757f3fc5ab19c8a5f7760"
+  },
+  "s20281": {
+    "patient": "s2028",
+    "start": 17850000,
+    "segment": "9ec9548971a41e16466234746200db0f9df69117312c828a003872d4dd05f6e9"
+  },
+  "s20291": {
+    "patient": "s2029",
+    "start": 10950000,
+    "segment": "c9cb698e922ef0229af58fbb2bb27d926030de2b4bcd87a8d793c37e81ea72f0"
+  },
+  "s20301": {
+    "patient": "s2030",
+    "start": 3600000,
+    "segment": "598622c50506dcfe1924bdd2360532dd100bb2eceaf2b25c0c4c11f4108d24ed"
+  },
+  "s20311": {
+    "patient": "s2031",
+    "start": 6150000,
+    "segment": "f7f3612f3342803cdf044808b83eb88fe742e837040d39db9bfe96495585d2e1"
+  },
+  "s20321": {
+    "patient": "s2032",
+    "start": 11400000,
+    "segment": "1948040b291c1a0f81fc7abff5d950d6580d600dacd2605eef423ef60dbc2ddb"
+  },
+  "s20331": {
+    "patient": "s2033",
+    "start": 600000,
+    "segment": "f9585895edb40d7ab7690599ca63a505229a481ec32b5e73a7cae0de1dcfd16e"
+  },
+  "s20341": {
+    "patient": "s2034",
+    "start": 19650000,
+    "segment": "1d32852e3eba777907093996f4b3e7510f40c0d1262b4a8ac6e3690071c9713f"
+  },
+  "s20351": {
+    "patient": "s2035",
+    "start": 1800000,
+    "segment": "6c3c7d5df0bfcd6a1aff37bb05b8376f1236f12d0fb9259fab7aea436f414d28"
+  },
+  "s20361": {
+    "patient": "s2036",
+    "start": 8850000,
+    "segment": "0c2efbad7ca8f693bdbe71a31cac538ff2a8993afd63152f9eaf9fd363134f26"
+  },
+  "s20371": {
+    "patient": "s2037",
+    "start": 1200000,
+    "segment": "eac0afe0de0163157be69f21ce3f0a170686ad2bb6a0fc28ce318602e9a63e38"
+  },
+  "s20381": {
+    "patient": "s2038",
+    "start": 13200000,
+    "segment": "db5f403a557a0b2f201a9cb63ecf7bc90cbfa2fa37e2b939a2ce576de83377c2"
+  },
+  "s20391": {
+    "patient": "s2039",
+    "start": 1350000,
+    "segment": "83828da7a7d40331b749fb3afcfe450fd9bc19dea34818d81c6bc72ffd940287"
+  },
+  "s20401": {
+    "patient": "s2040",
+    "start": 14100000,
+    "segment": "a6787816e540b241ecc028dba3115cf8e1abbe4de324b345bceef9f735dfd2de"
+  },
+  "s20411": {
+    "patient": "s2041",
+    "start": 20100000,
+    "segment": "d606fb3fcf552325d4f118c05c0fa2cdef37dbd0aa694a31d5b8b08bc29e0720"
+  },
+  "s20421": {
+    "patient": "s2042",
+    "start": 11700000,
+    "segment": "3c868ac97750d5fbde53b441c59ae3754e5a3bac42170ad710df382c657e4a74"
+  },
+  "s20431": {
+    "patient": "s2043",
+    "start": 12150000,
+    "segment": "c96ba77b7c0ed92ead158e81d4e02c36da6d95d85b25330238e6643fce263c8a"
+  },
+  "s20441": {
+    "patient": "s2044",
+    "start": 3000000,
+    "segment": "2b46d740a01bae589f9a0bd13210df2d204723628bb6852bd1c8b311881d40e9"
+  },
+  "s20451": {
+    "patient": "s2045",
+    "start": 150000,
+    "segment": "63d16321d589f5fd68c99a34a26c158d346ca0ade9b8cddd2b8833781816cf91"
+  },
+  "s20461": {
+    "patient": "s2046",
+    "start": 450000,
+    "segment": "d95affac16f9fad35ab0d24de8e51eb56d8fc2cd21ab047e65412739c45dfc9e"
+  },
+  "s20471": {
+    "patient": "s2047",
+    "start": 10200000,
+    "segment": "98f923087f258044f40270eb4918695ffd66f1712272f2922a319c6058bb8caa"
+  },
+  "s20481": {
+    "patient": "s2048",
+    "start": 1350000,
+    "segment": "e099f9c7867298d68f8e91da6e4dedd5f2a4fc2c692f5b05f072e56d60622a6a"
+  },
+  "s20491": {
+    "patient": "s2049",
+    "start": 4200000,
+    "segment": "f2b53598610ae90087f518ecf3b9adbd6f3faab568b39a9126c6d8456c73ca36"
+  },
+  "s20501": {
+    "patient": "s2050",
+    "start": 17250000,
+    "segment": "bdb4306f330e2a757c48f1585fd5fc6fe33ed6207a9068bf94086d9a28544e3e"
+  },
+  "s20511": {
+    "patient": "s2051",
+    "start": 6000000,
+    "segment": "c41c69e407b42de385ce472d9b8a049cc2bde3bf00d932150fdf397aa0272c28"
+  },
+  "s20521": {
+    "patient": "s2052",
+    "start": 5700000,
+    "segment": "8ccd5b02f829170b23978dde27cee795a96444a7605ba2eae65f231bc4216c9e"
+  },
+  "s20531": {
+    "patient": "s2053",
+    "start": 13650000,
+    "segment": "078a5449a37ba08c93adb004580e024192708c98087c9257210ea6d9ddb51aa7"
+  },
+  "s20541": {
+    "patient": "s2054",
+    "start": 450000,
+    "segment": "7011ada754333992558fdb024a56da5928318418d5b2e67238ee0a0326bc432e"
+  },
+  "s20551": {
+    "patient": "s2055",
+    "start": 1800000,
+    "segment": "7a0d54128c6a47bfc668bac21d8e00d2ccb4dea8bda54df3576a4ac5b7d4d2a7"
+  },
+  "s20561": {
+    "patient": "s2056",
+    "start": 12600000,
+    "segment": "6ad91762b1bcb29305ac0b936751c3eaa7ca06109bf3394012f482c5a0438370"
+  },
+  "s20571": {
+    "patient": "s2057",
+    "start": 18150000,
+    "segment": "bb9fdf6593c070179914a43681693dc9409845ec88c64d97d003cc6cf3e3db7e"
+  },
+  "s20581": {
+    "patient": "s2058",
+    "start": 10800000,
+    "segment": "9461cb014fbcc374be0a455e639d8c089f13cea0f95ce2ec0ea68dfb2a8e4731"
+  },
+  "s20591": {
+    "patient": "s2059",
+    "start": 1350000,
+    "segment": "d941adb9721c72f84870a98e1ee8c30491356ccf88e7f24e05db10516be4e2be"
+  },
+  "s20601": {
+    "patient": "s2060",
+    "start": 16050000,
+    "segment": "c3b1c3349b07aab7f27d0dc091e0d74471ad523650fa158db34ecb6396e61994"
+  },
+  "s20611": {
+    "patient": "s2061",
+    "start": 450000,
+    "segment": "3be595ec291f113c5223e13d3ce1bc8e23fde1280e41ccd9bfdba80df665be68"
+  },
+  "s20621": {
+    "patient": "s2062",
+    "start": 4350000,
+    "segment": "4fceae73b0ecd8e64ad23a00e5b23b849626e05dcb3fcb21454b5a305726ef0b"
+  },
+  "s20631": {
+    "patient": "s2063",
+    "start": 600000,
+    "segment": "32be573cb28624fbfd444b85b4f14818f5e2b4e9b49edc4b34678250fb27c37d"
+  },
+  "s20641": {
+    "patient": "s2064",
+    "start": 12450000,
+    "segment": "308d4e7d8401bade11d232a63d749c5ea6b0bd255903dd4e1055cacc97746a6c"
+  },
+  "s20651": {
+    "patient": "s2065",
+    "start": 18600000,
+    "segment": "168633b6480832b43346975c9ccbd4ebac83e4c19224f4c6d3744182ae991a74"
+  },
+  "s30661": {
+    "patient": "s3066",
+    "start": 1200000,
+    "segment": "98c0ffd266a63b8bcf76ffbd4fe0aca877833bb732874d8a0488a824357645cb"
+  },
+  "s30671": {
+    "patient": "s3067",
+    "start": 12900000,
+    "segment": "3c7c7d918a5d9939b8fc7b50827ec620a88b54fc6ab4a400b8b15dd6e2a7a7d1"
+  },
+  "s30681": {
+    "patient": "s3068",
+    "start": 5400000,
+    "segment": "d5a89622ff7736b3bb777b4f885b845a9e424a4adab2c5ffbb2eae86563ec451"
+  },
+  "s30691": {
+    "patient": "s3069",
+    "start": 7950000,
+    "segment": "c323d735097fc97ca08657d88fc9f4d8ab9369190e0b1cae7ab857c0e960a2a6"
+  },
+  "s30701": {
+    "patient": "s3070",
+    "start": 7200000,
+    "segment": "dc3b7965594b01c97a7b25b8ef688bed224c0a59fe86abc8463ef8c8321bea0a"
+  },
+  "s30711": {
+    "patient": "s3071",
+    "start": 1500000,
+    "segment": "79c0d923a85c813cfad0524e2ed1015f738bf1656c04399cb3282ff5f4d81f56"
+  },
+  "s30721": {
+    "patient": "s3072",
+    "start": 2100000,
+    "segment": "1d618072309291a2ad5435e5e900fcd8f45e380b1ed78f7e9070c864d02505fd"
+  },
+  "s30731": {
+    "patient": "s3073",
+    "start": 16950000,
+    "segment": "4096b4adb7450278e976f69b1445745536635ea38639e739dd67d08d30f0a13b"
+  },
+  "s30732": {
+    "patient": "s3073",
+    "start": 4800000,
+    "segment": "fe6ca66eabfea4df54fd092b097be42455ab8c5afc5a5a4f4602054dfc1d30b7"
+  },
+  "s30741": {
+    "patient": "s3074",
+    "start": 300000,
+    "segment": "96fc2190778edef74116e8156194ab8331dec8c8f5305264876efc5b52268461"
+  },
+  "s30742": {
+    "patient": "s3074",
+    "start": 300000,
+    "segment": "40a795cbf3547fc799ed72b613747ee35797e5f29f884959a44c5c93f0142c94"
+  },
+  "s30751": {
+    "patient": "s3075",
+    "start": 450000,
+    "segment": "90f25d6fdf40684875a55be0d1e72485a81e7a79ce063c8e985938dc25db4b9f"
+  },
+  "s30752": {
+    "patient": "s3075",
+    "start": 12150000,
+    "segment": "dd2e883353c4829d6cbde0e1d1d877032d04a33078f7eda5ee58c9a4dbe95596"
+  },
+  "s30761": {
+    "patient": "s3076",
+    "start": 1350000,
+    "segment": "104553c85144685c20ef39767ba1a1ea82455b021723fca502b2d9bcc90485bc"
+  },
+  "s30771": {
+    "patient": "s3077",
+    "start": 900000,
+    "segment": "2f3bb691d0189bf67acfb6730ddc8885194fc3ad145418971c13c03a4851798b"
+  },
+  "s30781": {
+    "patient": "s3078",
+    "start": 19500000,
+    "segment": "00bb5fee845921ffbd5301e78fd64055e1b621af2664b23fc41ce67a26b37068"
+  },
+  "s30791": {
+    "patient": "s3079",
+    "start": 18150000,
+    "segment": "c3b8b90e2cc525b36b97346b5e13d8a01ac0d6155bbbe9c0c047f98e81fef1fb"
+  },
+  "s30801": {
+    "patient": "s3080",
+    "start": 18000000,
+    "segment": "fa631ac0c9e0c2cc6435d175f7271fd6b0bb791201abdaa66d5ebd0b1663f46f"
+  }
+}
