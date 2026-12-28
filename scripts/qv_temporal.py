@@ -50,6 +50,10 @@ RHYTHM = Window("af240", CACHE / "rhythm", Path("configs/pr-af240.json"), CHECK.
 REPLICATION = Window(
     "af300", CACHE / "rhythm-repeat", Path("configs/pr-af300.json"), RHYTHM.end, 18000 * 128
 )
+CLUSTERS = Window(
+    "af360", CACHE / "clusters", Path("configs/svc-af360.json"), REPLICATION.end, 21600 * 128
+)
+WINDOWS = (INITIAL, FINAL, LATER, CHECK, RHYTHM, REPLICATION, CLUSTERS)
 
 
 def sources():
@@ -65,7 +69,7 @@ def acquire(item, window):
     source = FOLDER if key in json.loads(FIRST.read_text()) else DIR
     previous = checks["hour"]
     if window != INITIAL:
-        parent = {FINAL: INITIAL, LATER: FINAL, CHECK: LATER, RHYTHM: CHECK, REPLICATION: RHYTHM}[window]
+        parent = WINDOWS[WINDOWS.index(window) - 1]
         source = parent.folder
         previous = json.loads(parent.manifest.read_text())[key]
     for ext in ("hea", "atr"):
@@ -167,6 +171,7 @@ if __name__ == "__main__":
         ("--check", CHECK),
         ("--rhythm", RHYTHM),
         ("--replication", REPLICATION),
+        ("--clusters", CLUSTERS),
     ):
         group.add_argument(flag, dest="window", action="store_const", const=block)
     args = parser.parse_args()

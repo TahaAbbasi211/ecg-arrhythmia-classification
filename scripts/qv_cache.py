@@ -19,6 +19,8 @@ from scripts.qv_temporal import (
     CHECK,
     RHYTHM,
     REPLICATION,
+    CLUSTERS,
+    WINDOWS as TEMPORAL_WINDOWS,
     recording as later,
     sources,
 )
@@ -27,11 +29,11 @@ from src.qrs_validation import features
 from src.datasets import spec
 
 PREVIOUS = (DEV, HOLD, FOLLOW, REPEAT, *CONTROLS)
-WINDOWS = {w.name: w for w in (INITIAL, FINAL, LATER, CHECK, RHYTHM, REPLICATION)}
+WINDOWS = {w.name: w for w in TEMPORAL_WINDOWS}
 
 
 def keys(db):
-    if db == "edb":
+    if db in ("edb", "incartdb"):
         return spec(db)["records"]
     if db in WINDOWS:
         return list(sources())
@@ -41,6 +43,8 @@ def keys(db):
 
 
 def pair(db, key):
+    if db == "incartdb":
+        return incart(key)
     if db == "edb":
         return european(key)
     if db in WINDOWS:
@@ -56,6 +60,17 @@ def pair(db, key):
         r = wfdb.rdrecord(str(path), sampfrom=start * 128, sampto=3600 * 128)
         return r.p_signal, r.fs
     return recording(db, key)[:2]
+
+
+def incart(key, window=None):
+    cfg = spec("incartdb")
+    stop = 1800 * cfg["fs"]
+    if window is not None and (window.start != 0 or window.end != stop):
+        raise ValueError("Unexpected INCART window")
+    r = wfdb.rdrecord(str(Path(cfg["path"]) / key), channels=[1, 6], sampto=stop)
+    if r.fs != cfg["fs"] or r.sig_name != ["II", "V1"] or r.p_signal.shape != (stop, 2):
+        raise ValueError("Expected complete INCART leads II and V1")
+    return r.p_signal, r.fs
 
 
 def european(key, window=None):
@@ -94,6 +109,7 @@ if __name__ == "__main__":
         ("--check", CHECK),
         ("--rhythm", RHYTHM),
         ("--replication", REPLICATION),
+        ("--clusters", CLUSTERS),
     ):
         group.add_argument(flag, dest="window", action="store_const", const=block)
     args = parser.parse_args()
