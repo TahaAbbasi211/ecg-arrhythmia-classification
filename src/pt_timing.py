@@ -216,6 +216,10 @@ def routes(x, control=None):
         changed &= f["coupling"] < 0.65
         if control != "without_p":
             changed &= f["residual"] >= 0.035
+    if control not in ("initial", "pause_guard"):
+        # A normal-like QRS is weak evidence when the patient has many
+        # pseudo-S anchors. Limit this route to coupling of at most 450 ms.
+        same &= f["interval"] <= 162
     return early & same, early & changed
 
 
