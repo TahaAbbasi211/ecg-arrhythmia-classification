@@ -1,0 +1,7883 @@
+{
+  "frozen": "f7036a8e5b20560296fd1bd8f45288a57310042d8d7be78c8acf23e575cc98ba",
+  "replication": "a0448c131ea49cbbd4524c0d4c26b0af8ca9a870bc059a138e2cdc1babf8fed0",
+  "records": "a100c642fb8fc4ca77a68fb726503d963771dae2fb8ef2a879c6b93ec0aa72d9",
+  "windows": {
+    "36": {
+      "units": 625,
+      "before": {
+        "N": {
+          "precision": 0.9862114487284489,
+          "recall": 0.9498339171884994,
+          "f1": 0.9676809231980273,
+          "support": 1796393,
+          "predicted": 1730131
+        },
+        "S": {
+          "precision": 0.3418584472999215,
+          "recall": 0.49260262554698897,
+          "f1": 0.40361467822778324,
+          "support": 33593,
+          "predicted": 48406
+        },
+        "V": {
+          "precision": 0.5014521782674011,
+          "recall": 0.8004796163069544,
+          "f1": 0.6166256157635468,
+          "support": 31275,
+          "predicted": 49925
+        },
+        "F": {
+          "precision": 0.7346938775510204,
+          "recall": 0.23478260869565218,
+          "f1": 0.35584843492586493,
+          "support": 460,
+          "predicted": 147
+        },
+        "false_v": 24890,
+        "unmatched_v": 2745,
+        "extra": 104233,
+        "missed": 22904
+      },
+      "v_true": 25035,
+      "baseline_coverage": 39,
+      "n_as_v": 19686,
+      "s_as_v": 2401,
+      "full": {
+        "N": {
+          "precision": 0.9862135683314291,
+          "recall": 0.9499819916911277,
+          "f1": 0.9677587834829973,
+          "support": 1796393,
+          "predicted": 1730397
+        },
+        "S": {
+          "precision": 0.34203515149011754,
+          "recall": 0.4929896109308487,
+          "f1": 0.4038677266741452,
+          "support": 33593,
+          "predicted": 48419
+        },
+        "V": {
+          "precision": 0.5042702332514201,
+          "recall": 0.8004796163069544,
+          "f1": 0.6187516219522744,
+          "support": 31275,
+          "predicted": 49646
+        },
+        "F": {
+          "precision": 0.7346938775510204,
+          "recall": 0.23478260869565218,
+          "f1": 0.35584843492586493,
+          "support": 460,
+          "predicted": 147
+        },
+        "false_v": 24611,
+        "unmatched_v": 2745,
+        "extra": 104233,
+        "missed": 22904,
+        "benefit": 61,
+        "worse": 0,
+        "lost_v": 0,
+        "additional_misses": 0,
+        "reduction": 0.011209321012454754,
+        "interval": [
+          0.007200571324205635,
+          0.014903989163538101
+        ],
+        "valid_draws": 10000,
+        "coverage": 79,
+        "additional": 40,
+        "largest": 47,
+        "corrected": 279,
+        "wrong": 0,
+        "moves": [
+          [
+            266,
+            0
+          ],
+          [
+            0,
+            13
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "outside": 0,
+        "n_as_v": 19420,
+        "s_as_v": 2388,
+        "regressions": 0
+      },
+      "no_pre_gate": {
+        "N": {
+          "precision": 0.9862136719043464,
+          "recall": 0.9499892284149404,
+          "f1": 0.9677625883838706,
+          "support": 1796393,
+          "predicted": 1730410
+        },
+        "S": {
+          "precision": 0.3420346123662798,
+          "recall": 0.4930193790372994,
+          "f1": 0.403877339511065,
+          "support": 33593,
+          "predicted": 48422
+        },
+        "V": {
+          "precision": 0.5044126536369131,
+          "recall": 0.8004476418864908,
+          "f1": 0.6188492676596008,
+          "support": 31275,
+          "predicted": 49630
+        },
+        "F": {
+          "precision": 0.7346938775510204,
+          "recall": 0.23478260869565218,
+          "f1": 0.35584843492586493,
+          "support": 460,
+          "predicted": 147
+        },
+        "false_v": 24596,
+        "unmatched_v": 2745,
+        "extra": 104233,
+        "missed": 22904,
+        "benefit": 65,
+        "worse": 0,
+        "lost_v": 1,
+        "additional_misses": 0,
+        "reduction": 0.01181197267979106,
+        "interval": [
+          0.007882676163214888,
+          0.015442858252840324
+        ],
+        "valid_draws": 10000,
+        "coverage": 82,
+        "additional": 43,
+        "largest": 47,
+        "corrected": 293,
+        "wrong": 2,
+        "moves": [
+          [
+            279,
+            1
+          ],
+          [
+            0,
+            14
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "outside": 0,
+        "n_as_v": 19406,
+        "s_as_v": 2387,
+        "regressions": 2
+      },
+      "no_context_gate": {
+        "N": {
+          "precision": 0.9862136081673507,
+          "recall": 0.9499847750464403,
+          "f1": 0.9677602469097296,
+          "support": 1796393,
+          "predicted": 1730402
+        },
+        "S": {
+          "precision": 0.3421155871239495,
+          "recall": 0.4932277557824547,
+          "f1": 0.40400370623232223,
+          "support": 33593,
+          "predicted": 48431
+        },
+        "V": {
+          "precision": 0.5043825182856797,
+          "recall": 0.8003836930455636,
+          "f1": 0.61880747552655,
+          "support": 31275,
+          "predicted": 49629
+        },
+        "F": {
+          "precision": 0.7346938775510204,
+          "recall": 0.23478260869565218,
+          "f1": 0.35584843492586493,
+          "support": 460,
+          "predicted": 147
+        },
+        "false_v": 24597,
+        "unmatched_v": 2745,
+        "extra": 104233,
+        "missed": 22904,
+        "benefit": 66,
+        "worse": 0,
+        "lost_v": 3,
+        "additional_misses": 0,
+        "reduction": 0.01177179590196864,
+        "interval": [
+          0.007769428638647514,
+          0.015451247498104368
+        ],
+        "valid_draws": 10000,
+        "coverage": 82,
+        "additional": 43,
+        "largest": 47,
+        "corrected": 292,
+        "wrong": 4,
+        "moves": [
+          [
+            271,
+            1
+          ],
+          [
+            0,
+            21
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "outside": 0,
+        "n_as_v": 19414,
+        "s_as_v": 2380,
+        "regressions": 4
+      },
+      "no_rank": {
+        "N": {
+          "precision": 0.9862113959827493,
+          "recall": 0.9500293087314413,
+          "f1": 0.9677822891620923,
+          "support": 1796393,
+          "predicted": 1730487
+        },
+        "S": {
+          "precision": 0.3421231957379148,
+          "recall": 0.4931979876760039,
+          "f1": 0.40399902462813947,
+          "support": 33593,
+          "predicted": 48427
+        },
+        "V": {
+          "precision": 0.5051868894809074,
+          "recall": 0.8003517186250999,
+          "f1": 0.6194028927409277,
+          "support": 31275,
+          "predicted": 49548
+        },
+        "F": {
+          "precision": 0.7346938775510204,
+          "recall": 0.23478260869565218,
+          "f1": 0.35584843492586493,
+          "support": 460,
+          "predicted": 147
+        },
+        "false_v": 24517,
+        "unmatched_v": 2745,
+        "extra": 104233,
+        "missed": 22904,
+        "benefit": 90,
+        "worse": 0,
+        "lost_v": 2,
+        "additional_misses": 0,
+        "reduction": 0.014985938127762166,
+        "interval": [
+          0.01089211054752771,
+          0.018720947738959694
+        ],
+        "valid_draws": 10000,
+        "coverage": 102,
+        "additional": 63,
+        "largest": 48,
+        "corrected": 371,
+        "wrong": 6,
+        "moves": [
+          [
+            351,
+            1
+          ],
+          [
+            0,
+            20
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "outside": 0,
+        "n_as_v": 19334,
+        "s_as_v": 2381,
+        "regressions": 4
+      }
+    },
+    "54": {
+      "units": 625,
+      "before": {
+        "N": {
+          "precision": 0.9871362341926709,
+          "recall": 0.9507245908885193,
+          "f1": 0.9685883323068267,
+          "support": 1796393,
+          "predicted": 1730131
+        },
+        "S": {
+          "precision": 0.3418791058959633,
+          "recall": 0.4926323936534397,
+          "f1": 0.4036390687691313,
+          "support": 33593,
+          "predicted": 48406
+        },
+        "V": {
+          "precision": 0.5022934401602404,
+          "recall": 0.8018225419664269,
+          "f1": 0.6176600985221675,
+          "support": 31275,
+          "predicted": 49925
+        },
+        "F": {
+          "precision": 0.7346938775510204,
+          "recall": 0.23478260869565218,
+          "f1": 0.35584843492586493,
+          "support": 460,
+          "predicted": 147
+        },
+        "false_v": 24848,
+        "unmatched_v": 2329,
+        "extra": 96544,
+        "missed": 15216
+      },
+      "v_true": 25077,
+      "baseline_coverage": 39,
+      "n_as_v": 20059,
+      "s_as_v": 2401,
+      "full": {
+        "N": {
+          "precision": 0.9871382116358269,
+          "recall": 0.9508726653911477,
+          "f1": 0.968666124152558,
+          "support": 1796393,
+          "predicted": 1730397
+        },
+        "S": {
+          "precision": 0.34205580453954026,
+          "recall": 0.4930193790372994,
+          "f1": 0.40389211334926595,
+          "support": 33593,
+          "predicted": 48419
+        },
+        "V": {
+          "precision": 0.5051162228578334,
+          "recall": 0.8018225419664269,
+          "f1": 0.6197896714079164,
+          "support": 31275,
+          "predicted": 49646
+        },
+        "F": {
+          "precision": 0.7346938775510204,
+          "recall": 0.23478260869565218,
+          "f1": 0.35584843492586493,
+          "support": 460,
+          "predicted": 147
+        },
+        "false_v": 24569,
+        "unmatched_v": 2329,
+        "extra": 96544,
+        "missed": 15216,
+        "benefit": 61,
+        "worse": 0,
+        "lost_v": 0,
+        "additional_misses": 0,
+        "reduction": 0.011228267868641284,
+        "interval": [
+          0.007216882747687717,
+          0.014922313220982107
+        ],
+        "valid_draws": 10000,
+        "coverage": 79,
+        "additional": 40,
+        "largest": 47,
+        "corrected": 279,
+        "wrong": 0,
+        "moves": [
+          [
+            266,
+            0
+          ],
+          [
+            0,
+            13
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "outside": 0,
+        "n_as_v": 19793,
+        "s_as_v": 2388,
+        "regressions": 0
+      },
+      "no_pre_gate": {
+        "N": {
+          "precision": 0.9871383082622037,
+          "recall": 0.9508799021149603,
+          "f1": 0.9686699257089211,
+          "support": 1796393,
+          "predicted": 1730410
+        },
+        "S": {
+          "precision": 0.34205526413613646,
+          "recall": 0.4930491471437502,
+          "f1": 0.4039017252941535,
+          "support": 33593,
+          "predicted": 48422
+        },
+        "V": {
+          "precision": 0.505258915978239,
+          "recall": 0.8017905675459632,
+          "f1": 0.6198875224028181,
+          "support": 31275,
+          "predicted": 49630
+        },
+        "F": {
+          "precision": 0.7346938775510204,
+          "recall": 0.23478260869565218,
+          "f1": 0.35584843492586493,
+          "support": 460,
+          "predicted": 147
+        },
+        "false_v": 24554,
+        "unmatched_v": 2329,
+        "extra": 96544,
+        "missed": 15216,
+        "benefit": 65,
+        "worse": 0,
+        "lost_v": 1,
+        "additional_misses": 0,
+        "reduction": 0.01183193818415973,
+        "interval": [
+          0.00789806204078945,
+          0.015463863214386349
+        ],
+        "valid_draws": 10000,
+        "coverage": 82,
+        "additional": 43,
+        "largest": 47,
+        "corrected": 293,
+        "wrong": 2,
+        "moves": [
+          [
+            279,
+            1
+          ],
+          [
+            0,
+            14
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "outside": 0,
+        "n_as_v": 19779,
+        "s_as_v": 2387,
+        "regressions": 2
+      },
+      "no_context_gate": {
+        "N": {
+          "precision": 0.9871382487999898,
+          "recall": 0.9508754487464602,
+          "f1": 0.9686675862929374,
+          "support": 1796393,
+          "predicted": 1730402
+        },
+        "S": {
+          "precision": 0.3421362350560591,
+          "recall": 0.4932575238889054,
+          "f1": 0.40402808933970547,
+          "support": 33593,
+          "predicted": 48431
+        },
+        "V": {
+          "precision": 0.5052287976787765,
+          "recall": 0.8017266187050359,
+          "f1": 0.6198457431029368,
+          "support": 31275,
+          "predicted": 49629
+        },
+        "F": {
+          "precision": 0.7346938775510204,
+          "recall": 0.23478260869565218,
+          "f1": 0.35584843492586493,
+          "support": 460,
+          "predicted": 147
+        },
+        "false_v": 24555,
+        "unmatched_v": 2329,
+        "extra": 96544,
+        "missed": 15216,
+        "benefit": 66,
+        "worse": 0,
+        "lost_v": 3,
+        "additional_misses": 0,
+        "reduction": 0.011791693496458477,
+        "interval": [
+          0.007790805705145479,
+          0.01547406151436845
+        ],
+        "valid_draws": 10000,
+        "coverage": 82,
+        "additional": 43,
+        "largest": 47,
+        "corrected": 292,
+        "wrong": 4,
+        "moves": [
+          [
+            271,
+            1
+          ],
+          [
+            0,
+            21
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "outside": 0,
+        "n_as_v": 19787,
+        "s_as_v": 2380,
+        "regressions": 4
+      },
+      "no_rank": {
+        "N": {
+          "precision": 0.9871359911978536,
+          "recall": 0.9509199824314613,
+          "f1": 0.9686896066778569,
+          "support": 1796393,
+          "predicted": 1730487
+        },
+        "S": {
+          "precision": 0.3421438453755137,
+          "recall": 0.4932277557824547,
+          "f1": 0.40402340892465255,
+          "support": 33593,
+          "predicted": 48427
+        },
+        "V": {
+          "precision": 0.5060345523532735,
+          "recall": 0.8016946442845724,
+          "f1": 0.6204422008586664,
+          "support": 31275,
+          "predicted": 49548
+        },
+        "F": {
+          "precision": 0.7346938775510204,
+          "recall": 0.23478260869565218,
+          "f1": 0.35584843492586493,
+          "support": 460,
+          "predicted": 147
+        },
+        "false_v": 24475,
+        "unmatched_v": 2329,
+        "extra": 96544,
+        "missed": 15216,
+        "benefit": 90,
+        "worse": 0,
+        "lost_v": 2,
+        "additional_misses": 0,
+        "reduction": 0.015011268512556297,
+        "interval": [
+          0.010914296509597347,
+          0.018745607533700852
+        ],
+        "valid_draws": 10000,
+        "coverage": 102,
+        "additional": 63,
+        "largest": 48,
+        "corrected": 371,
+        "wrong": 6,
+        "moves": [
+          [
+            351,
+            1
+          ],
+          [
+            0,
+            20
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "outside": 0,
+        "n_as_v": 19707,
+        "s_as_v": 2381,
+        "regressions": 4
+      }
+    }
+  },
+  "patients": {
+    "fit": {
+      "36": {
+        "units": 95,
+        "before": {
+          "N": {
+            "precision": 0.9698318235564285,
+            "recall": 0.9353792852551597,
+            "f1": 0.9522940463031196,
+            "support": 530511,
+            "predicted": 511665
+          },
+          "S": {
+            "precision": 0.46834931269492897,
+            "recall": 0.4332656550544988,
+            "f1": 0.4501248959200666,
+            "support": 18716,
+            "predicted": 17314
+          },
+          "V": {
+            "precision": 0.6303361792956244,
+            "recall": 0.7833872171101716,
+            "f1": 0.6985769728331177,
+            "support": 12063,
+            "predicted": 14992
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 21,
+            "predicted": 5
+          },
+          "false_v": 5542,
+          "unmatched_v": 1043,
+          "extra": 33101,
+          "missed": 12135
+        },
+        "v_true": 9450,
+        "baseline_coverage": 9,
+        "n_as_v": 3208,
+        "s_as_v": 1289,
+        "full": {
+          "N": {
+            "precision": 0.9698335922766492,
+            "recall": 0.9354358345067303,
+            "f1": 0.952324204619816,
+            "support": 530511,
+            "predicted": 511695
+          },
+          "S": {
+            "precision": 0.4685334872979215,
+            "recall": 0.43358623637529387,
+            "f1": 0.4503829503829504,
+            "support": 18716,
+            "predicted": 17320
+          },
+          "V": {
+            "precision": 0.6318534367477935,
+            "recall": 0.7833872171101716,
+            "f1": 0.6995077538028794,
+            "support": 12063,
+            "predicted": 14956
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 21,
+            "predicted": 5
+          },
+          "false_v": 5506,
+          "unmatched_v": 1043,
+          "extra": 33101,
+          "missed": 12135,
+          "benefit": 12,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.006495849873691784,
+          "interval": [
+            0.0024689120040667367,
+            0.012685451037233298
+          ],
+          "valid_draws": 10000,
+          "coverage": 15,
+          "additional": 6,
+          "largest": 10,
+          "corrected": 36,
+          "wrong": 0,
+          "moves": [
+            [
+              30,
+              0
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 3178,
+          "s_as_v": 1283,
+          "regressions": 0
+        },
+        "no_pre_gate": {
+          "N": {
+            "precision": 0.9698338870431894,
+            "recall": 0.9354452593819921,
+            "f1": 0.9523292308371337,
+            "support": 530511,
+            "predicted": 511700
+          },
+          "S": {
+            "precision": 0.4685334872979215,
+            "recall": 0.43358623637529387,
+            "f1": 0.4503829503829504,
+            "support": 18716,
+            "predicted": 17320
+          },
+          "V": {
+            "precision": 0.6320647448331216,
+            "recall": 0.7833872171101716,
+            "f1": 0.6996372251425187,
+            "support": 12063,
+            "predicted": 14951
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 21,
+            "predicted": 5
+          },
+          "false_v": 5501,
+          "unmatched_v": 1043,
+          "extra": 33101,
+          "missed": 12135,
+          "benefit": 12,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.0073980512450378955,
+          "interval": [
+            0.0028035857985759067,
+            0.014081031784741696
+          ],
+          "valid_draws": 10000,
+          "coverage": 15,
+          "additional": 6,
+          "largest": 13,
+          "corrected": 41,
+          "wrong": 0,
+          "moves": [
+            [
+              35,
+              0
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 3173,
+          "s_as_v": 1283,
+          "regressions": 0
+        },
+        "no_context_gate": {
+          "N": {
+            "precision": 0.9698336512304181,
+            "recall": 0.9354377194817827,
+            "f1": 0.9523252098671378,
+            "support": 530511,
+            "predicted": 511696
+          },
+          "S": {
+            "precision": 0.46859847610251676,
+            "recall": 0.4337465270356914,
+            "f1": 0.4504994450610433,
+            "support": 18716,
+            "predicted": 17324
+          },
+          "V": {
+            "precision": 0.6320647448331216,
+            "recall": 0.7833872171101716,
+            "f1": 0.6996372251425187,
+            "support": 12063,
+            "predicted": 14951
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 21,
+            "predicted": 5
+          },
+          "false_v": 5501,
+          "unmatched_v": 1043,
+          "extra": 33101,
+          "missed": 12135,
+          "benefit": 13,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.0073980512450378955,
+          "interval": [
+            0.0030125878088810448,
+            0.014179728092481119
+          ],
+          "valid_draws": 10000,
+          "coverage": 15,
+          "additional": 6,
+          "largest": 11,
+          "corrected": 40,
+          "wrong": 1,
+          "moves": [
+            [
+              31,
+              1
+            ],
+            [
+              0,
+              9
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 3176,
+          "s_as_v": 1280,
+          "regressions": 1
+        },
+        "no_rank": {
+          "N": {
+            "precision": 0.9698323454633218,
+            "recall": 0.9354565692323062,
+            "f1": 0.9523343484760386,
+            "support": 530511,
+            "predicted": 511707
+          },
+          "S": {
+            "precision": 0.4685334872979215,
+            "recall": 0.43358623637529387,
+            "f1": 0.4503829503829504,
+            "support": 18716,
+            "predicted": 17320
+          },
+          "V": {
+            "precision": 0.632293897216274,
+            "recall": 0.7833043189919588,
+            "f1": 0.6997445106824157,
+            "support": 12063,
+            "predicted": 14944
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 21,
+            "predicted": 5
+          },
+          "false_v": 5495,
+          "unmatched_v": 1043,
+          "extra": 33101,
+          "missed": 12135,
+          "benefit": 15,
+          "worse": 0,
+          "lost_v": 1,
+          "additional_misses": 0,
+          "reduction": 0.00848069289065323,
+          "interval": [
+            0.0033230279951392346,
+            0.016297553001783226
+          ],
+          "valid_draws": 10000,
+          "coverage": 17,
+          "additional": 8,
+          "largest": 15,
+          "corrected": 47,
+          "wrong": 1,
+          "moves": [
+            [
+              41,
+              0
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 3167,
+          "s_as_v": 1283,
+          "regressions": 1
+        }
+      },
+      "54": {
+        "units": 95,
+        "before": {
+          "N": {
+            "precision": 0.9711666813246949,
+            "recall": 0.9366667232159183,
+            "f1": 0.9536047654139033,
+            "support": 530511,
+            "predicted": 511665
+          },
+          "S": {
+            "precision": 0.46840706942358784,
+            "recall": 0.4333190852746313,
+            "f1": 0.450180405217874,
+            "support": 18716,
+            "predicted": 17314
+          },
+          "V": {
+            "precision": 0.6311612085639965,
+            "recall": 0.7844648926469369,
+            "f1": 0.6995121230041396,
+            "support": 12063,
+            "predicted": 14993
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 21,
+            "predicted": 5
+          },
+          "false_v": 5530,
+          "unmatched_v": 828,
+          "extra": 28639,
+          "missed": 7670
+        },
+        "v_true": 9463,
+        "baseline_coverage": 9,
+        "n_as_v": 3411,
+        "s_as_v": 1289,
+        "full": {
+          "N": {
+            "precision": 0.9711683717839729,
+            "recall": 0.9367232724674889,
+            "f1": 0.9536348860014239,
+            "support": 530511,
+            "predicted": 511695
+          },
+          "S": {
+            "precision": 0.46859122401847575,
+            "recall": 0.43363966659542635,
+            "f1": 0.45043845043845043,
+            "support": 18716,
+            "predicted": 17320
+          },
+          "V": {
+            "precision": 0.6326803503376346,
+            "recall": 0.7844648926469369,
+            "f1": 0.7004441154700222,
+            "support": 12063,
+            "predicted": 14957
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 21,
+            "predicted": 5
+          },
+          "false_v": 5494,
+          "unmatched_v": 828,
+          "extra": 28639,
+          "missed": 7670,
+          "benefit": 12,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.006509945750452051,
+          "interval": [
+            0.0024738233591437243,
+            0.012711313448015927
+          ],
+          "valid_draws": 10000,
+          "coverage": 15,
+          "additional": 6,
+          "largest": 10,
+          "corrected": 36,
+          "wrong": 0,
+          "moves": [
+            [
+              30,
+              0
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 3381,
+          "s_as_v": 1283,
+          "regressions": 0
+        },
+        "no_pre_gate": {
+          "N": {
+            "precision": 0.9711686535079148,
+            "recall": 0.9367326973427507,
+            "f1": 0.9536399059307569,
+            "support": 530511,
+            "predicted": 511700
+          },
+          "S": {
+            "precision": 0.46859122401847575,
+            "recall": 0.43363966659542635,
+            "f1": 0.45043845043845043,
+            "support": 18716,
+            "predicted": 17320
+          },
+          "V": {
+            "precision": 0.6328919208132692,
+            "recall": 0.7844648926469369,
+            "f1": 0.7005737553211179,
+            "support": 12063,
+            "predicted": 14952
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 21,
+            "predicted": 5
+          },
+          "false_v": 5489,
+          "unmatched_v": 828,
+          "extra": 28639,
+          "missed": 7670,
+          "benefit": 12,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.007414104882459305,
+          "interval": [
+            0.0028071020304912824,
+            0.014099337448497562
+          ],
+          "valid_draws": 10000,
+          "coverage": 15,
+          "additional": 6,
+          "largest": 13,
+          "corrected": 41,
+          "wrong": 0,
+          "moves": [
+            [
+              35,
+              0
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 3376,
+          "s_as_v": 1283,
+          "regressions": 0
+        },
+        "no_context_gate": {
+          "N": {
+            "precision": 0.9711684281292017,
+            "recall": 0.9367251574425413,
+            "f1": 0.9536358899911438,
+            "support": 530511,
+            "predicted": 511696
+          },
+          "S": {
+            "precision": 0.4686561994920342,
+            "recall": 0.4337999572558239,
+            "f1": 0.4505549389567148,
+            "support": 18716,
+            "predicted": 17324
+          },
+          "V": {
+            "precision": 0.6328919208132692,
+            "recall": 0.7844648926469369,
+            "f1": 0.7005737553211179,
+            "support": 12063,
+            "predicted": 14952
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 21,
+            "predicted": 5
+          },
+          "false_v": 5489,
+          "unmatched_v": 828,
+          "extra": 28639,
+          "missed": 7670,
+          "benefit": 13,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.007414104882459305,
+          "interval": [
+            0.0030172184356721567,
+            0.014186351765667715
+          ],
+          "valid_draws": 10000,
+          "coverage": 15,
+          "additional": 6,
+          "largest": 11,
+          "corrected": 40,
+          "wrong": 1,
+          "moves": [
+            [
+              31,
+              1
+            ],
+            [
+              0,
+              9
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 3379,
+          "s_as_v": 1280,
+          "regressions": 1
+        },
+        "no_rank": {
+          "N": {
+            "precision": 0.9711670936688378,
+            "recall": 0.9367440071930648,
+            "f1": 0.9536450147665844,
+            "support": 530511,
+            "predicted": 511707
+          },
+          "S": {
+            "precision": 0.46859122401847575,
+            "recall": 0.43363966659542635,
+            "f1": 0.45043845043845043,
+            "support": 18716,
+            "predicted": 17320
+          },
+          "V": {
+            "precision": 0.6331214452994313,
+            "recall": 0.7843819945287241,
+            "f1": 0.700681279620853,
+            "support": 12063,
+            "predicted": 14945
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 21,
+            "predicted": 5
+          },
+          "false_v": 5483,
+          "unmatched_v": 828,
+          "extra": 28639,
+          "missed": 7670,
+          "benefit": 15,
+          "worse": 0,
+          "lost_v": 1,
+          "additional_misses": 0,
+          "reduction": 0.008499095840867943,
+          "interval": [
+            0.0033292356297057947,
+            0.016328146895926425
+          ],
+          "valid_draws": 10000,
+          "coverage": 17,
+          "additional": 8,
+          "largest": 15,
+          "corrected": 47,
+          "wrong": 1,
+          "moves": [
+            [
+              41,
+              0
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 3370,
+          "s_as_v": 1283,
+          "regressions": 1
+        }
+      }
+    },
+    "calibrate": {
+      "36": {
+        "units": 43,
+        "before": {
+          "N": {
+            "precision": 0.9904322850224202,
+            "recall": 0.9729807814974073,
+            "f1": 0.9816289757198126,
+            "support": 266514,
+            "predicted": 261818
+          },
+          "S": {
+            "precision": 0.42875647668393785,
+            "recall": 0.607450908423564,
+            "f1": 0.5026957248082619,
+            "support": 5449,
+            "predicted": 7720
+          },
+          "V": {
+            "precision": 0.7036755110917791,
+            "recall": 0.8994995829858216,
+            "f1": 0.789627821842587,
+            "support": 7194,
+            "predicted": 9196
+          },
+          "F": {
+            "precision": 0.8120300751879699,
+            "recall": 0.27906976744186046,
+            "f1": 0.4153846153846154,
+            "support": 387,
+            "predicted": 133
+          },
+          "false_v": 2725,
+          "unmatched_v": 76,
+          "extra": 7519,
+          "missed": 531
+        },
+        "v_true": 6471,
+        "baseline_coverage": 3,
+        "n_as_v": 2230,
+        "s_as_v": 388,
+        "full": {
+          "N": {
+            "precision": 0.9904332715919724,
+            "recall": 0.9730820894962366,
+            "f1": 0.9816810161272922,
+            "support": 266514,
+            "predicted": 261845
+          },
+          "S": {
+            "precision": 0.4289044289044289,
+            "recall": 0.6078179482473849,
+            "f1": 0.5029230886037507,
+            "support": 5449,
+            "predicted": 7722
+          },
+          "V": {
+            "precision": 0.7059016035780518,
+            "recall": 0.8994995829858216,
+            "f1": 0.791027443310311,
+            "support": 7194,
+            "predicted": 9167
+          },
+          "F": {
+            "precision": 0.8120300751879699,
+            "recall": 0.27906976744186046,
+            "f1": 0.4153846153846154,
+            "support": 387,
+            "predicted": 133
+          },
+          "false_v": 2696,
+          "unmatched_v": 76,
+          "extra": 7519,
+          "missed": 531,
+          "benefit": 7,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.01064220183486242,
+          "interval": [
+            0.004547009338809633,
+            0.01859824362656507
+          ],
+          "valid_draws": 10000,
+          "coverage": 7,
+          "additional": 4,
+          "largest": 11,
+          "corrected": 29,
+          "wrong": 0,
+          "moves": [
+            [
+              27,
+              0
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 2203,
+          "s_as_v": 386,
+          "regressions": 0
+        },
+        "no_pre_gate": {
+          "N": {
+            "precision": 0.9904333446631048,
+            "recall": 0.9730895937924462,
+            "f1": 0.981684870760711,
+            "support": 266514,
+            "predicted": 261847
+          },
+          "S": {
+            "precision": 0.4289044289044289,
+            "recall": 0.6078179482473849,
+            "f1": 0.5029230886037507,
+            "support": 5449,
+            "predicted": 7722
+          },
+          "V": {
+            "precision": 0.7060556464811784,
+            "recall": 0.8994995829858216,
+            "f1": 0.7911241518430222,
+            "support": 7194,
+            "predicted": 9165
+          },
+          "F": {
+            "precision": 0.8120300751879699,
+            "recall": 0.27906976744186046,
+            "f1": 0.4153846153846154,
+            "support": 387,
+            "predicted": 133
+          },
+          "false_v": 2694,
+          "unmatched_v": 76,
+          "extra": 7519,
+          "missed": 531,
+          "benefit": 7,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.011376146788990793,
+          "interval": [
+            0.004547009338809633,
+            0.020594965675057208
+          ],
+          "valid_draws": 10000,
+          "coverage": 7,
+          "additional": 4,
+          "largest": 13,
+          "corrected": 31,
+          "wrong": 0,
+          "moves": [
+            [
+              29,
+              0
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 2201,
+          "s_as_v": 386,
+          "regressions": 0
+        },
+        "no_context_gate": {
+          "N": {
+            "precision": 0.9904332715919724,
+            "recall": 0.9730820894962366,
+            "f1": 0.9816810161272922,
+            "support": 266514,
+            "predicted": 261845
+          },
+          "S": {
+            "precision": 0.4289783762786482,
+            "recall": 0.6080014681592952,
+            "f1": 0.5030367446097783,
+            "support": 5449,
+            "predicted": 7723
+          },
+          "V": {
+            "precision": 0.7059786166266637,
+            "recall": 0.8994995829858216,
+            "f1": 0.7910757946210268,
+            "support": 7194,
+            "predicted": 9166
+          },
+          "F": {
+            "precision": 0.8120300751879699,
+            "recall": 0.27906976744186046,
+            "f1": 0.4153846153846154,
+            "support": 387,
+            "predicted": 133
+          },
+          "false_v": 2695,
+          "unmatched_v": 76,
+          "extra": 7519,
+          "missed": 531,
+          "benefit": 8,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.011009174311926606,
+          "interval": [
+            0.005050441313692197,
+            0.01911264103286679
+          ],
+          "valid_draws": 10000,
+          "coverage": 8,
+          "additional": 5,
+          "largest": 11,
+          "corrected": 30,
+          "wrong": 0,
+          "moves": [
+            [
+              27,
+              0
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 2203,
+          "s_as_v": 385,
+          "regressions": 0
+        },
+        "no_rank": {
+          "N": {
+            "precision": 0.9904342214296352,
+            "recall": 0.9731796453469611,
+            "f1": 0.9817311240856572,
+            "support": 266514,
+            "predicted": 261871
+          },
+          "S": {
+            "precision": 0.42907067046337044,
+            "recall": 0.6083685079831161,
+            "f1": 0.5032258064516129,
+            "support": 5449,
+            "predicted": 7726
+          },
+          "V": {
+            "precision": 0.7082193280070045,
+            "recall": 0.8994995829858216,
+            "f1": 0.7924805584471251,
+            "support": 7194,
+            "predicted": 9137
+          },
+          "F": {
+            "precision": 0.8120300751879699,
+            "recall": 0.27906976744186046,
+            "f1": 0.4153846153846154,
+            "support": 387,
+            "predicted": 133
+          },
+          "false_v": 2666,
+          "unmatched_v": 76,
+          "extra": 7519,
+          "missed": 531,
+          "benefit": 13,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.021651376146789025,
+          "interval": [
+            0.014728636137656742,
+            0.03224170902319963
+          ],
+          "valid_draws": 10000,
+          "coverage": 13,
+          "additional": 10,
+          "largest": 14,
+          "corrected": 58,
+          "wrong": 1,
+          "moves": [
+            [
+              53,
+              1
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 2176,
+          "s_as_v": 383,
+          "regressions": 1
+        }
+      },
+      "54": {
+        "units": 43,
+        "before": {
+          "N": {
+            "precision": 0.9906538129540368,
+            "recall": 0.9731984060874851,
+            "f1": 0.9818485346335258,
+            "support": 266514,
+            "predicted": 261818
+          },
+          "S": {
+            "precision": 0.42875647668393785,
+            "recall": 0.607450908423564,
+            "f1": 0.5026957248082619,
+            "support": 5449,
+            "predicted": 7720
+          },
+          "V": {
+            "precision": 0.7036755110917791,
+            "recall": 0.8994995829858216,
+            "f1": 0.789627821842587,
+            "support": 7194,
+            "predicted": 9196
+          },
+          "F": {
+            "precision": 0.8120300751879699,
+            "recall": 0.27906976744186046,
+            "f1": 0.4153846153846154,
+            "support": 387,
+            "predicted": 133
+          },
+          "false_v": 2725,
+          "unmatched_v": 39,
+          "extra": 7377,
+          "missed": 389
+        },
+        "v_true": 6471,
+        "baseline_coverage": 3,
+        "n_as_v": 2267,
+        "s_as_v": 388,
+        "full": {
+          "N": {
+            "precision": 0.9906547766808608,
+            "recall": 0.9732997140863144,
+            "f1": 0.9819005638211897,
+            "support": 266514,
+            "predicted": 261845
+          },
+          "S": {
+            "precision": 0.4289044289044289,
+            "recall": 0.6078179482473849,
+            "f1": 0.5029230886037507,
+            "support": 5449,
+            "predicted": 7722
+          },
+          "V": {
+            "precision": 0.7059016035780518,
+            "recall": 0.8994995829858216,
+            "f1": 0.791027443310311,
+            "support": 7194,
+            "predicted": 9167
+          },
+          "F": {
+            "precision": 0.8120300751879699,
+            "recall": 0.27906976744186046,
+            "f1": 0.4153846153846154,
+            "support": 387,
+            "predicted": 133
+          },
+          "false_v": 2696,
+          "unmatched_v": 39,
+          "extra": 7377,
+          "missed": 389,
+          "benefit": 7,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.01064220183486242,
+          "interval": [
+            0.004547009338809633,
+            0.01859824362656507
+          ],
+          "valid_draws": 10000,
+          "coverage": 7,
+          "additional": 4,
+          "largest": 11,
+          "corrected": 29,
+          "wrong": 0,
+          "moves": [
+            [
+              27,
+              0
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 2240,
+          "s_as_v": 386,
+          "regressions": 0
+        },
+        "no_pre_gate": {
+          "N": {
+            "precision": 0.9906548480601267,
+            "recall": 0.973307218382524,
+            "f1": 0.9819044176235566,
+            "support": 266514,
+            "predicted": 261847
+          },
+          "S": {
+            "precision": 0.4289044289044289,
+            "recall": 0.6078179482473849,
+            "f1": 0.5029230886037507,
+            "support": 5449,
+            "predicted": 7722
+          },
+          "V": {
+            "precision": 0.7060556464811784,
+            "recall": 0.8994995829858216,
+            "f1": 0.7911241518430222,
+            "support": 7194,
+            "predicted": 9165
+          },
+          "F": {
+            "precision": 0.8120300751879699,
+            "recall": 0.27906976744186046,
+            "f1": 0.4153846153846154,
+            "support": 387,
+            "predicted": 133
+          },
+          "false_v": 2694,
+          "unmatched_v": 39,
+          "extra": 7377,
+          "missed": 389,
+          "benefit": 7,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.011376146788990793,
+          "interval": [
+            0.004547009338809633,
+            0.020594965675057208
+          ],
+          "valid_draws": 10000,
+          "coverage": 7,
+          "additional": 4,
+          "largest": 13,
+          "corrected": 31,
+          "wrong": 0,
+          "moves": [
+            [
+              29,
+              0
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 2238,
+          "s_as_v": 386,
+          "regressions": 0
+        },
+        "no_context_gate": {
+          "N": {
+            "precision": 0.9906547766808608,
+            "recall": 0.9732997140863144,
+            "f1": 0.9819005638211897,
+            "support": 266514,
+            "predicted": 261845
+          },
+          "S": {
+            "precision": 0.4289783762786482,
+            "recall": 0.6080014681592952,
+            "f1": 0.5030367446097783,
+            "support": 5449,
+            "predicted": 7723
+          },
+          "V": {
+            "precision": 0.7059786166266637,
+            "recall": 0.8994995829858216,
+            "f1": 0.7910757946210268,
+            "support": 7194,
+            "predicted": 9166
+          },
+          "F": {
+            "precision": 0.8120300751879699,
+            "recall": 0.27906976744186046,
+            "f1": 0.4153846153846154,
+            "support": 387,
+            "predicted": 133
+          },
+          "false_v": 2695,
+          "unmatched_v": 39,
+          "extra": 7377,
+          "missed": 389,
+          "benefit": 8,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.011009174311926606,
+          "interval": [
+            0.005050441313692197,
+            0.01911264103286679
+          ],
+          "valid_draws": 10000,
+          "coverage": 8,
+          "additional": 5,
+          "largest": 11,
+          "corrected": 30,
+          "wrong": 0,
+          "moves": [
+            [
+              27,
+              0
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 2240,
+          "s_as_v": 385,
+          "regressions": 0
+        },
+        "no_rank": {
+          "N": {
+            "precision": 0.9906557045262744,
+            "recall": 0.9733972699370389,
+            "f1": 0.9819506609763714,
+            "support": 266514,
+            "predicted": 261871
+          },
+          "S": {
+            "precision": 0.42907067046337044,
+            "recall": 0.6083685079831161,
+            "f1": 0.5032258064516129,
+            "support": 5449,
+            "predicted": 7726
+          },
+          "V": {
+            "precision": 0.7082193280070045,
+            "recall": 0.8994995829858216,
+            "f1": 0.7924805584471251,
+            "support": 7194,
+            "predicted": 9137
+          },
+          "F": {
+            "precision": 0.8120300751879699,
+            "recall": 0.27906976744186046,
+            "f1": 0.4153846153846154,
+            "support": 387,
+            "predicted": 133
+          },
+          "false_v": 2666,
+          "unmatched_v": 39,
+          "extra": 7377,
+          "missed": 389,
+          "benefit": 13,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.021651376146789025,
+          "interval": [
+            0.014728636137656742,
+            0.03224170902319963
+          ],
+          "valid_draws": 10000,
+          "coverage": 13,
+          "additional": 10,
+          "largest": 14,
+          "corrected": 58,
+          "wrong": 1,
+          "moves": [
+            [
+              53,
+              1
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 2213,
+          "s_as_v": 383,
+          "regressions": 1
+        }
+      }
+    },
+    "external": {
+      "36": {
+        "units": 112,
+        "before": {
+          "N": {
+            "precision": 0.993300324526546,
+            "recall": 0.9614721470327321,
+            "f1": 0.9771271179290153,
+            "support": 439630,
+            "predicted": 425543
+          },
+          "S": {
+            "precision": 0.26214160327677005,
+            "recall": 0.46898717613190266,
+            "f1": 0.33630477620343435,
+            "support": 3821,
+            "predicted": 6836
+          },
+          "V": {
+            "precision": 0.2811106315638038,
+            "recall": 0.7890167575206946,
+            "f1": 0.4145319543887563,
+            "support": 4953,
+            "predicted": 13902
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 52,
+            "predicted": 9
+          },
+          "false_v": 9994,
+          "unmatched_v": 1030,
+          "extra": 38145,
+          "missed": 2481
+        },
+        "v_true": 3908,
+        "baseline_coverage": 9,
+        "n_as_v": 8575,
+        "s_as_v": 364,
+        "full": {
+          "N": {
+            "precision": 0.9933021188421663,
+            "recall": 0.9617314559970884,
+            "f1": 0.9772618795844615,
+            "support": 439630,
+            "predicted": 425657
+          },
+          "S": {
+            "precision": 0.26224952464531226,
+            "recall": 0.46924888772572626,
+            "f1": 0.33646087446049916,
+            "support": 3821,
+            "predicted": 6837
+          },
+          "V": {
+            "precision": 0.2834554290273446,
+            "recall": 0.7890167575206946,
+            "f1": 0.41707577374599786,
+            "support": 4953,
+            "predicted": 13787
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 52,
+            "predicted": 9
+          },
+          "false_v": 9879,
+          "unmatched_v": 1030,
+          "extra": 38145,
+          "missed": 2481,
+          "benefit": 6,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.011506904142485452,
+          "interval": [
+            0.0009100559560270611,
+            0.018573681443840896
+          ],
+          "valid_draws": 10000,
+          "coverage": 12,
+          "additional": 3,
+          "largest": 104,
+          "corrected": 115,
+          "wrong": 0,
+          "moves": [
+            [
+              114,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 8461,
+          "s_as_v": 363,
+          "regressions": 0
+        },
+        "no_pre_gate": {
+          "N": {
+            "precision": 0.9933021503128091,
+            "recall": 0.9617360052771649,
+            "f1": 0.9772642435070826,
+            "support": 439630,
+            "predicted": 425659
+          },
+          "S": {
+            "precision": 0.26228070175438595,
+            "recall": 0.46951059931954986,
+            "f1": 0.33655379420317044,
+            "support": 3821,
+            "predicted": 6840
+          },
+          "V": {
+            "precision": 0.2834857059933246,
+            "recall": 0.7888148596810014,
+            "f1": 0.4170803309314118,
+            "support": 4953,
+            "predicted": 13782
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 52,
+            "predicted": 9
+          },
+          "false_v": 9875,
+          "unmatched_v": 1030,
+          "extra": 38145,
+          "missed": 2481,
+          "benefit": 9,
+          "worse": 0,
+          "lost_v": 1,
+          "additional_misses": 0,
+          "reduction": 0.011907144286571913,
+          "interval": [
+            0.0015711129170259595,
+            0.018837135211237553
+          ],
+          "valid_draws": 10000,
+          "coverage": 14,
+          "additional": 5,
+          "largest": 104,
+          "corrected": 118,
+          "wrong": 2,
+          "moves": [
+            [
+              116,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 8458,
+          "s_as_v": 362,
+          "regressions": 2
+        },
+        "no_context_gate": {
+          "N": {
+            "precision": 0.9933021503128091,
+            "recall": 0.9617360052771649,
+            "f1": 0.9772642435070826,
+            "support": 439630,
+            "predicted": 425659
+          },
+          "S": {
+            "precision": 0.26253471714661597,
+            "recall": 0.47003402250719706,
+            "f1": 0.33689739260926654,
+            "support": 3821,
+            "predicted": 6841
+          },
+          "V": {
+            "precision": 0.283506276757855,
+            "recall": 0.7888148596810014,
+            "f1": 0.417102594213729,
+            "support": 4953,
+            "predicted": 13781
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 52,
+            "predicted": 9
+          },
+          "false_v": 9874,
+          "unmatched_v": 1030,
+          "extra": 38145,
+          "missed": 2481,
+          "benefit": 8,
+          "worse": 0,
+          "lost_v": 1,
+          "additional_misses": 0,
+          "reduction": 0.012007204322593501,
+          "interval": [
+            0.0014659561183846454,
+            0.018982430320177886
+          ],
+          "valid_draws": 10000,
+          "coverage": 13,
+          "additional": 4,
+          "largest": 105,
+          "corrected": 120,
+          "wrong": 1,
+          "moves": [
+            [
+              116,
+              0
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 8459,
+          "s_as_v": 360,
+          "regressions": 1
+        },
+        "no_rank": {
+          "N": {
+            "precision": 0.9932931627846882,
+            "recall": 0.9617860473580055,
+            "f1": 0.9772857283185892,
+            "support": 439630,
+            "predicted": 425685
+          },
+          "S": {
+            "precision": 0.26224952464531226,
+            "recall": 0.46924888772572626,
+            "f1": 0.33646087446049916,
+            "support": 3821,
+            "predicted": 6837
+          },
+          "V": {
+            "precision": 0.2838142306853696,
+            "recall": 0.7884110640016152,
+            "f1": 0.41737922188969645,
+            "support": 4953,
+            "predicted": 13759
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 52,
+            "predicted": 9
+          },
+          "false_v": 9854,
+          "unmatched_v": 1030,
+          "extra": 38145,
+          "missed": 2481,
+          "benefit": 13,
+          "worse": 0,
+          "lost_v": 1,
+          "additional_misses": 0,
+          "reduction": 0.014008405043025807,
+          "interval": [
+            0.002779906269112634,
+            0.021494414526367852
+          ],
+          "valid_draws": 10000,
+          "coverage": 16,
+          "additional": 7,
+          "largest": 117,
+          "corrected": 139,
+          "wrong": 4,
+          "moves": [
+            [
+              138,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 8437,
+          "s_as_v": 363,
+          "regressions": 2
+        }
+      },
+      "54": {
+        "units": 112,
+        "before": {
+          "N": {
+            "precision": 0.9948982828997305,
+            "recall": 0.9630189022587176,
+            "f1": 0.978699057876286,
+            "support": 439630,
+            "predicted": 425543
+          },
+          "S": {
+            "precision": 0.26214160327677005,
+            "recall": 0.46898717613190266,
+            "f1": 0.33630477620343435,
+            "support": 3821,
+            "predicted": 6836
+          },
+          "V": {
+            "precision": 0.28249766203870225,
+            "recall": 0.7928528164748637,
+            "f1": 0.41656942823803966,
+            "support": 4953,
+            "predicted": 13901
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 52,
+            "predicted": 9
+          },
+          "false_v": 9974,
+          "unmatched_v": 996,
+          "extra": 37317,
+          "missed": 1657
+        },
+        "v_true": 3927,
+        "baseline_coverage": 9,
+        "n_as_v": 8588,
+        "s_as_v": 364,
+        "full": {
+          "N": {
+            "precision": 0.9948996492481035,
+            "recall": 0.963278211223074,
+            "f1": 0.9788336124314823,
+            "support": 439630,
+            "predicted": 425657
+          },
+          "S": {
+            "precision": 0.26224952464531226,
+            "recall": 0.46924888772572626,
+            "f1": 0.33646087446049916,
+            "support": 3821,
+            "predicted": 6837
+          },
+          "V": {
+            "precision": 0.2848541999129552,
+            "recall": 0.7928528164748637,
+            "f1": 0.41912588718714977,
+            "support": 4953,
+            "predicted": 13786
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 52,
+            "predicted": 9
+          },
+          "false_v": 9859,
+          "unmatched_v": 996,
+          "extra": 37317,
+          "missed": 1657,
+          "benefit": 6,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.01152997794265087,
+          "interval": [
+            0.000912117488947579,
+            0.018604793620084034
+          ],
+          "valid_draws": 10000,
+          "coverage": 12,
+          "additional": 3,
+          "largest": 104,
+          "corrected": 115,
+          "wrong": 0,
+          "moves": [
+            [
+              114,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 8474,
+          "s_as_v": 363,
+          "regressions": 0
+        },
+        "no_pre_gate": {
+          "N": {
+            "precision": 0.9948996732125951,
+            "recall": 0.9632827605031504,
+            "f1": 0.9788359727212527,
+            "support": 439630,
+            "predicted": 425659
+          },
+          "S": {
+            "precision": 0.26228070175438595,
+            "recall": 0.46951059931954986,
+            "f1": 0.33655379420317044,
+            "support": 3821,
+            "predicted": 6840
+          },
+          "V": {
+            "precision": 0.2848849865757202,
+            "recall": 0.7926509186351706,
+            "f1": 0.41913099177965196,
+            "support": 4953,
+            "predicted": 13781
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 52,
+            "predicted": 9
+          },
+          "false_v": 9855,
+          "unmatched_v": 996,
+          "extra": 37317,
+          "missed": 1657,
+          "benefit": 9,
+          "worse": 0,
+          "lost_v": 1,
+          "additional_misses": 0,
+          "reduction": 0.011931020653699664,
+          "interval": [
+            0.001573667329798828,
+            0.01886000179696777
+          ],
+          "valid_draws": 10000,
+          "coverage": 14,
+          "additional": 5,
+          "largest": 104,
+          "corrected": 118,
+          "wrong": 2,
+          "moves": [
+            [
+              116,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 8471,
+          "s_as_v": 362,
+          "regressions": 2
+        },
+        "no_context_gate": {
+          "N": {
+            "precision": 0.9948996732125951,
+            "recall": 0.9632827605031504,
+            "f1": 0.9788359727212527,
+            "support": 439630,
+            "predicted": 425659
+          },
+          "S": {
+            "precision": 0.26253471714661597,
+            "recall": 0.47003402250719706,
+            "f1": 0.33689739260926654,
+            "support": 3821,
+            "predicted": 6841
+          },
+          "V": {
+            "precision": 0.2849056603773585,
+            "recall": 0.7926509186351706,
+            "f1": 0.41915336571825124,
+            "support": 4953,
+            "predicted": 13780
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 52,
+            "predicted": 9
+          },
+          "false_v": 9854,
+          "unmatched_v": 996,
+          "extra": 37317,
+          "missed": 1657,
+          "benefit": 8,
+          "worse": 0,
+          "lost_v": 1,
+          "additional_misses": 0,
+          "reduction": 0.012031281331461807,
+          "interval": [
+            0.001470099555111352,
+            0.01900533350342973
+          ],
+          "valid_draws": 10000,
+          "coverage": 13,
+          "additional": 4,
+          "largest": 105,
+          "corrected": 120,
+          "wrong": 1,
+          "moves": [
+            [
+              116,
+              0
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 8472,
+          "s_as_v": 360,
+          "regressions": 1
+        },
+        "no_rank": {
+          "N": {
+            "precision": 0.9948905881109271,
+            "recall": 0.9633328025839911,
+            "f1": 0.9788574103072292,
+            "support": 439630,
+            "predicted": 425685
+          },
+          "S": {
+            "precision": 0.26224952464531226,
+            "recall": 0.46924888772572626,
+            "f1": 0.33646087446049916,
+            "support": 3821,
+            "predicted": 6837
+          },
+          "V": {
+            "precision": 0.2852158744003489,
+            "recall": 0.7922471229557844,
+            "f1": 0.41943241943241943,
+            "support": 4953,
+            "predicted": 13758
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 52,
+            "predicted": 9
+          },
+          "false_v": 9834,
+          "unmatched_v": 996,
+          "extra": 37317,
+          "missed": 1657,
+          "benefit": 13,
+          "worse": 0,
+          "lost_v": 1,
+          "additional_misses": 0,
+          "reduction": 0.014036494886705442,
+          "interval": [
+            0.0027882906214316827,
+            0.021532951400687908
+          ],
+          "valid_draws": 10000,
+          "coverage": 16,
+          "additional": 7,
+          "largest": 117,
+          "corrected": 139,
+          "wrong": 4,
+          "moves": [
+            [
+              138,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 8450,
+          "s_as_v": 363,
+          "regressions": 2
+        }
+      }
+    },
+    "external_af": {
+      "36": {
+        "units": 14,
+        "before": {
+          "N": {
+            "precision": 0.9978399848491828,
+            "recall": 0.9368083153529364,
+            "f1": 0.9663614777949071,
+            "support": 208097,
+            "predicted": 195369
+          },
+          "S": {
+            "precision": 0.11645931062614726,
+            "recall": 0.5549076773566569,
+            "f1": 0.19251517194875253,
+            "support": 1029,
+            "predicted": 4903
+          },
+          "V": {
+            "precision": 0.04825538233110616,
+            "recall": 0.5055555555555555,
+            "f1": 0.08810146190337884,
+            "support": 900,
+            "predicted": 9429
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0,
+            "support": 0,
+            "predicted": 2
+          },
+          "false_v": 8974,
+          "unmatched_v": 906,
+          "extra": 18137,
+          "missed": 494
+        },
+        "v_true": 455,
+        "baseline_coverage": 3,
+        "n_as_v": 7957,
+        "s_as_v": 111,
+        "full": {
+          "N": {
+            "precision": 0.9978412003335396,
+            "recall": 0.9373369149963718,
+            "f1": 0.9666432097052352,
+            "support": 208097,
+            "predicted": 195479
+          },
+          "S": {
+            "precision": 0.1166394779771615,
+            "recall": 0.5558794946550049,
+            "f1": 0.19281982133827744,
+            "support": 1029,
+            "predicted": 4904
+          },
+          "V": {
+            "precision": 0.048830221077484436,
+            "recall": 0.5055555555555555,
+            "f1": 0.089058524173028,
+            "support": 900,
+            "predicted": 9318
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0,
+            "support": 0,
+            "predicted": 2
+          },
+          "false_v": 8863,
+          "unmatched_v": 906,
+          "extra": 18137,
+          "missed": 494,
+          "benefit": 5,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.012369066191219025,
+          "interval": [
+            0.0008006085123894479,
+            0.01965295200802853
+          ],
+          "valid_draws": 10000,
+          "coverage": 6,
+          "additional": 3,
+          "largest": 104,
+          "corrected": 111,
+          "wrong": 0,
+          "moves": [
+            [
+              110,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 7847,
+          "s_as_v": 110,
+          "regressions": 0
+        },
+        "no_pre_gate": {
+          "N": {
+            "precision": 0.997841211377123,
+            "recall": 0.9373417204476758,
+            "f1": 0.9666457701999867,
+            "support": 208097,
+            "predicted": 195480
+          },
+          "S": {
+            "precision": 0.11661569826707441,
+            "recall": 0.5558794946550049,
+            "f1": 0.19278732726659925,
+            "support": 1029,
+            "predicted": 4905
+          },
+          "V": {
+            "precision": 0.048733361957921856,
+            "recall": 0.5044444444444445,
+            "f1": 0.08888018794048551,
+            "support": 900,
+            "predicted": 9316
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0,
+            "support": 0,
+            "predicted": 2
+          },
+          "false_v": 8862,
+          "unmatched_v": 906,
+          "extra": 18137,
+          "missed": 494,
+          "benefit": 6,
+          "worse": 0,
+          "lost_v": 1,
+          "additional_misses": 0,
+          "reduction": 0.012480499219968744,
+          "interval": [
+            0.001011111396601426,
+            0.019755017667970623
+          ],
+          "valid_draws": 10000,
+          "coverage": 7,
+          "additional": 4,
+          "largest": 104,
+          "corrected": 112,
+          "wrong": 1,
+          "moves": [
+            [
+              111,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 7846,
+          "s_as_v": 110,
+          "regressions": 1
+        },
+        "no_context_gate": {
+          "N": {
+            "precision": 0.9978412224205933,
+            "recall": 0.9373465258989798,
+            "f1": 0.966648330682049,
+            "support": 208097,
+            "predicted": 195481
+          },
+          "S": {
+            "precision": 0.1166394779771615,
+            "recall": 0.5558794946550049,
+            "f1": 0.19281982133827744,
+            "support": 1029,
+            "predicted": 4904
+          },
+          "V": {
+            "precision": 0.04884070416487763,
+            "recall": 0.5055555555555555,
+            "f1": 0.08907595927956147,
+            "support": 900,
+            "predicted": 9316
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0,
+            "support": 0,
+            "predicted": 2
+          },
+          "false_v": 8861,
+          "unmatched_v": 906,
+          "extra": 18137,
+          "missed": 494,
+          "benefit": 5,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.012591932248718574,
+          "interval": [
+            0.0008223094155283659,
+            0.019885365541310155
+          ],
+          "valid_draws": 10000,
+          "coverage": 6,
+          "additional": 3,
+          "largest": 105,
+          "corrected": 113,
+          "wrong": 0,
+          "moves": [
+            [
+              112,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 7845,
+          "s_as_v": 110,
+          "regressions": 0
+        },
+        "no_rank": {
+          "N": {
+            "precision": 0.9978413991007534,
+            "recall": 0.9374234131198431,
+            "f1": 0.9666892966694253,
+            "support": 208097,
+            "predicted": 195497
+          },
+          "S": {
+            "precision": 0.1166394779771615,
+            "recall": 0.5558794946550049,
+            "f1": 0.19281982133827744,
+            "support": 1029,
+            "predicted": 4904
+          },
+          "V": {
+            "precision": 0.0489247311827957,
+            "recall": 0.5055555555555555,
+            "f1": 0.0892156862745098,
+            "support": 900,
+            "predicted": 9300
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0,
+            "support": 0,
+            "predicted": 2
+          },
+          "false_v": 8845,
+          "unmatched_v": 906,
+          "extra": 18137,
+          "missed": 494,
+          "benefit": 6,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.014374860708714077,
+          "interval": [
+            0.001477062871915103,
+            0.022258719465558924
+          ],
+          "valid_draws": 10000,
+          "coverage": 7,
+          "additional": 4,
+          "largest": 117,
+          "corrected": 129,
+          "wrong": 0,
+          "moves": [
+            [
+              128,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 7829,
+          "s_as_v": 110,
+          "regressions": 0
+        }
+      },
+      "54": {
+        "units": 14,
+        "before": {
+          "N": {
+            "precision": 0.9978502218878122,
+            "recall": 0.9368179262555443,
+            "f1": 0.9663713918892793,
+            "support": 208097,
+            "predicted": 195369
+          },
+          "S": {
+            "precision": 0.11645931062614726,
+            "recall": 0.5549076773566569,
+            "f1": 0.19251517194875253,
+            "support": 1029,
+            "predicted": 4903
+          },
+          "V": {
+            "precision": 0.04826050063640221,
+            "recall": 0.5055555555555555,
+            "f1": 0.08810999225406661,
+            "support": 900,
+            "predicted": 9428
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0,
+            "support": 0,
+            "predicted": 2
+          },
+          "false_v": 8973,
+          "unmatched_v": 900,
+          "extra": 18091,
+          "missed": 452
+        },
+        "v_true": 455,
+        "baseline_coverage": 3,
+        "n_as_v": 7962,
+        "s_as_v": 111,
+        "full": {
+          "N": {
+            "precision": 0.9978514316115797,
+            "recall": 0.9373465258989798,
+            "f1": 0.9666531210973893,
+            "support": 208097,
+            "predicted": 195479
+          },
+          "S": {
+            "precision": 0.1166394779771615,
+            "recall": 0.5558794946550049,
+            "f1": 0.19281982133827744,
+            "support": 1029,
+            "predicted": 4904
+          },
+          "V": {
+            "precision": 0.048835462058602556,
+            "recall": 0.5055555555555555,
+            "f1": 0.08906724087305472,
+            "support": 900,
+            "predicted": 9317
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0,
+            "support": 0,
+            "predicted": 2
+          },
+          "false_v": 8862,
+          "unmatched_v": 900,
+          "extra": 18091,
+          "missed": 452,
+          "benefit": 5,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.01237044466733539,
+          "interval": [
+            0.0008006244995996797,
+            0.019653850811225955
+          ],
+          "valid_draws": 10000,
+          "coverage": 6,
+          "additional": 3,
+          "largest": 104,
+          "corrected": 111,
+          "wrong": 0,
+          "moves": [
+            [
+              110,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 7852,
+          "s_as_v": 110,
+          "regressions": 0
+        },
+        "no_pre_gate": {
+          "N": {
+            "precision": 0.9978514426028238,
+            "recall": 0.9373513313502838,
+            "f1": 0.9666556815675819,
+            "support": 208097,
+            "predicted": 195480
+          },
+          "S": {
+            "precision": 0.11661569826707441,
+            "recall": 0.5558794946550049,
+            "f1": 0.19278732726659925,
+            "support": 1029,
+            "predicted": 4905
+          },
+          "V": {
+            "precision": 0.0487385936661299,
+            "recall": 0.5044444444444445,
+            "f1": 0.08888888888888889,
+            "support": 900,
+            "predicted": 9315
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0,
+            "support": 0,
+            "predicted": 2
+          },
+          "false_v": 8861,
+          "unmatched_v": 900,
+          "extra": 18091,
+          "missed": 452,
+          "benefit": 6,
+          "worse": 0,
+          "lost_v": 1,
+          "additional_misses": 0,
+          "reduction": 0.01248189011478884,
+          "interval": [
+            0.001011111396601426,
+            0.0197585414551403
+          ],
+          "valid_draws": 10000,
+          "coverage": 7,
+          "additional": 4,
+          "largest": 104,
+          "corrected": 112,
+          "wrong": 1,
+          "moves": [
+            [
+              111,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 7851,
+          "s_as_v": 110,
+          "regressions": 1
+        },
+        "no_context_gate": {
+          "N": {
+            "precision": 0.9978514535939554,
+            "recall": 0.9373561368015877,
+            "f1": 0.9666582420250857,
+            "support": 208097,
+            "predicted": 195481
+          },
+          "S": {
+            "precision": 0.1166394779771615,
+            "recall": 0.5558794946550049,
+            "f1": 0.19281982133827744,
+            "support": 1029,
+            "predicted": 4904
+          },
+          "V": {
+            "precision": 0.048845947396672036,
+            "recall": 0.5055555555555555,
+            "f1": 0.08908467939304944,
+            "support": 900,
+            "predicted": 9315
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0,
+            "support": 0,
+            "predicted": 2
+          },
+          "false_v": 8860,
+          "unmatched_v": 900,
+          "extra": 18091,
+          "missed": 452,
+          "benefit": 5,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.012593335562242292,
+          "interval": [
+            0.0008223262396604971,
+            0.01988538886256073
+          ],
+          "valid_draws": 10000,
+          "coverage": 6,
+          "additional": 3,
+          "largest": 105,
+          "corrected": 113,
+          "wrong": 0,
+          "moves": [
+            [
+              112,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 7850,
+          "s_as_v": 110,
+          "regressions": 0
+        },
+        "no_rank": {
+          "N": {
+            "precision": 0.9978516294367689,
+            "recall": 0.9374330240224511,
+            "f1": 0.9666992076195384,
+            "support": 208097,
+            "predicted": 195497
+          },
+          "S": {
+            "precision": 0.1166394779771615,
+            "recall": 0.5558794946550049,
+            "f1": 0.19281982133827744,
+            "support": 1029,
+            "predicted": 4904
+          },
+          "V": {
+            "precision": 0.04892999247230885,
+            "recall": 0.5055555555555555,
+            "f1": 0.08922443376801648,
+            "support": 900,
+            "predicted": 9299
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0,
+            "support": 0,
+            "predicted": 2
+          },
+          "false_v": 8844,
+          "unmatched_v": 900,
+          "extra": 18091,
+          "missed": 452,
+          "benefit": 6,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.01437646272149784,
+          "interval": [
+            0.001477299354209842,
+            0.022260420772642262
+          ],
+          "valid_draws": 10000,
+          "coverage": 7,
+          "additional": 4,
+          "largest": 117,
+          "corrected": 129,
+          "wrong": 0,
+          "moves": [
+            [
+              128,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 7834,
+          "s_as_v": 110,
+          "regressions": 0
+        }
+      }
+    },
+    "external_svdb": {
+      "36": {
+        "units": 19,
+        "before": {
+          "N": {
+            "precision": 0.9660138652225672,
+            "recall": 0.9792253271182831,
+            "f1": 0.9725747320924986,
+            "support": 42263,
+            "predicted": 42841
+          },
+          "S": {
+            "precision": 0.6441647597254004,
+            "recall": 0.44576405384006335,
+            "f1": 0.526906878802059,
+            "support": 2526,
+            "predicted": 1748
+          },
+          "V": {
+            "precision": 0.8733741392501913,
+            "recall": 0.8110124333925399,
+            "f1": 0.8410388653527353,
+            "support": 2815,
+            "predicted": 2614
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 2,
+            "predicted": 3
+          },
+          "false_v": 331,
+          "unmatched_v": 6,
+          "extra": 1917,
+          "missed": 106
+        },
+        "v_true": 2283,
+        "baseline_coverage": 1,
+        "n_as_v": 100,
+        "s_as_v": 223,
+        "full": {
+          "N": {
+            "precision": 0.9660138652225672,
+            "recall": 0.9792253271182831,
+            "f1": 0.9725747320924986,
+            "support": 42263,
+            "predicted": 42841
+          },
+          "S": {
+            "precision": 0.6441647597254004,
+            "recall": 0.44576405384006335,
+            "f1": 0.526906878802059,
+            "support": 2526,
+            "predicted": 1748
+          },
+          "V": {
+            "precision": 0.8733741392501913,
+            "recall": 0.8110124333925399,
+            "f1": 0.8410388653527353,
+            "support": 2815,
+            "predicted": 2614
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 2,
+            "predicted": 3
+          },
+          "false_v": 331,
+          "unmatched_v": 6,
+          "extra": 1917,
+          "missed": 106,
+          "benefit": 0,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000,
+          "coverage": 1,
+          "additional": 0,
+          "largest": 0,
+          "corrected": 0,
+          "wrong": 0,
+          "moves": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 100,
+          "s_as_v": 223,
+          "regressions": 0
+        },
+        "no_pre_gate": {
+          "N": {
+            "precision": 0.9660138652225672,
+            "recall": 0.9792253271182831,
+            "f1": 0.9725747320924986,
+            "support": 42263,
+            "predicted": 42841
+          },
+          "S": {
+            "precision": 0.644,
+            "recall": 0.44615993665874903,
+            "f1": 0.5271281571562207,
+            "support": 2526,
+            "predicted": 1750
+          },
+          "V": {
+            "precision": 0.8740428790199081,
+            "recall": 0.8110124333925399,
+            "f1": 0.8413488114980652,
+            "support": 2815,
+            "predicted": 2612
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 2,
+            "predicted": 3
+          },
+          "false_v": 329,
+          "unmatched_v": 6,
+          "extra": 1917,
+          "missed": 106,
+          "benefit": 1,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.0060422960725075026,
+          "interval": [
+            0.0,
+            0.01090909090909091
+          ],
+          "valid_draws": 10000,
+          "coverage": 2,
+          "additional": 1,
+          "largest": 1,
+          "corrected": 1,
+          "wrong": 1,
+          "moves": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 99,
+          "s_as_v": 222,
+          "regressions": 1
+        },
+        "no_context_gate": {
+          "N": {
+            "precision": 0.9660138652225672,
+            "recall": 0.9792253271182831,
+            "f1": 0.9725747320924986,
+            "support": 42263,
+            "predicted": 42841
+          },
+          "S": {
+            "precision": 0.644406392694064,
+            "recall": 0.44695170229612036,
+            "f1": 0.5278167367928939,
+            "support": 2526,
+            "predicted": 1752
+          },
+          "V": {
+            "precision": 0.8743295019157088,
+            "recall": 0.8106571936056839,
+            "f1": 0.8412903225806452,
+            "support": 2815,
+            "predicted": 2610
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 2,
+            "predicted": 3
+          },
+          "false_v": 328,
+          "unmatched_v": 6,
+          "extra": 1917,
+          "missed": 106,
+          "benefit": 2,
+          "worse": 0,
+          "lost_v": 1,
+          "additional_misses": 0,
+          "reduction": 0.009063444108761365,
+          "interval": [
+            0.0,
+            0.03125
+          ],
+          "valid_draws": 10000,
+          "coverage": 2,
+          "additional": 1,
+          "largest": 2,
+          "corrected": 3,
+          "wrong": 1,
+          "moves": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 100,
+          "s_as_v": 220,
+          "regressions": 1
+        },
+        "no_rank": {
+          "N": {
+            "precision": 0.9659462235085426,
+            "recall": 0.9792253271182831,
+            "f1": 0.9725404490817442,
+            "support": 42263,
+            "predicted": 42844
+          },
+          "S": {
+            "precision": 0.6441647597254004,
+            "recall": 0.44576405384006335,
+            "f1": 0.526906878802059,
+            "support": 2526,
+            "predicted": 1748
+          },
+          "V": {
+            "precision": 0.8732286480275756,
+            "recall": 0.8099467140319716,
+            "f1": 0.840398083302617,
+            "support": 2815,
+            "predicted": 2611
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 2,
+            "predicted": 3
+          },
+          "false_v": 331,
+          "unmatched_v": 6,
+          "extra": 1917,
+          "missed": 106,
+          "benefit": 0,
+          "worse": 0,
+          "lost_v": 1,
+          "additional_misses": 0,
+          "reduction": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000,
+          "coverage": 1,
+          "additional": 0,
+          "largest": 0,
+          "corrected": 0,
+          "wrong": 3,
+          "moves": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 100,
+          "s_as_v": 223,
+          "regressions": 1
+        }
+      },
+      "54": {
+        "units": 19,
+        "before": {
+          "N": {
+            "precision": 0.9660138652225672,
+            "recall": 0.9792253271182831,
+            "f1": 0.9725747320924986,
+            "support": 42263,
+            "predicted": 42841
+          },
+          "S": {
+            "precision": 0.6441647597254004,
+            "recall": 0.44576405384006335,
+            "f1": 0.526906878802059,
+            "support": 2526,
+            "predicted": 1748
+          },
+          "V": {
+            "precision": 0.8733741392501913,
+            "recall": 0.8110124333925399,
+            "f1": 0.8410388653527353,
+            "support": 2815,
+            "predicted": 2614
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 2,
+            "predicted": 3
+          },
+          "false_v": 331,
+          "unmatched_v": 5,
+          "extra": 1901,
+          "missed": 90
+        },
+        "v_true": 2283,
+        "baseline_coverage": 1,
+        "n_as_v": 101,
+        "s_as_v": 223,
+        "full": {
+          "N": {
+            "precision": 0.9660138652225672,
+            "recall": 0.9792253271182831,
+            "f1": 0.9725747320924986,
+            "support": 42263,
+            "predicted": 42841
+          },
+          "S": {
+            "precision": 0.6441647597254004,
+            "recall": 0.44576405384006335,
+            "f1": 0.526906878802059,
+            "support": 2526,
+            "predicted": 1748
+          },
+          "V": {
+            "precision": 0.8733741392501913,
+            "recall": 0.8110124333925399,
+            "f1": 0.8410388653527353,
+            "support": 2815,
+            "predicted": 2614
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 2,
+            "predicted": 3
+          },
+          "false_v": 331,
+          "unmatched_v": 5,
+          "extra": 1901,
+          "missed": 90,
+          "benefit": 0,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000,
+          "coverage": 1,
+          "additional": 0,
+          "largest": 0,
+          "corrected": 0,
+          "wrong": 0,
+          "moves": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 101,
+          "s_as_v": 223,
+          "regressions": 0
+        },
+        "no_pre_gate": {
+          "N": {
+            "precision": 0.9660138652225672,
+            "recall": 0.9792253271182831,
+            "f1": 0.9725747320924986,
+            "support": 42263,
+            "predicted": 42841
+          },
+          "S": {
+            "precision": 0.644,
+            "recall": 0.44615993665874903,
+            "f1": 0.5271281571562207,
+            "support": 2526,
+            "predicted": 1750
+          },
+          "V": {
+            "precision": 0.8740428790199081,
+            "recall": 0.8110124333925399,
+            "f1": 0.8413488114980652,
+            "support": 2815,
+            "predicted": 2612
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 2,
+            "predicted": 3
+          },
+          "false_v": 329,
+          "unmatched_v": 5,
+          "extra": 1901,
+          "missed": 90,
+          "benefit": 1,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.0060422960725075026,
+          "interval": [
+            0.0,
+            0.01090909090909091
+          ],
+          "valid_draws": 10000,
+          "coverage": 2,
+          "additional": 1,
+          "largest": 1,
+          "corrected": 1,
+          "wrong": 1,
+          "moves": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 100,
+          "s_as_v": 222,
+          "regressions": 1
+        },
+        "no_context_gate": {
+          "N": {
+            "precision": 0.9660138652225672,
+            "recall": 0.9792253271182831,
+            "f1": 0.9725747320924986,
+            "support": 42263,
+            "predicted": 42841
+          },
+          "S": {
+            "precision": 0.644406392694064,
+            "recall": 0.44695170229612036,
+            "f1": 0.5278167367928939,
+            "support": 2526,
+            "predicted": 1752
+          },
+          "V": {
+            "precision": 0.8743295019157088,
+            "recall": 0.8106571936056839,
+            "f1": 0.8412903225806452,
+            "support": 2815,
+            "predicted": 2610
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 2,
+            "predicted": 3
+          },
+          "false_v": 328,
+          "unmatched_v": 5,
+          "extra": 1901,
+          "missed": 90,
+          "benefit": 2,
+          "worse": 0,
+          "lost_v": 1,
+          "additional_misses": 0,
+          "reduction": 0.009063444108761365,
+          "interval": [
+            0.0,
+            0.03125
+          ],
+          "valid_draws": 10000,
+          "coverage": 2,
+          "additional": 1,
+          "largest": 2,
+          "corrected": 3,
+          "wrong": 1,
+          "moves": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 101,
+          "s_as_v": 220,
+          "regressions": 1
+        },
+        "no_rank": {
+          "N": {
+            "precision": 0.9659462235085426,
+            "recall": 0.9792253271182831,
+            "f1": 0.9725404490817442,
+            "support": 42263,
+            "predicted": 42844
+          },
+          "S": {
+            "precision": 0.6441647597254004,
+            "recall": 0.44576405384006335,
+            "f1": 0.526906878802059,
+            "support": 2526,
+            "predicted": 1748
+          },
+          "V": {
+            "precision": 0.8732286480275756,
+            "recall": 0.8099467140319716,
+            "f1": 0.840398083302617,
+            "support": 2815,
+            "predicted": 2611
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 2,
+            "predicted": 3
+          },
+          "false_v": 331,
+          "unmatched_v": 5,
+          "extra": 1901,
+          "missed": 90,
+          "benefit": 0,
+          "worse": 0,
+          "lost_v": 1,
+          "additional_misses": 0,
+          "reduction": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000,
+          "coverage": 1,
+          "additional": 0,
+          "largest": 0,
+          "corrected": 0,
+          "wrong": 3,
+          "moves": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 101,
+          "s_as_v": 223,
+          "regressions": 1
+        }
+      }
+    },
+    "external_edb": {
+      "36": {
+        "units": 79,
+        "before": {
+          "N": {
+            "precision": 0.9948060405801434,
+            "recall": 0.9846251386907592,
+            "f1": 0.989689407678643,
+            "support": 189270,
+            "predicted": 187333
+          },
+          "S": {
+            "precision": 0.5135135135135135,
+            "recall": 0.35714285714285715,
+            "f1": 0.4212860310421286,
+            "support": 266,
+            "predicted": 185
+          },
+          "V": {
+            "precision": 0.6293706293706294,
+            "recall": 0.9450726978998385,
+            "f1": 0.7555699063609945,
+            "support": 1238,
+            "predicted": 1859
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 50,
+            "predicted": 4
+          },
+          "false_v": 689,
+          "unmatched_v": 118,
+          "extra": 18091,
+          "missed": 1881
+        },
+        "v_true": 1170,
+        "baseline_coverage": 5,
+        "n_as_v": 518,
+        "s_as_v": 30,
+        "full": {
+          "N": {
+            "precision": 0.9948061514810208,
+            "recall": 0.9846462725207376,
+            "f1": 0.9897001383404982,
+            "support": 189270,
+            "predicted": 187337
+          },
+          "S": {
+            "precision": 0.5135135135135135,
+            "recall": 0.35714285714285715,
+            "f1": 0.4212860310421286,
+            "support": 266,
+            "predicted": 185
+          },
+          "V": {
+            "precision": 0.6307277628032345,
+            "recall": 0.9450726978998385,
+            "f1": 0.7565470417070805,
+            "support": 1238,
+            "predicted": 1855
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 50,
+            "predicted": 4
+          },
+          "false_v": 685,
+          "unmatched_v": 118,
+          "extra": 18091,
+          "missed": 1881,
+          "benefit": 1,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.005805515239477477,
+          "interval": [
+            0.0,
+            0.011776251226692836
+          ],
+          "valid_draws": 10000,
+          "coverage": 5,
+          "additional": 0,
+          "largest": 4,
+          "corrected": 4,
+          "wrong": 0,
+          "moves": [
+            [
+              4,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 514,
+          "s_as_v": 30,
+          "regressions": 0
+        },
+        "no_pre_gate": {
+          "N": {
+            "precision": 0.9948061792055002,
+            "recall": 0.9846515559782322,
+            "f1": 0.9897028209703458,
+            "support": 189270,
+            "predicted": 187338
+          },
+          "S": {
+            "precision": 0.5135135135135135,
+            "recall": 0.35714285714285715,
+            "f1": 0.4212860310421286,
+            "support": 266,
+            "predicted": 185
+          },
+          "V": {
+            "precision": 0.6310679611650486,
+            "recall": 0.9450726978998385,
+            "f1": 0.7567917205692108,
+            "support": 1238,
+            "predicted": 1854
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 50,
+            "predicted": 4
+          },
+          "false_v": 684,
+          "unmatched_v": 118,
+          "extra": 18091,
+          "missed": 1881,
+          "benefit": 2,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.007256894049346929,
+          "interval": [
+            0.0,
+            0.013054830287206266
+          ],
+          "valid_draws": 10000,
+          "coverage": 5,
+          "additional": 0,
+          "largest": 4,
+          "corrected": 5,
+          "wrong": 0,
+          "moves": [
+            [
+              5,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 513,
+          "s_as_v": 30,
+          "regressions": 0
+        },
+        "no_context_gate": {
+          "N": {
+            "precision": 0.9948061514810208,
+            "recall": 0.9846462725207376,
+            "f1": 0.9897001383404982,
+            "support": 189270,
+            "predicted": 187337
+          },
+          "S": {
+            "precision": 0.5135135135135135,
+            "recall": 0.35714285714285715,
+            "f1": 0.4212860310421286,
+            "support": 266,
+            "predicted": 185
+          },
+          "V": {
+            "precision": 0.6307277628032345,
+            "recall": 0.9450726978998385,
+            "f1": 0.7565470417070805,
+            "support": 1238,
+            "predicted": 1855
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 50,
+            "predicted": 4
+          },
+          "false_v": 685,
+          "unmatched_v": 118,
+          "extra": 18091,
+          "missed": 1881,
+          "benefit": 1,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.005805515239477477,
+          "interval": [
+            0.0,
+            0.011776251226692836
+          ],
+          "valid_draws": 10000,
+          "coverage": 5,
+          "additional": 0,
+          "largest": 4,
+          "corrected": 4,
+          "wrong": 0,
+          "moves": [
+            [
+              4,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 514,
+          "s_as_v": 30,
+          "regressions": 0
+        },
+        "no_rank": {
+          "N": {
+            "precision": 0.9948010077717995,
+            "recall": 0.984677973265705,
+            "f1": 0.9897136059732246,
+            "support": 189270,
+            "predicted": 187344
+          },
+          "S": {
+            "precision": 0.5135135135135135,
+            "recall": 0.35714285714285715,
+            "f1": 0.4212860310421286,
+            "support": 266,
+            "predicted": 185
+          },
+          "V": {
+            "precision": 0.6331168831168831,
+            "recall": 0.9450726978998385,
+            "f1": 0.7582631237848347,
+            "support": 1238,
+            "predicted": 1848
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 50,
+            "predicted": 4
+          },
+          "false_v": 678,
+          "unmatched_v": 118,
+          "extra": 18091,
+          "missed": 1881,
+          "benefit": 7,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.01596516690856309,
+          "interval": [
+            0.007736322366033027,
+            0.024390243902439025
+          ],
+          "valid_draws": 10000,
+          "coverage": 8,
+          "additional": 3,
+          "largest": 4,
+          "corrected": 10,
+          "wrong": 1,
+          "moves": [
+            [
+              10,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 508,
+          "s_as_v": 30,
+          "regressions": 1
+        }
+      },
+      "54": {
+        "units": 79,
+        "before": {
+          "N": {
+            "precision": 0.9984252641018935,
+            "recall": 0.9882073228720875,
+            "f1": 0.9932900162770876,
+            "support": 189270,
+            "predicted": 187333
+          },
+          "S": {
+            "precision": 0.5135135135135135,
+            "recall": 0.35714285714285715,
+            "f1": 0.4212860310421286,
+            "support": 266,
+            "predicted": 185
+          },
+          "V": {
+            "precision": 0.6395911780527165,
+            "recall": 0.9604200323101777,
+            "f1": 0.7678398450113013,
+            "support": 1238,
+            "predicted": 1859
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 50,
+            "predicted": 4
+          },
+          "false_v": 670,
+          "unmatched_v": 91,
+          "extra": 17325,
+          "missed": 1115
+        },
+        "v_true": 1189,
+        "baseline_coverage": 5,
+        "n_as_v": 525,
+        "s_as_v": 30,
+        "full": {
+          "N": {
+            "precision": 0.9984252977254894,
+            "recall": 0.9882284567020658,
+            "f1": 0.9933007086963334,
+            "support": 189270,
+            "predicted": 187337
+          },
+          "S": {
+            "precision": 0.5135135135135135,
+            "recall": 0.35714285714285715,
+            "f1": 0.4212860310421286,
+            "support": 266,
+            "predicted": 185
+          },
+          "V": {
+            "precision": 0.6409703504043127,
+            "recall": 0.9604200323101777,
+            "f1": 0.7688328483672809,
+            "support": 1238,
+            "predicted": 1855
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 50,
+            "predicted": 4
+          },
+          "false_v": 666,
+          "unmatched_v": 91,
+          "extra": 17325,
+          "missed": 1115,
+          "benefit": 1,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.005970149253731294,
+          "interval": [
+            0.0,
+            0.01199400299850075
+          ],
+          "valid_draws": 10000,
+          "coverage": 5,
+          "additional": 0,
+          "largest": 4,
+          "corrected": 4,
+          "wrong": 0,
+          "moves": [
+            [
+              4,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 521,
+          "s_as_v": 30,
+          "regressions": 0
+        },
+        "no_pre_gate": {
+          "N": {
+            "precision": 0.998425306131164,
+            "recall": 0.9882337401595604,
+            "f1": 0.9933033817656556,
+            "support": 189270,
+            "predicted": 187338
+          },
+          "S": {
+            "precision": 0.5135135135135135,
+            "recall": 0.35714285714285715,
+            "f1": 0.4212860310421286,
+            "support": 266,
+            "predicted": 185
+          },
+          "V": {
+            "precision": 0.6413160733549083,
+            "recall": 0.9604200323101777,
+            "f1": 0.7690815006468306,
+            "support": 1238,
+            "predicted": 1854
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 50,
+            "predicted": 4
+          },
+          "false_v": 665,
+          "unmatched_v": 91,
+          "extra": 17325,
+          "missed": 1115,
+          "benefit": 2,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.007462686567164201,
+          "interval": [
+            0.0,
+            0.013232583676192592
+          ],
+          "valid_draws": 10000,
+          "coverage": 5,
+          "additional": 0,
+          "largest": 4,
+          "corrected": 5,
+          "wrong": 0,
+          "moves": [
+            [
+              5,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 520,
+          "s_as_v": 30,
+          "regressions": 0
+        },
+        "no_context_gate": {
+          "N": {
+            "precision": 0.9984252977254894,
+            "recall": 0.9882284567020658,
+            "f1": 0.9933007086963334,
+            "support": 189270,
+            "predicted": 187337
+          },
+          "S": {
+            "precision": 0.5135135135135135,
+            "recall": 0.35714285714285715,
+            "f1": 0.4212860310421286,
+            "support": 266,
+            "predicted": 185
+          },
+          "V": {
+            "precision": 0.6409703504043127,
+            "recall": 0.9604200323101777,
+            "f1": 0.7688328483672809,
+            "support": 1238,
+            "predicted": 1855
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 50,
+            "predicted": 4
+          },
+          "false_v": 666,
+          "unmatched_v": 91,
+          "extra": 17325,
+          "missed": 1115,
+          "benefit": 1,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.005970149253731294,
+          "interval": [
+            0.0,
+            0.01199400299850075
+          ],
+          "valid_draws": 10000,
+          "coverage": 5,
+          "additional": 0,
+          "largest": 4,
+          "corrected": 4,
+          "wrong": 0,
+          "moves": [
+            [
+              4,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 521,
+          "s_as_v": 30,
+          "regressions": 0
+        },
+        "no_rank": {
+          "N": {
+            "precision": 0.9984200187889658,
+            "recall": 0.9882601574470333,
+            "f1": 0.9933141094064479,
+            "support": 189270,
+            "predicted": 187344
+          },
+          "S": {
+            "precision": 0.5135135135135135,
+            "recall": 0.35714285714285715,
+            "f1": 0.4212860310421286,
+            "support": 266,
+            "predicted": 185
+          },
+          "V": {
+            "precision": 0.6433982683982684,
+            "recall": 0.9604200323101777,
+            "f1": 0.7705767984445885,
+            "support": 1238,
+            "predicted": 1848
+          },
+          "F": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 50,
+            "predicted": 4
+          },
+          "false_v": 659,
+          "unmatched_v": 91,
+          "extra": 17325,
+          "missed": 1115,
+          "benefit": 7,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.016417910447761197,
+          "interval": [
+            0.007972287511404628,
+            0.02558171421283108
+          ],
+          "valid_draws": 10000,
+          "coverage": 8,
+          "additional": 3,
+          "largest": 4,
+          "corrected": 10,
+          "wrong": 1,
+          "moves": [
+            [
+              10,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 515,
+          "s_as_v": 30,
+          "regressions": 1
+        }
+      }
+    },
+    "temporal": {
+      "36": {
+        "units": 56,
+        "before": {
+          "N": {
+            "precision": 0.994230895962192,
+            "recall": 0.9433717203405879,
+            "f1": 0.9681338194405611,
+            "support": 559738,
+            "predicted": 531105
+          },
+          "S": {
+            "precision": 0.20180212868892114,
+            "recall": 0.5951489209916176,
+            "f1": 0.30140450706769634,
+            "support": 5607,
+            "predicted": 16536
+          },
+          "V": {
+            "precision": 0.4398817068018589,
+            "recall": 0.7368719037508846,
+            "f1": 0.5508994708994709,
+            "support": 7065,
+            "predicted": 11835
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "false_v": 6629,
+          "unmatched_v": 596,
+          "extra": 25468,
+          "missed": 7757
+        },
+        "v_true": 5206,
+        "baseline_coverage": 7,
+        "n_as_v": 5673,
+        "s_as_v": 360,
+        "full": {
+          "N": {
+            "precision": 0.9942319277108433,
+            "recall": 0.9435414426035038,
+            "f1": 0.9682236754059351,
+            "support": 559738,
+            "predicted": 531200
+          },
+          "S": {
+            "precision": 0.20199516324062877,
+            "recall": 0.5958623149634386,
+            "f1": 0.3017112927258771,
+            "support": 5607,
+            "predicted": 16540
+          },
+          "V": {
+            "precision": 0.4435923653715065,
+            "recall": 0.7368719037508846,
+            "f1": 0.5538003297696931,
+            "support": 7065,
+            "predicted": 11736
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "false_v": 6530,
+          "unmatched_v": 596,
+          "extra": 25468,
+          "missed": 7757,
+          "benefit": 14,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.01493437924272134,
+          "interval": [
+            0.0045786908077994435,
+            0.022520451347027872
+          ],
+          "valid_draws": 10000,
+          "coverage": 15,
+          "additional": 8,
+          "largest": 68,
+          "corrected": 99,
+          "wrong": 0,
+          "moves": [
+            [
+              95,
+              0
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 5578,
+          "s_as_v": 356,
+          "regressions": 0
+        },
+        "no_pre_gate": {
+          "N": {
+            "precision": 0.9942319711447956,
+            "recall": 0.9435485888040476,
+            "f1": 0.9682274584716695,
+            "support": 559738,
+            "predicted": 531204
+          },
+          "S": {
+            "precision": 0.20199516324062877,
+            "recall": 0.5958623149634386,
+            "f1": 0.3017112927258771,
+            "support": 5607,
+            "predicted": 16540
+          },
+          "V": {
+            "precision": 0.4437436072280941,
+            "recall": 0.7368719037508846,
+            "f1": 0.5539181784327286,
+            "support": 7065,
+            "predicted": 11732
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "false_v": 6526,
+          "unmatched_v": 596,
+          "extra": 25468,
+          "missed": 7757,
+          "benefit": 15,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.015537788505053607,
+          "interval": [
+            0.0053248009616740305,
+            0.02300006053268765
+          ],
+          "valid_draws": 10000,
+          "coverage": 16,
+          "additional": 9,
+          "largest": 68,
+          "corrected": 103,
+          "wrong": 0,
+          "moves": [
+            [
+              99,
+              0
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 5574,
+          "s_as_v": 356,
+          "regressions": 0
+        },
+        "no_context_gate": {
+          "N": {
+            "precision": 0.9942319494279013,
+            "recall": 0.9435450157037757,
+            "f1": 0.96822556694227,
+            "support": 559738,
+            "predicted": 531202
+          },
+          "S": {
+            "precision": 0.2020189808378166,
+            "recall": 0.5960406634563938,
+            "f1": 0.3017607223476298,
+            "support": 5607,
+            "predicted": 16543
+          },
+          "V": {
+            "precision": 0.44361094535845197,
+            "recall": 0.7365888181174806,
+            "f1": 0.5537348371994041,
+            "support": 7065,
+            "predicted": 11731
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "false_v": 6527,
+          "unmatched_v": 596,
+          "extra": 25468,
+          "missed": 7757,
+          "benefit": 15,
+          "worse": 0,
+          "lost_v": 1,
+          "additional_misses": 0,
+          "reduction": 0.015386936189470513,
+          "interval": [
+            0.00480766919823111,
+            0.023147330625851305
+          ],
+          "valid_draws": 10000,
+          "coverage": 16,
+          "additional": 9,
+          "largest": 70,
+          "corrected": 102,
+          "wrong": 2,
+          "moves": [
+            [
+              97,
+              0
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 5576,
+          "s_as_v": 355,
+          "regressions": 1
+        },
+        "no_rank": {
+          "N": {
+            "precision": 0.9942321883047452,
+            "recall": 0.9435843198067667,
+            "f1": 0.9682463733842241,
+            "support": 559738,
+            "predicted": 531224
+          },
+          "S": {
+            "precision": 0.20218810444874274,
+            "recall": 0.5965757089352595,
+            "f1": 0.3020179675861135,
+            "support": 5607,
+            "predicted": 16544
+          },
+          "V": {
+            "precision": 0.4446532285616672,
+            "recall": 0.7368719037508846,
+            "f1": 0.5546263250412827,
+            "support": 7065,
+            "predicted": 11708
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "false_v": 6502,
+          "unmatched_v": 596,
+          "extra": 25468,
+          "missed": 7757,
+          "benefit": 18,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.01915824407904665,
+          "interval": [
+            0.008209189979396719,
+            0.027465005584365047
+          ],
+          "valid_draws": 10000,
+          "coverage": 18,
+          "additional": 11,
+          "largest": 74,
+          "corrected": 127,
+          "wrong": 0,
+          "moves": [
+            [
+              119,
+              0
+            ],
+            [
+              0,
+              8
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 5554,
+          "s_as_v": 352,
+          "regressions": 0
+        }
+      },
+      "54": {
+        "units": 56,
+        "before": {
+          "N": {
+            "precision": 0.9945679291288917,
+            "recall": 0.9436915128149241,
+            "f1": 0.9684620059898629,
+            "support": 559738,
+            "predicted": 531105
+          },
+          "S": {
+            "precision": 0.20180212868892114,
+            "recall": 0.5951489209916176,
+            "f1": 0.30140450706769634,
+            "support": 5607,
+            "predicted": 16536
+          },
+          "V": {
+            "precision": 0.4407266582171525,
+            "recall": 0.7382873319179052,
+            "f1": 0.551957671957672,
+            "support": 7065,
+            "predicted": 11835
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "false_v": 6619,
+          "unmatched_v": 466,
+          "extra": 23211,
+          "missed": 5500
+        },
+        "v_true": 5216,
+        "baseline_coverage": 7,
+        "n_as_v": 5793,
+        "s_as_v": 360,
+        "full": {
+          "N": {
+            "precision": 0.9945689006024097,
+            "recall": 0.94386123507784,
+            "f1": 0.9685518333764155,
+            "support": 559738,
+            "predicted": 531200
+          },
+          "S": {
+            "precision": 0.20199516324062877,
+            "recall": 0.5958623149634386,
+            "f1": 0.3017112927258771,
+            "support": 5607,
+            "predicted": 16540
+          },
+          "V": {
+            "precision": 0.4444444444444444,
+            "recall": 0.7382873319179052,
+            "f1": 0.5548641029732461,
+            "support": 7065,
+            "predicted": 11736
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "false_v": 6520,
+          "unmatched_v": 466,
+          "extra": 23211,
+          "missed": 5500,
+          "benefit": 14,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.01495694213627441,
+          "interval": [
+            0.004591354481120404,
+            0.022533627624941256
+          ],
+          "valid_draws": 10000,
+          "coverage": 15,
+          "additional": 8,
+          "largest": 68,
+          "corrected": 99,
+          "wrong": 0,
+          "moves": [
+            [
+              95,
+              0
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 5698,
+          "s_as_v": 356,
+          "regressions": 0
+        },
+        "no_pre_gate": {
+          "N": {
+            "precision": 0.9945689414989345,
+            "recall": 0.9438683812783838,
+            "f1": 0.9685556152389403,
+            "support": 559738,
+            "predicted": 531204
+          },
+          "S": {
+            "precision": 0.20199516324062877,
+            "recall": 0.5958623149634386,
+            "f1": 0.3017112927258771,
+            "support": 5607,
+            "predicted": 16540
+          },
+          "V": {
+            "precision": 0.44459597681554724,
+            "recall": 0.7382873319179052,
+            "f1": 0.5549821780071288,
+            "support": 7065,
+            "predicted": 11732
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "false_v": 6516,
+          "unmatched_v": 466,
+          "extra": 23211,
+          "missed": 5500,
+          "benefit": 15,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.015561263030669292,
+          "interval": [
+            0.005342126922002755,
+            0.023020274936017476
+          ],
+          "valid_draws": 10000,
+          "coverage": 16,
+          "additional": 9,
+          "largest": 68,
+          "corrected": 103,
+          "wrong": 0,
+          "moves": [
+            [
+              99,
+              0
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 5694,
+          "s_as_v": 356,
+          "regressions": 0
+        },
+        "no_context_gate": {
+          "N": {
+            "precision": 0.994568921050749,
+            "recall": 0.9438648081781119,
+            "f1": 0.9685537243111445,
+            "support": 559738,
+            "predicted": 531202
+          },
+          "S": {
+            "precision": 0.2020189808378166,
+            "recall": 0.5960406634563938,
+            "f1": 0.3017607223476298,
+            "support": 5607,
+            "predicted": 16543
+          },
+          "V": {
+            "precision": 0.4444633876054897,
+            "recall": 0.738004246284501,
+            "f1": 0.5547988933815705,
+            "support": 7065,
+            "predicted": 11731
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "false_v": 6517,
+          "unmatched_v": 466,
+          "extra": 23211,
+          "missed": 5500,
+          "benefit": 15,
+          "worse": 0,
+          "lost_v": 1,
+          "additional_misses": 0,
+          "reduction": 0.015410182807070516,
+          "interval": [
+            0.004823398198922202,
+            0.023164578332265668
+          ],
+          "valid_draws": 10000,
+          "coverage": 16,
+          "additional": 9,
+          "largest": 70,
+          "corrected": 102,
+          "wrong": 2,
+          "moves": [
+            [
+              97,
+              0
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 5696,
+          "s_as_v": 355,
+          "regressions": 1
+        },
+        "no_rank": {
+          "N": {
+            "precision": 0.9945691459723205,
+            "recall": 0.9439041122811029,
+            "f1": 0.9685745241355794,
+            "support": 559738,
+            "predicted": 531224
+          },
+          "S": {
+            "precision": 0.20218810444874274,
+            "recall": 0.5965757089352595,
+            "f1": 0.3020179675861135,
+            "support": 5607,
+            "predicted": 16544
+          },
+          "V": {
+            "precision": 0.4455073454048514,
+            "recall": 0.7382873319179052,
+            "f1": 0.5556916848665637,
+            "support": 7065,
+            "predicted": 11708
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "false_v": 6492,
+          "unmatched_v": 466,
+          "extra": 23211,
+          "missed": 5500,
+          "benefit": 18,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.019187188397038812,
+          "interval": [
+            0.008234565447812195,
+            0.027495310313306282
+          ],
+          "valid_draws": 10000,
+          "coverage": 18,
+          "additional": 11,
+          "largest": 74,
+          "corrected": 127,
+          "wrong": 0,
+          "moves": [
+            [
+              119,
+              0
+            ],
+            [
+              0,
+              8
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 5674,
+          "s_as_v": 352,
+          "regressions": 0
+        }
+      }
+    },
+    "af240": {
+      "36": {
+        "units": 56,
+        "before": {
+          "N": {
+            "precision": 0.9936120088193543,
+            "recall": 0.9421830809436866,
+            "f1": 0.9672143799545022,
+            "support": 279330,
+            "predicted": 264872
+          },
+          "S": {
+            "precision": 0.21464004839685422,
+            "recall": 0.5748541801685029,
+            "f1": 0.31257157959651133,
+            "support": 3086,
+            "predicted": 8265
+          },
+          "V": {
+            "precision": 0.42446982055464927,
+            "recall": 0.7432162239360183,
+            "f1": 0.5403384902917662,
+            "support": 3501,
+            "predicted": 6130
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "false_v": 3528,
+          "unmatched_v": 242,
+          "extra": 9970,
+          "missed": 4635
+        },
+        "v_true": 2602,
+        "baseline_coverage": 4,
+        "n_as_v": 3177,
+        "s_as_v": 109,
+        "full": {
+          "N": {
+            "precision": 0.9936133108868137,
+            "recall": 0.9423764006730391,
+            "f1": 0.9673168508936971,
+            "support": 279330,
+            "predicted": 264926
+          },
+          "S": {
+            "precision": 0.21464004839685422,
+            "recall": 0.5748541801685029,
+            "f1": 0.31257157959651133,
+            "support": 3086,
+            "predicted": 8265
+          },
+          "V": {
+            "precision": 0.4282422646477946,
+            "recall": 0.7432162239360183,
+            "f1": 0.5433851936932234,
+            "support": 3501,
+            "predicted": 6076
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "false_v": 3474,
+          "unmatched_v": 242,
+          "extra": 9970,
+          "missed": 4635,
+          "benefit": 9,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.015306122448979553,
+          "interval": [
+            0.0035688511642622415,
+            0.02428847113902981
+          ],
+          "valid_draws": 10000,
+          "coverage": 10,
+          "additional": 6,
+          "largest": 38,
+          "corrected": 54,
+          "wrong": 0,
+          "moves": [
+            [
+              54,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 3123,
+          "s_as_v": 109,
+          "regressions": 0
+        },
+        "no_pre_gate": {
+          "N": {
+            "precision": 0.9936133591013407,
+            "recall": 0.9423835606630151,
+            "f1": 0.967320645723168,
+            "support": 279330,
+            "predicted": 264928
+          },
+          "S": {
+            "precision": 0.21464004839685422,
+            "recall": 0.5748541801685029,
+            "f1": 0.31257157959651133,
+            "support": 3086,
+            "predicted": 8265
+          },
+          "V": {
+            "precision": 0.4283832729667435,
+            "recall": 0.7432162239360183,
+            "f1": 0.5434986945169713,
+            "support": 3501,
+            "predicted": 6074
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "false_v": 3472,
+          "unmatched_v": 242,
+          "extra": 9970,
+          "missed": 4635,
+          "benefit": 10,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.015873015873015928,
+          "interval": [
+            0.004308790299712016,
+            0.024900707951589864
+          ],
+          "valid_draws": 10000,
+          "coverage": 11,
+          "additional": 7,
+          "largest": 38,
+          "corrected": 56,
+          "wrong": 0,
+          "moves": [
+            [
+              56,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 3121,
+          "s_as_v": 109,
+          "regressions": 0
+        },
+        "no_context_gate": {
+          "N": {
+            "precision": 0.9936133108868137,
+            "recall": 0.9423764006730391,
+            "f1": 0.9673168508936971,
+            "support": 279330,
+            "predicted": 264926
+          },
+          "S": {
+            "precision": 0.2147090843111165,
+            "recall": 0.5751782242384964,
+            "f1": 0.3126926803488065,
+            "support": 3086,
+            "predicted": 8267
+          },
+          "V": {
+            "precision": 0.42821863681264405,
+            "recall": 0.7429305912596401,
+            "f1": 0.543289817232376,
+            "support": 3501,
+            "predicted": 6074
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "false_v": 3473,
+          "unmatched_v": 242,
+          "extra": 9970,
+          "missed": 4635,
+          "benefit": 10,
+          "worse": 0,
+          "lost_v": 1,
+          "additional_misses": 0,
+          "reduction": 0.01558956916099774,
+          "interval": [
+            0.0038996310096588646,
+            0.024588691708787816
+          ],
+          "valid_draws": 10000,
+          "coverage": 11,
+          "additional": 7,
+          "largest": 38,
+          "corrected": 55,
+          "wrong": 1,
+          "moves": [
+            [
+              54,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 3123,
+          "s_as_v": 108,
+          "regressions": 1
+        },
+        "no_rank": {
+          "N": {
+            "precision": 0.9936136724780235,
+            "recall": 0.9424301005978591,
+            "f1": 0.9673453114349285,
+            "support": 279330,
+            "predicted": 264941
+          },
+          "S": {
+            "precision": 0.2147350592789741,
+            "recall": 0.5751782242384964,
+            "f1": 0.3127202255109232,
+            "support": 3086,
+            "predicted": 8266
+          },
+          "V": {
+            "precision": 0.4293729372937294,
+            "recall": 0.7432162239360183,
+            "f1": 0.5442945298608932,
+            "support": 3501,
+            "predicted": 6060
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "false_v": 3458,
+          "unmatched_v": 242,
+          "extra": 9970,
+          "missed": 4635,
+          "benefit": 11,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.019841269841269882,
+          "interval": [
+            0.006093783349882608,
+            0.0310442708901531
+          ],
+          "valid_draws": 10000,
+          "coverage": 12,
+          "additional": 8,
+          "largest": 43,
+          "corrected": 70,
+          "wrong": 0,
+          "moves": [
+            [
+              69,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 3108,
+          "s_as_v": 108,
+          "regressions": 0
+        }
+      },
+      "54": {
+        "units": 56,
+        "before": {
+          "N": {
+            "precision": 0.9939027152737926,
+            "recall": 0.9424587405577632,
+            "f1": 0.9674973631114917,
+            "support": 279330,
+            "predicted": 264872
+          },
+          "S": {
+            "precision": 0.21464004839685422,
+            "recall": 0.5748541801685029,
+            "f1": 0.31257157959651133,
+            "support": 3086,
+            "predicted": 8265
+          },
+          "V": {
+            "precision": 0.42495921696574224,
+            "recall": 0.7440731219651529,
+            "f1": 0.5409614785588205,
+            "support": 3501,
+            "predicted": 6130
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "false_v": 3525,
+          "unmatched_v": 186,
+          "extra": 8758,
+          "missed": 3423
+        },
+        "v_true": 2605,
+        "baseline_coverage": 4,
+        "n_as_v": 3230,
+        "s_as_v": 109,
+        "full": {
+          "N": {
+            "precision": 0.9939039580864091,
+            "recall": 0.9426520602871156,
+            "f1": 0.9675998059736595,
+            "support": 279330,
+            "predicted": 264926
+          },
+          "S": {
+            "precision": 0.21464004839685422,
+            "recall": 0.5748541801685029,
+            "f1": 0.31257157959651133,
+            "support": 3086,
+            "predicted": 8265
+          },
+          "V": {
+            "precision": 0.42873601053324556,
+            "recall": 0.7440731219651529,
+            "f1": 0.5440116946851833,
+            "support": 3501,
+            "predicted": 6076
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "false_v": 3471,
+          "unmatched_v": 186,
+          "extra": 8758,
+          "missed": 3423,
+          "benefit": 9,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.015319148936170257,
+          "interval": [
+            0.0035736115241021575,
+            0.024309020975278296
+          ],
+          "valid_draws": 10000,
+          "coverage": 10,
+          "additional": 6,
+          "largest": 38,
+          "corrected": 54,
+          "wrong": 0,
+          "moves": [
+            [
+              54,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 3176,
+          "s_as_v": 109,
+          "regressions": 0
+        },
+        "no_pre_gate": {
+          "N": {
+            "precision": 0.9939040041067762,
+            "recall": 0.9426592202770916,
+            "f1": 0.9676035997633475,
+            "support": 279330,
+            "predicted": 264928
+          },
+          "S": {
+            "precision": 0.21464004839685422,
+            "recall": 0.5748541801685029,
+            "f1": 0.31257157959651133,
+            "support": 3086,
+            "predicted": 8265
+          },
+          "V": {
+            "precision": 0.4288771814290418,
+            "recall": 0.7440731219651529,
+            "f1": 0.5441253263707572,
+            "support": 3501,
+            "predicted": 6074
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "false_v": 3469,
+          "unmatched_v": 186,
+          "extra": 8758,
+          "missed": 3423,
+          "benefit": 10,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.015886524822695036,
+          "interval": [
+            0.004312616542151342,
+            0.024917469543228852
+          ],
+          "valid_draws": 10000,
+          "coverage": 11,
+          "additional": 7,
+          "largest": 38,
+          "corrected": 56,
+          "wrong": 0,
+          "moves": [
+            [
+              56,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 3174,
+          "s_as_v": 109,
+          "regressions": 0
+        },
+        "no_context_gate": {
+          "N": {
+            "precision": 0.9939039580864091,
+            "recall": 0.9426520602871156,
+            "f1": 0.9675998059736595,
+            "support": 279330,
+            "predicted": 264926
+          },
+          "S": {
+            "precision": 0.2147090843111165,
+            "recall": 0.5751782242384964,
+            "f1": 0.3126926803488065,
+            "support": 3086,
+            "predicted": 8267
+          },
+          "V": {
+            "precision": 0.4287125452749424,
+            "recall": 0.7437874892887746,
+            "f1": 0.5439164490861619,
+            "support": 3501,
+            "predicted": 6074
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "false_v": 3470,
+          "unmatched_v": 186,
+          "extra": 8758,
+          "missed": 3423,
+          "benefit": 10,
+          "worse": 0,
+          "lost_v": 1,
+          "additional_misses": 0,
+          "reduction": 0.015602836879432647,
+          "interval": [
+            0.0039039988627932497,
+            0.024596480556810543
+          ],
+          "valid_draws": 10000,
+          "coverage": 11,
+          "additional": 7,
+          "largest": 38,
+          "corrected": 55,
+          "wrong": 1,
+          "moves": [
+            [
+              54,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 3176,
+          "s_as_v": 108,
+          "regressions": 1
+        },
+        "no_rank": {
+          "N": {
+            "precision": 0.9939043032222268,
+            "recall": 0.9427057602119358,
+            "f1": 0.9676282587167054,
+            "support": 279330,
+            "predicted": 264941
+          },
+          "S": {
+            "precision": 0.2147350592789741,
+            "recall": 0.5751782242384964,
+            "f1": 0.3127202255109232,
+            "support": 3086,
+            "predicted": 8266
+          },
+          "V": {
+            "precision": 0.4298679867986799,
+            "recall": 0.7440731219651529,
+            "f1": 0.54492207928041,
+            "support": 3501,
+            "predicted": 6060
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "false_v": 3455,
+          "unmatched_v": 186,
+          "extra": 8758,
+          "missed": 3423,
+          "benefit": 11,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.019858156028368823,
+          "interval": [
+            0.00610412013201079,
+            0.031088261126208716
+          ],
+          "valid_draws": 10000,
+          "coverage": 12,
+          "additional": 8,
+          "largest": 43,
+          "corrected": 70,
+          "wrong": 0,
+          "moves": [
+            [
+              69,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 3161,
+          "s_as_v": 108,
+          "regressions": 0
+        }
+      }
+    },
+    "af300": {
+      "36": {
+        "units": 56,
+        "before": {
+          "N": {
+            "precision": 0.9948466193146605,
+            "recall": 0.9445557901343756,
+            "f1": 0.9690491565762539,
+            "support": 280408,
+            "predicted": 266233
+          },
+          "S": {
+            "precision": 0.1889735219441422,
+            "recall": 0.6199920666402221,
+            "f1": 0.2896590066716086,
+            "support": 2521,
+            "predicted": 8271
+          },
+          "V": {
+            "precision": 0.456441717791411,
+            "recall": 0.7306397306397306,
+            "f1": 0.5618729096989966,
+            "support": 3564,
+            "predicted": 5705
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "false_v": 3101,
+          "unmatched_v": 354,
+          "extra": 15498,
+          "missed": 3122
+        },
+        "v_true": 2604,
+        "baseline_coverage": 6,
+        "n_as_v": 2496,
+        "s_as_v": 251,
+        "full": {
+          "N": {
+            "precision": 0.9948474128153706,
+            "recall": 0.9447020056489116,
+            "f1": 0.9691264757208029,
+            "support": 280408,
+            "predicted": 266274
+          },
+          "S": {
+            "precision": 0.1893655589123867,
+            "recall": 0.6215787385957953,
+            "f1": 0.2902927010003705,
+            "support": 2521,
+            "predicted": 8275
+          },
+          "V": {
+            "precision": 0.4600706713780919,
+            "recall": 0.7306397306397306,
+            "f1": 0.5646140503035559,
+            "support": 3564,
+            "predicted": 5660
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "false_v": 3056,
+          "unmatched_v": 354,
+          "extra": 15498,
+          "missed": 3122,
+          "benefit": 8,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.014511447920025788,
+          "interval": [
+            0.003957046718734801,
+            0.02132133068230325
+          ],
+          "valid_draws": 10000,
+          "coverage": 10,
+          "additional": 4,
+          "largest": 30,
+          "corrected": 45,
+          "wrong": 0,
+          "moves": [
+            [
+              41,
+              0
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 2455,
+          "s_as_v": 247,
+          "regressions": 0
+        },
+        "no_pre_gate": {
+          "N": {
+            "precision": 0.9948474515164716,
+            "recall": 0.9447091381130353,
+            "f1": 0.9691302470897264,
+            "support": 280408,
+            "predicted": 266276
+          },
+          "S": {
+            "precision": 0.1893655589123867,
+            "recall": 0.6215787385957953,
+            "f1": 0.2902927010003705,
+            "support": 2521,
+            "predicted": 8275
+          },
+          "V": {
+            "precision": 0.4602332979851538,
+            "recall": 0.7306397306397306,
+            "f1": 0.564736499674691,
+            "support": 3564,
+            "predicted": 5658
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "false_v": 3054,
+          "unmatched_v": 354,
+          "extra": 15498,
+          "missed": 3122,
+          "benefit": 8,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.015156401160915878,
+          "interval": [
+            0.004606354443661502,
+            0.021920699405041787
+          ],
+          "valid_draws": 10000,
+          "coverage": 10,
+          "additional": 4,
+          "largest": 30,
+          "corrected": 47,
+          "wrong": 0,
+          "moves": [
+            [
+              43,
+              0
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 2453,
+          "s_as_v": 247,
+          "regressions": 0
+        },
+        "no_context_gate": {
+          "N": {
+            "precision": 0.9948474515164716,
+            "recall": 0.9447091381130353,
+            "f1": 0.9691302470897264,
+            "support": 280408,
+            "predicted": 266276
+          },
+          "S": {
+            "precision": 0.18934267762203963,
+            "recall": 0.6215787385957953,
+            "f1": 0.29026581457812356,
+            "support": 2521,
+            "predicted": 8276
+          },
+          "V": {
+            "precision": 0.4601378822697543,
+            "recall": 0.7303591470258137,
+            "f1": 0.5645808480642013,
+            "support": 3564,
+            "predicted": 5657
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "false_v": 3054,
+          "unmatched_v": 354,
+          "extra": 15498,
+          "missed": 3122,
+          "benefit": 8,
+          "worse": 0,
+          "lost_v": 1,
+          "additional_misses": 0,
+          "reduction": 0.015156401160915878,
+          "interval": [
+            0.003957046718734801,
+            0.02240374342489972
+          ],
+          "valid_draws": 10000,
+          "coverage": 10,
+          "additional": 4,
+          "largest": 32,
+          "corrected": 47,
+          "wrong": 1,
+          "moves": [
+            [
+              43,
+              0
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 2453,
+          "s_as_v": 247,
+          "regressions": 1
+        },
+        "no_rank": {
+          "N": {
+            "precision": 0.9948475869657469,
+            "recall": 0.9447341017374683,
+            "f1": 0.9691434466636546,
+            "support": 280408,
+            "predicted": 266283
+          },
+          "S": {
+            "precision": 0.18965933800434887,
+            "recall": 0.6227687425624752,
+            "f1": 0.2907676636725623,
+            "support": 2521,
+            "predicted": 8278
+          },
+          "V": {
+            "precision": 0.46104815864022664,
+            "recall": 0.7306397306397306,
+            "f1": 0.5653495440729484,
+            "support": 3564,
+            "predicted": 5648
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "false_v": 3044,
+          "unmatched_v": 354,
+          "extra": 15498,
+          "missed": 3122,
+          "benefit": 12,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.01838116736536599,
+          "interval": [
+            0.008293617994557812,
+            0.02549116715944017
+          ],
+          "valid_draws": 10000,
+          "coverage": 14,
+          "additional": 8,
+          "largest": 31,
+          "corrected": 57,
+          "wrong": 0,
+          "moves": [
+            [
+              50,
+              0
+            ],
+            [
+              0,
+              7
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 2446,
+          "s_as_v": 244,
+          "regressions": 0
+        }
+      },
+      "54": {
+        "units": 56,
+        "before": {
+          "N": {
+            "precision": 0.9952297423685268,
+            "recall": 0.9449195458046846,
+            "f1": 0.9694223448296048,
+            "support": 280408,
+            "predicted": 266233
+          },
+          "S": {
+            "precision": 0.1889735219441422,
+            "recall": 0.6199920666402221,
+            "f1": 0.2896590066716086,
+            "support": 2521,
+            "predicted": 8271
+          },
+          "V": {
+            "precision": 0.45766871165644174,
+            "recall": 0.7326038159371493,
+            "f1": 0.5633833207465746,
+            "support": 3564,
+            "predicted": 5705
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "false_v": 3094,
+          "unmatched_v": 280,
+          "extra": 14453,
+          "missed": 2077
+        },
+        "v_true": 2611,
+        "baseline_coverage": 6,
+        "n_as_v": 2563,
+        "s_as_v": 251,
+        "full": {
+          "N": {
+            "precision": 0.9952304768772017,
+            "recall": 0.9450657613192206,
+            "f1": 0.9694996359858199,
+            "support": 280408,
+            "predicted": 266274
+          },
+          "S": {
+            "precision": 0.1893655589123867,
+            "recall": 0.6215787385957953,
+            "f1": 0.2902927010003705,
+            "support": 2521,
+            "predicted": 8275
+          },
+          "V": {
+            "precision": 0.46130742049469964,
+            "recall": 0.7326038159371493,
+            "f1": 0.5661318300086731,
+            "support": 3564,
+            "predicted": 5660
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "false_v": 3049,
+          "unmatched_v": 280,
+          "extra": 14453,
+          "missed": 2077,
+          "benefit": 8,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.014544279250161551,
+          "interval": [
+            0.003976006514365244,
+            0.021334055498789962
+          ],
+          "valid_draws": 10000,
+          "coverage": 10,
+          "additional": 4,
+          "largest": 30,
+          "corrected": 45,
+          "wrong": 0,
+          "moves": [
+            [
+              41,
+              0
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 2522,
+          "s_as_v": 247,
+          "regressions": 0
+        },
+        "no_pre_gate": {
+          "N": {
+            "precision": 0.9952305127011071,
+            "recall": 0.9450728937833442,
+            "f1": 0.9695034059895662,
+            "support": 280408,
+            "predicted": 266276
+          },
+          "S": {
+            "precision": 0.1893655589123867,
+            "recall": 0.6215787385957953,
+            "f1": 0.2902927010003705,
+            "support": 2521,
+            "predicted": 8275
+          },
+          "V": {
+            "precision": 0.4614704842700601,
+            "recall": 0.7326038159371493,
+            "f1": 0.5662546085447843,
+            "support": 3564,
+            "predicted": 5658
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "false_v": 3047,
+          "unmatched_v": 280,
+          "extra": 14453,
+          "missed": 2077,
+          "benefit": 8,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.015190691661279843,
+          "interval": [
+            0.004635784373137795,
+            0.021935127128690415
+          ],
+          "valid_draws": 10000,
+          "coverage": 10,
+          "additional": 4,
+          "largest": 30,
+          "corrected": 47,
+          "wrong": 0,
+          "moves": [
+            [
+              43,
+              0
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 2520,
+          "s_as_v": 247,
+          "regressions": 0
+        },
+        "no_context_gate": {
+          "N": {
+            "precision": 0.9952305127011071,
+            "recall": 0.9450728937833442,
+            "f1": 0.9695034059895662,
+            "support": 280408,
+            "predicted": 266276
+          },
+          "S": {
+            "precision": 0.18934267762203963,
+            "recall": 0.6215787385957953,
+            "f1": 0.29026581457812356,
+            "support": 2521,
+            "predicted": 8276
+          },
+          "V": {
+            "precision": 0.46137528725472865,
+            "recall": 0.7323232323232324,
+            "f1": 0.5660991215703286,
+            "support": 3564,
+            "predicted": 5657
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "false_v": 3047,
+          "unmatched_v": 280,
+          "extra": 14453,
+          "missed": 2077,
+          "benefit": 8,
+          "worse": 0,
+          "lost_v": 1,
+          "additional_misses": 0,
+          "reduction": 0.015190691661279843,
+          "interval": [
+            0.003976006514365244,
+            0.02242908026632703
+          ],
+          "valid_draws": 10000,
+          "coverage": 10,
+          "additional": 4,
+          "largest": 32,
+          "corrected": 47,
+          "wrong": 1,
+          "moves": [
+            [
+              43,
+              0
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 2520,
+          "s_as_v": 247,
+          "regressions": 1
+        },
+        "no_rank": {
+          "N": {
+            "precision": 0.9952306380805384,
+            "recall": 0.9450978574077772,
+            "f1": 0.9695166007854529,
+            "support": 280408,
+            "predicted": 266283
+          },
+          "S": {
+            "precision": 0.18965933800434887,
+            "recall": 0.6227687425624752,
+            "f1": 0.2907676636725623,
+            "support": 2521,
+            "predicted": 8278
+          },
+          "V": {
+            "precision": 0.4622875354107649,
+            "recall": 0.7326038159371493,
+            "f1": 0.5668693009118541,
+            "support": 3564,
+            "predicted": 5648
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "false_v": 3037,
+          "unmatched_v": 280,
+          "extra": 14453,
+          "missed": 2077,
+          "benefit": 12,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.01842275371687141,
+          "interval": [
+            0.008329910202672436,
+            0.025535578075623833
+          ],
+          "valid_draws": 10000,
+          "coverage": 14,
+          "additional": 8,
+          "largest": 31,
+          "corrected": 57,
+          "wrong": 0,
+          "moves": [
+            [
+              50,
+              0
+            ],
+            [
+              0,
+              7
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 2513,
+          "s_as_v": 244,
+          "regressions": 0
+        }
+      }
+    },
+    "temporal_held": {
+      "36": {
+        "units": 14,
+        "before": {
+          "N": {
+            "precision": 0.9956345349931356,
+            "recall": 0.9487927676307376,
+            "f1": 0.9716494360371685,
+            "support": 136055,
+            "predicted": 129654
+          },
+          "S": {
+            "precision": 0.14460119370591426,
+            "recall": 0.4109483423284503,
+            "f1": 0.2139273530002007,
+            "support": 1297,
+            "predicted": 3686
+          },
+          "V": {
+            "precision": 0.14906580016246954,
+            "recall": 0.5797788309636651,
+            "f1": 0.237156704361874,
+            "support": 1266,
+            "predicted": 4924
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "false_v": 4190,
+          "unmatched_v": 91,
+          "extra": 9208,
+          "missed": 260
+        },
+        "v_true": 734,
+        "baseline_coverage": 3,
+        "n_as_v": 3857,
+        "s_as_v": 242,
+        "full": {
+          "N": {
+            "precision": 0.9956370251603355,
+            "recall": 0.9493366653191724,
+            "f1": 0.9719357520985165,
+            "support": 136055,
+            "predicted": 129728
+          },
+          "S": {
+            "precision": 0.14552845528455285,
+            "recall": 0.41403238242097146,
+            "f1": 0.21535993583316623,
+            "support": 1297,
+            "predicted": 3690
+          },
+          "V": {
+            "precision": 0.15146512587701197,
+            "recall": 0.5797788309636651,
+            "f1": 0.24018324607329844,
+            "support": 1266,
+            "predicted": 4846
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "false_v": 4112,
+          "unmatched_v": 91,
+          "extra": 9208,
+          "missed": 260,
+          "benefit": 4,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.018615751789976098,
+          "interval": [
+            0.0025442873866813732,
+            0.02618073146708576
+          ],
+          "valid_draws": 10000,
+          "coverage": 4,
+          "additional": 1,
+          "largest": 68,
+          "corrected": 78,
+          "wrong": 0,
+          "moves": [
+            [
+              74,
+              0
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 3783,
+          "s_as_v": 238,
+          "regressions": 0
+        },
+        "no_pre_gate": {
+          "N": {
+            "precision": 0.9956370251603355,
+            "recall": 0.9493366653191724,
+            "f1": 0.9719357520985165,
+            "support": 136055,
+            "predicted": 129728
+          },
+          "S": {
+            "precision": 0.14552845528455285,
+            "recall": 0.41403238242097146,
+            "f1": 0.21535993583316623,
+            "support": 1297,
+            "predicted": 3690
+          },
+          "V": {
+            "precision": 0.15146512587701197,
+            "recall": 0.5797788309636651,
+            "f1": 0.24018324607329844,
+            "support": 1266,
+            "predicted": 4846
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "false_v": 4112,
+          "unmatched_v": 91,
+          "extra": 9208,
+          "missed": 260,
+          "benefit": 4,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.018615751789976098,
+          "interval": [
+            0.0025442873866813732,
+            0.02618073146708576
+          ],
+          "valid_draws": 10000,
+          "coverage": 4,
+          "additional": 1,
+          "largest": 68,
+          "corrected": 78,
+          "wrong": 0,
+          "moves": [
+            [
+              74,
+              0
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 3783,
+          "s_as_v": 238,
+          "regressions": 0
+        },
+        "no_context_gate": {
+          "N": {
+            "precision": 0.9956370924227241,
+            "recall": 0.9493513652566976,
+            "f1": 0.9719434881577215,
+            "support": 136055,
+            "predicted": 129730
+          },
+          "S": {
+            "precision": 0.14568101814243162,
+            "recall": 0.41480339244410175,
+            "f1": 0.2156312625250501,
+            "support": 1297,
+            "predicted": 3693
+          },
+          "V": {
+            "precision": 0.15120842801074158,
+            "recall": 0.5781990521327014,
+            "f1": 0.2397249058457508,
+            "support": 1266,
+            "predicted": 4841
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "false_v": 4109,
+          "unmatched_v": 91,
+          "extra": 9208,
+          "missed": 260,
+          "benefit": 5,
+          "worse": 0,
+          "lost_v": 1,
+          "additional_misses": 0,
+          "reduction": 0.0193317422434367,
+          "interval": [
+            0.003405975220133178,
+            0.027065876900330462
+          ],
+          "valid_draws": 10000,
+          "coverage": 5,
+          "additional": 2,
+          "largest": 70,
+          "corrected": 81,
+          "wrong": 2,
+          "moves": [
+            [
+              76,
+              0
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 3781,
+          "s_as_v": 237,
+          "regressions": 1
+        },
+        "no_rank": {
+          "N": {
+            "precision": 0.9956372605696227,
+            "recall": 0.9493881151005108,
+            "f1": 0.9719628277963805,
+            "support": 136055,
+            "predicted": 129735
+          },
+          "S": {
+            "precision": 0.1462225832656377,
+            "recall": 0.4163454124903624,
+            "f1": 0.21643286573146292,
+            "support": 1297,
+            "predicted": 3693
+          },
+          "V": {
+            "precision": 0.15177832919768403,
+            "recall": 0.5797788309636651,
+            "f1": 0.2405768600458866,
+            "support": 1266,
+            "predicted": 4836
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "false_v": 4102,
+          "unmatched_v": 91,
+          "extra": 9208,
+          "missed": 260,
+          "benefit": 4,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.021002386634844883,
+          "interval": [
+            0.004003122497998398,
+            0.028592120039873888
+          ],
+          "valid_draws": 10000,
+          "coverage": 4,
+          "additional": 1,
+          "largest": 74,
+          "corrected": 88,
+          "wrong": 0,
+          "moves": [
+            [
+              81,
+              0
+            ],
+            [
+              0,
+              7
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 3776,
+          "s_as_v": 235,
+          "regressions": 0
+        }
+      },
+      "54": {
+        "units": 14,
+        "before": {
+          "N": {
+            "precision": 0.9956653863359403,
+            "recall": 0.9488221675057881,
+            "f1": 0.9716795441629753,
+            "support": 136055,
+            "predicted": 129654
+          },
+          "S": {
+            "precision": 0.14460119370591426,
+            "recall": 0.4109483423284503,
+            "f1": 0.2139273530002007,
+            "support": 1297,
+            "predicted": 3686
+          },
+          "V": {
+            "precision": 0.14906580016246954,
+            "recall": 0.5797788309636651,
+            "f1": 0.237156704361874,
+            "support": 1266,
+            "predicted": 4924
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "false_v": 4190,
+          "unmatched_v": 91,
+          "extra": 9198,
+          "missed": 250
+        },
+        "v_true": 734,
+        "baseline_coverage": 3,
+        "n_as_v": 3857,
+        "s_as_v": 242,
+        "full": {
+          "N": {
+            "precision": 0.9956678589047854,
+            "recall": 0.949366065194223,
+            "f1": 0.9719658518415399,
+            "support": 136055,
+            "predicted": 129728
+          },
+          "S": {
+            "precision": 0.14552845528455285,
+            "recall": 0.41403238242097146,
+            "f1": 0.21535993583316623,
+            "support": 1297,
+            "predicted": 3690
+          },
+          "V": {
+            "precision": 0.15146512587701197,
+            "recall": 0.5797788309636651,
+            "f1": 0.24018324607329844,
+            "support": 1266,
+            "predicted": 4846
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "false_v": 4112,
+          "unmatched_v": 91,
+          "extra": 9198,
+          "missed": 250,
+          "benefit": 4,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.018615751789976098,
+          "interval": [
+            0.0025442873866813732,
+            0.02618073146708576
+          ],
+          "valid_draws": 10000,
+          "coverage": 4,
+          "additional": 1,
+          "largest": 68,
+          "corrected": 78,
+          "wrong": 0,
+          "moves": [
+            [
+              74,
+              0
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 3783,
+          "s_as_v": 238,
+          "regressions": 0
+        },
+        "no_pre_gate": {
+          "N": {
+            "precision": 0.9956678589047854,
+            "recall": 0.949366065194223,
+            "f1": 0.9719658518415399,
+            "support": 136055,
+            "predicted": 129728
+          },
+          "S": {
+            "precision": 0.14552845528455285,
+            "recall": 0.41403238242097146,
+            "f1": 0.21535993583316623,
+            "support": 1297,
+            "predicted": 3690
+          },
+          "V": {
+            "precision": 0.15146512587701197,
+            "recall": 0.5797788309636651,
+            "f1": 0.24018324607329844,
+            "support": 1266,
+            "predicted": 4846
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "false_v": 4112,
+          "unmatched_v": 91,
+          "extra": 9198,
+          "missed": 250,
+          "benefit": 4,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.018615751789976098,
+          "interval": [
+            0.0025442873866813732,
+            0.02618073146708576
+          ],
+          "valid_draws": 10000,
+          "coverage": 4,
+          "additional": 1,
+          "largest": 68,
+          "corrected": 78,
+          "wrong": 0,
+          "moves": [
+            [
+              74,
+              0
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 3783,
+          "s_as_v": 238,
+          "regressions": 0
+        },
+        "no_context_gate": {
+          "N": {
+            "precision": 0.9956679256918215,
+            "recall": 0.9493807651317482,
+            "f1": 0.971973587674248,
+            "support": 136055,
+            "predicted": 129730
+          },
+          "S": {
+            "precision": 0.14568101814243162,
+            "recall": 0.41480339244410175,
+            "f1": 0.2156312625250501,
+            "support": 1297,
+            "predicted": 3693
+          },
+          "V": {
+            "precision": 0.15120842801074158,
+            "recall": 0.5781990521327014,
+            "f1": 0.2397249058457508,
+            "support": 1266,
+            "predicted": 4841
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "false_v": 4109,
+          "unmatched_v": 91,
+          "extra": 9198,
+          "missed": 250,
+          "benefit": 5,
+          "worse": 0,
+          "lost_v": 1,
+          "additional_misses": 0,
+          "reduction": 0.0193317422434367,
+          "interval": [
+            0.003405975220133178,
+            0.027065876900330462
+          ],
+          "valid_draws": 10000,
+          "coverage": 5,
+          "additional": 2,
+          "largest": 70,
+          "corrected": 81,
+          "wrong": 2,
+          "moves": [
+            [
+              76,
+              0
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 3781,
+          "s_as_v": 237,
+          "regressions": 1
+        },
+        "no_rank": {
+          "N": {
+            "precision": 0.9956680926504028,
+            "recall": 0.9494175149755614,
+            "f1": 0.9719929267466797,
+            "support": 136055,
+            "predicted": 129735
+          },
+          "S": {
+            "precision": 0.1462225832656377,
+            "recall": 0.4163454124903624,
+            "f1": 0.21643286573146292,
+            "support": 1297,
+            "predicted": 3693
+          },
+          "V": {
+            "precision": 0.15177832919768403,
+            "recall": 0.5797788309636651,
+            "f1": 0.2405768600458866,
+            "support": 1266,
+            "predicted": 4836
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "false_v": 4102,
+          "unmatched_v": 91,
+          "extra": 9198,
+          "missed": 250,
+          "benefit": 4,
+          "worse": 0,
+          "lost_v": 0,
+          "additional_misses": 0,
+          "reduction": 0.021002386634844883,
+          "interval": [
+            0.004003122497998398,
+            0.028592120039873888
+          ],
+          "valid_draws": 10000,
+          "coverage": 4,
+          "additional": 1,
+          "largest": 74,
+          "corrected": 88,
+          "wrong": 0,
+          "moves": [
+            [
+              81,
+              0
+            ],
+            [
+              0,
+              7
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "outside": 0,
+          "n_as_v": 3776,
+          "s_as_v": 235,
+          "regressions": 0
+        }
+      }
+    }
+  }
+}

@@ -367,3 +367,18 @@ in the last temporal block. The production pipeline is unchanged.
 The main environment passed 491 tests with one Dash warning. The
 locked environment passed 464 with 27 optional skips. Ruff and
 deployment asset verification passed.
+
+## Pre-QRS and rhythm evidence
+
+The [new offline audit](../research/p_rhythm.md) adds an optional
+`--rhythm-audit` CSV mode. It corrected 95 N and four S beats in
+112 additional hours of Long-Term AF, preserving all 5,206 correct V
+calls. Coverage rose from seven to 15 of 56 subjects. No new S
+correction was found in the held-out SVDB subset. The default CSV
+and deployment remain unchanged.
+
+The main suite passed 497 tests before the archive check was added.
+All seven tests of the final rhythm module passed on rerun. Dash
+emitted a deprecation warning. The locked suite passed 471 tests with
+27 skips. Ruff, deployment asset verification and independent replay
+of the frozen calibration and grouped summaries passed.

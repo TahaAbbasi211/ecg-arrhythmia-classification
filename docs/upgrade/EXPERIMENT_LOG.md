@@ -347,3 +347,15 @@ All ten corrections were N. In 90 European ST-T recordings false V
 fell from 758 to 689 and V recall remained 94.51%. Correct F stayed
 at zero out of 50. See the [study](../research/beat_reclassification.md)
 for the original failure, class metrics and grouped uncertainty.
+
+## Pre-QRS and rhythm recurrence
+
+The initial uncertainty threshold blocked all N gains after a V beat
+in SVDB 802 closely resembled N. We added minimum separation from V
+and restricted the early S route. Both development groups were used
+in revision. Commit 6630497 fixed the rule before evaluation.
+Among 112 held-out subjects it recovered 114 N and one S, with
+coverage rising from nine to 12. During two later hours of 56 AF
+recordings it recovered 95 N and four S. Coverage rose from seven to
+15 patients. Removing the patient-relative rank lost a true V in the
+historical held-out comparison. See the [paired results and limitations](../research/p_rhythm.md).

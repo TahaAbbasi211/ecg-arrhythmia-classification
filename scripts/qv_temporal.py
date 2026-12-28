@@ -47,6 +47,9 @@ FINAL = Window(CONFIRM, CACHE / "confirmation", Path("configs/qv-confirm.json"),
 LATER = Window("af150", CACHE / "later", Path("configs/br-later.json"), FINAL.end, 9000 * 128)
 CHECK = Window("af180", CACHE / "check", Path("configs/br-check.json"), LATER.end, 10800 * 128)
 RHYTHM = Window("af240", CACHE / "rhythm", Path("configs/pr-af240.json"), CHECK.end, 14400 * 128)
+REPLICATION = Window(
+    "af300", CACHE / "rhythm-repeat", Path("configs/pr-af300.json"), RHYTHM.end, 18000 * 128
+)
 
 
 def sources():
@@ -62,7 +65,7 @@ def acquire(item, window):
     source = FOLDER if key in json.loads(FIRST.read_text()) else DIR
     previous = checks["hour"]
     if window != INITIAL:
-        parent = {FINAL: INITIAL, LATER: FINAL, CHECK: LATER, RHYTHM: CHECK}[window]
+        parent = {FINAL: INITIAL, LATER: FINAL, CHECK: LATER, RHYTHM: CHECK, REPLICATION: RHYTHM}[window]
         source = parent.folder
         previous = json.loads(parent.manifest.read_text())[key]
     for ext in ("hea", "atr"):
@@ -163,6 +166,7 @@ if __name__ == "__main__":
         ("--later", LATER),
         ("--check", CHECK),
         ("--rhythm", RHYTHM),
+        ("--replication", REPLICATION),
     ):
         group.add_argument(flag, dest="window", action="store_const", const=block)
     args = parser.parse_args()
