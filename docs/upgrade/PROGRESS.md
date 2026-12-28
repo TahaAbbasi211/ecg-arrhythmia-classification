@@ -484,3 +484,16 @@ environment passed 518 with 29 skips. After adding a paired bootstrap
 check, all seven targeted tests passed with Torch, and six passed with
 one skip in the locked environment. Ruff, production asset verification
 and replay of all 2,670 positions and decisions in 852 passed.
+
+## Cross-patient retrieval and domain calibration
+
+The [retrieval study](../research/cross_patient_retrieval.md) adds an
+offline CSV with two review rankings. The revised rule corrected four
+more S in 852, leaving 56 S called V. This was retrospective. It made
+no automatic changes in 18 other SVDB test groups or 80 LTSTDB groups.
+At ten reviews per group the patient-held-out mixture retrieved 21 S
+in SVDB compared with 15 for the incoming score. Production is unchanged.
+
+All 556 tests passed with one Dash warning. The locked environment
+passed 527 tests with 29 skips. Ruff, production asset checks and replay
+of 2,670 positions and 84 adaptive scores in 852 passed.

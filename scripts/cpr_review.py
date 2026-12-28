@@ -14,13 +14,18 @@ from src.cpr_guard import guarded
 ROUTES = ("hold", "repeat", "timing", "separated")
 
 
+def ranks(scores):
+    order = np.argsort(-scores, kind="stable")
+    return np.argsort(order) + 1
+
+
 def audit(inputs, person):
     cfg = read("cpr-frozen")
     groups = cfg["protocol"]["groups"]
     if person in groups["fit"] or person in groups["calibrate"]:
         raise ValueError("This research export requires a patient outside fitting and calibration")
     domain, separator, key = person.partition("-")
-    if not domain or not separator or not key or person != person.strip():
+    if not domain or not separator or not key or person != person.strip().lower():
         raise ValueError("Expected a group identifier such as svdb-852")
     a = residual(*(inputs[k] for k in ("prior", "keep", "idx", "x", "w")))
     prior, idx, x, p = [a[k] for k in ("prior", "idx", "x", "prob")]
@@ -28,11 +33,16 @@ def audit(inputs, person):
     h = evidence(x, p, np.repeat(person, len(idx)), cfg["bank"])
     q = probability(h, "full", cfg["heads"]["full"], domain)
     updated, r = guarded(prior, keep, idx, x, h, q)
-    scores = {i: (p[j], q[j], h[j, 1], h[j, 3], ROUTES[r[j]]) for j, i in enumerate(idx)}
+    retrieval = probability(h, "retrieval", cfg["heads"]["retrieval"], domain)
+    a_rank, r_rank = ranks(q), ranks(retrieval)
+    scores = {
+        i: (p[j], q[j], h[j, 1], h[j, 3], a_rank[j], retrieval[j], r_rank[j], ROUTES[r[j]])
+        for j, i in enumerate(idx)
+    }
     for j, peak in enumerate(inputs["p"]):
         before = LABELS[prior[j]] if keep[j] else "EXCLUDED"
         after = LABELS[updated[j]] if keep[j] else "EXCLUDED"
-        yield peak, before, *scores.get(j, ("", "", "", "", "")), after
+        yield peak, before, *scores.get(j, ("",) * 8), after
 
 
 def main():
@@ -63,6 +73,9 @@ def main():
                 "adaptive_p_s",
                 "retrieval_s_v",
                 "prototype_s_v",
+                "adaptive_rank",
+                "retrieval_p_s",
+                "retrieval_rank",
                 "route",
                 "decision",
             ]

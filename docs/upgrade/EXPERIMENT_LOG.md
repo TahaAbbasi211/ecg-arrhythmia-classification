@@ -441,3 +441,15 @@ The guard made zero changes in these 374 windows. It corrected four S
 in 852 and three in other historical test groups used during revision.
 The paired log loss improved on average in historical test groups
 and worsened in LTSTDB. See the [comparisons and bootstrap intervals](../research/multiscale_transformer.md).
+
+## Cross-patient prototype retrieval
+
+Commit `91ed8e9` fixed a bank of 925 examples and 118 prototypes from
+58 fitting groups and calibrated scores on 31 separate groups. The
+initial rule changed three N in SVDB 852. Commit `c094609` fixed a
+revised guard before replay of 374 windows. It abstained throughout
+that subset. Commit `fa02742` defined a separate transfer analysis
+with 12 nonempty SVDB folds and 19 nonempty LTSTDB folds. SVDB log
+loss worsened under the joint calibration. At one review per group
+the joint score retrieved six LTSTDB S compared with three for the
+incoming Transformer. See the [paired report](../research/cross_patient_retrieval.md).
