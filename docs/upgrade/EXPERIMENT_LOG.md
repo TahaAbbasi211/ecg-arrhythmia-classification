@@ -465,3 +465,14 @@ changes are outside the conformal risk claim. The combined policy
 changed seven S correctly over 1,348 windows at both tolerances.
 A paired bootstrap found broad uncertainty and LTSTDB ECE increased.
 See the [calibration and risk analysis](../research/morphology_risk.md).
+
+## Domain-conditional thresholds and temporal votes
+
+Commit `3369d6d` specified the patient penalty, RR voting and partitions.
+Commit `d247cb9` fixed the fitted heads before evaluation. The original
+rule recovered 31 S in LTSTDB and incorrectly changed three N in SVDB
+852. Commit `3ee0551` added a retrospective consensus rule. Its single
+V loss in fitting record 841 led to a veto when an ordinary match was
+close to V and failed the original cutoff. The final replay had 34
+correct changes and zero incorrect changes in 1,448 windows. See the
+[controls, uncertainty and refit without s3077](../research/patient_metric_voting.md).

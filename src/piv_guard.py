@@ -3,6 +3,7 @@
 import numpy as np
 from scipy.special import expit, logit
 from src.encoder_features import COLUMNS
+from src.encoder_rank import revise
 from src.piv import apply
 
 
@@ -37,3 +38,11 @@ def priority(q, m):
 def guarded(a, q, r, limit, h, v):
     route = consensus(a["x"], a["m"], q, r, h, v)
     return apply(a["prior"], a["keep"], a["idx"], priority(q, a["m"]), route, limit)
+
+
+def protected(a, q, route, original_limit):
+    """Keep ambiguous ordinary matches below the original domain threshold as V."""
+    near_v = a["x"][:, COLUMNS.index("v_ssl_nearest")] <= 0.5
+    veto = (route == 2) & near_v & (q <= original_limit)
+    final = np.where(veto, 0, route)
+    return revise(a["prior"], a["keep"], a["idx"], final > 0), final

@@ -512,3 +512,19 @@ The full suite passed 564 tests with one Dash warning. The locked
 suite passed 535 with 29 skips. Ruff and production asset checks
 passed. CSV replay matched the 2,670 positions and prior decisions
 plus all 80 scores, margins, ranks, flags and final decisions in 852.
+
+## Patient-invariant metric learning and temporal voting
+
+The [temporal voting study](../research/patient_metric_voting.md)
+adds patient-held-out LTSTDB calibration with four folds. The frozen
+rule corrected 31 S there. Thirty came from one patient. After removing
+that patient from every role and refitting, ECE still fell from 0.0957
+to 0.0731 and one correction remained. The revised rule reduced errors
+from 53 to 50 in SVDB 852 retrospectively. The extra 100 intervals had
+no eligible S. Production assets remain unchanged.
+
+The full suite passed 572 tests with one Dash warning. The locked
+suite passed 543 with 29 skips. After adding the sensitivity check,
+all nine targeted tests passed in both environments. Ruff, production
+asset verification and CSV replay of 2,670 positions and 77 candidate
+rows for 852 passed.
