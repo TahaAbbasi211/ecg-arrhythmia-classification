@@ -11,11 +11,12 @@ from scripts.rsn_baseline import settings, classify as previous
 from scripts.rsn_candidates import candidates
 from src.arr import features, FIELDS
 from src.arr_policy import classify
+from src.arr_consistency import stable
 from src.rsn import normalize
 
 
-def review(signal, fs, person, policy="full"):
-    if policy not in ("full", "strict", "s_only"):
+def review(signal, fs, person, policy="stable"):
+    if policy not in ("stable", "full", "strict", "s_only"):
         raise ValueError("Invalid policy")
     db, sep, key = person.partition("-")
     if not db or not sep or not key or person != person.strip().lower():
@@ -33,7 +34,7 @@ def review(signal, fs, person, policy="full"):
     p, pred = previous(signal, fs, person)
     a = dict(p=p, pred=pred, **candidates(signal, fs, person, p))
     peaks, labels, idx, x = features(signal, fs, a)
-    out, s, n = classify(labels, idx, x, cfg)
+    out, s, n = (stable if policy == "stable" else classify)(labels, idx, x, cfg)
     columns = [
         FIELDS.index(name) for name in ("pre", "post", "rr", "local_similarity", "template_support")
     ]
@@ -48,7 +49,7 @@ def main():
     parser.add_argument("--lead", required=True)
     parser.add_argument("--patient", required=True)
     parser.add_argument("--fs", type=float, required=True)
-    parser.add_argument("--policy", choices=["full", "strict", "s_only"], default="full")
+    parser.add_argument("--policy", choices=["stable", "full", "strict", "s_only"], default="stable")
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
     with args.input.open(encoding="utf-8-sig", newline="") as stream:

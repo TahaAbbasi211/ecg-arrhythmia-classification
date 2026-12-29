@@ -694,3 +694,21 @@ The existing suites passed 639 tests with one Dash warning and
 tests passed separately in both environments. Ruff, production
 asset verification and 612 Icentia input hashes passed. CSV replay
 matched all 18 retained decisions on p00178, including 17 S calls.
+
+## Classifying recovered single-lead events
+
+The [recovered beat study](../research/recovered_beat_classification.md)
+calibrated separate S and N scores on surrogate patients. The first
+independent test showed two individual S precision losses. After
+adding RR consistency checks, a further seven patients supplied
+23 correct S and 2,414 correct N additions with no additional scorable
+errors. One S and 218 N calls lacked usable class labels. S recall
+rose from 50.12% to 51.56% and precision from 97.81% to 97.87%.
+Two patients benefited and neither received their first correct S.
+V recall stayed at zero. Production remains unchanged.
+
+The prior suites passed 648 tests with one Dash warning and 619
+tests with 29 skips in the locked environment. The ten new tests
+passed separately in both environments. Ruff and production asset
+checks passed. CSV audits matched all 5,086 decisions on p00422
+for the initial rule and 6,142 on p00983 for the follow-up.

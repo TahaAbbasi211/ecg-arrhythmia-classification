@@ -604,3 +604,16 @@ Four historical INCART controls had 134 F references and no correct
 F calls under either policy. The [paired analysis](../research/robust_single_lead.md)
 keeps the detection, classification and artificial challenge results
 separate.
+
+## Patient templates and calibrated recovery decisions
+
+Commit `712f151` fixed the RR, QRS and confidence model before scoring
+12 new patients. Commit `72b8cef` retained the 85 additional correct
+S and six errors, including two patient-level precision losses.
+Commit `35ad072` fixed the interval consistency rule and second screen.
+The [full results](../research/recovered_beat_classification.md)
+separate retrospective gains from seven further patients. The latter
+gained 23 correct S calls with the stable rule and 27 with the first
+rule. No scorable incorrect additions occurred there. Of the 23 S
+gains, 21 came from p01345. The bootstrap interval included zero.
+INCART impulse controls did not demonstrate useful F sensitivity.

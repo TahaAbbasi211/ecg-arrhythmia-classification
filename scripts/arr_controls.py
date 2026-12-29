@@ -58,6 +58,7 @@ if __name__ == "__main__":
     files = [
         Path("scripts/arr_controls.py"),
         Path("scripts/arr_review.py"),
+        Path("src/arr_consistency.py"),
         REPORT / "rsn-controls.json",
         REPORT / "arr-frozen.json",
     ]
