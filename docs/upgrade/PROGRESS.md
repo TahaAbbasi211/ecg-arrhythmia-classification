@@ -528,3 +528,21 @@ suite passed 543 with 29 skips. After adding the sensitivity check,
 all nine targeted tests passed in both environments. Ruff, production
 asset verification and CSV replay of 2,670 positions and 77 candidate
 rows for 852 passed.
+
+## Patient-balanced residual S recovery
+
+The [DRO study](../research/patient_balanced_dro.md) adds a separate
+research audit with patient-balanced prototypes and leave-one-patient-out
+calibration. Across the two most recent layers, historical coverage
+grew from two to five patients. The share from s3077 fell from 30/31
+to 38/51. Removing s3077 and refitting upstream LTSTDB calibration
+retained two new recoveries in s3073. SVDB 852 moved from 50 errors
+to 49 retrospectively. The 70 reserved hours were from returning
+patients and showed no additional recoveries. Validation on new
+patients remains open. Production assets remain unchanged.
+
+The full suite passed 578 tests with one Dash warning. The locked
+suite passed 549 and skipped 29. All six dedicated tests passed in
+both environments, including the final bootstrap check. Ruff and
+deployment asset verification passed. CSV replay matched all 2,670
+positions and the scores and decisions for all 74 candidates.

@@ -476,3 +476,16 @@ V loss in fitting record 841 led to a veto when an ordinary match was
 close to V and failed the original cutoff. The final replay had 34
 correct changes and zero incorrect changes in 1,448 windows. See the
 [controls, uncertainty and refit without s3077](../research/patient_metric_voting.md).
+
+## Patient-balanced metric learning and leave-one-patient-out calibration
+
+Commit `62b49ba` froze the donor-balanced metric, worst-patient loss,
+two controls and 52 calibration fits. The original rule changed one
+N in the 222-group evaluation and three N in SVDB 852. Commit
+`8386e7d` fixed a retrospective revision before checking 70 additional
+hours. The revision recovered 20 S across four held groups and one
+in 852, with no class regression at either tolerance. It made no
+changes on the reserved hours. Equal patient weighting without DRO
+recovered one more S in the held cohort but had higher mean and worst
+log loss. Both had worse maximum log loss than the prior probabilities.
+See the [paired controls and uncertainty](../research/patient_balanced_dro.md).
