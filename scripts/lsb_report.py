@@ -16,12 +16,13 @@ from scripts.mar_calibration import evaluate as calibration, SEED, DRAWS
 from src.lsb import evaluate, MODES
 from scripts.lsb_stdb import items as controls
 
-SCORES = ("previous", "shift", "updated")
 from scripts.tg_report import write
 from scripts.pv_report import performance
 from scripts.svc_report import after, summarize, TOLERANCES
 from scripts.verify_assets import digest
 from src.research import REPORT, save
+
+SCORES = ("previous", "shift", "updated")
 
 
 @lru_cache(None)

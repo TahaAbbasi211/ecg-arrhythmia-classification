@@ -552,3 +552,15 @@ in sample two and one in sample three. The new fourth sample had
 no active corrections and worse S Brier than the previous mixture.
 The memory override for 852 remains experimental. See the [paired
 cost and calibration report](../research/class_conditional_memory.md).
+
+## Label shift, patient RR updating and robust prototype checks
+
+Commit `857a12c` reserved 33 MGH/MF records. Commit `c2ca782` fixed
+the scoring policy before external evaluation. The [paired analysis](../research/label_shift_bayes.md)
+shows improved probability estimates on SVDB 852 and worse mean
+patient S Brier on the historical held group, the new MGH/MF sample
+and ST Change. The 32 primary fresh records contained six eligible S
+errors. All six failed both risk and prototype checks. Removing the
+checks except positive savings would change six reference N beats
+incorrectly. A separate replay of mgh070 using II and I added one
+unchanged S error. No production promotion.

@@ -1,0 +1,860 @@
+{
+  "source": "ee0f1833e8977b627cf7f31087ce3fd5f05abf448358b2bc60b36b3a1259d343",
+  "channels": [
+    1,
+    0
+  ],
+  "key": "mgh070",
+  "record": {
+    "36": {
+      "before": [
+        [
+          7698,
+          11,
+          88,
+          0,
+          22,
+          69,
+          45
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          9,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          91,
+          0,
+          43,
+          0,
+          1
+        ]
+      ],
+      "candidates": 70,
+      "candidate_s": 1,
+      "static": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "shift": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unguarded": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "full_costs": [
+        0.0,
+        0.0
+      ],
+      "strict": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "54": {
+      "before": [
+        [
+          7698,
+          11,
+          100,
+          0,
+          30,
+          49,
+          45
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          9,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          11,
+          0,
+          31,
+          0,
+          0
+        ]
+      ],
+      "candidates": 70,
+      "static": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "shift": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unguarded": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "full_costs": [
+        0.0,
+        0.0
+      ],
+      "strict": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "stats": {
+    "36": {
+      "windows": 1,
+      "subjects": 1,
+      "with_errors": 1,
+      "candidates": 70,
+      "with_candidates": 1,
+      "before": {
+        "N": {
+          "precision": 0.9998701130016885,
+          "recall": 0.970376906592714,
+          "f1": 0.9849027635619243,
+          "support": 7933,
+          "predicted": 7699
+        },
+        "S": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1,
+          "predicted": 11
+        },
+        "V": {
+          "precision": 0.047619047619047616,
+          "recall": 0.9,
+          "f1": 0.09045226130653267,
+          "support": 10,
+          "predicted": 189
+        },
+        "F": {
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "support": 0,
+          "predicted": 0
+        },
+        "false_v": 180,
+        "unmatched_v": 91,
+        "extra": 136,
+        "missed": 69,
+        "v_true": 9,
+        "s_as_v": 1,
+        "v_as_s": 0
+      },
+      "static": {
+        "N": {
+          "precision": 0.9998701130016885,
+          "recall": 0.970376906592714,
+          "f1": 0.9849027635619243,
+          "support": 7933,
+          "predicted": 7699
+        },
+        "S": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1,
+          "predicted": 11
+        },
+        "V": {
+          "precision": 0.047619047619047616,
+          "recall": 0.9,
+          "f1": 0.09045226130653267,
+          "support": 10,
+          "predicted": 189
+        },
+        "F": {
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "support": 0,
+          "predicted": 0
+        },
+        "false_v": 180,
+        "unmatched_v": 91,
+        "extra": 136,
+        "missed": 69,
+        "s_as_v": 1,
+        "v_as_s": 0,
+        "moves": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "correct": 0,
+        "wrong": 0,
+        "outside": 0,
+        "helped": 0,
+        "largest": 0,
+        "remaining": 0,
+        "regressions": 0,
+        "lost_v": 0,
+        "window_regressions": 0,
+        "observed_saving": 0.0
+      },
+      "shift": {
+        "N": {
+          "precision": 0.9998701130016885,
+          "recall": 0.970376906592714,
+          "f1": 0.9849027635619243,
+          "support": 7933,
+          "predicted": 7699
+        },
+        "S": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1,
+          "predicted": 11
+        },
+        "V": {
+          "precision": 0.047619047619047616,
+          "recall": 0.9,
+          "f1": 0.09045226130653267,
+          "support": 10,
+          "predicted": 189
+        },
+        "F": {
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "support": 0,
+          "predicted": 0
+        },
+        "false_v": 180,
+        "unmatched_v": 91,
+        "extra": 136,
+        "missed": 69,
+        "s_as_v": 1,
+        "v_as_s": 0,
+        "moves": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "correct": 0,
+        "wrong": 0,
+        "outside": 0,
+        "helped": 0,
+        "largest": 0,
+        "remaining": 0,
+        "regressions": 0,
+        "lost_v": 0,
+        "window_regressions": 0,
+        "observed_saving": 0.0
+      },
+      "unguarded": {
+        "N": {
+          "precision": 0.9998701130016885,
+          "recall": 0.970376906592714,
+          "f1": 0.9849027635619243,
+          "support": 7933,
+          "predicted": 7699
+        },
+        "S": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1,
+          "predicted": 11
+        },
+        "V": {
+          "precision": 0.047619047619047616,
+          "recall": 0.9,
+          "f1": 0.09045226130653267,
+          "support": 10,
+          "predicted": 189
+        },
+        "F": {
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "support": 0,
+          "predicted": 0
+        },
+        "false_v": 180,
+        "unmatched_v": 91,
+        "extra": 136,
+        "missed": 69,
+        "s_as_v": 1,
+        "v_as_s": 0,
+        "moves": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "correct": 0,
+        "wrong": 0,
+        "outside": 0,
+        "helped": 0,
+        "largest": 0,
+        "remaining": 0,
+        "regressions": 0,
+        "lost_v": 0,
+        "window_regressions": 0,
+        "observed_saving": 0.0
+      },
+      "full": {
+        "N": {
+          "precision": 0.9998701130016885,
+          "recall": 0.970376906592714,
+          "f1": 0.9849027635619243,
+          "support": 7933,
+          "predicted": 7699
+        },
+        "S": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1,
+          "predicted": 11
+        },
+        "V": {
+          "precision": 0.047619047619047616,
+          "recall": 0.9,
+          "f1": 0.09045226130653267,
+          "support": 10,
+          "predicted": 189
+        },
+        "F": {
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "support": 0,
+          "predicted": 0
+        },
+        "false_v": 180,
+        "unmatched_v": 91,
+        "extra": 136,
+        "missed": 69,
+        "s_as_v": 1,
+        "v_as_s": 0,
+        "moves": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "correct": 0,
+        "wrong": 0,
+        "outside": 0,
+        "helped": 0,
+        "largest": 0,
+        "remaining": 0,
+        "regressions": 0,
+        "lost_v": 0,
+        "window_regressions": 0,
+        "observed_saving": 0.0,
+        "expected_costs": [
+          0.0,
+          0.0
+        ],
+        "expected_saving": 0.0
+      },
+      "strict": {
+        "N": {
+          "precision": 0.9998701130016885,
+          "recall": 0.970376906592714,
+          "f1": 0.9849027635619243,
+          "support": 7933,
+          "predicted": 7699
+        },
+        "S": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1,
+          "predicted": 11
+        },
+        "V": {
+          "precision": 0.047619047619047616,
+          "recall": 0.9,
+          "f1": 0.09045226130653267,
+          "support": 10,
+          "predicted": 189
+        },
+        "F": {
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "support": 0,
+          "predicted": 0
+        },
+        "false_v": 180,
+        "unmatched_v": 91,
+        "extra": 136,
+        "missed": 69,
+        "s_as_v": 1,
+        "v_as_s": 0,
+        "moves": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "correct": 0,
+        "wrong": 0,
+        "outside": 0,
+        "helped": 0,
+        "largest": 0,
+        "remaining": 0,
+        "regressions": 0,
+        "lost_v": 0,
+        "window_regressions": 0,
+        "observed_saving": 0.0
+      },
+      "candidate_s": 1,
+      "with_candidate_s": 1,
+      "beneficiaries": {}
+    },
+    "54": {
+      "windows": 1,
+      "subjects": 1,
+      "with_errors": 1,
+      "candidates": 70,
+      "with_candidates": 1,
+      "before": {
+        "N": {
+          "precision": 0.9998701130016885,
+          "recall": 0.970376906592714,
+          "f1": 0.9849027635619243,
+          "support": 7933,
+          "predicted": 7699
+        },
+        "S": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1,
+          "predicted": 11
+        },
+        "V": {
+          "precision": 0.0743801652892562,
+          "recall": 0.9,
+          "f1": 0.13740458015267176,
+          "support": 10,
+          "predicted": 121
+        },
+        "F": {
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "support": 0,
+          "predicted": 0
+        },
+        "false_v": 112,
+        "unmatched_v": 11,
+        "extra": 43,
+        "missed": 49,
+        "v_true": 9,
+        "s_as_v": 1,
+        "v_as_s": 0
+      },
+      "static": {
+        "N": {
+          "precision": 0.9998701130016885,
+          "recall": 0.970376906592714,
+          "f1": 0.9849027635619243,
+          "support": 7933,
+          "predicted": 7699
+        },
+        "S": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1,
+          "predicted": 11
+        },
+        "V": {
+          "precision": 0.0743801652892562,
+          "recall": 0.9,
+          "f1": 0.13740458015267176,
+          "support": 10,
+          "predicted": 121
+        },
+        "F": {
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "support": 0,
+          "predicted": 0
+        },
+        "false_v": 112,
+        "unmatched_v": 11,
+        "extra": 43,
+        "missed": 49,
+        "s_as_v": 1,
+        "v_as_s": 0,
+        "moves": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "correct": 0,
+        "wrong": 0,
+        "outside": 0,
+        "helped": 0,
+        "largest": 0,
+        "remaining": 0,
+        "regressions": 0,
+        "lost_v": 0,
+        "window_regressions": 0,
+        "observed_saving": 0.0
+      },
+      "shift": {
+        "N": {
+          "precision": 0.9998701130016885,
+          "recall": 0.970376906592714,
+          "f1": 0.9849027635619243,
+          "support": 7933,
+          "predicted": 7699
+        },
+        "S": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1,
+          "predicted": 11
+        },
+        "V": {
+          "precision": 0.0743801652892562,
+          "recall": 0.9,
+          "f1": 0.13740458015267176,
+          "support": 10,
+          "predicted": 121
+        },
+        "F": {
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "support": 0,
+          "predicted": 0
+        },
+        "false_v": 112,
+        "unmatched_v": 11,
+        "extra": 43,
+        "missed": 49,
+        "s_as_v": 1,
+        "v_as_s": 0,
+        "moves": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "correct": 0,
+        "wrong": 0,
+        "outside": 0,
+        "helped": 0,
+        "largest": 0,
+        "remaining": 0,
+        "regressions": 0,
+        "lost_v": 0,
+        "window_regressions": 0,
+        "observed_saving": 0.0
+      },
+      "unguarded": {
+        "N": {
+          "precision": 0.9998701130016885,
+          "recall": 0.970376906592714,
+          "f1": 0.9849027635619243,
+          "support": 7933,
+          "predicted": 7699
+        },
+        "S": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1,
+          "predicted": 11
+        },
+        "V": {
+          "precision": 0.0743801652892562,
+          "recall": 0.9,
+          "f1": 0.13740458015267176,
+          "support": 10,
+          "predicted": 121
+        },
+        "F": {
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "support": 0,
+          "predicted": 0
+        },
+        "false_v": 112,
+        "unmatched_v": 11,
+        "extra": 43,
+        "missed": 49,
+        "s_as_v": 1,
+        "v_as_s": 0,
+        "moves": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "correct": 0,
+        "wrong": 0,
+        "outside": 0,
+        "helped": 0,
+        "largest": 0,
+        "remaining": 0,
+        "regressions": 0,
+        "lost_v": 0,
+        "window_regressions": 0,
+        "observed_saving": 0.0
+      },
+      "full": {
+        "N": {
+          "precision": 0.9998701130016885,
+          "recall": 0.970376906592714,
+          "f1": 0.9849027635619243,
+          "support": 7933,
+          "predicted": 7699
+        },
+        "S": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1,
+          "predicted": 11
+        },
+        "V": {
+          "precision": 0.0743801652892562,
+          "recall": 0.9,
+          "f1": 0.13740458015267176,
+          "support": 10,
+          "predicted": 121
+        },
+        "F": {
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "support": 0,
+          "predicted": 0
+        },
+        "false_v": 112,
+        "unmatched_v": 11,
+        "extra": 43,
+        "missed": 49,
+        "s_as_v": 1,
+        "v_as_s": 0,
+        "moves": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "correct": 0,
+        "wrong": 0,
+        "outside": 0,
+        "helped": 0,
+        "largest": 0,
+        "remaining": 0,
+        "regressions": 0,
+        "lost_v": 0,
+        "window_regressions": 0,
+        "observed_saving": 0.0,
+        "expected_costs": [
+          0.0,
+          0.0
+        ],
+        "expected_saving": 0.0
+      },
+      "strict": {
+        "N": {
+          "precision": 0.9998701130016885,
+          "recall": 0.970376906592714,
+          "f1": 0.9849027635619243,
+          "support": 7933,
+          "predicted": 7699
+        },
+        "S": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1,
+          "predicted": 11
+        },
+        "V": {
+          "precision": 0.0743801652892562,
+          "recall": 0.9,
+          "f1": 0.13740458015267176,
+          "support": 10,
+          "predicted": 121
+        },
+        "F": {
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "support": 0,
+          "predicted": 0
+        },
+        "false_v": 112,
+        "unmatched_v": 11,
+        "extra": 43,
+        "missed": 49,
+        "s_as_v": 1,
+        "v_as_s": 0,
+        "moves": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "correct": 0,
+        "wrong": 0,
+        "outside": 0,
+        "helped": 0,
+        "largest": 0,
+        "remaining": 0,
+        "regressions": 0,
+        "lost_v": 0,
+        "window_regressions": 0,
+        "observed_saving": 0.0
+      }
+    }
+  }
+}
