@@ -546,3 +546,19 @@ suite passed 549 and skipped 29. All six dedicated tests passed in
 both environments, including the final bootstrap check. Ruff and
 deployment asset verification passed. CSV replay matched all 2,670
 positions and the scores and decisions for all 74 candidates.
+
+## Multi-view morphology and uncertainty
+
+The [multi-view study](../research/multi_view_morphology.md) expanded
+coverage from 14 to 46 held groups with eligible S errors. It scored
+70,000 extra candidates. The revised rule corrected nine beats in
+three of 222 held groups. Seven corrections were outside s3077.
+SVDB 852 fell from 49 errors to 46 in a separate retrospective analysis.
+The archive had no measured N, V or F regression at either tolerance.
+No new patients confirmed the revision. The production assets remain
+unchanged. Direct CSV replay matched 2,670 positions and 93 candidate
+rows in 852.
+
+The full suite passed 585 tests with one Dash warning. The locked
+suite passed 556 with 29 skips. All seven targeted tests passed in
+both environments. Ruff and deployment asset verification passed.

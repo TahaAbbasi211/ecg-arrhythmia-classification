@@ -489,3 +489,15 @@ changes on the reserved hours. Equal patient weighting without DRO
 recovered one more S in the held cohort but had higher mean and worst
 log loss. Both had worse maximum log loss than the prior probabilities.
 See the [paired controls and uncertainty](../research/patient_balanced_dro.md).
+
+## Multi-view ensemble and adaptive candidate generation
+
+Commit `c431cb7` fixed five waveform branches, separate calibration
+for inherited and added candidates, and disagreement penalties. The
+locked rule recovered four S in two held groups and none in SVDB 852.
+Its SVDB Brier worsened from 0.09377 to 0.11530. The post-hoc mean
+reduced this to 0.06138 on the same 1,259 candidates, but calibration
+in 852 worsened. Retrospective QRS and joint votes yielded nine held
+corrections plus three in 852. Tightening all extra gates by 0.05 lost
+all three in 852. Loosening them introduced six errors in the archive.
+See the [study and sensitivity checks](../research/multi_view_morphology.md).
