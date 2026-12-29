@@ -206,3 +206,59 @@ def test_prior_challenge_does_not_reduce_concentration_by_dropping_beats():
         assert sum(v > 0 for v in current.values()) > sum(v > 0 for v in previous.values())
         assert max(current.values()) / sum(current.values()) < 55 / 58
         assert rows["p02008"][t]["adaptive"]["cm"][2][1] == rows["p02008"][t]["refined"]["cm"][2][1]
+
+
+def test_timing_veto_keeps_refined_s_and_all_v(monkeypatch):
+    from src import pim_timing
+
+    q = np.arange(200, 1200, 200)
+    x = np.zeros((5, len(FIELDS)))
+    x[:, FIELDS.index("pre")] = [0.78, 0.75, 0.749, 0.76, 0.77]
+    a = dict(q=q, x=x, p=q[1:2], base=np.array([4]), existing=np.arange(5) == 1)
+    grids = dict(refined=(q[:2], np.array([1, 4])), adaptive=(q, np.array([1, 1, 1, 2, 1])))
+    monkeypatch.setattr(pim_timing, "evaluate", lambda a, cfg: (grids, {}))
+    result, _ = pim_timing.guarded(a, {})
+    p, pred = result["adaptive"]
+    np.testing.assert_equal(p, q[:4])
+    np.testing.assert_equal(pred, [1, 4, 1, 2])
+
+
+def test_confirmation_selection():
+    from scripts.pim_confirm import cohort, rank as confirm_rank
+
+    rows = cohort()
+    assert confirm_rank(rows["counts"]) == list(rows["records"])
+    assert not (set(prior()) | set(manifest()["counts"])) & set(rows["counts"])
+    hashes = [
+        v["dat"] for v in [*prior().values(), *manifest()["records"].values(), *rows["records"].values()]
+    ]
+    assert len(hashes) == len(set(hashes))
+    assert set(rows["yield"]) == set(rows["records"])
+    for r in rows["yield"].values():
+        assert r["sparse"] == (r["raw"] * 60 * r["fs"] < 10 * r["samples"])
+
+
+def test_guarded_results_and_no_v_changes():
+    from scripts.pim_confirm import cohort
+    from scripts.pim_followup import sources as follow_sources
+
+    data = read("pim-followup")
+    assert data["sources"] == follow_sources()
+    assert table(data["records"]) == (REPORT / "pim-followup.csv").read_text()
+    assert set(data["records"]["confirmation"]) == {
+        k for k, r in cohort()["yield"].items() if r["sparse"]
+    }
+    original = read("pim-results")["records"]
+    for name, rows in data["records"].items():
+        assert json.loads(json.dumps(report(rows), default=lambda v: v.tolist())) == data["groups"][name]
+        for k, r in rows.items():
+            for t in ("36", "54"):
+                if name in original:
+                    assert r[t]["initial"] == original[name][k][t]["adaptive"]
+                old, first, last = [
+                    np.array(r[t][key]["cm"]) for key in ("refined", "initial", "adaptive")
+                ]
+                np.testing.assert_equal(old[:, [0, 3, 6]], last[:, [0, 3, 6]])
+                np.testing.assert_equal(old[:4].sum(1), last[:4].sum(1))
+                np.testing.assert_equal(first[:, 2], last[:, 2])
+                assert (old[:, 1] <= last[:, 1]).all() and (last[:, 1] <= first[:, 1]).all()

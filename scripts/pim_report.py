@@ -13,8 +13,6 @@ from scripts.vft_metrics import summary
 from src.pim_policy import evaluate
 from src.research import REPORT, save
 
-POLICIES = ("before", "refined", "without_bank", "uncapped", "adaptive")
-
 
 def sources():
     files = [
@@ -28,11 +26,11 @@ def sources():
     return {p.as_posix(): digest(p) for p in files}
 
 
-def evaluate_group(fresh):
+def evaluate_group(fresh, *, policy=evaluate, screen=manifest):
     cfg = settings()
     old = read("mvr-followup")["records"]
     if fresh:
-        data = manifest()
+        data = screen()
         keys = data["records"]
         if set(data["yield"]) != set(keys) or set(prior()) & set(keys):
             raise ValueError("Incomplete or overlapping screen")
@@ -46,14 +44,14 @@ def evaluate_group(fresh):
     result = {}
     for role, patients in roles.items():
         for k in patients:
-            row = score(k, role, keys[k], cfg, earlier, policy=evaluate)
+            row = score(k, role, keys[k], cfg, earlier, policy=policy)
             for t in ("36", "54"):
                 if not fresh:
                     for m in ("before", "refined"):
                         for field, value in row[t][m].items():
                             np.testing.assert_array_equal(value, old[role][k][t][m][field])
                 base = row[t]["refined"]["cm"]
-                for name in POLICIES[2:]:
+                for name in row[t].keys() - {"before", "refined"}:
                     after = row[t][name]["cm"]
                     if (after[:, 1:3] < base[:, 1:3]).any():
                         raise ValueError("Lost a previous S or V prediction")
@@ -63,7 +61,8 @@ def evaluate_group(fresh):
 
 
 def compare(rows, t):
-    matrices = {key: np.array([r[t][key]["cm"] for r in rows.values()]) for key in POLICIES}
+    methods = next(iter(rows.values()))[t]
+    matrices = {key: np.array([r[t][key]["cm"] for r in rows.values()]) for key in methods}
     before = matrices["before"]
     base = matrices["refined"]
     out = {}

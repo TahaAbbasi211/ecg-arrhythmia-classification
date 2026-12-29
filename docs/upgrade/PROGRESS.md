@@ -727,3 +727,20 @@ one patient. F sensitivity remains unverified. Production is unchanged.
 The prior suites passed 658 tests with one Dash warning and 629
 with 29 skips in the locked environment. All 12 new tests passed
 separately in both environments. Ruff and asset checks passed.
+
+## Patient alignment and adaptive prototype retrieval
+
+The [recovery study](../research/patient_invariant_recovery.md)
+added conditional alignment, patient-class Group DRO and prototype
+matching across five distinct training donors per class. Across
+51 new patients from two enriched failure screens the unchanged
+V rule added 16 correct V, four unscored calls and no scored errors.
+V coverage rose from 12 to 16 of 39 patients with V. In the 11-patient
+confirmation the final S rule added two correct S and no errors.
+S coverage remained 10/11. N and F metrics were unchanged. The four
+INCART controls had zero correct F under both rules. Production is unchanged.
+
+The prior suites passed 670 tests with one Dash warning and 641
+with 29 skips in the locked environment. The 17 new tests passed
+separately in both environments. Ruff and asset verification passed.
+Both CSV audit modes reproduced the cached timelines on p02260.

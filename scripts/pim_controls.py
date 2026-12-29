@@ -61,6 +61,7 @@ if __name__ == "__main__":
         REPORT / "mvr-controls.json",
         REPORT / "pim-bank.json",
         Path("src/pim_policy.py"),
+        Path("src/pim_timing.py"),
     ]
     save(
         REPORT / "pim-controls.json",

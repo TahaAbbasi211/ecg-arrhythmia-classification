@@ -632,3 +632,20 @@ one correct S in a previously uncovered patient. The V calibration
 error rose after calibration in this sample. Both 95% recall gain
 intervals included zero. Next evaluations should measure gains
 after excluding the largest contributor on larger independent cohorts.
+
+## Patient-invariant morphology and Group DRO
+
+Commit `c3244cb` fixed the first adaptive rule. Commit `5433d85`
+archived the first 40 independent detector failures. V gains reached
+three previously uncovered patients, but the S rule called two N
+beats S and lowered precision for two patients. Commit `a247081`
+fixed a stricter S timing check and a fresh 96-record screen.
+The [paired results](../research/patient_invariant_recovery.md)
+show two additional correct S and one V on 11 qualifying patients.
+Both recall gain intervals include zero. Patient p03718 accounted
+for 83/86 V recoveries. In historical replay p02173's share fell
+from 55/58 to 55/65 without losing any V. Matched training runs
+showed lower patient centroid dispersion and a lower mean AUC on
+the calibration patients. Future work should target missed reference
+beats in patients without any correct S or V, including the 1,450
+unrecovered V in p02833.

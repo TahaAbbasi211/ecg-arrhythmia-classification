@@ -11,10 +11,11 @@ from scripts.pv_review import LABELS
 from scripts.rsn_baseline import settings as baseline
 from src.mvr import prepare
 from src.pim_policy import evaluate
+from src.pim_timing import guarded
 from src.rsn import normalize
 
 
-def review(signal, fs, person):
+def review(signal, fs, person, *, initial=False):
     db, sep, key = person.partition("-")
     if not sep or not db or not key or person != person.strip().lower():
         raise ValueError("Invalid patient ID")
@@ -29,7 +30,7 @@ def review(signal, fs, person):
         raise ValueError("Development participant")
     normalize(signal, fs)
     a = prepare(signal, fs, raw_grid(signal, fs, person), read("arr-frozen"))
-    grids, prob = evaluate(a, cfg)
+    grids, prob = (evaluate if initial else guarded)(a, cfg)
     old = dict(zip(*grids["refined"], strict=True))
     after = dict(zip(*grids["adaptive"], strict=True))
     evidence = {q: (prob["S"][i], prob["V"][i]) for i, q in enumerate(a["q"])}
@@ -49,13 +50,14 @@ if __name__ == "__main__":
     parser.add_argument("--patient", required=True)
     parser.add_argument("--fs", type=float, required=True)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--initial", action="store_true", help="Replay the first prototype policy")
     args = parser.parse_args()
     with args.input.open(encoding="utf-8-sig", newline="") as stream:
         reader = csv.DictReader(stream)
         if (reader.fieldnames or []).count(args.lead) != 1:
             parser.error("Expected one unambiguous lead name")
         signal = np.array([float(row[args.lead]) for row in reader])
-    rows = list(review(signal, args.fs, args.patient))
+    rows = list(review(signal, args.fs, args.patient, initial=args.initial))
     with args.output.open("x", encoding="utf-8", newline="") as stream:
         writer = csv.writer(stream)
         writer.writerow(["peak_360hz", "refined", "s_score", "v_score", "adaptive"])
