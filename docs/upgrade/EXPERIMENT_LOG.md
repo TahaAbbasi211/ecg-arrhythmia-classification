@@ -564,3 +564,16 @@ errors. All six failed both risk and prototype checks. Removing the
 checks except positive savings would change six reference N beats
 incorrectly. A separate replay of mgh070 using II and I added one
 unchanged S error. No production promotion.
+
+## Reliability-weighted S/V fusion and optional agreement route
+
+Commit `ca84c5e` reserved twelve SDDB windows and four single-lead
+MGH/MF records. Commit `7939925` froze donor banks, Brier weights
+and risk penalties before external scoring. All three known 852
+conflicts passed via the anchor route. No development patient supplied
+an example of that route. Removing independent donor checks cost a V
+beat on the historical grid. Commit `1e1408e` archived the primary
+outcomes and froze the exploratory agreement rule. Its two mgh237
+recoveries are retrospective. The ten remaining ST Change controls
+provided one S-to-V error and no changes. The [full report](../research/reliability_fusion.md)
+separates previously examined records from new intervals and controls.

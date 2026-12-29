@@ -643,3 +643,20 @@ Full runs passed 622 tests with one Dash warning and 593 tests with
 passed in both environments. Ruff, production asset verification,
 153 external input checksums and direct replay of 2,670 positions
 and 80 prior S scores in 852 passed.
+
+## Reliability-weighted fusion with independent prototypes
+
+The [research study](../research/reliability_fusion.md) automatically
+recovered the three known SVDB 852 conflicts, leaving 33 S called V.
+Historical held errors fell from 430 to 428 on two additional patients.
+The second MGH/MF sample gained three S beats on two patients. The
+new SDDB intervals and four single-channel MGH/MF records had zero
+primary changes. A separate post hoc route recovered two S beats in
+mgh237 and made no changes on ten single-channel ST Change controls.
+Production remains unchanged.
+
+Full test runs passed 629 tests with one Dash warning and 600 tests
+with 29 skips in the locked environment. The final eight focused tests
+passed in both environments. Ruff, production asset verification and
+78 input hashes passed. CSV replay matched the three selected positions
+among 2,670 detections in 852 and two among 6,507 detections in mgh237.
