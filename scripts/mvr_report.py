@@ -38,13 +38,13 @@ def expected(row):
     return before
 
 
-def score(k, role, hashes, cfg, earlier):
+def score(k, role, hashes, cfg, earlier, policy=evaluate):
     download((k, hashes))
     with np.load(cache(k)) as f:
         if f["role"].item() != role or set(f.files) != {"p", "base", "x", "q", "existing", "role"}:
             raise ValueError("Unexpected patient role or data")
         a = dict(f)
-    grids, prob = evaluate(a, cfg)
+    grids, prob = policy(a, cfg)
     times, y = reference(k)
     output = dict(candidates=len(a["q"]), existing=a["existing"].sum(), calibration={})
     # Candidate calibration is estimated on the whole pre-decision proposal set.
@@ -85,7 +85,7 @@ def compare(rows, t):
         candidates=sum(r["candidates"] for r in rows.values()),
         existing=sum(r["existing"] for r in rows.values()),
     )
-    for name in ("before", "score_only", "morphology", "balanced"):
+    for name in data[0]:
         after = np.array([r[name]["cm"] for r in data])
         result = summary(after.sum(0))
         result.update(

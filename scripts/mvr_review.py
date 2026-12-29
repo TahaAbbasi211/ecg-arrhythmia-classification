@@ -11,17 +11,18 @@ from scripts.pv_review import LABELS
 from scripts.rsn_baseline import settings
 from src.mvr import prepare, FIELDS
 from src.mvr_policy import evaluate
+from src.mvr_consistency import evaluate as refined
 from src.rsn import normalize
 
 
-def review(signal, fs, person, policy="balanced"):
+def review(signal, fs, person, policy="refined"):
     db, sep, key = person.partition("-")
     if (
         not db
         or not sep
         or not key
         or person != person.strip().lower()
-        or policy not in ("balanced", "morphology")
+        or policy not in ("balanced", "morphology", "refined")
     ):
         raise ValueError("Invalid patient ID or policy")
     roles = settings()["protocol"]
@@ -35,7 +36,7 @@ def review(signal, fs, person, policy="balanced"):
         raise ValueError("Invalid development split or participant")
     normalize(signal, fs)
     a = prepare(signal, fs, raw_grid(signal, fs, person), read("arr-frozen"))
-    grids, prob = evaluate(a, cfg)
+    grids, prob = (refined if policy == "refined" else evaluate)(a, cfg)
     old = dict(zip(a["p"], a["base"], strict=True))
     after = dict(zip(*grids[policy], strict=True))
     cols = [
@@ -65,7 +66,7 @@ if __name__ == "__main__":
     parser.add_argument("--lead", required=True)
     parser.add_argument("--patient", required=True)
     parser.add_argument("--fs", type=float, required=True)
-    parser.add_argument("--policy", choices=["balanced", "morphology"], default="balanced")
+    parser.add_argument("--policy", choices=["balanced", "morphology", "refined"], default="refined")
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
     with args.input.open(encoding="utf-8-sig", newline="") as stream:

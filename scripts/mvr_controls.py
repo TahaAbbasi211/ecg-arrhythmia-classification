@@ -60,6 +60,7 @@ if __name__ == "__main__":
         Path("scripts/mvr_controls.py"),
         Path("scripts/mvr_review.py"),
         Path("src/mvr_policy.py"),
+        Path("src/mvr_consistency.py"),
         REPORT / "arr-controls.json",
         REPORT / "mvr-frozen.json",
     ]

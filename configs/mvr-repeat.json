@@ -1842,5 +1842,487 @@
       "hea": "420e974010044878aacea79498766e3e8b5a28b5fc5e8e692dc79e6b9cfc0bad",
       "atr": "87d38267a161e49f9c077248cd30751daa8a167dd3d9964af5400df9abf8b804"
     }
+  },
+  "yield": {
+    "p02313": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 5844,
+      "sparse": false
+    },
+    "p02081": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 5281,
+      "sparse": false
+    },
+    "p02137": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 4912,
+      "sparse": false
+    },
+    "p02044": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 3872,
+      "sparse": false
+    },
+    "p02273": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 5356,
+      "sparse": false
+    },
+    "p02240": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 4288,
+      "sparse": false
+    },
+    "p02244": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 4658,
+      "sparse": false
+    },
+    "p02299": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 6248,
+      "sparse": false
+    },
+    "p02032": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 5588,
+      "sparse": false
+    },
+    "p02287": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 4439,
+      "sparse": false
+    },
+    "p02269": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 6058,
+      "sparse": false
+    },
+    "p02077": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 3985,
+      "sparse": false
+    },
+    "p02283": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 3908,
+      "sparse": false
+    },
+    "p02100": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 6615,
+      "sparse": false
+    },
+    "p02260": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 8,
+      "sparse": true
+    },
+    "p02360": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 5390,
+      "sparse": false
+    },
+    "p02268": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 4671,
+      "sparse": false
+    },
+    "p02275": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 3308,
+      "sparse": false
+    },
+    "p02340": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 4884,
+      "sparse": false
+    },
+    "p02084": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 5676,
+      "sparse": false
+    },
+    "p02103": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 6562,
+      "sparse": false
+    },
+    "p02055": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 4930,
+      "sparse": false
+    },
+    "p02198": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 4368,
+      "sparse": false
+    },
+    "p02359": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 4417,
+      "sparse": false
+    },
+    "p02070": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 4522,
+      "sparse": false
+    },
+    "p02217": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 5278,
+      "sparse": false
+    },
+    "p02261": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 46,
+      "sparse": true
+    },
+    "p02160": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 5127,
+      "sparse": false
+    },
+    "p02245": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 7150,
+      "sparse": false
+    },
+    "p02316": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 5135,
+      "sparse": false
+    },
+    "p02031": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 5687,
+      "sparse": false
+    },
+    "p02167": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 4427,
+      "sparse": false
+    },
+    "p02210": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 3740,
+      "sparse": false
+    },
+    "p02027": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 8269,
+      "sparse": false
+    },
+    "p02052": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 8231,
+      "sparse": false
+    },
+    "p02071": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 25,
+      "sparse": true
+    },
+    "p02082": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 4735,
+      "sparse": false
+    },
+    "p02155": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 3879,
+      "sparse": false
+    },
+    "p02158": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 6313,
+      "sparse": false
+    },
+    "p02229": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 5264,
+      "sparse": false
+    },
+    "p02232": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 4869,
+      "sparse": false
+    },
+    "p02250": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 4128,
+      "sparse": false
+    },
+    "p02271": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 6057,
+      "sparse": false
+    },
+    "p02093": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 4528,
+      "sparse": false
+    },
+    "p02119": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 6476,
+      "sparse": false
+    },
+    "p02146": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 5045,
+      "sparse": false
+    },
+    "p02180": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 3379,
+      "sparse": false
+    },
+    "p02192": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 5347,
+      "sparse": false
+    },
+    "p02314": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 5555,
+      "sparse": false
+    },
+    "p02320": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 6530,
+      "sparse": false
+    },
+    "p02322": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 4089,
+      "sparse": false
+    },
+    "p02363": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 4009,
+      "sparse": false
+    },
+    "p02370": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 4740,
+      "sparse": false
+    },
+    "p02069": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 3907,
+      "sparse": false
+    },
+    "p02086": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 5603,
+      "sparse": false
+    },
+    "p02091": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 5545,
+      "sparse": false
+    },
+    "p02148": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 9934,
+      "sparse": false
+    },
+    "p02149": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 5070,
+      "sparse": false
+    },
+    "p02162": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 4500,
+      "sparse": false
+    },
+    "p02193": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 5238,
+      "sparse": false
+    },
+    "p02281": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 5349,
+      "sparse": false
+    },
+    "p02286": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 3735,
+      "sparse": false
+    },
+    "p02295": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 6028,
+      "sparse": false
+    },
+    "p02354": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 4033,
+      "sparse": false
+    },
+    "p02373": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 4415,
+      "sparse": false
+    },
+    "p02020": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 6236,
+      "sparse": false
+    },
+    "p02025": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 4400,
+      "sparse": false
+    },
+    "p02026": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 2,
+      "sparse": true
+    },
+    "p02028": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 4936,
+      "sparse": false
+    },
+    "p02029": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 6635,
+      "sparse": false
+    },
+    "p02043": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 5666,
+      "sparse": false
+    },
+    "p02048": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 6053,
+      "sparse": false
+    },
+    "p02056": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 10260,
+      "sparse": false
+    },
+    "p02066": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 4068,
+      "sparse": false
+    },
+    "p02072": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 5005,
+      "sparse": false
+    },
+    "p02106": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 4096,
+      "sparse": false
+    },
+    "p02133": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 5837,
+      "sparse": false
+    },
+    "p02173": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 40,
+      "sparse": true
+    },
+    "p02176": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 5845,
+      "sparse": false
+    },
+    "p02178": {
+      "samples": 1048577,
+      "fs": 250,
+      "raw": 7862,
+      "sparse": false
+    }
   }
 }

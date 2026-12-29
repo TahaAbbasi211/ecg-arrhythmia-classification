@@ -617,3 +617,18 @@ gained 23 correct S calls with the stable rule and 27 with the first
 rule. No scorable incorrect additions occurred there. Of the 23 S
 gains, 21 came from p01345. The bootstrap interval included zero.
 INCART impulse controls did not demonstrate useful F sensitivity.
+
+## Patient-balanced S and V recovery
+
+Commit `0832e53` fixed the first rule before two screens. The first
+eight patients gained 36 correct V and three correct S. The next
+seven gained 14 correct V, but a V in p02008 was called S. Commit
+`fe98507` records the S precision loss. Commit `d13c610` fixed
+a timing and morphology veto plus a route for less common V shapes.
+The [third screen](../research/ventricular_recovery.md) yielded
+five new patients. The refinement added three correct V in a second
+patient compared with the first capped rule. Both policies gained
+one correct S in a previously uncovered patient. The V calibration
+error rose after calibration in this sample. Both 95% recall gain
+intervals included zero. Next evaluations should measure gains
+after excluding the largest contributor on larger independent cohorts.

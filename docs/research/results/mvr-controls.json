@@ -922,9 +922,10 @@
     }
   },
   "sources": {
-    "scripts/mvr_controls.py": "43d6c1ddfdd84e2255951d966ecd8513372a93ff209d6dd2cebbd4f467f4359b",
-    "scripts/mvr_review.py": "c61c09ecf98b85df415a0e8777063d6e2192140b73af2fefce4f5c35625dc5db",
+    "scripts/mvr_controls.py": "0c13882734f00d44c77d9941ea656058f151a67c3bb73dcc0e3dd6c1e0907249",
+    "scripts/mvr_review.py": "f456cd629f149bcacd212b1c526ed4d8e2f8474671140a929e21364a3dd3c814",
     "src/mvr_policy.py": "593bd4770e98b3700bd07a8ef9a9407b3c96ade96e15c174de1db77ee7410272",
+    "src/mvr_consistency.py": "f58ba93ccc451e8496e487a5abb4dae08126fe9de4949454e8f392aa7652154b",
     "docs/research/results/arr-controls.json": "08104f15b968ee1e95036a869d920502938f04b50c64180b03ed25847596a592",
     "docs/research/results/mvr-frozen.json": "7863ff6b9666a2d3269a97ccea953feb1c0e38003849be9f936f6de256a796bd"
   }

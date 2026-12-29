@@ -12,6 +12,7 @@ from scripts.mvr_review import review
 from scripts.mvr_train import balance
 from scripts.verify_assets import digest
 from src.mvr import bank, FIELDS, prepare
+from src.mvr_consistency import refine
 from src.mvr_policy import gates, merge, evaluate
 from src.mvr_scores import margin, scores
 from src.research import REPORT
@@ -152,3 +153,64 @@ def test_incart_impulse_controls():
             a, b = [np.array(row[t][k]) for k in ("before", "after")]
             np.testing.assert_array_equal(a[:, [0, 3]], b[:, [0, 3]])
             np.testing.assert_array_equal(a[:4].sum(1), b[:4].sum(1))
+
+
+def test_compensatory_timing_and_alternate_shape_veto():
+    x = np.zeros((3, len(FIELDS)))
+    for k, value in dict(
+        anchors=80, call_s=1, local_shape=0.98, normal_shape=0.98, pre=0.72, post=1.30, sum=2.02
+    ).items():
+        x[:, FIELDS.index(k)] = value
+    x[2, FIELDS.index("ventricular_shape")] = 0.96
+    prob = dict(S=np.array([0.89, 0.92, 0.92]), V=np.full(3, 0.01))
+    assert gates(x, prob)["balanced"][0].all()
+    assert refine(x, prob)[0].tolist() == [False, True, False]
+
+
+def test_rare_shape_requires_support():
+    x = np.zeros((2, len(FIELDS)))
+    for k, value in dict(
+        anchors=50,
+        call_v=1,
+        relative_width=2.0,
+        relative_slope=0.45,
+        amplitude_ratio=0.4,
+        pre=0.60,
+        post=1.4,
+        sum=2.0,
+        normal_shape=0.4,
+    ).items():
+        x[:, FIELDS.index(k)] = value
+    x[:, FIELDS.index("ventricular_support")] = [1, 2]
+    prob = dict(S=np.zeros(2), V=np.full(2, 0.8))
+    assert not gates(x, prob)["balanced"][1].any()
+    assert refine(x, prob)[1].tolist() == [False, True]
+
+
+def test_followup_replay_and_separation():
+    from scripts.mvr_followup import sources as follow_sources, groups as follow_groups
+    from scripts.mvr_repeat import cohort, rank
+
+    data = cohort()
+    assert rank(data["counts"]) == list(data["records"])
+    earlier = {**historical(), **selection()["records"], **selection(True)["records"]}
+    assert not (set(earlier) | set(selection()["counts"])) & set(data["counts"])
+    signals = [h["dat"] for h in [*earlier.values(), *data["records"].values()]]
+    assert len(signals) == len(set(signals))
+    assert set(data["yield"]) == set(data["records"])
+    archive = read("mvr-followup")
+    assert archive["sources"] == follow_sources()
+    rows = archive["records"]
+    assert {k: list(v) for k, v in rows.items()} == follow_groups()
+    assert json.loads(json.dumps(report(rows), default=lambda v: v.tolist())) == archive["groups"]
+    original = read("mvr-records")
+    for role, patients in rows.items():
+        for key, row in patients.items():
+            for t in ("36", "54"):
+                r = row[t]
+                if role in original:
+                    assert r["balanced"] == original[role][key][t]["balanced"]
+                a, b = [np.array(r[name]["cm"]) for name in ("before", "refined")]
+                np.testing.assert_array_equal(a[:, [0, 3]], b[:, [0, 3]])
+                np.testing.assert_array_equal(a[:4].sum(1), b[:4].sum(1))
+                assert (b[:, 1:3] >= a[:, 1:3]).all()

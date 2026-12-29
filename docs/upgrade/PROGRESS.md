@@ -712,3 +712,18 @@ tests with 29 skips in the locked environment. The ten new tests
 passed separately in both environments. Ruff and production asset
 checks passed. CSV audits matched all 5,086 decisions on p00422
 for the initial rule and 6,142 on p00983 for the follow-up.
+
+## Single-lead ventricular recovery
+
+The [ventricular recovery study](../research/ventricular_recovery.md)
+combines morphology checks, patient-balanced training and separate
+S and V calibration. On five previously unused patients with severe
+detection failures, V recall rose from zero to 26.98% at 96.67%
+precision. S coverage rose from two patients to three with 23/23
+correct. N metrics were unchanged. One previously missed N was
+called V. One V call was unscored. Of 58 recovered V, 55 came from
+one patient. F sensitivity remains unverified. Production is unchanged.
+
+The prior suites passed 658 tests with one Dash warning and 629
+with 29 skips in the locked environment. All 12 new tests passed
+separately in both environments. Ruff and asset checks passed.
