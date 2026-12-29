@@ -577,3 +577,19 @@ The full suite passed 592 tests with one Dash warning. The locked
 suite passed 563 with 29 skips. All seven dedicated tests passed in
 both environments. Ruff, deployment asset verification and CSV replay
 of 2,670 positions and 90 remaining candidates in 852 passed.
+
+## Hierarchical calibration and abstention
+
+The [external validation study](../research/hierarchical_abstention.md)
+recovered ten S across three previously held patients in historical
+replay. Eight were in s3077. Automatic correction abstained in 852,
+leaving 40 errors. All five review proposals matched S in the
+reference. No human review was performed. The new external sample
+had 695 S called V in 25 of 37 distinct waveforms. None passed all
+gates. N, V and F showed no measured regression. Production remains
+unchanged. Independent replication of active corrections is still open.
+
+The full suite passed 599 tests with one Dash warning. The locked
+suite passed 570 with 29 skips. All seven dedicated tests passed in
+both environments. The repeated fit, 852 CSV replay, Ruff and asset
+verification passed.

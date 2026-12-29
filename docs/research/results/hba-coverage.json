@@ -1,0 +1,424 @@
+{
+  "columns": [
+    "N",
+    "S",
+    "V",
+    "F",
+    "Q",
+    "unmatched"
+  ],
+  "sources": {
+    "docs/research/results/hba-summary.json": "52df7158a5539f12ccff4f9a70655b118b47e7de4b82499ba08dc0b6342b9ecd",
+    "scripts/hba_coverage.py": "f014987e174484e472ee34b28cfb554d64249f1aa46f186a711147781d8b6eaf"
+  },
+  "groups": {
+    "target": {
+      "candidates": {
+        "labels": [
+          36,
+          40,
+          8,
+          0,
+          0,
+          0
+        ],
+        "with_s": 1
+      },
+      "point": {
+        "labels": [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "with_s": 0
+      },
+      "lower": {
+        "labels": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "with_s": 0
+      },
+      "locked": {
+        "labels": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "with_s": 0
+      },
+      "extra": {
+        "labels": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "with_s": 0
+      },
+      "review": {
+        "labels": [
+          0,
+          5,
+          0,
+          0,
+          0,
+          0
+        ],
+        "with_s": 1
+      }
+    },
+    "held": {
+      "candidates": {
+        "labels": [
+          8811,
+          448,
+          68602,
+          122,
+          104,
+          790
+        ],
+        "with_s": 46
+      },
+      "point": {
+        "labels": [
+          40,
+          151,
+          98,
+          0,
+          0,
+          0
+        ],
+        "with_s": 10
+      },
+      "lower": {
+        "labels": [
+          4,
+          99,
+          2,
+          0,
+          0,
+          0
+        ],
+        "with_s": 3
+      },
+      "locked": {
+        "labels": [
+          0,
+          6,
+          0,
+          0,
+          0,
+          0
+        ],
+        "with_s": 1
+      },
+      "extra": {
+        "labels": [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0
+        ],
+        "with_s": 3
+      },
+      "review": {
+        "labels": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "with_s": 0
+      }
+    },
+    "external": {
+      "candidates": {
+        "labels": [
+          1282,
+          644,
+          6937,
+          58,
+          166,
+          625
+        ],
+        "with_s": 25
+      },
+      "point": {
+        "labels": [
+          14,
+          96,
+          5,
+          1,
+          5,
+          8
+        ],
+        "with_s": 10
+      },
+      "lower": {
+        "labels": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "with_s": 1
+      },
+      "locked": {
+        "labels": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "with_s": 0
+      },
+      "extra": {
+        "labels": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "with_s": 0
+      },
+      "review": {
+        "labels": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "with_s": 0
+      }
+    },
+    "alternate": {
+      "candidates": {
+        "labels": [
+          1278,
+          641,
+          6939,
+          58,
+          169,
+          627
+        ],
+        "with_s": 25
+      },
+      "point": {
+        "labels": [
+          14,
+          96,
+          5,
+          1,
+          5,
+          8
+        ],
+        "with_s": 10
+      },
+      "lower": {
+        "labels": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "with_s": 1
+      },
+      "locked": {
+        "labels": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "with_s": 0
+      },
+      "extra": {
+        "labels": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "with_s": 0
+      },
+      "review": {
+        "labels": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "with_s": 0
+      }
+    },
+    "external_S": {
+      "candidates": {
+        "labels": [
+          999,
+          625,
+          2812,
+          34,
+          52,
+          280
+        ],
+        "with_s": 21
+      },
+      "point": {
+        "labels": [
+          13,
+          96,
+          0,
+          1,
+          5,
+          8
+        ],
+        "with_s": 10
+      },
+      "lower": {
+        "labels": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "with_s": 1
+      },
+      "locked": {
+        "labels": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "with_s": 0
+      },
+      "extra": {
+        "labels": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "with_s": 0
+      },
+      "review": {
+        "labels": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "with_s": 0
+      }
+    },
+    "external_V": {
+      "candidates": {
+        "labels": [
+          283,
+          19,
+          4125,
+          24,
+          114,
+          345
+        ],
+        "with_s": 4
+      },
+      "point": {
+        "labels": [
+          1,
+          0,
+          5,
+          0,
+          0,
+          0
+        ],
+        "with_s": 0
+      },
+      "lower": {
+        "labels": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "with_s": 0
+      },
+      "locked": {
+        "labels": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "with_s": 0
+      },
+      "extra": {
+        "labels": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "with_s": 0
+      },
+      "review": {
+        "labels": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "with_s": 0
+      }
+    }
+  }
+}

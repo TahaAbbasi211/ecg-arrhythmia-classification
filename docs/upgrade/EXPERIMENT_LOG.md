@@ -513,3 +513,17 @@ recovered ten held S across four patients and six S in 852. The
 revised score lowered mean Brier in the held cohort, while average
 individual ECE rose. See the [calibration controls, coverage and
 sensitivity analysis](../research/temporal_contrastive_risk.md).
+
+## Hierarchical calibration and external abstention
+
+Commit `2e11539` selected MGH/MF records by reference counts. Commits
+`a266c4e` and `56203a7` fixed a hierarchical logistic fit and decision
+rules before external scoring. The fit used 6,999 candidates from 40
+calibration patients and a separate 41-group risk threshold. Of the 40
+selected external records, two lacked a second ECG channel and two
+shared a waveform. The 37 unique signals included 25 with S called V.
+No automatic change passed the gates. Applying only the posterior
+mean threshold would correct 96 errors while making 33 incorrect
+changes including five true V. The hierarchical model reduced average
+individual ECE historically but increased it externally. See the
+[paired results and gate analysis](../research/hierarchical_abstention.md).
