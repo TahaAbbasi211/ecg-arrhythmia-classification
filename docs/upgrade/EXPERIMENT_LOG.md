@@ -501,3 +501,15 @@ in 852 worsened. Retrospective QRS and joint votes yielded nine held
 corrections plus three in 852. Tightening all extra gates by 0.05 lost
 all three in 852. Loosening them introduced six errors in the archive.
 See the [study and sensitivity checks](../research/multi_view_morphology.md).
+
+## Temporal contrastive learning and selective risk
+
+Commit `cdc430d` froze a temporal encoder trained on 60,362 examples
+and separated probability fitting from risk estimation. The pooled
+rule changed one N incorrectly and the secondary SVDB hypothesis
+changed two N in 852. Commit `073715d` fixed a retrospective revision
+before testing the partial final hours. In historical replay it
+recovered ten held S across four patients and six S in 852. The
+revised score lowered mean Brier in the held cohort, while average
+individual ECE rose. See the [calibration controls, coverage and
+sensitivity analysis](../research/temporal_contrastive_risk.md).

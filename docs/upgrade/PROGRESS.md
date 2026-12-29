@@ -562,3 +562,18 @@ rows in 852.
 The full suite passed 585 tests with one Dash warning. The locked
 suite passed 556 with 29 skips. All seven targeted tests passed in
 both environments. Ruff and deployment asset verification passed.
+
+## Temporal calibration and patient coverage
+
+The [temporal contrastive study](../research/temporal_contrastive_risk.md)
+reduced S beats called V in SVDB 852 from 46 to 40 retrospectively.
+The two latest layers together helped six distinct held patients.
+No other held SVDB patient received an additional correction. The
+188 minutes of new intervals came from six returning patients, with
+no eligible S errors. New patient validation remains open. Production
+assets are unchanged.
+
+The full suite passed 592 tests with one Dash warning. The locked
+suite passed 563 with 29 skips. All seven dedicated tests passed in
+both environments. Ruff, deployment asset verification and CSV replay
+of 2,670 positions and 90 remaining candidates in 852 passed.
