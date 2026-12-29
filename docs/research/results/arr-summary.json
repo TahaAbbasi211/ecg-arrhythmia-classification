@@ -1,0 +1,1606 @@
+{
+  "groups": {
+    "replay": {
+      "36": {
+        "patients": 22,
+        "peaks": 74827,
+        "candidates": [
+          62360,
+          255,
+          36,
+          0,
+          7515,
+          6
+        ],
+        "before": {
+          "N": {
+            "precision": 0.8137931034482758,
+            "recall": 0.0014597275999851554,
+            "f1": 0.0029142278531031586,
+            "support": 80837,
+            "predicted": 145
+          },
+          "S": {
+            "precision": 0.9102384291725105,
+            "recall": 0.37645011600928074,
+            "f1": 0.5326220763233483,
+            "support": 1724,
+            "predicted": 713
+          },
+          "V": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 2519,
+            "predicted": 7
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "covered_fp": 159,
+        "confidence_only": {
+          "N": {
+            "precision": 0.9980959097320169,
+            "recall": 0.17508071798805003,
+            "f1": 0.2979045854952272,
+            "support": 80837,
+            "predicted": 14180,
+            "helped": 11,
+            "fewer_correct": 0,
+            "new_patients": 11,
+            "precision_losses": 0,
+            "patients_with_errors": 0,
+            "recall_gain_ci": [
+              0.07440092932222726,
+              0.28296896776407887
+            ]
+          },
+          "S": {
+            "precision": 0.8455026455026455,
+            "recall": 0.4634570765661253,
+            "f1": 0.5987261146496815,
+            "support": 1724,
+            "predicted": 945,
+            "helped": 8,
+            "fewer_correct": 0,
+            "new_patients": 0,
+            "precision_losses": 3,
+            "patients_with_errors": 9,
+            "recall_gain_ci": [
+              0.024251020763551186,
+              0.2775760298256263
+            ]
+          },
+          "V": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 2519,
+            "predicted": 7
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "calls": [
+            14215,
+            245
+          ],
+          "unknown": [
+            180,
+            13
+          ],
+          "additions": [
+            [
+              14035,
+              78
+            ],
+            [
+              0,
+              150
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        "strict": {
+          "N": {
+            "precision": 0.9980959097320169,
+            "recall": 0.17508071798805003,
+            "f1": 0.2979045854952272,
+            "support": 80837,
+            "predicted": 14180,
+            "helped": 11,
+            "fewer_correct": 0,
+            "new_patients": 11,
+            "precision_losses": 0,
+            "patients_with_errors": 0,
+            "recall_gain_ci": [
+              0.07440092932222726,
+              0.28296896776407887
+            ]
+          },
+          "S": {
+            "precision": 0.9129251700680272,
+            "recall": 0.38921113689095127,
+            "f1": 0.5457503050020334,
+            "support": 1724,
+            "predicted": 735,
+            "helped": 5,
+            "fewer_correct": 0,
+            "new_patients": 0,
+            "precision_losses": 0,
+            "patients_with_errors": 0,
+            "recall_gain_ci": [
+              0.001090394135623765,
+              0.05011048509103373
+            ]
+          },
+          "V": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 2519,
+            "predicted": 7
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "calls": [
+            14215,
+            24
+          ],
+          "unknown": [
+            180,
+            2
+          ],
+          "additions": [
+            [
+              14035,
+              0
+            ],
+            [
+              0,
+              22
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        "s_only": {
+          "N": {
+            "precision": 0.8137931034482758,
+            "recall": 0.0014597275999851554,
+            "f1": 0.0029142278531031586,
+            "support": 80837,
+            "predicted": 145,
+            "helped": 0,
+            "fewer_correct": 0,
+            "new_patients": 0,
+            "precision_losses": 0,
+            "patients_with_errors": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "S": {
+            "precision": 0.9131614654002713,
+            "recall": 0.39037122969837584,
+            "f1": 0.5469321414059325,
+            "support": 1724,
+            "predicted": 737,
+            "helped": 6,
+            "fewer_correct": 0,
+            "new_patients": 0,
+            "precision_losses": 0,
+            "patients_with_errors": 0,
+            "recall_gain_ci": [
+              0.001910174107045211,
+              0.0526862420543982
+            ]
+          },
+          "V": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 2519,
+            "predicted": 7
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "calls": [
+            0,
+            26
+          ],
+          "unknown": [
+            0,
+            2
+          ],
+          "additions": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              24
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        "full": {
+          "N": {
+            "precision": 0.9980959097320169,
+            "recall": 0.17508071798805003,
+            "f1": 0.2979045854952272,
+            "support": 80837,
+            "predicted": 14180,
+            "helped": 11,
+            "fewer_correct": 0,
+            "new_patients": 11,
+            "precision_losses": 0,
+            "patients_with_errors": 0,
+            "recall_gain_ci": [
+              0.07440092932222726,
+              0.28296896776407887
+            ]
+          },
+          "S": {
+            "precision": 0.9131614654002713,
+            "recall": 0.39037122969837584,
+            "f1": 0.5469321414059325,
+            "support": 1724,
+            "predicted": 737,
+            "helped": 6,
+            "fewer_correct": 0,
+            "new_patients": 0,
+            "precision_losses": 0,
+            "patients_with_errors": 0,
+            "recall_gain_ci": [
+              0.001910174107045211,
+              0.0526862420543982
+            ]
+          },
+          "V": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 2519,
+            "predicted": 7
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "calls": [
+            14215,
+            26
+          ],
+          "unknown": [
+            180,
+            2
+          ],
+          "additions": [
+            [
+              14035,
+              0
+            ],
+            [
+              0,
+              24
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        "s_scores": {
+          "count": 62657,
+          "brier": 0.004937819811034821,
+          "calibration_error": 0.015236270077130564
+        },
+        "n_scores": {
+          "count": 62657,
+          "brier": 0.004892726322063728,
+          "calibration_error": 0.017441055621608102
+        }
+      },
+      "54": {
+        "patients": 22,
+        "peaks": 74827,
+        "candidates": [
+          62360,
+          255,
+          36,
+          0,
+          7515,
+          6
+        ],
+        "before": {
+          "N": {
+            "precision": 0.8251748251748252,
+            "recall": 0.0014597275999851554,
+            "f1": 0.002914299827117807,
+            "support": 80837,
+            "predicted": 143
+          },
+          "S": {
+            "precision": 0.9102384291725105,
+            "recall": 0.37645011600928074,
+            "f1": 0.5326220763233483,
+            "support": 1724,
+            "predicted": 713
+          },
+          "V": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 2519,
+            "predicted": 6
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "covered_fp": 126,
+        "confidence_only": {
+          "N": {
+            "precision": 0.998236704753844,
+            "recall": 0.17508071798805003,
+            "f1": 0.2979108561806031,
+            "support": 80837,
+            "predicted": 14178,
+            "helped": 11,
+            "fewer_correct": 0,
+            "new_patients": 11,
+            "precision_losses": 0,
+            "patients_with_errors": 0,
+            "recall_gain_ci": [
+              0.07440092932222726,
+              0.28296896776407887
+            ]
+          },
+          "S": {
+            "precision": 0.8455026455026455,
+            "recall": 0.4634570765661253,
+            "f1": 0.5987261146496815,
+            "support": 1724,
+            "predicted": 945,
+            "helped": 8,
+            "fewer_correct": 0,
+            "new_patients": 0,
+            "precision_losses": 3,
+            "patients_with_errors": 9,
+            "recall_gain_ci": [
+              0.024251020763551186,
+              0.2775760298256263
+            ]
+          },
+          "V": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 2519,
+            "predicted": 6
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "calls": [
+            14215,
+            245
+          ],
+          "unknown": [
+            180,
+            13
+          ],
+          "additions": [
+            [
+              14035,
+              78
+            ],
+            [
+              0,
+              150
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        "strict": {
+          "N": {
+            "precision": 0.998236704753844,
+            "recall": 0.17508071798805003,
+            "f1": 0.2979108561806031,
+            "support": 80837,
+            "predicted": 14178,
+            "helped": 11,
+            "fewer_correct": 0,
+            "new_patients": 11,
+            "precision_losses": 0,
+            "patients_with_errors": 0,
+            "recall_gain_ci": [
+              0.07440092932222726,
+              0.28296896776407887
+            ]
+          },
+          "S": {
+            "precision": 0.9129251700680272,
+            "recall": 0.38921113689095127,
+            "f1": 0.5457503050020334,
+            "support": 1724,
+            "predicted": 735,
+            "helped": 5,
+            "fewer_correct": 0,
+            "new_patients": 0,
+            "precision_losses": 0,
+            "patients_with_errors": 0,
+            "recall_gain_ci": [
+              0.001090394135623765,
+              0.05011048509103373
+            ]
+          },
+          "V": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 2519,
+            "predicted": 6
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "calls": [
+            14215,
+            24
+          ],
+          "unknown": [
+            180,
+            2
+          ],
+          "additions": [
+            [
+              14035,
+              0
+            ],
+            [
+              0,
+              22
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        "s_only": {
+          "N": {
+            "precision": 0.8251748251748252,
+            "recall": 0.0014597275999851554,
+            "f1": 0.002914299827117807,
+            "support": 80837,
+            "predicted": 143,
+            "helped": 0,
+            "fewer_correct": 0,
+            "new_patients": 0,
+            "precision_losses": 0,
+            "patients_with_errors": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "S": {
+            "precision": 0.9131614654002713,
+            "recall": 0.39037122969837584,
+            "f1": 0.5469321414059325,
+            "support": 1724,
+            "predicted": 737,
+            "helped": 6,
+            "fewer_correct": 0,
+            "new_patients": 0,
+            "precision_losses": 0,
+            "patients_with_errors": 0,
+            "recall_gain_ci": [
+              0.001910174107045211,
+              0.0526862420543982
+            ]
+          },
+          "V": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 2519,
+            "predicted": 6
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "calls": [
+            0,
+            26
+          ],
+          "unknown": [
+            0,
+            2
+          ],
+          "additions": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              24
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        "full": {
+          "N": {
+            "precision": 0.998236704753844,
+            "recall": 0.17508071798805003,
+            "f1": 0.2979108561806031,
+            "support": 80837,
+            "predicted": 14178,
+            "helped": 11,
+            "fewer_correct": 0,
+            "new_patients": 11,
+            "precision_losses": 0,
+            "patients_with_errors": 0,
+            "recall_gain_ci": [
+              0.07440092932222726,
+              0.28296896776407887
+            ]
+          },
+          "S": {
+            "precision": 0.9131614654002713,
+            "recall": 0.39037122969837584,
+            "f1": 0.5469321414059325,
+            "support": 1724,
+            "predicted": 737,
+            "helped": 6,
+            "fewer_correct": 0,
+            "new_patients": 0,
+            "precision_losses": 0,
+            "patients_with_errors": 0,
+            "recall_gain_ci": [
+              0.001910174107045211,
+              0.0526862420543982
+            ]
+          },
+          "V": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 2519,
+            "predicted": 6
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "calls": [
+            14215,
+            26
+          ],
+          "unknown": [
+            180,
+            2
+          ],
+          "additions": [
+            [
+              14035,
+              0
+            ],
+            [
+              0,
+              24
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        "s_scores": {
+          "count": 62657,
+          "brier": 0.004937819811034821,
+          "calibration_error": 0.015236270077130564
+        },
+        "n_scores": {
+          "count": 62657,
+          "brier": 0.004892726322063728,
+          "calibration_error": 0.017441055621608102
+        }
+      }
+    },
+    "fresh": {
+      "36": {
+        "patients": 12,
+        "peaks": 43192,
+        "candidates": [
+          37893,
+          851,
+          8,
+          0,
+          3004,
+          12
+        ],
+        "before": {
+          "N": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 50678,
+            "predicted": 1
+          },
+          "S": {
+            "precision": 0.8621794871794872,
+            "recall": 0.1878491620111732,
+            "f1": 0.3084862385321101,
+            "support": 1432,
+            "predicted": 312
+          },
+          "V": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 3230,
+            "predicted": 4
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "covered_fp": 44,
+        "confidence_only": {
+          "N": {
+            "precision": 0.9998768321221825,
+            "recall": 0.16018785271715538,
+            "f1": 0.27613653757844786,
+            "support": 50678,
+            "predicted": 8119,
+            "helped": 6,
+            "fewer_correct": 0,
+            "new_patients": 6,
+            "precision_losses": 0,
+            "patients_with_errors": 0,
+            "recall_gain_ci": [
+              0.029784555375583693,
+              0.30574846172137454
+            ]
+          },
+          "S": {
+            "precision": 0.8690721649484536,
+            "recall": 0.5886871508379888,
+            "f1": 0.7019150707743547,
+            "support": 1432,
+            "predicted": 970,
+            "helped": 9,
+            "fewer_correct": 0,
+            "new_patients": 1,
+            "precision_losses": 5,
+            "patients_with_errors": 6,
+            "recall_gain_ci": [
+              0.10008340461933277,
+              0.730349557608738
+            ]
+          },
+          "V": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 3230,
+            "predicted": 4
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "calls": [
+            8347,
+            712
+          ],
+          "unknown": [
+            229,
+            54
+          ],
+          "additions": [
+            [
+              8118,
+              81
+            ],
+            [
+              0,
+              574
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              3
+            ]
+          ]
+        },
+        "strict": {
+          "N": {
+            "precision": 0.9998768321221825,
+            "recall": 0.16018785271715538,
+            "f1": 0.27613653757844786,
+            "support": 50678,
+            "predicted": 8119,
+            "helped": 6,
+            "fewer_correct": 0,
+            "new_patients": 6,
+            "precision_losses": 0,
+            "patients_with_errors": 0,
+            "recall_gain_ci": [
+              0.029784555375583693,
+              0.30574846172137454
+            ]
+          },
+          "S": {
+            "precision": 0.8781094527363185,
+            "recall": 0.24650837988826815,
+            "f1": 0.38495092693565974,
+            "support": 1432,
+            "predicted": 402,
+            "helped": 5,
+            "fewer_correct": 0,
+            "new_patients": 0,
+            "precision_losses": 2,
+            "patients_with_errors": 2,
+            "recall_gain_ci": [
+              0.004750537430664114,
+              0.13716861881237258
+            ]
+          },
+          "V": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 3230,
+            "predicted": 4
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "calls": [
+            8347,
+            96
+          ],
+          "unknown": [
+            229,
+            6
+          ],
+          "additions": [
+            [
+              8118,
+              4
+            ],
+            [
+              0,
+              84
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ]
+        },
+        "s_only": {
+          "N": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 50678,
+            "predicted": 1,
+            "helped": 0,
+            "fewer_correct": 0,
+            "new_patients": 0,
+            "precision_losses": 0,
+            "patients_with_errors": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "S": {
+            "precision": 0.8784119106699751,
+            "recall": 0.24720670391061453,
+            "f1": 0.3858310626702997,
+            "support": 1432,
+            "predicted": 403,
+            "helped": 5,
+            "fewer_correct": 0,
+            "new_patients": 0,
+            "precision_losses": 2,
+            "patients_with_errors": 2,
+            "recall_gain_ci": [
+              0.004750537430664114,
+              0.13814659929990225
+            ]
+          },
+          "V": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 3230,
+            "predicted": 4
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "calls": [
+            0,
+            97
+          ],
+          "unknown": [
+            0,
+            6
+          ],
+          "additions": [
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              85
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ]
+        },
+        "full": {
+          "N": {
+            "precision": 0.9998768321221825,
+            "recall": 0.16018785271715538,
+            "f1": 0.27613653757844786,
+            "support": 50678,
+            "predicted": 8119,
+            "helped": 6,
+            "fewer_correct": 0,
+            "new_patients": 6,
+            "precision_losses": 0,
+            "patients_with_errors": 0,
+            "recall_gain_ci": [
+              0.029784555375583693,
+              0.30574846172137454
+            ]
+          },
+          "S": {
+            "precision": 0.8784119106699751,
+            "recall": 0.24720670391061453,
+            "f1": 0.3858310626702997,
+            "support": 1432,
+            "predicted": 403,
+            "helped": 5,
+            "fewer_correct": 0,
+            "new_patients": 0,
+            "precision_losses": 2,
+            "patients_with_errors": 2,
+            "recall_gain_ci": [
+              0.004750537430664114,
+              0.13814659929990225
+            ]
+          },
+          "V": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 3230,
+            "predicted": 4
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "calls": [
+            8347,
+            97
+          ],
+          "unknown": [
+            229,
+            6
+          ],
+          "additions": [
+            [
+              8118,
+              4
+            ],
+            [
+              0,
+              85
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ]
+        },
+        "s_scores": {
+          "count": 38764,
+          "brier": 0.007486598600115819,
+          "calibration_error": 0.013199262751475817
+        },
+        "n_scores": {
+          "count": 38764,
+          "brier": 0.0077318903823866535,
+          "calibration_error": 0.016057467924372362
+        }
+      },
+      "54": {
+        "patients": 12,
+        "peaks": 43192,
+        "candidates": [
+          37893,
+          851,
+          8,
+          0,
+          3004,
+          12
+        ],
+        "before": {
+          "N": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 50678,
+            "predicted": 1
+          },
+          "S": {
+            "precision": 0.8621794871794872,
+            "recall": 0.1878491620111732,
+            "f1": 0.3084862385321101,
+            "support": 1432,
+            "predicted": 312
+          },
+          "V": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 3230,
+            "predicted": 3
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "covered_fp": 41,
+        "confidence_only": {
+          "N": {
+            "precision": 0.9998768321221825,
+            "recall": 0.16018785271715538,
+            "f1": 0.27613653757844786,
+            "support": 50678,
+            "predicted": 8119,
+            "helped": 6,
+            "fewer_correct": 0,
+            "new_patients": 6,
+            "precision_losses": 0,
+            "patients_with_errors": 0,
+            "recall_gain_ci": [
+              0.029784555375583693,
+              0.30574846172137454
+            ]
+          },
+          "S": {
+            "precision": 0.8690721649484536,
+            "recall": 0.5886871508379888,
+            "f1": 0.7019150707743547,
+            "support": 1432,
+            "predicted": 970,
+            "helped": 9,
+            "fewer_correct": 0,
+            "new_patients": 1,
+            "precision_losses": 5,
+            "patients_with_errors": 6,
+            "recall_gain_ci": [
+              0.10008340461933277,
+              0.730349557608738
+            ]
+          },
+          "V": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 3230,
+            "predicted": 3
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "calls": [
+            8347,
+            712
+          ],
+          "unknown": [
+            229,
+            54
+          ],
+          "additions": [
+            [
+              8118,
+              81
+            ],
+            [
+              0,
+              574
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              3
+            ]
+          ]
+        },
+        "strict": {
+          "N": {
+            "precision": 0.9998768321221825,
+            "recall": 0.16018785271715538,
+            "f1": 0.27613653757844786,
+            "support": 50678,
+            "predicted": 8119,
+            "helped": 6,
+            "fewer_correct": 0,
+            "new_patients": 6,
+            "precision_losses": 0,
+            "patients_with_errors": 0,
+            "recall_gain_ci": [
+              0.029784555375583693,
+              0.30574846172137454
+            ]
+          },
+          "S": {
+            "precision": 0.8781094527363185,
+            "recall": 0.24650837988826815,
+            "f1": 0.38495092693565974,
+            "support": 1432,
+            "predicted": 402,
+            "helped": 5,
+            "fewer_correct": 0,
+            "new_patients": 0,
+            "precision_losses": 2,
+            "patients_with_errors": 2,
+            "recall_gain_ci": [
+              0.004750537430664114,
+              0.13716861881237258
+            ]
+          },
+          "V": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 3230,
+            "predicted": 3
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "calls": [
+            8347,
+            96
+          ],
+          "unknown": [
+            229,
+            6
+          ],
+          "additions": [
+            [
+              8118,
+              4
+            ],
+            [
+              0,
+              84
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ]
+        },
+        "s_only": {
+          "N": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 50678,
+            "predicted": 1,
+            "helped": 0,
+            "fewer_correct": 0,
+            "new_patients": 0,
+            "precision_losses": 0,
+            "patients_with_errors": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "S": {
+            "precision": 0.8784119106699751,
+            "recall": 0.24720670391061453,
+            "f1": 0.3858310626702997,
+            "support": 1432,
+            "predicted": 403,
+            "helped": 5,
+            "fewer_correct": 0,
+            "new_patients": 0,
+            "precision_losses": 2,
+            "patients_with_errors": 2,
+            "recall_gain_ci": [
+              0.004750537430664114,
+              0.13814659929990225
+            ]
+          },
+          "V": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 3230,
+            "predicted": 3
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "calls": [
+            0,
+            97
+          ],
+          "unknown": [
+            0,
+            6
+          ],
+          "additions": [
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              85
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ]
+        },
+        "full": {
+          "N": {
+            "precision": 0.9998768321221825,
+            "recall": 0.16018785271715538,
+            "f1": 0.27613653757844786,
+            "support": 50678,
+            "predicted": 8119,
+            "helped": 6,
+            "fewer_correct": 0,
+            "new_patients": 6,
+            "precision_losses": 0,
+            "patients_with_errors": 0,
+            "recall_gain_ci": [
+              0.029784555375583693,
+              0.30574846172137454
+            ]
+          },
+          "S": {
+            "precision": 0.8784119106699751,
+            "recall": 0.24720670391061453,
+            "f1": 0.3858310626702997,
+            "support": 1432,
+            "predicted": 403,
+            "helped": 5,
+            "fewer_correct": 0,
+            "new_patients": 0,
+            "precision_losses": 2,
+            "patients_with_errors": 2,
+            "recall_gain_ci": [
+              0.004750537430664114,
+              0.13814659929990225
+            ]
+          },
+          "V": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 3230,
+            "predicted": 3
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "calls": [
+            8347,
+            97
+          ],
+          "unknown": [
+            229,
+            6
+          ],
+          "additions": [
+            [
+              8118,
+              4
+            ],
+            [
+              0,
+              85
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ]
+        },
+        "s_scores": {
+          "count": 38764,
+          "brier": 0.007486598600115819,
+          "calibration_error": 0.013199262751475817
+        },
+        "n_scores": {
+          "count": 38764,
+          "brier": 0.0077318903823866535,
+          "calibration_error": 0.016057467924372362
+        }
+      }
+    }
+  },
+  "sources": {
+    "docs/research/results/arr-frozen.json": "6d0f7fb94a3a77a00ca12f6601f924d5daf6aa8e806173b87691eb37668bd09d",
+    "docs/research/results/rsn-records.json": "e80e47d06a25bf1a96c0024bef97325842812bd07177c46c192409c9fd3e4bf4",
+    "configs/arr.json": "5c8a197dad8cb35c11ca8cc594b33e240ca36b7990c88192d25397effb982973",
+    "src/arr.py": "b2d199b6ff4ba01a2b83f87cd4e043acbc3efd3db92d09e9b7fcf87cf4fa3aed",
+    "src/arr_policy.py": "9ebaedc497f39dd3b30b39657860f88d227275399ab0b06ffdb47c89fe959e1d",
+    "src/rsn.py": "b097bfa52ebc334fb30c08fa5067293b773c32fa0e385f7247dac798cd64239f",
+    "scripts/rsn_candidates.py": "94eef75ee6afd548841ad2c87565ead80690a9b2f3a15289c072898af3b0859d",
+    "scripts/arr_data.py": "ce508c93dfd8dd037a83b2252b41f239df5156dfed64e299b1ccbab483c5343c",
+    "scripts/arr_train.py": "d8d985fae96f4be4ac4b99ef4064e4a02f62246a653f04d9ef6b70974063bb31",
+    "scripts/arr_cache.py": "1e708370f37df88c9eb38945cc8148fb121ea35cc68918e487741809e9e2c5fe",
+    "scripts/arr_report.py": "b8262b0ae011d55dae900b898b365df58d9f502226b37e2fdb3ad1d31e6dbd11"
+  },
+  "records": "a52af27344aea701ac385210645df7f4f7d1fcbb122cefe951dca234fa513be4"
+}
