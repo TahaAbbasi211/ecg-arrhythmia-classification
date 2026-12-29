@@ -527,3 +527,15 @@ mean threshold would correct 96 errors while making 33 incorrect
 changes including five true V. The hierarchical model reduced average
 individual ECE historically but increased it externally. See the
 [paired results and gate analysis](../research/hierarchical_abstention.md).
+
+## Domain-adaptive calibration and selective experts
+
+Commit `4bade2f` reserved 40 MGH/MF signals. Two single-lead records
+were excluded. Commit `c20321e` fit three specialists and calibrated
+by source. Commit `7f24a86` fixed a historical recurrence hypothesis
+and review budgets before scoring new records. The population mixture
+assigned low probabilities to the four recovered S in 852. On new
+records Brier fell from 0.08696 to 0.07324 but mean individual ECE
+rose from 0.10809 to 0.11311. Both review methods found 39 S in 98
+proposals. No new automatic correction passed all gates. See the
+[paired controls and limitations](../research/selective_experts.md).

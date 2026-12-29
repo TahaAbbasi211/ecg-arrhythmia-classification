@@ -593,3 +593,19 @@ The full suite passed 599 tests with one Dash warning. The locked
 suite passed 570 with 29 skips. All seven dedicated tests passed in
 both environments. The repeated fit, 852 CSV replay, Ruff and asset
 verification passed.
+
+## Selective experts and review coverage
+
+The [selective expert study](../research/selective_experts.md) reduced
+S called V in SVDB 852 from 40 to 36 through a retrospective recurrence
+rule. Eight further corrections came from two previously held patients.
+Of 38 new eligible signals, 16 had S called V. Automatic decisions
+abstained on all fresh candidates. At equal review cost the priority
+queue covered 12 affected records versus 11 by probability ranking.
+No production assets changed.
+
+The full suites passed 606 tests with one Dash warning and 577 tests
+with 29 skips in the locked environment. All seven dedicated tests
+passed in both environments. Ruff, asset verification, replay of all
+2,670 positions and 84 candidates in 852, and verification of all
+120 new source files passed.
