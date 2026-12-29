@@ -17,11 +17,12 @@ from scripts.lsb_mgh import (
     grid,
     AAMI_MAP,
     references,
-    store,
-    previous_layer,
-    ccm_layer,
 )
-from scripts.lsb_cache import build as prepare
+from scripts.lsb_cache import cache, residual as remaining, group as prior_group
+from scripts.hba_cache import residual as earlier
+from scripts.sme_cache import residual
+from scripts.ccm_cache import source
+from src.ccm_memory import residual as memory
 from scripts.lsb_train import SECOND, THIRD, FOURTH, FILE as FIFTH
 from src.research import save
 
@@ -88,6 +89,20 @@ def load(item):
     return path, np.repeat(raw, 2, axis=1), 360, 0, "ari"
 
 
+def group(item):
+    return "-".join(item) if item[0] in ("sddb", "stdb") else prior_group(item)
+
+
+def prepare(row, person):
+    previous = earlier(row, person)
+    previous["keep"] = row["keep"]
+    a = residual(previous, person)
+    a["keep"] = row["keep"]
+    a = memory(a, person, source())
+    a["keep"] = row["keep"]
+    return remaining(a, person)
+
+
 def build(item):
     import torch
     from threadpoolctl import threadpool_limits
@@ -96,17 +111,16 @@ def build(item):
     path, raw, fs, start, ext = load(item)
     signal = np.column_stack([sanitize_signal(channel, fs) for channel in raw.T])
     with threadpool_limits(1):
-        a = grid(signal, fs, "-".join(item))
+        a = grid(signal, fs, group(item))
+        out = prepare(a, group(item))
     ann = wfdb.rdann(path, ext, sampfrom=start, sampto=start + len(signal) - 1)
     ids = np.array([i for i, s in enumerate(ann.symbol) if s in AAMI_MAP], int)
     times = np.rint((ann.sample[ids] - start) * 360 / fs).astype(int)
     labels = np.array(["NSVFQ".index(AAMI_MAP[ann.symbol[i]]) for i in ids], int)
     y, _ = references(a["p"], times, labels)
-    a.update(y=y, times=times, labels=labels)
-    store(item, a)
-    previous_layer(item)
-    ccm_layer(item)
-    prepare(item)
+    np.savez_compressed(
+        cache(*item), **out, y=y, times=times, labels=labels, **{k: a[k] for k in ("p", "base", "keep")}
+    )
     print(item, len(a["p"]), flush=True)
 
 
