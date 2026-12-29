@@ -2,6 +2,8 @@
 
 from concurrent.futures import ThreadPoolExecutor
 import json
+import shutil
+import tempfile
 from pathlib import Path
 from concurrent.futures import ProcessPoolExecutor
 from scripts.ccm_mgh import manifest as third, verified_download
@@ -87,6 +89,29 @@ def screen(key):
         return []
 
 
+def load_signal(key, channels):
+    if key != "mgh061":
+        return waveform(key, channels)
+    # Its original header specifies a start time but reports zero frames.
+    path = ROOT / key
+    header = wfdb.rdheader(str(path))
+    count, remainder = divmod(path.with_suffix(".dat").stat().st_size, 12)
+    if header.sig_len != 0 or header.fmt != ["212"] * 8 or remainder or not count:
+        raise ValueError("Unexpected packed header")
+    with tempfile.TemporaryDirectory() as tmp:
+        local = Path(tmp) / key
+        lines = path.with_suffix(".hea").read_text().splitlines()
+        fields = lines[0].split()
+        fields[3] = str(count)
+        lines[0] = " ".join(fields)
+        local.with_suffix(".hea").write_text("\n".join(lines) + "\n")
+        shutil.copyfile(path.with_suffix(".dat"), local.with_suffix(".dat"))
+        raw = wfdb.rdrecord(str(local), channels=channels, physical=False)
+        checksum = raw.d_signal.sum(0, dtype=np.int64) % 65536
+        np.testing.assert_array_equal(checksum, np.asarray(header.checksum)[channels] % 65536)
+        return raw.dac()
+
+
 def build(item):
     import torch
     from threadpoolctl import threadpool_limits
@@ -97,7 +122,7 @@ def build(item):
         acquire(key + "." + ext, sha)
     path = str(ROOT / key)
     channels = screen(key)
-    raw = waveform(key, channels)
+    raw = load_signal(key, channels)
     signal = np.column_stack([sanitize_signal(channel, 360) for channel in raw.T])
     with threadpool_limits(1):
         a = grid(signal, 360, group(item))

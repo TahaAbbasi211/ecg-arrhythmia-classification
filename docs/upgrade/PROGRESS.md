@@ -609,3 +609,19 @@ with 29 skips in the locked environment. All seven dedicated tests
 passed in both environments. Ruff, asset verification, replay of all
 2,670 positions and 84 candidates in 852, and verification of all
 120 new source files passed.
+
+## Class calibration, morphology memory and counterfactual costs
+
+The [memory study](../research/class_conditional_memory.md) kept
+production unchanged. The primary rule leaves 36 errors in SVDB 852.
+A separate retrospective override would leave 33 despite a negative
+estimated saving. The first cost rule made four incorrect changes on
+40 new records. The revision eliminated those errors in replay, with
+one S recovery. The independent 30-record follow-up had three S called
+V. No automatic changes passed there.
+
+The full suites passed 614 tests with one Dash warning and 585 tests
+with 29 skips in the locked environment. The final nine dedicated
+tests passed in both environments after adding the follow-up checks.
+Ruff, production asset verification, all 210 new source file hashes,
+and direct replay of 2,670 positions and 80 candidates in 852 passed.

@@ -539,3 +539,16 @@ records Brier fell from 0.08696 to 0.07324 but mean individual ECE
 rose from 0.10809 to 0.11311. Both review methods found 39 S in 98
 proposals. No new automatic correction passed all gates. See the
 [paired controls and limitations](../research/selective_experts.md).
+
+## Class-conditional calibration and patient memory
+
+Commit `fe7ac93` fixed a six-way model and a matched memory ablation.
+Policy `c3b0177` expected a saving of 3.83 on sample three but lost
+four units on four reference N beats in mgh019. Commit `6180b11`
+preserved the failure and reserved a fourth sample. Revised policy
+`2ede80c` required additional support for dense neighbourhoods.
+In retrospective replay it recovered seven previously held S, seven
+in sample two and one in sample three. The new fourth sample had
+no active corrections and worse S Brier than the previous mixture.
+The memory override for 852 remains experimental. See the [paired
+cost and calibration report](../research/class_conditional_memory.md).
