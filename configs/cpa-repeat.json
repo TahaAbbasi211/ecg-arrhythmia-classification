@@ -1,0 +1,566 @@
+{
+  "screened": 240,
+  "missing": [],
+  "records": {
+    "p00286": {
+      "stratum": "S",
+      "counts": {
+        "N": 5402,
+        "S": 1546,
+        "V": 0,
+        "Q": 1055
+      },
+      "hashes": {
+        "dat": "7c0c282f76b70ff69d1f5866c52103050e274c0ca56967a7e53cbeb570ec9f2c",
+        "hea": "48b54221ee17112f07592a79ba0d017910e46054ef24b435957542c73778f0c8",
+        "atr": "755d5bc8e463ca249b9ffdf6332607cac3c5834d9abf99efe43e25ec1d11d97c"
+      }
+    },
+    "p00420": {
+      "stratum": "S",
+      "counts": {
+        "N": 3413,
+        "S": 737,
+        "V": 0,
+        "Q": 386
+      },
+      "hashes": {
+        "dat": "e04abc8ed3cdfc77f975e0d89c893294b5a3fc1f0e18a078fb23dede8d853636",
+        "hea": "3f687d7d77ac90da64474483bd6db399b2b3af3f1d26244ed7fa77344e1de354",
+        "atr": "35b9a344c0749d17c9904ebaa201a33dd09d2ee79023162b1473e97f69039e29"
+      }
+    },
+    "p00310": {
+      "stratum": "S",
+      "counts": {
+        "N": 3553,
+        "S": 709,
+        "V": 0,
+        "Q": 947
+      },
+      "hashes": {
+        "dat": "3a7aac0b439cab565150d15e9ea8bbb8959deb6e66ad6f9ee2456046dc464618",
+        "hea": "3db2a39eb2cd74a3e98950d458dfd97ed51d8033f3d077deb3c11c9752f79d9e",
+        "atr": "819e8fb183d2407037751b0b543993dbb1cd4d9d6946a750f576fe1d4ea28024"
+      }
+    },
+    "p00385": {
+      "stratum": "S",
+      "counts": {
+        "N": 4422,
+        "S": 694,
+        "V": 0,
+        "Q": 1088
+      },
+      "hashes": {
+        "dat": "5cc70ceba5c813d224cb3a2f88e4c1a101f998a7d39454fe45f10cb82cb37635",
+        "hea": "e8d53d849fc2d7d670b304eb842ab80256bc6e34eeb6e7c2d0edd5512c132c57",
+        "atr": "4755309e738c505028104f5106a48c032dbc1742647eb12bf20d7ee146f556b0"
+      }
+    },
+    "p00259": {
+      "stratum": "S",
+      "counts": {
+        "N": 5826,
+        "S": 452,
+        "V": 0,
+        "Q": 152
+      },
+      "hashes": {
+        "dat": "dfdd0f5b2bafb2d9f79669b47e7c3f3aeefa6ad53b5eaabc99f05bb375f215c3",
+        "hea": "eaeb83f07e1b8d554ddb8d4b87e5466128e5f96c80cddbbbc37f36deac37b276",
+        "atr": "fe4992fdb839d764d3b9a0cb6ca479482d284a488aeaea0cd477e67495fabc32"
+      }
+    },
+    "p00284": {
+      "stratum": "S",
+      "counts": {
+        "N": 5287,
+        "S": 386,
+        "V": 112,
+        "Q": 880
+      },
+      "hashes": {
+        "dat": "846d2f18115ddeb9d535a2b5c5581316ac1b294207baf90e8918be76196230f9",
+        "hea": "955bb9ac78da6cf34412bdde0da4d883cc2e20c305b700c288f9a27bbe14f097",
+        "atr": "aaa6600988cc3db66ea2f898bf62cf858538df774760bb1f4a6ca048a552095b"
+      }
+    },
+    "p00419": {
+      "stratum": "S",
+      "counts": {
+        "N": 5152,
+        "S": 333,
+        "V": 0,
+        "Q": 79
+      },
+      "hashes": {
+        "dat": "fdd80aa5b73d0012149ce48675e40a0b01a7947b44467f2c108eba6cc45a73db",
+        "hea": "ad32a3b82c3d03a969fc8823229135c0aef9c53c627153d1fc918672b83e2184",
+        "atr": "a342143bb9f0d9319a288a5872ac1477a64e205f15fb8a4531892d02dd2d8353"
+      }
+    },
+    "p00438": {
+      "stratum": "S",
+      "counts": {
+        "N": 2948,
+        "S": 301,
+        "V": 0,
+        "Q": 674
+      },
+      "hashes": {
+        "dat": "17a85a435105d36bb4b88f65048bef6996ccab5664f540e0814dedc50f411b3a",
+        "hea": "c4fa43a0bd4c0426f9688b450c7b0cef4d3ca3340dcc7bda0c79ef335c1f1ee1",
+        "atr": "abd47309107838c68876bd5c8076ac6717c6c7e3ffe5ae5bbab2cd412c9770c2"
+      }
+    },
+    "p00452": {
+      "stratum": "S",
+      "counts": {
+        "N": 4841,
+        "S": 218,
+        "V": 5,
+        "Q": 154
+      },
+      "hashes": {
+        "dat": "235af9289242dfa57f0a1494689b05ce0bd8a64241d3ec32e7ec94dd1135b297",
+        "hea": "df2065bbb18d230b0ed2407e09f9df97ab113551cf7b50e8a187f717c8910900",
+        "atr": "0149b9cfbdc4f5da15b11cec30d6c4bafb8af400c1ec476916b70ca6cd606743"
+      }
+    },
+    "p00453": {
+      "stratum": "S",
+      "counts": {
+        "N": 2609,
+        "S": 207,
+        "V": 53,
+        "Q": 1211
+      },
+      "hashes": {
+        "dat": "dfe04627cb46bdc37eb92ce34f6933fa2f1cb3d0c48eaca3c259549077a7e90f",
+        "hea": "2187612b34aa9359f99729459b34e58711c7476328052a43ff09a5833e70de48",
+        "atr": "7c19bac90e8f5f6509fd3b403d8fd9e23863805b8d70bf10373d1eb345548e47"
+      }
+    },
+    "p00427": {
+      "stratum": "S",
+      "counts": {
+        "N": 2021,
+        "S": 203,
+        "V": 10,
+        "Q": 3401
+      },
+      "hashes": {
+        "dat": "b4a73c3561891baebf845a3abe3cf4432b6c0b809546bf695719ff123f15f9d7",
+        "hea": "9604855732c01b2438eed007d59aabb0f0b794a4c97915093e3eaaf913add6aa",
+        "atr": "f388ac77d8f1ac1dd861dc844d5d25ab8534691205e2619d0e43f457ef5bdf5d"
+      }
+    },
+    "p00422": {
+      "stratum": "S",
+      "counts": {
+        "N": 4877,
+        "S": 171,
+        "V": 0,
+        "Q": 861
+      },
+      "hashes": {
+        "dat": "c4cd9ff0103a771bdb18d9bb0260946178843ba00e82200a2f792f24a9f12a88",
+        "hea": "ef318a57918f390ecd7e6b37f2d02a0ad079334e1aa042980072cb5e48c1d993",
+        "atr": "fb93783680d861035b3d8ff5a8b8cc35760e360b5291432ab8c14574a8e0944b"
+      }
+    },
+    "p00405": {
+      "stratum": "S",
+      "counts": {
+        "N": 4278,
+        "S": 145,
+        "V": 0,
+        "Q": 235
+      },
+      "hashes": {
+        "dat": "eed4f529a77118a638af3d1a462744baf76d36ad07983c077035092845d90eb3",
+        "hea": "9159de78c1f7142cb38befffc7551277838d619840784a701f22f6d028550667",
+        "atr": "d39fd03e4ce63f4504d9a00ad53c0c537aeb6e43305040e3ff62ba0cb5ed2a17"
+      }
+    },
+    "p00277": {
+      "stratum": "S",
+      "counts": {
+        "N": 2724,
+        "S": 141,
+        "V": 0,
+        "Q": 1426
+      },
+      "hashes": {
+        "dat": "96f4932ca32b4026913b1ac296366c805306fa6e09a429ab57e2dc9052239c7e",
+        "hea": "95a3bec42547a3b35c4d9cee7f707727722c85efda6c0406f4acb81dcd870f24",
+        "atr": "c3b41f23d0e94b49f666b88cc4e9c4847066d93a6700b04215a4c529f0b32ecd"
+      }
+    },
+    "p00252": {
+      "stratum": "S",
+      "counts": {
+        "N": 3383,
+        "S": 110,
+        "V": 5,
+        "Q": 922
+      },
+      "hashes": {
+        "dat": "4857f68930de62bcd19a4cd73fa44bb76c3cca906d7a6bdf5ca9bb73bb77a50e",
+        "hea": "e36af32bea5df640e0d959bdcea7970e1b0eb779baa7fff649711ec8833895b7",
+        "atr": "1dae3537ece7ef0a71bd77103eae454ef6d2dc9b0a66c97cf58dc7744220019d"
+      }
+    },
+    "p00316": {
+      "stratum": "S",
+      "counts": {
+        "N": 1085,
+        "S": 102,
+        "V": 19,
+        "Q": 3745
+      },
+      "hashes": {
+        "dat": "cadccbdac33c9100420426fe3b3bb6472359d76ab8d8abd84fc860c170af87d6",
+        "hea": "5cec349613016cb8efdcfc92e20b98ce0d2cdab66d2823f5539b0d2875c1ebc9",
+        "atr": "47d336d14fa1cfe05f460ed54f1f37ac63b98c77b29839de7e3bb9bec5aa76a5"
+      }
+    },
+    "p00382": {
+      "stratum": "S",
+      "counts": {
+        "N": 3627,
+        "S": 98,
+        "V": 5,
+        "Q": 285
+      },
+      "hashes": {
+        "dat": "e0e65a2622d9c56c5c2685d9cc98a904155a9c5c1d57cecefeb3857e88d9700f",
+        "hea": "608409804a993144b4469f7e7118d65b56304dd21f951b18538c9337182991de",
+        "atr": "5b8dad9a86829c4d1712e7e654a619d4d8fdc564fe283ae430cad84cbeba288a"
+      }
+    },
+    "p00383": {
+      "stratum": "S",
+      "counts": {
+        "N": 2235,
+        "S": 87,
+        "V": 1,
+        "Q": 1027
+      },
+      "hashes": {
+        "dat": "010b579e5bf5316681674319cb7c62ed5ddb00a22687ed660c9f267c5b2118c3",
+        "hea": "24ff279c31e45b2538af69c8f731a2304357b105c404f0dee67c5f3d508a74e7",
+        "atr": "1247ab58f3420af8c3f0e49dccace696304bbfa4b735f1abd5a20d4d7fafebc3"
+      }
+    },
+    "p00472": {
+      "stratum": "S",
+      "counts": {
+        "N": 5274,
+        "S": 79,
+        "V": 68,
+        "Q": 1205
+      },
+      "hashes": {
+        "dat": "b39912661c0b3b957fba59f2285f00d93a2302bc84c56e4e51a1a22ee1eb6a3c",
+        "hea": "6991fdeb8e65040df3b9886015453fcfcfba6e36dcba378e1db50c875facc14e",
+        "atr": "401df1c07ad80ef1cc085617f6ebb0427533ad8c0361631e449ecb5a68aaf9a5"
+      }
+    },
+    "p00279": {
+      "stratum": "S",
+      "counts": {
+        "N": 2094,
+        "S": 78,
+        "V": 0,
+        "Q": 3959
+      },
+      "hashes": {
+        "dat": "bc6df1cd0fe95e6ef8772256fb9f4ed302de28c6006da98d90dcb466f858970a",
+        "hea": "5b968a4ee26ce8a06703cb6a0b32f6a3a725d10f040e6133d62ea5644c841675",
+        "atr": "38fda545fc5111d2ffed0f578a30a5744c836b1263deea33763c868c395931cb"
+      }
+    },
+    "p00410": {
+      "stratum": "S",
+      "counts": {
+        "N": 4540,
+        "S": 73,
+        "V": 2,
+        "Q": 580
+      },
+      "hashes": {
+        "dat": "7e9b8d133e621eb771d26350c090e263fd18d598b715dd513daa361dfcae8c79",
+        "hea": "588ce9301fdeca18295d630bc1ff11050281235d987b5bdcfa6b069dc165941b",
+        "atr": "f91e2ddab96731f03c13ba1b47d83f83613f1fdf4d7c5a7748994ca02e6de6b6"
+      }
+    },
+    "p00283": {
+      "stratum": "S",
+      "counts": {
+        "N": 5226,
+        "S": 67,
+        "V": 11,
+        "Q": 159
+      },
+      "hashes": {
+        "dat": "d72657d830373ab927ef49944bbf7c2188967158b642d0f0170de70b34ac5e6c",
+        "hea": "0d230c9694ef9a925bf7a4825fac06d71d46c6604e31189b776bb79ed43f8b79",
+        "atr": "7ef3068f58120d4a37c643b4bb6ba31905368cd538c3db81c29b86fc1931e0d7"
+      }
+    },
+    "p00257": {
+      "stratum": "S",
+      "counts": {
+        "N": 5374,
+        "S": 63,
+        "V": 12,
+        "Q": 767
+      },
+      "hashes": {
+        "dat": "e104f19cb31a8c9fcb9d6273f65cf0cfb9985f74b772614fa812f7c1b0f92e57",
+        "hea": "83ef3eb9f43beec11afcfaccc596382f31a67e438b059b7477055c429ec84a48",
+        "atr": "1dbd4a22b629ba2835c5229476c135274b520ff678d3cf33c3804f7dde57b153"
+      }
+    },
+    "p00464": {
+      "stratum": "S",
+      "counts": {
+        "N": 2137,
+        "S": 42,
+        "V": 370,
+        "Q": 1910
+      },
+      "hashes": {
+        "dat": "64294fca2fd9696ef78420f1052cbc34b02f6493b3fdf75eb4869f0968cac595",
+        "hea": "ad2f35ac9e2cc545af07cd67f09b3a7589517f41bd1d757a573549cd91509e20",
+        "atr": "127e0c06a17a31d39c0132f2c0f5d24f5e81b91505745f5a24c74e97cb5d8698"
+      }
+    },
+    "p00372": {
+      "stratum": "S",
+      "counts": {
+        "N": 6306,
+        "S": 40,
+        "V": 14,
+        "Q": 6
+      },
+      "hashes": {
+        "dat": "d863f16526d5540abf6525fa7e60ca9d847c9e788d3d16d56af4f991d16592a5",
+        "hea": "72567f41ebf4de97017211df0240b0cfd15ea4082fcffc6057c02214f5b91dbf",
+        "atr": "1cc33f84b0cfc3768a0307fdc3b92a936833d12db68bbe56173858106d59dfa4"
+      }
+    },
+    "p00473": {
+      "stratum": "S",
+      "counts": {
+        "N": 6059,
+        "S": 40,
+        "V": 375,
+        "Q": 100
+      },
+      "hashes": {
+        "dat": "92e903116623cd6676e1f5c27f714a47a7caf71ddb1b557a0e93dd1f73b89fff",
+        "hea": "36250cb799851d28cad67079250d6a190a4b9a3b2e066b727e77d27198760284",
+        "atr": "3f7a9aa6d218e2aa997deaceb6326c6c23110908714a2033b5f0a3ec2d15f1d9"
+      }
+    },
+    "p00334": {
+      "stratum": "S",
+      "counts": {
+        "N": 5182,
+        "S": 32,
+        "V": 1,
+        "Q": 131
+      },
+      "hashes": {
+        "dat": "4a5ba156c2173a34854e66f57270e7bbaba3790dc2e6a57810d6be3a69ec92a9",
+        "hea": "6d189fd43b298cc37f8f2b77ca356fb6a43f6709bc28b5774e4c1f9aedfebead",
+        "atr": "76c34114d5ac483dbd746c263c93d4154fd84336d3b9e2af58d4df75b818ffa0"
+      }
+    },
+    "p00295": {
+      "stratum": "S",
+      "counts": {
+        "N": 1593,
+        "S": 28,
+        "V": 0,
+        "Q": 4637
+      },
+      "hashes": {
+        "dat": "08980e63d3a51f5a02626d2b9546ed697263376f730850ded88e16c07cee5392",
+        "hea": "187a7f719b79bfe6d4ba6c7fabc2134606242ff54184cb22ee4a7ccd93e2a72f",
+        "atr": "ca9d9efa989e74f0ab8efe61f8e5fc4078fadbbb12269a721b59631edb67fd3f"
+      }
+    },
+    "p00386": {
+      "stratum": "S",
+      "counts": {
+        "N": 1054,
+        "S": 26,
+        "V": 2,
+        "Q": 2574
+      },
+      "hashes": {
+        "dat": "238d140042f12fb90b3ed7eb60428b5e27737b0bd8d61ed956b1c7d5c2ad1070",
+        "hea": "08a1a33503e6cc9b0dbf363c9cb175164185608dfc9195c7a0c54c319940ef9e",
+        "atr": "ba84b52c35e6672fe85c03e4dbeccee21db48145d5a3f759d81427f646851ad4"
+      }
+    },
+    "p00440": {
+      "stratum": "S",
+      "counts": {
+        "N": 2887,
+        "S": 25,
+        "V": 19,
+        "Q": 77
+      },
+      "hashes": {
+        "dat": "ef417cb7d5acbd5bf64042b4abb9dd887a66ecf7e3fd2911a4220bf18edce133",
+        "hea": "3abb3f86eb1f9ec83b9f271e4fccb69cfe9b740ead839d730271bc53549f0fdd",
+        "atr": "0a895b92c9b7f9ebd445020fb34d28121797b5e17241674a89539cf4e8c5fb6b"
+      }
+    },
+    "p00443": {
+      "stratum": "S",
+      "counts": {
+        "N": 2843,
+        "S": 25,
+        "V": 7,
+        "Q": 51
+      },
+      "hashes": {
+        "dat": "3e2a2e8cb5178515bc9a8bd020bceb4eb8648998136d5d36d1852c38d3fab914",
+        "hea": "dc87eae1b4156152a66ff1a160774c51bdd8123a9dc41da36b855ee5025e1631",
+        "atr": "6c3f0cf8d99f35780bdde584a98ff3495529fded0ddb897244dd22ba5dab9bd9"
+      }
+    },
+    "p00266": {
+      "stratum": "S",
+      "counts": {
+        "N": 4080,
+        "S": 24,
+        "V": 49,
+        "Q": 32
+      },
+      "hashes": {
+        "dat": "e43a0a1eb207effd216e058b221f7776b2e9b68eaf1452e7939216a8196ec78d",
+        "hea": "d710a3047ee936039112980c77ba351db1e34082d359b148e5d9c43c650af0ae",
+        "atr": "4780c19054f3a4db173c24663bea8951e4181695a4c636153a05b955255d5775"
+      }
+    },
+    "p00255": {
+      "stratum": "V",
+      "counts": {
+        "N": 3844,
+        "S": 0,
+        "V": 977,
+        "Q": 453
+      },
+      "hashes": {
+        "dat": "735fb51f74a24a245cf2edd5458d5b8488107dcd4e08e1fde6d5fc9852d87ec0",
+        "hea": "45166531c33fd294ca33fd2b453a7e2ce4077aa6078cac020694327c92f3f990",
+        "atr": "899f1e0501c0548709d78f675442c4b89461d080bd80b81ae92f012649708444"
+      }
+    },
+    "p00369": {
+      "stratum": "V",
+      "counts": {
+        "N": 3702,
+        "S": 0,
+        "V": 737,
+        "Q": 1156
+      },
+      "hashes": {
+        "dat": "dc1e645287a66edcff0f06b52d71fe9aaf438a07b0fa2b8c8c7761511982a258",
+        "hea": "0b59177787962ff3d77b9138777ed6a231b7ae6fb720519f8ec1413771d69cd9",
+        "atr": "dd71db43b6a8f2f3225f26233f2c4e4b52fc576218a907352e2b67df6dde3a10"
+      }
+    },
+    "p00408": {
+      "stratum": "V",
+      "counts": {
+        "N": 4364,
+        "S": 3,
+        "V": 647,
+        "Q": 64
+      },
+      "hashes": {
+        "dat": "72ff54b5d4620912536fb0354da3460af9b81330acdfe8563838d7cabe4d64fa",
+        "hea": "447532d92c0afbbf14e74cc62b4ebcc9e1ff62fdf9d3bdfe2f8ec393a258fd30",
+        "atr": "8c877f7d25eac15c9017c701f747bfdbf54fdd21d8347ba4e6c37bc5e30ce037"
+      }
+    },
+    "p00397": {
+      "stratum": "V",
+      "counts": {
+        "N": 2901,
+        "S": 0,
+        "V": 637,
+        "Q": 1888
+      },
+      "hashes": {
+        "dat": "0c2ffac19f9bc64f507c65f7f6a7d4e4ce096cbdb5fe01526e74cee11a98bd41",
+        "hea": "4313a42ce4e3e9f6d39fd2aa331de97c634f0df6209d2b6e52c3b9989ed6433d",
+        "atr": "18cf61a3f99490cc749030d496ed903dd3f2568428be2406c6a6e86375504057"
+      }
+    },
+    "p00445": {
+      "stratum": "V",
+      "counts": {
+        "N": 1441,
+        "S": 0,
+        "V": 589,
+        "Q": 2856
+      },
+      "hashes": {
+        "dat": "f6bfb8a595df066454d363204551c822277b8aaf298ce41070540067821e70ea",
+        "hea": "60a1307379b59c0bc0be4d148ffb4e847bed3866d9c086ab007867e063647f1d",
+        "atr": "c4d955f272116eb687968a728317333c01e0f024d6babb393b2aaeaebbbf0194"
+      }
+    },
+    "p00418": {
+      "stratum": "V",
+      "counts": {
+        "N": 4634,
+        "S": 0,
+        "V": 559,
+        "Q": 587
+      },
+      "hashes": {
+        "dat": "bdd023db32a8849eb70db00ded0ed11ce76017907e635dc4274f613d0ef55070",
+        "hea": "ddebcce2e40dc80e6fbbb7a8c0f5ef2c6dc39c266379e6cab72092c8e22ef56f",
+        "atr": "a2474e587ec3259f14eb96d4753b60ef0d0471d189bce742ec727894bae3f95c"
+      }
+    },
+    "p00261": {
+      "stratum": "V",
+      "counts": {
+        "N": 4526,
+        "S": 5,
+        "V": 411,
+        "Q": 441
+      },
+      "hashes": {
+        "dat": "90671cb2cffc9785525a57ab0b6aba542315ccca233381af31779bb725bb1947",
+        "hea": "7ce0735d02cd477893d97b5109741ca482b1238071e2011c4ceee580abb031a0",
+        "atr": "1f53485a2f66d2aa11cc88890d05fed9686d53e0e99775c7fe530aae881a4f8f"
+      }
+    },
+    "p00378": {
+      "stratum": "V",
+      "counts": {
+        "N": 5646,
+        "S": 0,
+        "V": 399,
+        "Q": 640
+      },
+      "hashes": {
+        "dat": "f698bc3f23fb1ee9d4ff882761b343f390bf5ee307814113a7afe1e0a23cb010",
+        "hea": "a7382fb98f4ad8bb2befe1b1cd766165441f031aa48a952bcbadafa94cb2ca93",
+        "atr": "91523b0799465b4000eb709ec457e060d176d67317fb438b10368b555feb134b"
+      }
+    }
+  }
+}
