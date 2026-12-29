@@ -677,3 +677,20 @@ with 29 skips in the locked environment. The final eight focused tests
 passed in both environments. Ruff, production asset verification and
 276 Icentia waveform, header and annotation hashes passed. CSV replay
 matched 2,670 positions in 852 and 6,507 positions in mgh237.
+
+## Single-lead recovery and S detection
+
+The [single-lead study](../research/robust_single_lead.md) evaluated
+92 earlier and 112 new Icentia patients. The targeted policy added
+one correct S in 80 consecutive patients and 53 correct S with two
+errors in 32 S-enriched patients. Four new patients benefited. N and V
+metrics stayed fixed for each patient. A separate detector setting
+recovered 30,502 more classifiable peak locations while leaving most
+new labels unresolved. F sensitivity remains unproven. Production
+is unchanged.
+
+The existing suites passed 639 tests with one Dash warning and
+610 tests with 29 skips in the locked environment. The nine new
+tests passed separately in both environments. Ruff, production
+asset verification and 612 Icentia input hashes passed. CSV replay
+matched all 18 retained decisions on p00178, including 17 S calls.

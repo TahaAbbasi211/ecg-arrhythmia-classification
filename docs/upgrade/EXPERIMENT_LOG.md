@@ -589,3 +589,18 @@ policies recovered three S beats on two patients, leaving 864 errors
 and no observed incorrect changes. The second route only added gains
 in replay. The [paired analysis and detector audit](../research/cross_patient_alignment.md)
 separate end-to-end classification from peak matching.
+
+## Robust normalization and multi-scale QRS verification
+
+Commit `815ef9b` locked 80 consecutive Icentia patients. Commit
+`cc0aa59` froze rescue rules and 32 further S-enriched records.
+Normalization alone introduced many unmatched peaks. Verification
+reduced them, while accepting all verified classifications reduced
+enriched S precision and development V precision. The targeted
+policy improved S recall by 0.03 and 0.59 percentage points on
+the two new samples and removed 110 covered false peaks in total.
+Both patient bootstrap intervals for recall gain included zero.
+Four historical INCART controls had 134 F references and no correct
+F calls under either policy. The [paired analysis](../research/robust_single_lead.md)
+keeps the detection, classification and artificial challenge results
+separate.
