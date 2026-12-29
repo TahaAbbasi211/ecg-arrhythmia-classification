@@ -26,7 +26,7 @@ def group_weights(loss, prior, classes, log_ratio):
     return q
 
 
-def fit_encoder(train, cal):
+def fit_encoder(train, cal, *, dro=True, alignment=True):
     import torch
     from torch import nn
 
@@ -64,8 +64,9 @@ def fit_encoder(train, cal):
         penalty = sum(
             means[(classes == j) & (counts >= 15)].var(0, unbiased=False).mean() for j in range(3)
         )
-        q = group_weights(risk.detach().numpy(), prior, classes, log_ratio)
-        objective = torch.Tensor(q) @ risk + 0.35 * penalty
+        loss = risk.detach().numpy() if dro else np.zeros_like(prior)
+        q = group_weights(loss, prior, classes, log_ratio)
+        objective = torch.Tensor(q) @ risk + (0.35 if alignment else 0.0) * penalty
         objective.backward()
         optimizer.step()
         if epoch in (0, 29, 59, 89):

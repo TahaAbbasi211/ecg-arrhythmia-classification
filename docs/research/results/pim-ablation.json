@@ -1,0 +1,65 @@
+{
+  "results": {
+    "balanced": {
+      "S": {
+        "patients": 35,
+        "dispersion": 0.1736970616104517,
+        "mean_auc": 0.9502239838207065,
+        "p10_auc": 0.9003530151527123
+      },
+      "V": {
+        "patients": 17,
+        "dispersion": 0.16105822907131537,
+        "mean_auc": 0.971901922178149,
+        "p10_auc": 0.9389792424725246
+      }
+    },
+    "dro": {
+      "S": {
+        "patients": 35,
+        "dispersion": 0.16984762633642245,
+        "mean_auc": 0.9597589874004043,
+        "p10_auc": 0.8701774637595683
+      },
+      "V": {
+        "patients": 17,
+        "dispersion": 0.14630983403852202,
+        "mean_auc": 0.977654226080404,
+        "p10_auc": 0.9475827931873998
+      }
+    },
+    "alignment": {
+      "S": {
+        "patients": 35,
+        "dispersion": 0.057640588967123485,
+        "mean_auc": 0.953561476662682,
+        "p10_auc": 0.9046018238358001
+      },
+      "V": {
+        "patients": 17,
+        "dispersion": 0.06157539911997526,
+        "mean_auc": 0.9688963559784796,
+        "p10_auc": 0.9302120962581615
+      }
+    },
+    "full": {
+      "S": {
+        "patients": 35,
+        "dispersion": 0.04679765186740614,
+        "mean_auc": 0.9436623097821707,
+        "p10_auc": 0.9086501332583157
+      },
+      "V": {
+        "patients": 17,
+        "dispersion": 0.05379073153069949,
+        "mean_auc": 0.9688847106724685,
+        "p10_auc": 0.903974511306565
+      }
+    }
+  },
+  "sources": {
+    "scripts/pim_ablation.py": "13e92f303513c7125b279d4c227e78e6d227551bcd1ea9c10c50039f1f4becaf",
+    "scripts/pim_train.py": "cd846fd49283e82a19a117506122ba2bb76d85178fec49eebcb4b8e29e91cb49",
+    "docs/research/results/pim-frozen.json": "d2f5de7aefc43dcc94f566a89327e650b7e7072b343b10f9896d9d3009b8c812"
+  }
+}
