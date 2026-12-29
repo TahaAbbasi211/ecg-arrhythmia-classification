@@ -9,14 +9,22 @@ from scripts.hba_cache import store, cache, group
 from scripts.s_data import references
 from scripts.tcr_tail import grid
 from src.pipeline import AAMI_MAP
+from src.portable import sanitize_signal
+
+# These selected records have only one ECG lead. Keep them on the screening log.
+SINGLE_LEAD = {"mgh204", "mgh237"}
 
 
 def external():
     return [("mghdb", k) for k in json.loads(FILE.read_text())["records"]]
 
 
+def eligible():
+    return [item for item in external() if item[1] not in SINGLE_LEAD]
+
+
 def leads(names):
-    ecg = [i for i, n in enumerate(names) if "ECG" in n.upper()]
+    ecg = [i for i, n in enumerate(names) if n.upper().startswith("ECG") or n.upper() == "II"]
     if len(ecg) < 2:
         raise ValueError(f"Missing two ECG signals {names}")
     preferred = [i for i in ecg if names[i].split()[-1].upper() == "II"]
@@ -37,10 +45,12 @@ def build(item):
     header = wfdb.rdheader(path)
     channels = leads(header.sig_name)
     record = wfdb.rdrecord(path, channels=channels)
-    if record.fs != 360 or not np.isfinite(record.p_signal).all():
+    if record.fs != 360:
         raise ValueError(f"Unexpected waveform {key}")
+    raw = record.p_signal
+    signal = np.column_stack([sanitize_signal(channel, record.fs) for channel in raw.T])
     with threadpool_limits(1):
-        a = grid(record.p_signal, record.fs, group(item))
+        a = grid(signal, record.fs, group(item))
     ann = wfdb.rdann(path, "ari")
     ids = np.array([i for i, s in enumerate(ann.symbol) if s in AAMI_MAP], int)
     times = ann.sample[ids].astype(int)
@@ -48,7 +58,7 @@ def build(item):
     y, _ = references(a["p"], times, labels)
     a.update(y=y, times=times, labels=labels)
     store(item, a)
-    print(key, channels, len(a["p"]), flush=True)
+    print(key, channels, len(a["p"]), "interpolated", int((~np.isfinite(raw)).sum()), flush=True)
 
 
 def attempt(item):
@@ -70,7 +80,7 @@ if __name__ == "__main__":
         "--wait", action="store_true", help="Process verified records while download runs"
     )
     args = parser.parse_args()
-    jobs = [item for item in external() if not args.resume or not cache(*item).exists()]
+    jobs = [item for item in eligible() if not args.resume or not cache(*item).exists()]
     with ProcessPoolExecutor(4) as pool:
         if args.wait:
             futures = []
