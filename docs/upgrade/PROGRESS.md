@@ -660,3 +660,20 @@ with 29 skips in the locked environment. The final eight focused tests
 passed in both environments. Ruff, production asset verification and
 78 input hashes passed. CSV replay matched the three selected positions
 among 2,670 detections in 852 and two among 6,507 detections in mgh237.
+
+## Cross-patient alignment and single-lead validation
+
+The [alignment study](../research/cross_patient_alignment.md) reduced
+S called V from 33 to 31 in SVDB 852, 427 to 424 on 222 historical held
+groups and 281 to 280 on four single-lead MGH/MF records. Of 40 new
+Icentia patients, two benefited from three correct changes. The first
+52 Icentia patients informed a separate agreement route that added
+no further gains on confirmation. Eleven of 92 recordings had sparse
+peak detection. Clipping increased both matches and unmatched peaks
+in a separate sensitivity check. Production remains unchanged.
+
+Full test runs passed 636 tests with one Dash warning and 607 tests
+with 29 skips in the locked environment. The final eight focused tests
+passed in both environments. Ruff, production asset verification and
+276 Icentia waveform, header and annotation hashes passed. CSV replay
+matched 2,670 positions in 852 and 6,507 positions in mgh237.

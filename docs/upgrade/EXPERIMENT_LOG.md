@@ -577,3 +577,15 @@ outcomes and froze the exploratory agreement rule. Its two mgh237
 recoveries are retrospective. The ten remaining ST Change controls
 provided one S-to-V error and no changes. The [full report](../research/reliability_fusion.md)
 separates previously examined records from new intervals and controls.
+
+## Aligned donor evidence and outlier detection
+
+Commit `96b5484` reserved 52 Icentia single-lead patients. Commit
+`1fdf0ec8` froze donor banks and distance bounds. The primary rule
+abstained on that sample. Unaligned comparisons would have lost two V
+beats. Commit `8b2f513` archived this result and fixed the supplemental
+rule before 40 further patients. On this confirmation cohort both
+policies recovered three S beats on two patients, leaving 864 errors
+and no observed incorrect changes. The second route only added gains
+in replay. The [paired analysis and detector audit](../research/cross_patient_alignment.md)
+separate end-to-end classification from peak matching.
