@@ -28,11 +28,11 @@ def sources():
     return {f.as_posix(): digest(f) for f in files}
 
 
-def score(k, hashes, old=None):
+def score(k, hashes, old=None, policy=evaluate):
     download((k, hashes))
     with np.load(file(k)) as data:
         a = dict(data)
-    grids, decision = evaluate(a)
+    grids, decision = policy(a)
     t, y = reference(k)
     output = dict(
         candidates=len(a["q"]),

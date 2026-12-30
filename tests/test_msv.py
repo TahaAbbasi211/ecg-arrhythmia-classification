@@ -208,3 +208,74 @@ def test_f_positive_controls():
         ]
         assert before[3].sum() == 134
         np.testing.assert_equal(before[:, [0, 3]], after[:, [0, 3]])
+
+
+def test_secondary_peak_can_mask_a_tall_ventricular_proposal():
+    from src.msv_consensus import expansion
+
+    a = signal_grid()
+    a["q"][50] = a["q"][49] + 162
+    a["q"][51] = a["q"][50] + 90
+    a["height"][51] = 0.22
+    a["height"][50] = 2.15
+    a["steep"][50] = 0.62
+    a["post"][50] = 0.25
+    a["pv"][50] = 0.41
+    assert expansion(a)[50]
+    a["height"][51] = 0.8
+    assert not expansion(a)[50]
+
+
+def test_all_votes_needed_for_new_s():
+    from src.msv_consensus import consensus
+
+    a = signal_grid()
+    a.update(p=np.empty(0, int), pred=np.empty(0, int), seeds=0, center=0, mad=0)
+    a["q"][50] -= 145
+    a["q"][51:] -= 72
+    for k, v in dict(corr=0.99, call=0, height=1.0, steep=1.0).items():
+        a[k][:] = v
+    assert consensus(a)[1]["s"][50]
+    a["height"][50] = 1.20
+    assert decide(a)["s"][50] and not consensus(a)[1]["s"][50]
+
+
+def test_confirmation_is_disjoint_and_ranked():
+    from scripts.msv_repeat import cohort, rank as repeat_rank
+
+    data = cohort()
+    assert repeat_rank(selection()) == data["arms"]
+    assert list(data["arms"]) == list(data["records"])
+    assert set(data["records"]) == set(data["yield"])
+    seen = {**previous(), **selection()["records"]}
+    assert not set(seen) & set(data["records"])
+    hashes = [v["dat"] for v in [*seen.values(), *data["records"].values()]]
+    assert len(set(hashes)) == len(hashes)
+    for r in data["yield"].values():
+        assert r["sparse"] == (r["raw"] * 60 * r["fs"] < 10 * r["samples"])
+
+
+def test_confirmed_coverage_archive():
+    from scripts.msv_repeat import cohort
+    from scripts.msv_followup import sources as follow_sources
+
+    d = read("msv-followup")
+    assert d["sources"] == follow_sources()
+    assert table(d["records"]) == (REPORT / "msv-followup.csv").read_text()
+    first = read("msv-results")["records"]
+    assert set(d["records"]["confirmation"]) == {k for k, r in cohort()["yield"].items() if r["sparse"]}
+    for role, rows in d["records"].items():
+        assert json.loads(json.dumps(report(rows), default=lambda v: v.tolist())) == d["groups"][role]
+        for k, r in rows.items():
+            for t in ("36", "54"):
+                if role in first:
+                    assert first[role][k][t]["adaptive"] == r[t]["initial"]
+                old, initial, current = [
+                    np.array(r[t][name]["cm"]) for name in ("previous", "initial", "adaptive")
+                ]
+                np.testing.assert_equal(old[:, [0, 3, 6]], current[:, [0, 3, 6]])
+                np.testing.assert_equal(old[:4].sum(1), current[:4].sum(1))
+                assert (current[:, 2] >= initial[:, 2]).all()
+                if not r["dense"]:
+                    assert (current[:, 1] >= old[:, 1]).all()
+    assert d["records"]["development"]["p02833"]["36"]["adaptive"]["cm"][2][2] == 1450

@@ -61,6 +61,7 @@ if __name__ == "__main__":
         REPORT / "pim-controls.json",
         REPORT / "pim-bank.json",
         Path("src/msv_policy.py"),
+        Path("src/msv_consensus.py"),
         Path("src/msv.py"),
     ]
     save(
