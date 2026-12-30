@@ -700,3 +700,17 @@ three gains. Two of the 37 scored withdrawals in p02571 reverted
 under this perturbation. See the [full results](../research/local_rhythm.md).
 Next validate suppression on fresh mixed-rhythm and S-negative
 recordings, and study the 81 remaining false calls in p02571.
+
+## Coupling interval and pre-QRS cluster replication
+
+Commit `d4bae0b` froze the combined rule. It withdrew 68 false
+S during development, including 17 in p02571. All 44 scored gains
+in the first independent sample came from p06373. Commit `0f264e0`
+locked a second screen of 64 records from 400 new candidates.
+Fourteen qualified. The rule removed six false S in p06697 and
+11 in p06753. Both alternating anchor subsets preserved 49 of 61
+pooled scored withdrawals. The combined precision gain interval
+included zero. In the [comparison](../research/adaptive_coupling.md)
+timing alone withheld 151 false S with the same recall. Future
+work should test the simpler rule on mixed rhythms, especially
+the remaining 64 false S on p02571, while protecting true S.

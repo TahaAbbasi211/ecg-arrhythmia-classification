@@ -795,3 +795,20 @@ The prior suite passed 733 tests with one Dash warning and 704
 with 29 skips in the locked environment. All 29 new tests passed
 separately in both. Ruff and asset checks passed. CSV replays
 matched the cached decisions in p02571, p05711 and p05182.
+
+## Adaptive coupling and patient-specific pre-QRS clusters
+
+The [study](../research/adaptive_coupling.md) moved 17 of 81 scored
+false S in p02571 to X, retaining all 91 correct S. In the independent
+screens, 20 and 14 detector failures had 44 and 17 fewer false S
+respectively. All gains came from three S-negative records. Pooled
+precision rose from 55.54% to 58.33% with all 707 correct S retained.
+The timing-only ablation performed better. N, V and F outputs were
+unchanged. INCART controls still had no correct F. Production is unchanged.
+
+The prior suite passed 762 tests with a Dash warning. In the locked
+run 754 passed, 29 skipped and two new tests ran before the report
+existed. All 26 new tests then passed in both environments with the
+archives present. Ruff, export verification and both CSV replays
+passed. Separate reference matching reproduced all 34 independent
+matrices and the seven changed development records.
