@@ -66,6 +66,7 @@ if __name__ == "__main__":
         Path("src/psr.py"),
         Path("src/lpr.py"),
         Path("src/lpr_policy.py"),
+        Path("src/lpr_isolated.py"),
         Path("src/psr_policy.py"),
     ]
     save(

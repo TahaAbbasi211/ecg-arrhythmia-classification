@@ -39,11 +39,11 @@ def sources():
     return {f.as_posix(): digest(f) for f in files}
 
 
-def score(k, hashes, old=None):
+def score(k, hashes, old=None, *, decide=policy):
     download((k, hashes))
     with np.load(cache(k)) as data:
         a = dict(data)
-    grids, d = policy(a)
+    grids, d = decide(a)
     times, y = reference(k)
     output = dict(
         candidates=int((a["baseline"] == 4).sum()),
@@ -55,6 +55,8 @@ def score(k, hashes, old=None):
         abstentions=int(d["suppress"].sum()),
         recoveries=int(d["recover"].sum()),
     )
+    if "extra" in d:
+        output["extra"] = int(d["extra"].sum())
     for tol in (36, 54):
         key = str(tol)
         row = {}

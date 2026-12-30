@@ -13,7 +13,8 @@ from src.mvr import prepare
 from src.msv import evidence
 from src.psr import extract
 from src.lpr import extract as local
-from src.lpr_policy import policy
+from src.lpr_policy import policy as first
+from src.lpr_isolated import policy
 from src.rsn import normalize
 
 FIELDS = (
@@ -38,7 +39,7 @@ FIELDS = (
 HEADER = ("peak_360hz", "previous", *FIELDS, "action", "adaptive")
 
 
-def review(signal, fs, person):
+def review(signal, fs, person, *, initial=False):
     db, sep, key = person.partition("-")
     if not sep or not db or not key or person != person.strip().lower():
         raise ValueError("Invalid patient ID")
@@ -56,7 +57,7 @@ def review(signal, fs, person):
     base = prepare(signal, fs, raw, read("arr-frozen"))
     a = evidence(signal, fs, raw, base, cfg)
     features = local(signal, fs, extract(signal, fs, a), a)
-    grids, d = policy(features)
+    grids, d = (first if initial else policy)(features)
     for i, (peak, label) in enumerate(zip(*grids["adaptive"], strict=True)):
         action = "abstain" if d["suppress"][i] else "recover" if d["recover"][i] else "keep"
         yield (
@@ -75,13 +76,14 @@ if __name__ == "__main__":
     parser.add_argument("--patient", required=True)
     parser.add_argument("--fs", type=float, required=True)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--initial", action="store_true", help="Use the first local template policy")
     args = parser.parse_args()
     with args.input.open(encoding="utf-8-sig", newline="") as stream:
         reader = csv.DictReader(stream)
         if (reader.fieldnames or []).count(args.lead) != 1:
             parser.error("Expected one unambiguous lead name")
         signal = np.array([float(row[args.lead]) for row in reader])
-    rows = list(review(signal, args.fs, args.patient))
+    rows = list(review(signal, args.fs, args.patient, initial=args.initial))
     with args.output.open("x", encoding="utf-8", newline="") as stream:
         writer = csv.writer(stream)
         writer.writerow(HEADER)
