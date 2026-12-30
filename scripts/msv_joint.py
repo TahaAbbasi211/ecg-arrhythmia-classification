@@ -24,7 +24,8 @@ def prior():
 
 
 def rank(counts):
-    return sorted(counts, key=lambda k: (-min(counts[k].values()), k))[:80]
+    eligible = (k for k in counts if min(counts[k].values()) > 0)
+    return sorted(eligible, key=lambda k: (-min(counts[k].values()), k))[:80]
 
 
 def select():
@@ -53,8 +54,8 @@ def select():
     with ThreadPoolExecutor(8) as io:
         counts = dict(zip(pool, io.map(count, pool), strict=True))
     keys = rank(counts)
-    if len(keys) != 80 or min(counts[keys[-1]].values()) == 0:
-        raise ValueError("Too few recordings with both S and V")
+    if not keys:
+        raise ValueError("No recordings with both S and V")
     return dict(counts=counts, records={k: pool[k] for k in keys})
 
 

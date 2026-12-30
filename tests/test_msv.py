@@ -279,3 +279,38 @@ def test_confirmed_coverage_archive():
                 if not r["dense"]:
                     assert (current[:, 1] >= old[:, 1]).all()
     assert d["records"]["development"]["p02833"]["36"]["adaptive"]["cm"][2][2] == 1450
+
+
+def test_joint_screen_separation():
+    from scripts.msv_joint import joint, prior, rank as joint_rank
+
+    data = joint()
+    assert not (set(selection()["counts"]) | set(prior())) & set(data["counts"])
+    assert list(data["records"]) == joint_rank(data["counts"])
+    available = sum(min(v.values()) > 0 for v in data["counts"].values())
+    assert len(data["records"]) == min(80, available)
+    hashes = [v["dat"] for v in [*prior().values(), *data["records"].values()]]
+    assert len(hashes) == len(set(hashes))
+    assert set(data["records"]) == set(data["yield"])
+    for k, r in data["yield"].items():
+        assert min(data["counts"][k].values()) > 0
+        assert r["sparse"] == (r["raw"] * 60 * r["fs"] < 10 * r["samples"])
+
+
+def test_joint_results():
+    from scripts.msv_joint import joint, sources as joint_sources
+
+    data = read("msv-joint")
+    assert data["sources"] == joint_sources()
+    records = data["records"]
+    assert table(dict(joint=records)) == (REPORT / "msv-joint.csv").read_text()
+    assert set(records) == {k for k, r in joint()["yield"].items() if r["sparse"]}
+    assert json.loads(json.dumps(report(records), default=lambda v: v.tolist())) == data["group"]
+    for r in records.values():
+        for t in ("36", "54"):
+            old, new = [np.array(r[t][key]["cm"]) for key in ("previous", "adaptive")]
+            np.testing.assert_equal(old[:, [0, 3, 6]], new[:, [0, 3, 6]])
+            np.testing.assert_equal(old[:4].sum(1), new[:4].sum(1))
+            assert (new[:, 2] >= old[:, 2]).all()
+            if not r["dense"]:
+                assert (new[:, 1] >= old[:, 1]).all()
