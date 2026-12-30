@@ -666,3 +666,22 @@ keeps the samples separate. The gain interval included zero. The
 next priority is to identify false S calls inherited from previous
 stages, especially the 162 in p03956, and confirm the rhythm override
 on separate high-burden recordings.
+
+## Pre-QRS coherence and patient-adaptive S decisions
+
+Commit `5103ff0` fixed a template coherence veto on irregular
+segments and a separate X-to-S recovery rule. The 165 development
+patients gained 51 true S without a new scored false S. Removing
+p03956 still left 29 fewer false S. The first independent screen
+retained 22 of 144. The only four prevented errors came from
+p05267, whose coherence moved above the threshold in both
+alternating anchor subsets. Two additional S calls lacked labels.
+Commit `8a3a298` selected a second stress sample without changing
+the algorithm. The 23 qualifying records from 100 produced no
+change. The rhythm-only comparison outperformed the combined rule
+on both fresh samples but lost 1,502 net true S in development.
+The [full report](../research/pre_qrs_rhythm.md) includes paired
+intervals and the negative coverage result. Next investigate
+window-level stability in mixed rhythms, including the remaining
+118 false S in p02571, and separate missing peaks from unresolved
+classifications in new low-burden recordings.

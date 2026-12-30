@@ -761,3 +761,21 @@ The prior suites passed 687 tests with a Dash warning and 658 with
 29 skips in the locked environment. The 18 new tests passed separately
 in both environments. Ruff and asset checks passed. Both CSV audit
 variants reproduced every cached timeline decision on p02833.
+
+## Pre-QRS screening and patient-specific rhythm
+
+The [offline study](../research/pre_qrs_rhythm.md) withdrew all
+162 scored false S calls in p03956 to X and also withdrew 20
+unscored calls. Development S precision rose from 83.70% to
+86.83% with 51 more true S and two newly covered patients.
+The first 22 independent detector failures yielded five more true
+S and four fewer errors. Precision rose from 94.73% to 95.29%.
+The additional 23 failures showed no change. S patient coverage
+remained 12/12 and 6/8 respectively. N, V and F columns were
+unchanged. The INCART controls had no correct F. Production
+remains unchanged.
+
+The prior suite passed 705 tests with a Dash warning and 676 with
+29 skips in the locked environment. The 28 new tests passed
+separately in both. Ruff and asset checks passed. The raw CSV
+audit reproduced all decisions for p03956 and p05267.
