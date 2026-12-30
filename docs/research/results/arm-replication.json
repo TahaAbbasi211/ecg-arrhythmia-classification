@@ -1,0 +1,6243 @@
+{
+  "sources": {
+    "configs/arm-repeat.json": "d329112c7c48411cbdccac6ba34dd3875c72c9b584f8af1eff73a87dfb39def2",
+    "scripts/arm_repeat.py": "b71681081271fb219270bc8527322f68ec51ee58ec5608b3d872fead243a1fd5",
+    "scripts/arm_replication.py": "f54b551f4e30b28cfbdfedd52a169aa0a6c7dccd38a667e748a0f31248c2e403",
+    "docs/research/results/arm-results.json": "057c728bd858b6fd1071b77c6d5c34521847c97d7ff41f7eb3eb648f7f83c87f",
+    "docs/research/results/arm-frozen.json": "3569ee87d30d1605e073392a701076ce13904e6afbf15e704ad0d2c19539652e"
+  },
+  "groups": {
+    "replication": {
+      "patients": 7,
+      "dense": 0,
+      "candidates": 417,
+      "36": {
+        "previous": {
+          "N": {
+            "precision": 0.983739837398374,
+            "recall": 0.005573211735986366,
+            "f1": 0.011083631034166895,
+            "support": 21711,
+            "predicted": 123
+          },
+          "S": {
+            "precision": 0.6426735218508998,
+            "recall": 0.1392757660167131,
+            "f1": 0.22893772893772893,
+            "support": 1795,
+            "predicted": 389,
+            "correct": 250,
+            "unscored": 28,
+            "covered": 4,
+            "supported": 7,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 96,
+            "predicted": 3,
+            "correct": 0,
+            "unscored": 8,
+            "covered": 0,
+            "supported": 4,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "timing_only": {
+          "N": {
+            "precision": 0.983739837398374,
+            "recall": 0.005573211735986366,
+            "f1": 0.011083631034166895,
+            "support": 21711,
+            "predicted": 123
+          },
+          "S": {
+            "precision": 0.6426735218508998,
+            "recall": 0.1392757660167131,
+            "f1": 0.22893772893772893,
+            "support": 1795,
+            "predicted": 389,
+            "correct": 250,
+            "unscored": 28,
+            "covered": 4,
+            "supported": 7,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 96,
+            "predicted": 3,
+            "correct": 0,
+            "unscored": 8,
+            "covered": 0,
+            "supported": 4,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "ungated": {
+          "N": {
+            "precision": 0.983739837398374,
+            "recall": 0.005573211735986366,
+            "f1": 0.011083631034166895,
+            "support": 21711,
+            "predicted": 123
+          },
+          "S": {
+            "precision": 0.6426735218508998,
+            "recall": 0.1392757660167131,
+            "f1": 0.22893772893772893,
+            "support": 1795,
+            "predicted": 389,
+            "correct": 250,
+            "unscored": 28,
+            "covered": 4,
+            "supported": 7,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 96,
+            "predicted": 3,
+            "correct": 0,
+            "unscored": 8,
+            "covered": 0,
+            "supported": 4,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "conservative": {
+          "N": {
+            "precision": 0.983739837398374,
+            "recall": 0.005573211735986366,
+            "f1": 0.011083631034166895,
+            "support": 21711,
+            "predicted": 123
+          },
+          "S": {
+            "precision": 0.6426735218508998,
+            "recall": 0.1392757660167131,
+            "f1": 0.22893772893772893,
+            "support": 1795,
+            "predicted": 389,
+            "correct": 250,
+            "unscored": 28,
+            "covered": 4,
+            "supported": 7,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 96,
+            "predicted": 3,
+            "correct": 0,
+            "unscored": 8,
+            "covered": 0,
+            "supported": 4,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "adaptive": {
+          "N": {
+            "precision": 0.983739837398374,
+            "recall": 0.005573211735986366,
+            "f1": 0.011083631034166895,
+            "support": 21711,
+            "predicted": 123
+          },
+          "S": {
+            "precision": 0.6426735218508998,
+            "recall": 0.1392757660167131,
+            "f1": 0.22893772893772893,
+            "support": 1795,
+            "predicted": 389,
+            "correct": 250,
+            "unscored": 28,
+            "covered": 4,
+            "supported": 7,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ],
+            "precision_gain": {
+              "valid": 10000,
+              "draws": 10000,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            },
+            "fp_reduced": 0,
+            "patients_improved": 0,
+            "fp_without_largest": 0,
+            "fp_reduction_per_patient_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 96,
+            "predicted": 3,
+            "correct": 0,
+            "unscored": 8,
+            "covered": 0,
+            "supported": 4,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        }
+      },
+      "54": {
+        "previous": {
+          "N": {
+            "precision": 0.9918032786885246,
+            "recall": 0.005573211735986366,
+            "f1": 0.011084138689140292,
+            "support": 21711,
+            "predicted": 122
+          },
+          "S": {
+            "precision": 0.6426735218508998,
+            "recall": 0.1392757660167131,
+            "f1": 0.22893772893772893,
+            "support": 1795,
+            "predicted": 389,
+            "correct": 250,
+            "unscored": 28,
+            "covered": 4,
+            "supported": 7,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 96,
+            "predicted": 3,
+            "correct": 0,
+            "unscored": 8,
+            "covered": 0,
+            "supported": 4,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "timing_only": {
+          "N": {
+            "precision": 0.9918032786885246,
+            "recall": 0.005573211735986366,
+            "f1": 0.011084138689140292,
+            "support": 21711,
+            "predicted": 122
+          },
+          "S": {
+            "precision": 0.6426735218508998,
+            "recall": 0.1392757660167131,
+            "f1": 0.22893772893772893,
+            "support": 1795,
+            "predicted": 389,
+            "correct": 250,
+            "unscored": 28,
+            "covered": 4,
+            "supported": 7,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 96,
+            "predicted": 3,
+            "correct": 0,
+            "unscored": 8,
+            "covered": 0,
+            "supported": 4,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "ungated": {
+          "N": {
+            "precision": 0.9918032786885246,
+            "recall": 0.005573211735986366,
+            "f1": 0.011084138689140292,
+            "support": 21711,
+            "predicted": 122
+          },
+          "S": {
+            "precision": 0.6426735218508998,
+            "recall": 0.1392757660167131,
+            "f1": 0.22893772893772893,
+            "support": 1795,
+            "predicted": 389,
+            "correct": 250,
+            "unscored": 28,
+            "covered": 4,
+            "supported": 7,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 96,
+            "predicted": 3,
+            "correct": 0,
+            "unscored": 8,
+            "covered": 0,
+            "supported": 4,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "conservative": {
+          "N": {
+            "precision": 0.9918032786885246,
+            "recall": 0.005573211735986366,
+            "f1": 0.011084138689140292,
+            "support": 21711,
+            "predicted": 122
+          },
+          "S": {
+            "precision": 0.6426735218508998,
+            "recall": 0.1392757660167131,
+            "f1": 0.22893772893772893,
+            "support": 1795,
+            "predicted": 389,
+            "correct": 250,
+            "unscored": 28,
+            "covered": 4,
+            "supported": 7,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 96,
+            "predicted": 3,
+            "correct": 0,
+            "unscored": 8,
+            "covered": 0,
+            "supported": 4,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "adaptive": {
+          "N": {
+            "precision": 0.9918032786885246,
+            "recall": 0.005573211735986366,
+            "f1": 0.011084138689140292,
+            "support": 21711,
+            "predicted": 122
+          },
+          "S": {
+            "precision": 0.6426735218508998,
+            "recall": 0.1392757660167131,
+            "f1": 0.22893772893772893,
+            "support": 1795,
+            "predicted": 389,
+            "correct": 250,
+            "unscored": 28,
+            "covered": 4,
+            "supported": 7,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ],
+            "precision_gain": {
+              "valid": 10000,
+              "draws": 10000,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            },
+            "fp_reduced": 0,
+            "patients_improved": 0,
+            "fp_without_largest": 0,
+            "fp_reduction_per_patient_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 96,
+            "predicted": 3,
+            "correct": 0,
+            "unscored": 8,
+            "covered": 0,
+            "supported": 4,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        }
+      }
+    },
+    "pooled": {
+      "patients": 21,
+      "dense": 0,
+      "candidates": 1022,
+      "36": {
+        "previous": {
+          "N": {
+            "precision": 0.9912325941206808,
+            "recall": 0.032143155782256044,
+            "f1": 0.062267146143130205,
+            "support": 59795,
+            "predicted": 1939
+          },
+          "S": {
+            "precision": 0.8302502720348205,
+            "recall": 0.16568946796959827,
+            "f1": 0.27624909485879795,
+            "support": 4605,
+            "predicted": 919,
+            "correct": 763,
+            "unscored": 103,
+            "covered": 13,
+            "supported": 21,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.8956521739130435,
+            "recall": 0.09139307897071872,
+            "f1": 0.16586151368760063,
+            "support": 1127,
+            "predicted": 115,
+            "correct": 103,
+            "unscored": 47,
+            "covered": 7,
+            "supported": 16,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "timing_only": {
+          "N": {
+            "precision": 0.9912325941206808,
+            "recall": 0.032143155782256044,
+            "f1": 0.062267146143130205,
+            "support": 59795,
+            "predicted": 1939
+          },
+          "S": {
+            "precision": 0.8302502720348205,
+            "recall": 0.16568946796959827,
+            "f1": 0.27624909485879795,
+            "support": 4605,
+            "predicted": 919,
+            "correct": 763,
+            "unscored": 101,
+            "covered": 13,
+            "supported": 21,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.8956521739130435,
+            "recall": 0.09139307897071872,
+            "f1": 0.16586151368760063,
+            "support": 1127,
+            "predicted": 115,
+            "correct": 103,
+            "unscored": 47,
+            "covered": 7,
+            "supported": 16,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "ungated": {
+          "N": {
+            "precision": 0.9912325941206808,
+            "recall": 0.032143155782256044,
+            "f1": 0.062267146143130205,
+            "support": 59795,
+            "predicted": 1939
+          },
+          "S": {
+            "precision": 0.8302502720348205,
+            "recall": 0.16568946796959827,
+            "f1": 0.27624909485879795,
+            "support": 4605,
+            "predicted": 919,
+            "correct": 763,
+            "unscored": 101,
+            "covered": 13,
+            "supported": 21,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.8956521739130435,
+            "recall": 0.09139307897071872,
+            "f1": 0.16586151368760063,
+            "support": 1127,
+            "predicted": 115,
+            "correct": 103,
+            "unscored": 47,
+            "covered": 7,
+            "supported": 16,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "conservative": {
+          "N": {
+            "precision": 0.9912325941206808,
+            "recall": 0.032143155782256044,
+            "f1": 0.062267146143130205,
+            "support": 59795,
+            "predicted": 1939
+          },
+          "S": {
+            "precision": 0.8302502720348205,
+            "recall": 0.16568946796959827,
+            "f1": 0.27624909485879795,
+            "support": 4605,
+            "predicted": 919,
+            "correct": 763,
+            "unscored": 103,
+            "covered": 13,
+            "supported": 21,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.8956521739130435,
+            "recall": 0.09139307897071872,
+            "f1": 0.16586151368760063,
+            "support": 1127,
+            "predicted": 115,
+            "correct": 103,
+            "unscored": 47,
+            "covered": 7,
+            "supported": 16,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "adaptive": {
+          "N": {
+            "precision": 0.9912325941206808,
+            "recall": 0.032143155782256044,
+            "f1": 0.062267146143130205,
+            "support": 59795,
+            "predicted": 1939
+          },
+          "S": {
+            "precision": 0.8302502720348205,
+            "recall": 0.16568946796959827,
+            "f1": 0.27624909485879795,
+            "support": 4605,
+            "predicted": 919,
+            "correct": 763,
+            "unscored": 103,
+            "covered": 13,
+            "supported": 21,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ],
+            "precision_gain": {
+              "valid": 10000,
+              "draws": 10000,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            },
+            "fp_reduced": 0,
+            "patients_improved": 0,
+            "fp_without_largest": 0,
+            "fp_reduction_per_patient_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.8956521739130435,
+            "recall": 0.09139307897071872,
+            "f1": 0.16586151368760063,
+            "support": 1127,
+            "predicted": 115,
+            "correct": 103,
+            "unscored": 47,
+            "covered": 7,
+            "supported": 16,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        }
+      },
+      "54": {
+        "previous": {
+          "N": {
+            "precision": 0.9922560660815695,
+            "recall": 0.032143155782256044,
+            "f1": 0.06226916348085272,
+            "support": 59795,
+            "predicted": 1937
+          },
+          "S": {
+            "precision": 0.8302502720348205,
+            "recall": 0.16568946796959827,
+            "f1": 0.27624909485879795,
+            "support": 4605,
+            "predicted": 919,
+            "correct": 763,
+            "unscored": 103,
+            "covered": 13,
+            "supported": 21,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.8956521739130435,
+            "recall": 0.09139307897071872,
+            "f1": 0.16586151368760063,
+            "support": 1127,
+            "predicted": 115,
+            "correct": 103,
+            "unscored": 47,
+            "covered": 7,
+            "supported": 16,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "timing_only": {
+          "N": {
+            "precision": 0.9922560660815695,
+            "recall": 0.032143155782256044,
+            "f1": 0.06226916348085272,
+            "support": 59795,
+            "predicted": 1937
+          },
+          "S": {
+            "precision": 0.8302502720348205,
+            "recall": 0.16568946796959827,
+            "f1": 0.27624909485879795,
+            "support": 4605,
+            "predicted": 919,
+            "correct": 763,
+            "unscored": 101,
+            "covered": 13,
+            "supported": 21,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.8956521739130435,
+            "recall": 0.09139307897071872,
+            "f1": 0.16586151368760063,
+            "support": 1127,
+            "predicted": 115,
+            "correct": 103,
+            "unscored": 47,
+            "covered": 7,
+            "supported": 16,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "ungated": {
+          "N": {
+            "precision": 0.9922560660815695,
+            "recall": 0.032143155782256044,
+            "f1": 0.06226916348085272,
+            "support": 59795,
+            "predicted": 1937
+          },
+          "S": {
+            "precision": 0.8302502720348205,
+            "recall": 0.16568946796959827,
+            "f1": 0.27624909485879795,
+            "support": 4605,
+            "predicted": 919,
+            "correct": 763,
+            "unscored": 101,
+            "covered": 13,
+            "supported": 21,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.8956521739130435,
+            "recall": 0.09139307897071872,
+            "f1": 0.16586151368760063,
+            "support": 1127,
+            "predicted": 115,
+            "correct": 103,
+            "unscored": 47,
+            "covered": 7,
+            "supported": 16,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "conservative": {
+          "N": {
+            "precision": 0.9922560660815695,
+            "recall": 0.032143155782256044,
+            "f1": 0.06226916348085272,
+            "support": 59795,
+            "predicted": 1937
+          },
+          "S": {
+            "precision": 0.8302502720348205,
+            "recall": 0.16568946796959827,
+            "f1": 0.27624909485879795,
+            "support": 4605,
+            "predicted": 919,
+            "correct": 763,
+            "unscored": 103,
+            "covered": 13,
+            "supported": 21,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.8956521739130435,
+            "recall": 0.09139307897071872,
+            "f1": 0.16586151368760063,
+            "support": 1127,
+            "predicted": 115,
+            "correct": 103,
+            "unscored": 47,
+            "covered": 7,
+            "supported": 16,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "adaptive": {
+          "N": {
+            "precision": 0.9922560660815695,
+            "recall": 0.032143155782256044,
+            "f1": 0.06226916348085272,
+            "support": 59795,
+            "predicted": 1937
+          },
+          "S": {
+            "precision": 0.8302502720348205,
+            "recall": 0.16568946796959827,
+            "f1": 0.27624909485879795,
+            "support": 4605,
+            "predicted": 919,
+            "correct": 763,
+            "unscored": 103,
+            "covered": 13,
+            "supported": 21,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ],
+            "precision_gain": {
+              "valid": 10000,
+              "draws": 10000,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            },
+            "fp_reduced": 0,
+            "patients_improved": 0,
+            "fp_without_largest": 0,
+            "fp_reduction_per_patient_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.8956521739130435,
+            "recall": 0.09139307897071872,
+            "f1": 0.16586151368760063,
+            "support": 1127,
+            "predicted": 115,
+            "correct": 103,
+            "unscored": 47,
+            "covered": 7,
+            "supported": 16,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        }
+      }
+    }
+  },
+  "records": {
+    "p08330": {
+      "candidates": 206,
+      "dense": false,
+      "events": [],
+      "36": {
+        "previous": {
+          "cm": [
+            [
+              0,
+              120,
+              0,
+              0,
+              2714,
+              599,
+              0
+            ],
+            [
+              0,
+              82,
+              0,
+              0,
+              43,
+              44,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            206,
+            1
+          ]
+        },
+        "timing_only": {
+          "cm": [
+            [
+              0,
+              120,
+              0,
+              0,
+              2714,
+              599,
+              0
+            ],
+            [
+              0,
+              82,
+              0,
+              0,
+              43,
+              44,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            206,
+            1
+          ]
+        },
+        "ungated": {
+          "cm": [
+            [
+              0,
+              120,
+              0,
+              0,
+              2714,
+              599,
+              0
+            ],
+            [
+              0,
+              82,
+              0,
+              0,
+              43,
+              44,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            206,
+            1
+          ]
+        },
+        "conservative": {
+          "cm": [
+            [
+              0,
+              120,
+              0,
+              0,
+              2714,
+              599,
+              0
+            ],
+            [
+              0,
+              82,
+              0,
+              0,
+              43,
+              44,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            206,
+            1
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              0,
+              120,
+              0,
+              0,
+              2714,
+              599,
+              0
+            ],
+            [
+              0,
+              82,
+              0,
+              0,
+              43,
+              44,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            206,
+            1
+          ]
+        }
+      },
+      "54": {
+        "previous": {
+          "cm": [
+            [
+              0,
+              120,
+              0,
+              0,
+              2714,
+              599,
+              0
+            ],
+            [
+              0,
+              82,
+              0,
+              0,
+              43,
+              44,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            206,
+            1
+          ]
+        },
+        "timing_only": {
+          "cm": [
+            [
+              0,
+              120,
+              0,
+              0,
+              2714,
+              599,
+              0
+            ],
+            [
+              0,
+              82,
+              0,
+              0,
+              43,
+              44,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            206,
+            1
+          ]
+        },
+        "ungated": {
+          "cm": [
+            [
+              0,
+              120,
+              0,
+              0,
+              2714,
+              599,
+              0
+            ],
+            [
+              0,
+              82,
+              0,
+              0,
+              43,
+              44,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            206,
+            1
+          ]
+        },
+        "conservative": {
+          "cm": [
+            [
+              0,
+              120,
+              0,
+              0,
+              2714,
+              599,
+              0
+            ],
+            [
+              0,
+              82,
+              0,
+              0,
+              43,
+              44,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            206,
+            1
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              0,
+              120,
+              0,
+              0,
+              2714,
+              599,
+              0
+            ],
+            [
+              0,
+              82,
+              0,
+              0,
+              43,
+              44,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            206,
+            1
+          ]
+        }
+      }
+    },
+    "p08147": {
+      "candidates": 2,
+      "dense": false,
+      "events": [],
+      "36": {
+        "previous": {
+          "cm": [
+            [
+              0,
+              2,
+              0,
+              0,
+              2301,
+              635,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              5,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              71,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            2,
+            0
+          ]
+        },
+        "timing_only": {
+          "cm": [
+            [
+              0,
+              2,
+              0,
+              0,
+              2301,
+              635,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              5,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              71,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            2,
+            0
+          ]
+        },
+        "ungated": {
+          "cm": [
+            [
+              0,
+              2,
+              0,
+              0,
+              2301,
+              635,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              5,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              71,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            2,
+            0
+          ]
+        },
+        "conservative": {
+          "cm": [
+            [
+              0,
+              2,
+              0,
+              0,
+              2301,
+              635,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              5,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              71,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            2,
+            0
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              0,
+              2,
+              0,
+              0,
+              2301,
+              635,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              5,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              71,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            2,
+            0
+          ]
+        }
+      },
+      "54": {
+        "previous": {
+          "cm": [
+            [
+              0,
+              2,
+              0,
+              0,
+              2301,
+              635,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              5,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              71,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            2,
+            0
+          ]
+        },
+        "timing_only": {
+          "cm": [
+            [
+              0,
+              2,
+              0,
+              0,
+              2301,
+              635,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              5,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              71,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            2,
+            0
+          ]
+        },
+        "ungated": {
+          "cm": [
+            [
+              0,
+              2,
+              0,
+              0,
+              2301,
+              635,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              5,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              71,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            2,
+            0
+          ]
+        },
+        "conservative": {
+          "cm": [
+            [
+              0,
+              2,
+              0,
+              0,
+              2301,
+              635,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              5,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              71,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            2,
+            0
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              0,
+              2,
+              0,
+              0,
+              2301,
+              635,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              5,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              71,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            2,
+            0
+          ]
+        }
+      }
+    },
+    "p08346": {
+      "candidates": 15,
+      "dense": false,
+      "events": [],
+      "36": {
+        "previous": {
+          "cm": [
+            [
+              29,
+              15,
+              0,
+              0,
+              0,
+              4553,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              25,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              10,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            15,
+            5
+          ]
+        },
+        "timing_only": {
+          "cm": [
+            [
+              29,
+              15,
+              0,
+              0,
+              0,
+              4553,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              25,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              10,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            15,
+            5
+          ]
+        },
+        "ungated": {
+          "cm": [
+            [
+              29,
+              15,
+              0,
+              0,
+              0,
+              4553,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              25,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              10,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            15,
+            5
+          ]
+        },
+        "conservative": {
+          "cm": [
+            [
+              29,
+              15,
+              0,
+              0,
+              0,
+              4553,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              25,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              10,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            15,
+            5
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              29,
+              15,
+              0,
+              0,
+              0,
+              4553,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              25,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              10,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            15,
+            5
+          ]
+        }
+      },
+      "54": {
+        "previous": {
+          "cm": [
+            [
+              29,
+              15,
+              0,
+              0,
+              1,
+              4552,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              25,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              10,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            15,
+            5
+          ]
+        },
+        "timing_only": {
+          "cm": [
+            [
+              29,
+              15,
+              0,
+              0,
+              1,
+              4552,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              25,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              10,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            15,
+            5
+          ]
+        },
+        "ungated": {
+          "cm": [
+            [
+              29,
+              15,
+              0,
+              0,
+              1,
+              4552,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              25,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              10,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            15,
+            5
+          ]
+        },
+        "conservative": {
+          "cm": [
+            [
+              29,
+              15,
+              0,
+              0,
+              1,
+              4552,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              25,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              10,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            15,
+            5
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              29,
+              15,
+              0,
+              0,
+              1,
+              4552,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              25,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              10,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            15,
+            5
+          ]
+        }
+      }
+    },
+    "p08045": {
+      "candidates": 0,
+      "dense": false,
+      "events": [],
+      "36": {
+        "previous": {
+          "cm": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1060,
+              506,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              555,
+              204,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            0,
+            4
+          ]
+        },
+        "timing_only": {
+          "cm": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1060,
+              506,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              555,
+              204,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            0,
+            4
+          ]
+        },
+        "ungated": {
+          "cm": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1060,
+              506,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              555,
+              204,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            0,
+            4
+          ]
+        },
+        "conservative": {
+          "cm": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1060,
+              506,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              555,
+              204,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            0,
+            4
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1060,
+              506,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              555,
+              204,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            0,
+            4
+          ]
+        }
+      },
+      "54": {
+        "previous": {
+          "cm": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1060,
+              506,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              555,
+              204,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            0,
+            4
+          ]
+        },
+        "timing_only": {
+          "cm": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1060,
+              506,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              555,
+              204,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            0,
+            4
+          ]
+        },
+        "ungated": {
+          "cm": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1060,
+              506,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              555,
+              204,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            0,
+            4
+          ]
+        },
+        "conservative": {
+          "cm": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1060,
+              506,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              555,
+              204,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            0,
+            4
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1060,
+              506,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              555,
+              204,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            0,
+            4
+          ]
+        }
+      }
+    },
+    "p08231": {
+      "candidates": 3,
+      "dense": false,
+      "events": [],
+      "36": {
+        "previous": {
+          "cm": [
+            [
+              0,
+              0,
+              0,
+              0,
+              545,
+              220,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              50,
+              22,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            3,
+            1
+          ]
+        },
+        "timing_only": {
+          "cm": [
+            [
+              0,
+              0,
+              0,
+              0,
+              545,
+              220,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              50,
+              22,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            3,
+            1
+          ]
+        },
+        "ungated": {
+          "cm": [
+            [
+              0,
+              0,
+              0,
+              0,
+              545,
+              220,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              50,
+              22,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            3,
+            1
+          ]
+        },
+        "conservative": {
+          "cm": [
+            [
+              0,
+              0,
+              0,
+              0,
+              545,
+              220,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              50,
+              22,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            3,
+            1
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              0,
+              0,
+              0,
+              0,
+              545,
+              220,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              50,
+              22,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            3,
+            1
+          ]
+        }
+      },
+      "54": {
+        "previous": {
+          "cm": [
+            [
+              0,
+              0,
+              0,
+              0,
+              545,
+              220,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              50,
+              22,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            3,
+            1
+          ]
+        },
+        "timing_only": {
+          "cm": [
+            [
+              0,
+              0,
+              0,
+              0,
+              545,
+              220,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              50,
+              22,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            3,
+            1
+          ]
+        },
+        "ungated": {
+          "cm": [
+            [
+              0,
+              0,
+              0,
+              0,
+              545,
+              220,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              50,
+              22,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            3,
+            1
+          ]
+        },
+        "conservative": {
+          "cm": [
+            [
+              0,
+              0,
+              0,
+              0,
+              545,
+              220,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              50,
+              22,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            3,
+            1
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              0,
+              0,
+              0,
+              0,
+              545,
+              220,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              50,
+              22,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            3,
+            1
+          ]
+        }
+      }
+    },
+    "p08571": {
+      "candidates": 141,
+      "dense": false,
+      "events": [],
+      "36": {
+        "previous": {
+          "cm": [
+            [
+              0,
+              1,
+              0,
+              0,
+              4857,
+              67,
+              0
+            ],
+            [
+              0,
+              127,
+              0,
+              0,
+              320,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            141,
+            0
+          ]
+        },
+        "timing_only": {
+          "cm": [
+            [
+              0,
+              1,
+              0,
+              0,
+              4857,
+              67,
+              0
+            ],
+            [
+              0,
+              127,
+              0,
+              0,
+              320,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            141,
+            0
+          ]
+        },
+        "ungated": {
+          "cm": [
+            [
+              0,
+              1,
+              0,
+              0,
+              4857,
+              67,
+              0
+            ],
+            [
+              0,
+              127,
+              0,
+              0,
+              320,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            141,
+            0
+          ]
+        },
+        "conservative": {
+          "cm": [
+            [
+              0,
+              1,
+              0,
+              0,
+              4857,
+              67,
+              0
+            ],
+            [
+              0,
+              127,
+              0,
+              0,
+              320,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            141,
+            0
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              0,
+              1,
+              0,
+              0,
+              4857,
+              67,
+              0
+            ],
+            [
+              0,
+              127,
+              0,
+              0,
+              320,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            141,
+            0
+          ]
+        }
+      },
+      "54": {
+        "previous": {
+          "cm": [
+            [
+              0,
+              1,
+              0,
+              0,
+              4857,
+              67,
+              0
+            ],
+            [
+              0,
+              127,
+              0,
+              0,
+              320,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            141,
+            0
+          ]
+        },
+        "timing_only": {
+          "cm": [
+            [
+              0,
+              1,
+              0,
+              0,
+              4857,
+              67,
+              0
+            ],
+            [
+              0,
+              127,
+              0,
+              0,
+              320,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            141,
+            0
+          ]
+        },
+        "ungated": {
+          "cm": [
+            [
+              0,
+              1,
+              0,
+              0,
+              4857,
+              67,
+              0
+            ],
+            [
+              0,
+              127,
+              0,
+              0,
+              320,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            141,
+            0
+          ]
+        },
+        "conservative": {
+          "cm": [
+            [
+              0,
+              1,
+              0,
+              0,
+              4857,
+              67,
+              0
+            ],
+            [
+              0,
+              127,
+              0,
+              0,
+              320,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            141,
+            0
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              0,
+              1,
+              0,
+              0,
+              4857,
+              67,
+              0
+            ],
+            [
+              0,
+              127,
+              0,
+              0,
+              320,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            141,
+            0
+          ]
+        }
+      }
+    },
+    "p08047": {
+      "candidates": 50,
+      "dense": false,
+      "events": [],
+      "36": {
+        "previous": {
+          "cm": [
+            [
+              92,
+              1,
+              0,
+              0,
+              1332,
+              2062,
+              0
+            ],
+            [
+              0,
+              38,
+              0,
+              0,
+              113,
+              161,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              11,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            50,
+            0
+          ]
+        },
+        "timing_only": {
+          "cm": [
+            [
+              92,
+              1,
+              0,
+              0,
+              1332,
+              2062,
+              0
+            ],
+            [
+              0,
+              38,
+              0,
+              0,
+              113,
+              161,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              11,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            50,
+            0
+          ]
+        },
+        "ungated": {
+          "cm": [
+            [
+              92,
+              1,
+              0,
+              0,
+              1332,
+              2062,
+              0
+            ],
+            [
+              0,
+              38,
+              0,
+              0,
+              113,
+              161,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              11,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            50,
+            0
+          ]
+        },
+        "conservative": {
+          "cm": [
+            [
+              92,
+              1,
+              0,
+              0,
+              1332,
+              2062,
+              0
+            ],
+            [
+              0,
+              38,
+              0,
+              0,
+              113,
+              161,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              11,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            50,
+            0
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              92,
+              1,
+              0,
+              0,
+              1332,
+              2062,
+              0
+            ],
+            [
+              0,
+              38,
+              0,
+              0,
+              113,
+              161,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              11,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            50,
+            0
+          ]
+        }
+      },
+      "54": {
+        "previous": {
+          "cm": [
+            [
+              92,
+              1,
+              0,
+              0,
+              1332,
+              2062,
+              0
+            ],
+            [
+              0,
+              38,
+              0,
+              0,
+              113,
+              161,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              11,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            50,
+            0
+          ]
+        },
+        "timing_only": {
+          "cm": [
+            [
+              92,
+              1,
+              0,
+              0,
+              1332,
+              2062,
+              0
+            ],
+            [
+              0,
+              38,
+              0,
+              0,
+              113,
+              161,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              11,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            50,
+            0
+          ]
+        },
+        "ungated": {
+          "cm": [
+            [
+              92,
+              1,
+              0,
+              0,
+              1332,
+              2062,
+              0
+            ],
+            [
+              0,
+              38,
+              0,
+              0,
+              113,
+              161,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              11,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            50,
+            0
+          ]
+        },
+        "conservative": {
+          "cm": [
+            [
+              92,
+              1,
+              0,
+              0,
+              1332,
+              2062,
+              0
+            ],
+            [
+              0,
+              38,
+              0,
+              0,
+              113,
+              161,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              11,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            50,
+            0
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              92,
+              1,
+              0,
+              0,
+              1332,
+              2062,
+              0
+            ],
+            [
+              0,
+              38,
+              0,
+              0,
+              113,
+              161,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              11,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            50,
+            0
+          ]
+        }
+      }
+    }
+  },
+  "omitted": {
+    "p02571": {
+      "threshold": 0.84,
+      "36": {
+        "cm": [
+          [
+            0,
+            43,
+            0,
+            0,
+            3530,
+            360,
+            0
+          ],
+          [
+            0,
+            84,
+            0,
+            0,
+            32,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "calls": [
+          155,
+          0
+        ]
+      },
+      "54": {
+        "cm": [
+          [
+            0,
+            43,
+            0,
+            0,
+            3530,
+            360,
+            0
+          ],
+          [
+            0,
+            84,
+            0,
+            0,
+            32,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "calls": [
+          155,
+          0
+        ]
+      }
+    }
+  }
+}

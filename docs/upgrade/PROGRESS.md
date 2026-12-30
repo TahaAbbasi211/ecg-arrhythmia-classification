@@ -812,3 +812,16 @@ existed. All 26 new tests then passed in both environments with the
 archives present. Ruff, export verification and both CSV replays
 passed. Separate reference matching reproduced all 34 independent
 matrices and the seven changed development records.
+
+## Adaptive rhythm and mixed N/S validation
+
+The [research rule](../research/adaptive_rhythm.md) reduced p02571
+false S from 64 to 55 while keeping 91 correct S. In 285 development
+participants it withdrew 236 false S with no loss of correct S.
+On 21 new mixed N/S patients selected from two screens of 260,
+no predictions changed. All 156 false S remained. N, V and F
+predictions were unchanged. No model or mobile asset was updated.
+
+All 162 tests from the recovery and rhythm studies passed. Ruff,
+format checks, asset verification and raw CSV replay on p02571 and
+p07177 passed. Rematching reproduced all 36 audited timelines.

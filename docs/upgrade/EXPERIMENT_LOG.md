@@ -714,3 +714,15 @@ included zero. In the [comparison](../research/adaptive_coupling.md)
 timing alone withheld 151 false S with the same recall. Future
 work should test the simpler rule on mixed rhythms, especially
 the remaining 64 false S on p02571, while protecting true S.
+
+## Selective morphology and patient threshold sensitivity
+
+Commit `ff1ea96` locked the rule and 200 mixed N/S records.
+Fourteen qualified. Commit `41651df` locked a further 60 ranked
+by short-long N cycles. Seven qualified. The [study](../research/adaptive_rhythm.md)
+retained 763 true S across 21 independent patients with no reduction
+in errors. The patient ratio gate excluded all 120 false S in
+p08330 from the weaker route. In development, omitting p02571
+lowered the threshold from 0.88 to 0.84 and cost seven correct S
+on that patient. Keep both records in development for future work
+on local alternatives to the patient-wide gate.

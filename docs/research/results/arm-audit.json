@@ -1,0 +1,269 @@
+{
+  "sources": {
+    "scripts/arm_audit.py": "1f4b04a50a6bcf038a3a9c51b9bbc36a875cfaff83b3c3ef2b69b858ff3b3b9c",
+    "docs/research/results/arm-results.json": "057c728bd858b6fd1071b77c6d5c34521847c97d7ff41f7eb3eb648f7f83c87f",
+    "docs/research/results/arm-replication.json": "b144d6adb2725cc2419d3ec08b2d9a89829344343855c4b4ae23c0c92f964e6c"
+  },
+  "remaining": {
+    "p00018": {
+      "36": {
+        "rhythm": 6
+      },
+      "54": {
+        "rhythm": 6
+      }
+    },
+    "p00472": {
+      "36": {
+        "rhythm": 3
+      },
+      "54": {
+        "rhythm": 3
+      }
+    },
+    "p01204": {
+      "36": {
+        "insufficient_rr": 1,
+        "morphology": 1
+      },
+      "54": {
+        "insufficient_rr": 1,
+        "morphology": 1
+      }
+    },
+    "p03086": {
+      "36": {
+        "morphology": 4,
+        "rhythm": 3
+      },
+      "54": {
+        "morphology": 4,
+        "rhythm": 3
+      }
+    },
+    "p02680": {
+      "36": {},
+      "54": {}
+    },
+    "p02571": {
+      "36": {
+        "below_threshold": 46,
+        "morphology": 6,
+        "rhythm": 3
+      },
+      "54": {
+        "below_threshold": 46,
+        "morphology": 6,
+        "rhythm": 3
+      }
+    },
+    "p04084": {
+      "36": {
+        "below_threshold": 10,
+        "morphology": 1,
+        "rhythm": 12
+      },
+      "54": {
+        "below_threshold": 10,
+        "morphology": 1,
+        "rhythm": 12
+      }
+    },
+    "p04608": {
+      "36": {
+        "insufficient_rr": 35,
+        "rhythm": 7
+      },
+      "54": {
+        "insufficient_rr": 35,
+        "rhythm": 7
+      }
+    },
+    "p04397": {
+      "36": {
+        "rhythm": 1
+      },
+      "54": {
+        "rhythm": 1
+      }
+    },
+    "p04401": {
+      "36": {
+        "rhythm": 9
+      },
+      "54": {
+        "rhythm": 9
+      }
+    },
+    "p04874": {
+      "36": {},
+      "54": {}
+    },
+    "p05223": {
+      "36": {
+        "rhythm": 2
+      },
+      "54": {
+        "rhythm": 2
+      }
+    },
+    "p06373": {
+      "36": {
+        "below_threshold": 6,
+        "insufficient_rr": 4,
+        "morphology": 21,
+        "rhythm": 38
+      },
+      "54": {
+        "below_threshold": 6,
+        "insufficient_rr": 4,
+        "morphology": 21,
+        "rhythm": 38
+      }
+    },
+    "p06697": {
+      "36": {
+        "rhythm": 4
+      },
+      "54": {
+        "rhythm": 4
+      }
+    },
+    "p06753": {
+      "36": {
+        "below_threshold": 3,
+        "morphology": 40,
+        "protected": 2,
+        "rhythm": 13
+      },
+      "54": {
+        "below_threshold": 3,
+        "morphology": 40,
+        "protected": 2,
+        "rhythm": 13
+      }
+    },
+    "p07844": {
+      "36": {},
+      "54": {}
+    },
+    "p07077": {
+      "36": {
+        "rhythm": 2
+      },
+      "54": {
+        "rhythm": 2
+      }
+    },
+    "p07723": {
+      "36": {
+        "protected": 4,
+        "rhythm": 5
+      },
+      "54": {
+        "protected": 4,
+        "rhythm": 5
+      }
+    },
+    "p07129": {
+      "36": {},
+      "54": {}
+    },
+    "p07420": {
+      "36": {},
+      "54": {}
+    },
+    "p07531": {
+      "36": {},
+      "54": {}
+    },
+    "p06590": {
+      "36": {},
+      "54": {}
+    },
+    "p06985": {
+      "36": {},
+      "54": {}
+    },
+    "p07177": {
+      "36": {
+        "insufficient_rr": 2,
+        "protected": 1,
+        "rhythm": 3
+      },
+      "54": {
+        "insufficient_rr": 2,
+        "protected": 1,
+        "rhythm": 3
+      }
+    },
+    "p06669": {
+      "36": {},
+      "54": {}
+    },
+    "p07112": {
+      "36": {},
+      "54": {}
+    },
+    "p07373": {
+      "36": {},
+      "54": {}
+    },
+    "p07055": {
+      "36": {},
+      "54": {}
+    },
+    "p07622": {
+      "36": {},
+      "54": {}
+    },
+    "p08330": {
+      "36": {
+        "rhythm": 120
+      },
+      "54": {
+        "rhythm": 120
+      }
+    },
+    "p08147": {
+      "36": {
+        "rhythm": 2
+      },
+      "54": {
+        "rhythm": 2
+      }
+    },
+    "p08346": {
+      "36": {
+        "rhythm": 15
+      },
+      "54": {
+        "rhythm": 15
+      }
+    },
+    "p08045": {
+      "36": {},
+      "54": {}
+    },
+    "p08231": {
+      "36": {},
+      "54": {}
+    },
+    "p08571": {
+      "36": {
+        "rhythm": 1
+      },
+      "54": {
+        "rhythm": 1
+      }
+    },
+    "p08047": {
+      "36": {
+        "rhythm": 1
+      },
+      "54": {
+        "rhythm": 1
+      }
+    }
+  }
+}
