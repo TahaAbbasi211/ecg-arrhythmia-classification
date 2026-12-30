@@ -825,3 +825,16 @@ predictions were unchanged. No model or mobile asset was updated.
 All 162 tests from the recovery and rhythm studies passed. Ruff,
 format checks, asset verification and raw CSV replay on p02571 and
 p07177 passed. Rematching reproduced all 36 audited timelines.
+
+## Local rhythm segments and temporal contrast
+
+The [offline study](../research/local_rhythm_contrast.md) reduced false
+S from 55 to 50 in p02571 and from 120 to 104 in p08330. It kept all
+173 true S calls. Among 18 eligible new patients, no labels changed.
+All 162 false S remained. N, V and F predictions were unchanged.
+The product remains unchanged.
+
+All 186 recovery and rhythm tests passed in the locked environment.
+The global run passed 162 earlier and 24 new tests with a Dash
+deprecation warning. Ruff, formatting, model verification, both raw
+CSV replays and the 23 independent timeline checks passed.

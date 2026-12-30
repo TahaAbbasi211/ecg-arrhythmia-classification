@@ -726,3 +726,14 @@ p08330 from the weaker route. In development, omitting p02571
 lowered the threshold from 0.88 to 0.84 and cost seven correct S
 on that patient. Keep both records in development for future work
 on local alternatives to the patient-wide gate.
+
+## Temporal contrast and local decision boundaries
+
+Commit `0a81284` froze the projection, scoring and independent screen.
+Of 144 new participants, nine mixed and nine S-negative patients
+qualified. Seven false S in p09392 passed the eligibility criteria.
+None exceeded the boundary. The [study](../research/local_rhythm_contrast.md)
+found two additional development withdrawals from contrast versus
+recalibrated local rhythm. Eleven of 43 refits lost true S with fixed
+thresholds. Raising both by 0.005 prevented these losses across refits.
+Future testing should separate candidate coverage from threshold risk.
