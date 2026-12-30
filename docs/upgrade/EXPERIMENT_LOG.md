@@ -649,3 +649,20 @@ showed lower patient centroid dispersion and a lower mean AUC on
 the calibration patients. Future work should target missed reference
 beats in patients without any correct S or V, including the 1,450
 unrecovered V in p02833.
+
+## Paired intervals and multiscale QRS recovery
+
+Commit `44f3477` froze the first multiscale policy. Commit `5b1709c`
+recorded five additional correct V, 77 additional correct S and
+five extra S false positives on 32 new patients. Individual S precision
+fell in p04332. Commit `407b198` required three RR votes and added a
+second V pass after suppressing weak interval boundaries. Replaying
+the 32 patients gave 87 correct V and 59 correct S gains with two new
+S errors. The next 13 patients yielded 19 correct V gains. Commits
+`b4044bc` and `1063b9d` defined a final screen including all 77 eligible
+dual-class records from 360 candidates. Three more correct V came
+from one of eight qualifying patients. The [paired analysis](../research/multiscale_ventricular_recovery.md)
+keeps the samples separate. The gain interval included zero. The
+next priority is to identify false S calls inherited from previous
+stages, especially the 162 in p03956, and confirm the rhythm override
+on separate high-burden recordings.

@@ -744,3 +744,20 @@ The prior suites passed 670 tests with one Dash warning and 641
 with 29 skips in the locked environment. The 17 new tests passed
 separately in both environments. Ruff and asset verification passed.
 Both CSV audit modes reproduced the cached timelines on p02260.
+
+## Multiscale ventricular detection and RR consensus
+
+The [recovery study](../research/multiscale_ventricular_recovery.md)
+recovered 1,450/1,450 V on the development target p02833, with
+one N to V error and 625 unscored V calls. No independent patient
+activated the same sustained alternation route. In the 21 additional
+detector failures tested after the final rule was fixed, V recall
+rose from 11.08% to 16.89% and precision from 84.00% to 88.89%.
+Coverage remained 6/20 for V and 4/10 for S. S precision remained
+9.06%. N and F metrics were unchanged. The INCART controls had
+zero correct F. Production remains unchanged.
+
+The prior suites passed 687 tests with a Dash warning and 658 with
+29 skips in the locked environment. The 18 new tests passed separately
+in both environments. Ruff and asset checks passed. Both CSV audit
+variants reproduced every cached timeline decision on p02833.
