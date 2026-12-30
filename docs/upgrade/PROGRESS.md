@@ -779,3 +779,19 @@ The prior suite passed 705 tests with a Dash warning and 676 with
 29 skips in the locked environment. The 28 new tests passed
 separately in both. Ruff and asset checks passed. The raw CSV
 audit reproduced all decisions for p03956 and p05267.
+
+## Local rhythm and beat-level template validation
+
+The [local study](../research/local_rhythm.md) withheld 37 of 118
+false S in p02571 and preserved 91 true S. In the 18 independent
+detector failures, S precision rose from 70.27% to 72.50% and recall
+from 41.94% to 46.77%. Coverage rose from 15 to 16 patients. One
+patient supplied two of three gains. Both paired gain intervals
+included zero. No independent S withdrawals occurred. N, V and F
+predictions were unchanged. The controls still had zero correct F.
+Production remains unchanged.
+
+The prior suite passed 733 tests with one Dash warning and 704
+with 29 skips in the locked environment. All 29 new tests passed
+separately in both. Ruff and asset checks passed. CSV replays
+matched the cached decisions in p02571, p05711 and p05182.

@@ -1,0 +1,165 @@
+{
+  "development": {
+    "p00422": {
+      "changed": 4,
+      "insufficient": 0,
+      "reverted": []
+    },
+    "p00472": {
+      "changed": 2,
+      "insufficient": 0,
+      "reverted": [
+        1215036,
+        1215256
+      ]
+    },
+    "p01018": {
+      "changed": 1,
+      "insufficient": 0,
+      "reverted": []
+    },
+    "p01337": {
+      "changed": 1,
+      "insufficient": 0,
+      "reverted": []
+    },
+    "p01259": {
+      "changed": 1,
+      "insufficient": 0,
+      "reverted": []
+    },
+    "p01667": {
+      "changed": 1,
+      "insufficient": 0,
+      "reverted": []
+    },
+    "p01467": {
+      "changed": 1,
+      "insufficient": 0,
+      "reverted": []
+    },
+    "p01754": {
+      "changed": 1,
+      "insufficient": 0,
+      "reverted": []
+    },
+    "p02026": {
+      "changed": 1,
+      "insufficient": 0,
+      "reverted": []
+    },
+    "p02412": {
+      "changed": 1,
+      "insufficient": 0,
+      "reverted": []
+    },
+    "p02635": {
+      "changed": 1,
+      "insufficient": 0,
+      "reverted": []
+    },
+    "p02464": {
+      "changed": 1,
+      "insufficient": 0,
+      "reverted": []
+    },
+    "p03206": {
+      "changed": 1,
+      "insufficient": 0,
+      "reverted": []
+    },
+    "p02571": {
+      "changed": 40,
+      "insufficient": 1,
+      "reverted": [
+        8801,
+        370256
+      ]
+    },
+    "p04608": {
+      "changed": 44,
+      "insufficient": 1,
+      "reverted": [
+        843408
+      ]
+    },
+    "p04426": {
+      "changed": 2,
+      "insufficient": 0,
+      "reverted": [
+        1243107
+      ]
+    },
+    "p04447": {
+      "changed": 2,
+      "insufficient": 0,
+      "reverted": []
+    },
+    "p03914": {
+      "changed": 8,
+      "insufficient": 0,
+      "reverted": [
+        696173
+      ]
+    },
+    "p04727": {
+      "changed": 1,
+      "insufficient": 0,
+      "reverted": []
+    },
+    "p04759": {
+      "changed": 1,
+      "insufficient": 0,
+      "reverted": []
+    },
+    "p04874": {
+      "changed": 1,
+      "insufficient": 0,
+      "reverted": []
+    },
+    "p05390": {
+      "changed": 1,
+      "insufficient": 0,
+      "reverted": []
+    },
+    "p05456": {
+      "changed": 1,
+      "insufficient": 0,
+      "reverted": []
+    },
+    "p05387": {
+      "changed": 2,
+      "insufficient": 0,
+      "reverted": []
+    }
+  },
+  "revision": {
+    "p05581": {
+      "changed": 1,
+      "insufficient": 0,
+      "reverted": []
+    },
+    "p05711": {
+      "changed": 1,
+      "insufficient": 0,
+      "reverted": []
+    },
+    "p05796": {
+      "changed": 1,
+      "insufficient": 0,
+      "reverted": []
+    }
+  },
+  "held": {
+    "p05182": {
+      "changed": 2,
+      "insufficient": 0,
+      "reverted": []
+    },
+    "p05487": {
+      "changed": 1,
+      "insufficient": 0,
+      "reverted": []
+    }
+  }
+}

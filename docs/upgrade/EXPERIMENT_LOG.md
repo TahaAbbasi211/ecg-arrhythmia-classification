@@ -685,3 +685,18 @@ intervals and the negative coverage result. Next investigate
 window-level stability in mixed rhythms, including the remaining
 118 false S in p02571, and separate missing peaks from unresolved
 classifications in new low-burden recordings.
+
+## Local template stability and isolated S recovery
+
+Commit `8fb2084` fixed the initial local rule. It gave 27 more
+true S and 84 fewer false S across 210 development patients, but
+no changes among 23 independent failures. Three misses with negative
+pre-QRS correlations informed the isolated-beat extension, making
+that first sample a revision set. Commit `e5b9180` fixed the
+extension and listed 175 unused S-positive segments. Eighteen
+qualified. Two S in p05182 and one in p05487 were recovered with
+no additional errors. Removing the closest anchors preserved all
+three gains. Two of the 37 scored withdrawals in p02571 reverted
+under this perturbation. See the [full results](../research/local_rhythm.md).
+Next validate suppression on fresh mixed-rhythm and S-negative
+recordings, and study the 81 remaining false calls in p02571.
