@@ -1,0 +1,1728 @@
+{
+  "sources": {
+    "src/arm.py": "ef1492d0863e3067d7d0b2b7d83cc326a8fb899a05b9276e193da99dddfce800",
+    "scripts/arm_calibrate.py": "06446117782a189c23c2092ebcfb06af5d92db423b09ccd5eced1f814b162067",
+    "scripts/arm_data.py": "27417647f4dcf0ac7f9a18e5dbbf19d598169c8bc1f392d69e3c4188a3dc823b",
+    "docs/research/results/acp-results.json": "a101ec7a021ef9416e2942833c43518a0b2548bf97635ad10a4b029e27850da8",
+    "docs/research/results/acp-replication.json": "7be4abcdb116d766464b0ba6c8a5839a31a214f7a8f6d881ff11642957ad3f93"
+  },
+  "threshold": 0.88,
+  "changed_when_omitted": {
+    "p02571": {
+      "threshold": 0.84,
+      "would_lose_s": true
+    }
+  },
+  "patients": {
+    "p00018": {
+      "timing": 5,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p00114": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p00132": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p00178": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p00235": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p00259": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p00266": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p00279": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p00310": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p00422": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p00472": {
+      "timing": 24,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p00480": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p00497": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p00499": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p00520": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p00530": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p00547": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p00551": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p00557": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p00577": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p00664": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p00676": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p00770": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p00840": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p00918": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p00949": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p00982": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p00983": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p01004": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p01018": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p01110": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p01151": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p01192": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p01204": {
+      "timing": 16,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p01227": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p01259": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p01284": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p01316": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p01321": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p01337": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p01345": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p01467": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p01550": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p01667": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p01683": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p01754": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p01851": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p01856": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p01918": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p01981": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p01992": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p01993": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p01995": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p02000": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p02008": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p02015": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p02026": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p02071": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p02173": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p02260": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p02261": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p02385": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p02396": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p02412": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p02450": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p02456": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p02464": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p02471": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p02571": {
+      "timing": 8,
+      "candidates": 136,
+      "protected": 69,
+      "maximum": 0.8798995517537616
+    },
+    "p02618": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p02619": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p02628": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p02635": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p02652": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p02669": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p02680": {
+      "timing": 4,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p02733": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p02780": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p02789": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p02805": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p02818": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p02833": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p02858": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p02885": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p02904": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p02982": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p03016": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p03038": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p03057": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p03059": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p03086": {
+      "timing": 40,
+      "candidates": 1,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p03112": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p03193": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p03206": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p03282": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p03317": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p03366": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p03396": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p03397": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p03405": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p03407": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p03458": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p03471": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p03478": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p03502": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p03540": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p03572": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p03582": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p03614": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p03656": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p03718": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p03774": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p03840": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p03851": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p03881": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p03905": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p03906": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p03914": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p03956": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p03995": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p04005": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p04012": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p04021": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p04084": {
+      "timing": 0,
+      "candidates": 19,
+      "protected": 8,
+      "maximum": 0.8112949805485372
+    },
+    "p04099": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p04110": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p04115": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p04140": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p04225": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p04234": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p04236": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p04262": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p04271": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p04291": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p04300": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p04301": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p04303": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p04309": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p04320": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p04330": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p04332": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p04348": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p04372": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p04397": {
+      "timing": 7,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p04401": {
+      "timing": 48,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p04407": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p04426": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p04447": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p04508": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p04509": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p04512": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p04518": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p04567": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p04596": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p04602": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p04608": {
+      "timing": 20,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p04625": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p04660": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p04727": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p04759": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p04844": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p04874": {
+      "timing": 16,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p04883": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p04899": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p04958": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05007": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05009": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05031": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05057": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05103": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05114": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05122": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05154": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05164": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05182": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05199": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05209": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05218": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05220": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05223": {
+      "timing": 5,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05232": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05234": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05237": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05255": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05262": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05267": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05274": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05280": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05286": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05290": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05301": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05305": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05317": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05331": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05348": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05350": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05359": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05369": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05377": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05387": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05390": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05398": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05399": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05418": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05420": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05422": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05428": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05442": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05447": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05449": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05456": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05459": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05461": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05466": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05478": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05487": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05511": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05518": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05519": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05522": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05531": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05581": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05625": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05652": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05659": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05661": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05676": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05677": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05686": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05687": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05711": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05714": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05725": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05730": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05752": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05760": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05766": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05781": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05782": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05796": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05808": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05813": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05814": {
+      "timing": 0,
+      "candidates": 3,
+      "protected": 3,
+      "maximum": 0.8324393638013285
+    },
+    "p05845": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05856": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05859": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05862": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05877": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05919": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05920": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05925": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05929": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05935": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05953": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05954": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p05995": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p06056": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p06185": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p06190": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p06227": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p06256": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p06270": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p06275": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p06350": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p06355": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p06373": {
+      "timing": 12,
+      "candidates": 10,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p06379": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p06423": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p06522": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p06545": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p06568": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p06639": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p06647": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p06697": {
+      "timing": 11,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p06753": {
+      "timing": 70,
+      "candidates": 5,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p06782": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p06789": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p06821": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p06900": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p06907": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p06941": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p06949": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p06959": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p06963": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    },
+    "p06994": {
+      "timing": 0,
+      "candidates": 0,
+      "protected": 0,
+      "maximum": 0.0
+    }
+  }
+}
