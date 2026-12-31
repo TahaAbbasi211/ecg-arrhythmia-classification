@@ -762,3 +762,16 @@ as adverse in calibration raised the cutoff to 0.132 and removed every
 independent correction. Retain the coverage and missing-label sensitivity
 results together. Test mixed N/S episodes in new patients before
 considering any deployment change.
+
+## Mixed N/S episodes and patient sensitivity
+
+Commit `97fa63c` fixed an 80-tree model and six episode thresholds.
+The [first study](../research/rhythm_regimes.md) corrected 67 N in
+mixed development records but no independent cases. Five final-stage
+patient refits lost 13 S. Commit `bee61b6` added a veto calibrated on
+those folds before scoring the separate low-burden replication. The
+veto retained 15 N corrections and removed all observed S losses on
+fold replay. In replication it retained the p02741 correction and
+routed p08896 to review. Ten of 16 remaining false S were V in p00705.
+Keep this replication separate from future assessment after further
+design work on those records.

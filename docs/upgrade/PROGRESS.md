@@ -866,3 +866,14 @@ and 22 new tests. All 29 optional Torch tests skipped in the base
 environment passed separately with CPU Torch. That run emitted a Dash
 plugin deprecation warning. Formatting, lint and deployment asset
 verification passed.
+
+## Rhythm regimes and episode-level decisions
+
+PARTIALLY VERIFIED. The [guarded research policy](../research/rhythm_regimes.md)
+corrected 29 N-to-S errors across 12 mixed development patients.
+All 47 additional development corrections remained when excluding
+p03991. No changes occurred on the first 18 new patients. On the
+second 21 patients one correction was automatic, one was retained
+for review and no scored N, S or V recall declined. Removing the
+sole beneficiary removed the independent gain. F performance and
+broader transfer remain unresolved. Deployment assets are unchanged.

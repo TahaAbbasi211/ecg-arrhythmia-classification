@@ -19,7 +19,7 @@ from src.portable import sanitize_signal
 from src.research import REPORT, save
 
 
-TARGETS = ("p02293", "p01794", "p03934", "p03991")
+TARGETS = ("p02293", "p01794", "p03934", "p03991", "p02741", "p08896")
 
 
 def replay(key):
@@ -39,6 +39,12 @@ def replay(key):
             p, pred = g[name]
             np.testing.assert_equal([r[0] for r in rows], p)
             np.testing.assert_equal([r[j] for r in rows], [LABELS[i] for i in pred])
+        records = read("regime-guard-results")["records"]
+        expected = next(group[key] for group in records.values() if key in group)
+        np.testing.assert_equal([r[0] for r in rows if r[-2]], [e[0] for e in expected["review"]])
+        np.testing.assert_equal(
+            [r[0] for r in rows if r[1] != r[-1]], [e[0] for e in expected["events"]]
+        )
         return dict(
             peaks=len(rows),
             changes=sum(r[1] != r[-1] for r in rows),
@@ -83,6 +89,7 @@ def sources():
         Path("src/regime.py"),
         REPORT / "regime-frozen.json",
         REPORT / "regime-guard.json",
+        REPORT / "regime-guard-results.json",
         REPORT / "hvr-replay.json",
     ]
     return {p.as_posix(): digest(p) for p in paths}

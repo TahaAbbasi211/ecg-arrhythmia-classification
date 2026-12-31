@@ -1,27 +1,43 @@
 {
   "sources": {
-    "scripts/regime_replay.py": "abf6a033df65cf64a6b2c3d6c7553d462e6c43ec038dd17c70bf6bd9a12151f9",
-    "scripts/regime_review.py": "cb18e918d083bd06dd6a33cfc1543dff81926bac06fb792f88117ca6e7a3bdd5",
+    "scripts/regime_replay.py": "6a936ef95a2aac0fbc5a9c1cf68173058e6e1f4449dd1e438ca7c82d87383729",
+    "scripts/regime_review.py": "494b9001e57496f475cda2949a1e4e46db47130053eb5569fc78278720240580",
     "src/regime.py": "6e35a63b4a9764427bff4e1878ad4f98b0a5c7ef483873a1480a0b6e4daf1c41",
     "docs/research/results/regime-frozen.json": "fae9d3716edf41442a8b4065f9542ae2727e70c29135bb43966b5ba5b7689eb5",
+    "docs/research/results/regime-guard.json": "b5256ee39820f1eb0c304036aa9e12a4bacb47877b9b31b02810a0ca732e083b",
+    "docs/research/results/regime-guard-results.json": "bf78f01084256f57c339924527fecffa502e677647a026db112bcf0f6c24b96b",
     "docs/research/results/hvr-replay.json": "a5996b1b5eb29467982dbff3468db9f0852a4a46ef42d7994a5d0c24c176dd7c"
   },
   "records": {
     "p02293": {
       "peaks": 1634,
-      "changes": 0
+      "changes": 0,
+      "review": 0
     },
     "p01794": {
       "peaks": 3533,
-      "changes": 1
+      "changes": 0,
+      "review": 1
     },
     "p03934": {
       "peaks": 3130,
-      "changes": 1
+      "changes": 0,
+      "review": 1
     },
     "p03991": {
       "peaks": 6846,
-      "changes": 0
+      "changes": 0,
+      "review": 0
+    },
+    "p02741": {
+      "peaks": 4567,
+      "changes": 1,
+      "review": 0
+    },
+    "p08896": {
+      "peaks": 3224,
+      "changes": 0,
+      "review": 1
     },
     "I18": {
       "36": {

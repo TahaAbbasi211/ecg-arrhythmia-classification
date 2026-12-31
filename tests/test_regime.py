@@ -186,12 +186,14 @@ def test_rematch():
 def test_raw_replay():
     report = read("regime-replay")
     old = read("hvr-replay")["records"]
-    dev = read("regime-results")["records"]["development"]
+    records = read("regime-guard-results")["records"]
+    dev = records["development"] | records["replication"]
     assert report["sources"] == replay_sources()
     assert set(report["records"]) == set(TARGETS) | {k for k in old if k.startswith("I")}
     for k, r in report["records"].items():
         if k in TARGETS:
             assert r["changes"] == len(dev[k]["events"]) < r["peaks"]
+            assert r["review"] == len(dev[k]["review"])
         else:
             for t in ("36", "54"):
                 assert r[t]["previous"] == old[k][t]["adaptive"]
