@@ -1,0 +1,15 @@
+{
+  "sources": {
+    "scripts/ibv_replay.py": "477da29e585ff79203ec7afa0bf3a61c51124e577ab61c73e38aa10511e3fd5c",
+    "scripts/ibv_review.py": "dfe368340828756d8c3b1bdf4e907d0e4591e68be28e04abb69003ff39e16d0a",
+    "docs/research/results/lav-bank.json": "f1522663fb625cc911b3d170f5b542a1aa549b4bd7b6ffb573b32602d7832cce",
+    "docs/research/results/ibv-bank.json": "89c4525c5f662d04cc09712dbcebd8ac802cff9c275cdb0d0e759895782139c5",
+    "docs/research/results/ibv-frozen.json": "01f035bcfe459f4ead2ac7726249687f6b35991c15feb1b9ac1bd6191bf6adc7",
+    "docs/research/results/mcg-replay.json": "ad849cefb44d54cca5764efea46d3199c1f2f2487cf940d0184c327073544d3f",
+    "configs/ibv-followup.json": "cb3cb09f504d62c8bb30c35746efa3aa1dce2ab4947dbe820f05a2836aad7503",
+    "scripts/ibv_followup.py": "45cb8656795cc8275532627274bc9e8348e4ee253a3bf58b71bddcc37ea60fb2",
+    "configs/ibv.json": "2f304e09e0816f642bd0d17b9bc5acef8431e0498048f1394310730d60937002",
+    "docs/research/results/ibv-results.json": "3a67fcec2ece65a05b73221280f9755ad743286da0053ee47c9400cbf9115435"
+  },
+  "records": {}
+}

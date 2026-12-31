@@ -1,0 +1,324 @@
+{
+  "sources": {
+    "scripts/ibv_stress.py": "ff77199169d2af5499f3840a32c8faa3a5fcc7ab1ebfdb6585341ca6447e9dd6",
+    "docs/research/results/ibv-frozen.json": "01f035bcfe459f4ead2ac7726249687f6b35991c15feb1b9ac1bd6191bf6adc7",
+    "docs/research/results/ibv-bank.json": "89c4525c5f662d04cc09712dbcebd8ac802cff9c275cdb0d0e759895782139c5"
+  },
+  "donors": 310,
+  "shorter_pause_extra": {
+    "ref36": [
+      0,
+      0,
+      8,
+      0,
+      5,
+      0
+    ],
+    "ref54": [
+      0,
+      0,
+      8,
+      0,
+      5,
+      0
+    ]
+  },
+  "records": [
+    {
+      "patient": "p04608",
+      "peak": 234995,
+      "ref36": 2,
+      "ref54": 2,
+      "changed": true,
+      "hits": 310
+    },
+    {
+      "patient": "p04608",
+      "peak": 241205,
+      "ref36": 2,
+      "ref54": 2,
+      "changed": true,
+      "hits": 310
+    },
+    {
+      "patient": "p04608",
+      "peak": 246337,
+      "ref36": 2,
+      "ref54": 2,
+      "changed": true,
+      "hits": 310
+    },
+    {
+      "patient": "p04608",
+      "peak": 311448,
+      "ref36": 2,
+      "ref54": 2,
+      "changed": true,
+      "hits": 310
+    },
+    {
+      "patient": "p04608",
+      "peak": 643758,
+      "ref36": 2,
+      "ref54": 2,
+      "changed": true,
+      "hits": 310
+    },
+    {
+      "patient": "p04608",
+      "peak": 696222,
+      "ref36": 2,
+      "ref54": 2,
+      "changed": true,
+      "hits": 310
+    },
+    {
+      "patient": "p04608",
+      "peak": 701210,
+      "ref36": 2,
+      "ref54": 2,
+      "changed": true,
+      "hits": 310
+    },
+    {
+      "patient": "p04608",
+      "peak": 706984,
+      "ref36": 2,
+      "ref54": 2,
+      "changed": true,
+      "hits": 310
+    },
+    {
+      "patient": "p04608",
+      "peak": 737470,
+      "ref36": 2,
+      "ref54": 2,
+      "changed": true,
+      "hits": 310
+    },
+    {
+      "patient": "p04608",
+      "peak": 838353,
+      "ref36": 2,
+      "ref54": 2,
+      "changed": true,
+      "hits": 310
+    },
+    {
+      "patient": "p04608",
+      "peak": 880099,
+      "ref36": 2,
+      "ref54": 2,
+      "changed": true,
+      "hits": 310
+    },
+    {
+      "patient": "p04608",
+      "peak": 902904,
+      "ref36": 2,
+      "ref54": 2,
+      "changed": true,
+      "hits": 310
+    },
+    {
+      "patient": "p04608",
+      "peak": 932278,
+      "ref36": 2,
+      "ref54": 2,
+      "changed": true,
+      "hits": 310
+    },
+    {
+      "patient": "p04608",
+      "peak": 957104,
+      "ref36": 2,
+      "ref54": 2,
+      "changed": true,
+      "hits": 310
+    },
+    {
+      "patient": "p04608",
+      "peak": 1021027,
+      "ref36": 2,
+      "ref54": 2,
+      "changed": true,
+      "hits": 310
+    },
+    {
+      "patient": "p04608",
+      "peak": 1120788,
+      "ref36": 2,
+      "ref54": 2,
+      "changed": true,
+      "hits": 310
+    },
+    {
+      "patient": "p04608",
+      "peak": 1158844,
+      "ref36": 2,
+      "ref54": 2,
+      "changed": true,
+      "hits": 310
+    },
+    {
+      "patient": "p04608",
+      "peak": 1301973,
+      "ref36": 2,
+      "ref54": 2,
+      "changed": true,
+      "hits": 310
+    },
+    {
+      "patient": "p06042",
+      "peak": 575720,
+      "ref36": 2,
+      "ref54": 2,
+      "changed": true,
+      "hits": 310
+    },
+    {
+      "patient": "p01018",
+      "peak": 215002,
+      "ref36": 2,
+      "ref54": 2,
+      "changed": false,
+      "hits": 0
+    },
+    {
+      "patient": "p01204",
+      "peak": 694295,
+      "ref36": 2,
+      "ref54": 2,
+      "changed": true,
+      "hits": 307
+    },
+    {
+      "patient": "p02618",
+      "peak": 1207183,
+      "ref36": 1,
+      "ref54": 1,
+      "changed": false,
+      "hits": 0
+    },
+    {
+      "patient": "p02618",
+      "peak": 1246922,
+      "ref36": 1,
+      "ref54": 1,
+      "changed": false,
+      "hits": 0
+    },
+    {
+      "patient": "p04084",
+      "peak": 92655,
+      "ref36": 2,
+      "ref54": 2,
+      "changed": true,
+      "hits": 310
+    },
+    {
+      "patient": "p04084",
+      "peak": 104231,
+      "ref36": 2,
+      "ref54": 2,
+      "changed": true,
+      "hits": 310
+    },
+    {
+      "patient": "p04084",
+      "peak": 136819,
+      "ref36": 2,
+      "ref54": 2,
+      "changed": true,
+      "hits": 310
+    },
+    {
+      "patient": "p04084",
+      "peak": 153010,
+      "ref36": 2,
+      "ref54": 2,
+      "changed": true,
+      "hits": 307
+    },
+    {
+      "patient": "p04084",
+      "peak": 731735,
+      "ref36": 2,
+      "ref54": 2,
+      "changed": true,
+      "hits": 310
+    },
+    {
+      "patient": "p04084",
+      "peak": 848533,
+      "ref36": 2,
+      "ref54": 2,
+      "changed": true,
+      "hits": 309
+    },
+    {
+      "patient": "p04084",
+      "peak": 976253,
+      "ref36": 2,
+      "ref54": 2,
+      "changed": false,
+      "hits": 2
+    },
+    {
+      "patient": "p04084",
+      "peak": 1144290,
+      "ref36": 4,
+      "ref54": 4,
+      "changed": false,
+      "hits": 4
+    },
+    {
+      "patient": "p04447",
+      "peak": 403720,
+      "ref36": 2,
+      "ref54": 2,
+      "changed": true,
+      "hits": 310
+    },
+    {
+      "patient": "p04759",
+      "peak": 112404,
+      "ref36": 1,
+      "ref54": 1,
+      "changed": false,
+      "hits": 0
+    },
+    {
+      "patient": "p05442",
+      "peak": 736542,
+      "ref36": 4,
+      "ref54": 4,
+      "changed": false,
+      "hits": 0
+    },
+    {
+      "patient": "p09748",
+      "peak": 1232226,
+      "ref36": 1,
+      "ref54": 1,
+      "changed": false,
+      "hits": 0
+    },
+    {
+      "patient": "p07875",
+      "peak": 1149957,
+      "ref36": 4,
+      "ref54": 4,
+      "changed": false,
+      "hits": 0
+    },
+    {
+      "patient": "p10042",
+      "peak": 1283557,
+      "ref36": 1,
+      "ref54": 1,
+      "changed": false,
+      "hits": 0
+    }
+  ]
+}

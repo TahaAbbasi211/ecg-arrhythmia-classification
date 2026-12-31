@@ -914,3 +914,15 @@ lost. The number of development patients with a correctly detected V
 rose from 170 to 172. On 22 new eligible patients the only V-to-S
 error remained in p06042. Independent coverage was unchanged.
 F remains unverified. Deployment and mobile assets are unchanged.
+
+## Isolated beats and multi-scale morphology verification
+
+PARTIALLY VERIFIED. [Isolated beat verification](../research/isolated_beat_verification.md)
+corrected the V-to-S error on p06042 and 18 of 39 on p04608.
+Across 523 development patients, all 27 changes matched confirmed
+V at both tolerances. No N or S was lost. All 23 independent
+eligible s00 patients retained identical predictions. There was no
+V-to-S error to recover in that sample. A separate non-sparse
+experiment recovered two V in p10432 and changed one unscored
+call in p01773. Patient coverage did not increase. F remains unverified.
+The deployed model and mobile assets are unchanged.

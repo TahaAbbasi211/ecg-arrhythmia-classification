@@ -821,3 +821,19 @@ p09482 changes survived removal of any single peer. On p05428,
 patients, 22 qualified. No labels changed and one V-to-S error
 remained in p06042. The [event audit](../research/results/mcg-events.csv)
 includes detections and residual errors at both matching tolerances.
+
+## Isolated beats and cross-patient morphology prototypes
+
+Commit `9385df6` froze the [three verification routes](../research/isolated_beat_verification.md)
+and 1,493 prototypes from 310 patients. Exact timing recovered
+nine V. Tolerant alignment recovered 27 across five development
+patients. All 19 target corrections survived each single-donor
+deletion. Shortening the pause gate by 50 ms added eight V and
+five unscored changes, so the primary rule retained 950 ms.
+Of 160 independent s00 records, 23 qualified. No labels changed.
+None of the 160 supplementary segments met the sparse criterion.
+The [native transfer experiment](../research/results/ibv-transfer.json)
+uses a separate baseline on 12 non-sparse recordings.
+It reduced V-to-S errors from 14 to 12, both gains on p10432.
+One additional change on p01773 had no scorable reference.
+Coverage remained at eight patients with a correct V.
