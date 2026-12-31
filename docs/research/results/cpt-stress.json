@@ -1,0 +1,486 @@
+{
+  "sources": {
+    "scripts/cpt_stress.py": "06f79f2847bbf0e3f2d3c9aef5eda6353430884fd34b4fa0d2443ef39ad380d6",
+    "docs/research/results/cpt-frozen.json": "bb17bc4cb4dbb680a8caa14833eb3bf783cb9e0d4f0f88825b1673b8656a604f"
+  },
+  "donors": [
+    {
+      "patients": 62,
+      "counts": [
+        788,
+        445,
+        380
+      ],
+      "shape": {
+        "all": 0.9732210697058947,
+        "sv": 0.9700827912477824
+      },
+      "joint": {
+        "all": 0.9748623383275706,
+        "sv": 0.9686989946777055
+      }
+    },
+    {
+      "patients": 62,
+      "counts": [
+        727,
+        346,
+        518
+      ],
+      "shape": {
+        "all": 0.9596213841321017,
+        "sv": 0.9733077420938694
+      },
+      "joint": {
+        "all": 0.9621096266017048,
+        "sv": 0.9743455263686478
+      }
+    },
+    {
+      "patients": 62,
+      "counts": [
+        811,
+        397,
+        436
+      ],
+      "shape": {
+        "all": 0.9464293851388297,
+        "sv": 0.9337288840616551
+      },
+      "joint": {
+        "all": 0.947109104441339,
+        "sv": 0.9315566288447762
+      }
+    },
+    {
+      "patients": 62,
+      "counts": [
+        850,
+        386,
+        558
+      ],
+      "shape": {
+        "all": 0.9248196285856792,
+        "sv": 0.9168338068973202
+      },
+      "joint": {
+        "all": 0.9228158239667792,
+        "sv": 0.9093403532230209
+      }
+    },
+    {
+      "patients": 62,
+      "counts": [
+        809,
+        328,
+        351
+      ],
+      "shape": {
+        "all": 0.9313232453074141,
+        "sv": 0.9125929400319643
+      },
+      "joint": {
+        "all": 0.9337688273484227,
+        "sv": 0.9106820234869015
+      }
+    }
+  ],
+  "trials": {
+    "floor": {
+      "retained": 74,
+      "additional": 0,
+      "references": {
+        "ref36": [
+          0,
+          0,
+          74,
+          0,
+          0,
+          0
+        ],
+        "ref54": [
+          0,
+          0,
+          74,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "mean": {
+      "retained": 74,
+      "additional": 1,
+      "references": {
+        "ref36": [
+          0,
+          0,
+          75,
+          0,
+          0,
+          0
+        ],
+        "ref54": [
+          0,
+          0,
+          75,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "relative_span_-1": {
+      "retained": 74,
+      "additional": 0,
+      "references": {
+        "ref36": [
+          0,
+          0,
+          74,
+          0,
+          0,
+          0
+        ],
+        "ref54": [
+          0,
+          0,
+          74,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "relative_span_+1": {
+      "retained": 74,
+      "additional": 0,
+      "references": {
+        "ref36": [
+          0,
+          0,
+          74,
+          0,
+          0,
+          0
+        ],
+        "ref54": [
+          0,
+          0,
+          74,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "slope_delta_-1": {
+      "retained": 74,
+      "additional": 0,
+      "references": {
+        "ref36": [
+          0,
+          0,
+          74,
+          0,
+          0,
+          0
+        ],
+        "ref54": [
+          0,
+          0,
+          74,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "slope_delta_+1": {
+      "retained": 73,
+      "additional": 0,
+      "references": {
+        "ref36": [
+          0,
+          0,
+          73,
+          0,
+          0,
+          0
+        ],
+        "ref54": [
+          0,
+          0,
+          73,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "tail_power_-1": {
+      "retained": 73,
+      "additional": 0,
+      "references": {
+        "ref36": [
+          0,
+          0,
+          73,
+          0,
+          0,
+          0
+        ],
+        "ref54": [
+          0,
+          0,
+          73,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "tail_power_+1": {
+      "retained": 73,
+      "additional": 1,
+      "references": {
+        "ref36": [
+          0,
+          0,
+          74,
+          0,
+          0,
+          0
+        ],
+        "ref54": [
+          0,
+          0,
+          74,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "discordance_-1": {
+      "retained": 74,
+      "additional": 0,
+      "references": {
+        "ref36": [
+          0,
+          0,
+          74,
+          0,
+          0,
+          0
+        ],
+        "ref54": [
+          0,
+          0,
+          74,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "discordance_+1": {
+      "retained": 74,
+      "additional": 0,
+      "references": {
+        "ref36": [
+          0,
+          0,
+          74,
+          0,
+          0,
+          0
+        ],
+        "ref54": [
+          0,
+          0,
+          74,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "early_rr_-1": {
+      "retained": 74,
+      "additional": 1,
+      "references": {
+        "ref36": [
+          0,
+          0,
+          75,
+          0,
+          0,
+          0
+        ],
+        "ref54": [
+          0,
+          0,
+          75,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "early_rr_+1": {
+      "retained": 73,
+      "additional": 0,
+      "references": {
+        "ref36": [
+          0,
+          0,
+          73,
+          0,
+          0,
+          0
+        ],
+        "ref54": [
+          0,
+          0,
+          73,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "late_rr_-1": {
+      "retained": 73,
+      "additional": 0,
+      "references": {
+        "ref36": [
+          0,
+          0,
+          73,
+          0,
+          0,
+          0
+        ],
+        "ref54": [
+          0,
+          0,
+          73,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "late_rr_+1": {
+      "retained": 74,
+      "additional": 1,
+      "references": {
+        "ref36": [
+          0,
+          0,
+          75,
+          0,
+          0,
+          0
+        ],
+        "ref54": [
+          0,
+          0,
+          75,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "neighbor_delta_-1": {
+      "retained": 74,
+      "additional": 0,
+      "references": {
+        "ref36": [
+          0,
+          0,
+          74,
+          0,
+          0,
+          0
+        ],
+        "ref54": [
+          0,
+          0,
+          74,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "neighbor_delta_+1": {
+      "retained": 74,
+      "additional": 0,
+      "references": {
+        "ref36": [
+          0,
+          0,
+          74,
+          0,
+          0,
+          0
+        ],
+        "ref54": [
+          0,
+          0,
+          74,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "combined_-1": {
+      "retained": 69,
+      "additional": 0,
+      "references": {
+        "ref36": [
+          0,
+          0,
+          69,
+          0,
+          0,
+          0
+        ],
+        "ref54": [
+          0,
+          0,
+          69,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "combined_+1": {
+      "retained": 74,
+      "additional": 3,
+      "references": {
+        "ref36": [
+          0,
+          2,
+          75,
+          0,
+          0,
+          0
+        ],
+        "ref54": [
+          0,
+          2,
+          75,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  }
+}
