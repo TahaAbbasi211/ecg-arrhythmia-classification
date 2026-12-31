@@ -1,0 +1,64 @@
+{
+  "sources": {
+    "src/apv.py": "a1165e84ddce608f544e33acd873f281050183b45fc46d9879fcdf758727273e",
+    "src/apv_features.py": "c3463c698f64714a73fc7fb522b2d2ececcc4254a154dd59c814a7b60dd5b726",
+    "src/ibv.py": "ad665151531ea87262726b8af7e5d80c62666af698ad1098bb71eee98f7007e5",
+    "src/ibv_features.py": "4182d49970c530001e4e4d8c72cd8ef5a108bb9801f761a5207810444693e187",
+    "src/ibv_retrieval.py": "ed74a67bb521cfcaaae07404dbbc4a149e9a0ef70f0be9ab55eb65224d73127a",
+    "scripts/apv_cache.py": "9940dabaf18040727b9551a2471a29c65c948def6d621a8334848cef3c599320",
+    "scripts/apv_train.py": "133a21e0db9c33983f51e46ace562cbeb1c70977ed320d6d4028dc07e47e332c",
+    "scripts/apv_data.py": "f721a56abcfe99995ac8096bb2f1f9e251a48af2f58f682d1e3c71a7e9036755",
+    "scripts/apv_native.py": "4790c3b05ebea7207b699a1d9e522535b329ba62ee41077cd61f6a088173d28f",
+    "docs/research/results/ibv-frozen.json": "01f035bcfe459f4ead2ac7726249687f6b35991c15feb1b9ac1bd6191bf6adc7",
+    "docs/research/results/ibv-bank.json": "89c4525c5f662d04cc09712dbcebd8ac802cff9c275cdb0d0e759895782139c5",
+    "docs/research/results/ibv-results.json": "3a67fcec2ece65a05b73221280f9755ad743286da0053ee47c9400cbf9115435",
+    "docs/research/results/ibv-transfer.json": "6d48bb7fb875ba3aa9f2e9bf48eae35dfea40d76c368771a6d832b109ba02413",
+    "configs/apv-native.json": "f78efcc24d7ed8115fde20edb421e15908f4b0fd5c0ba6f97b0569137c9e34aa",
+    "configs/ibv-followup.json": "cb3cb09f504d62c8bb30c35746efa3aa1dce2ab4947dbe820f05a2836aad7503"
+  },
+  "routes": [
+    "pause",
+    "faint",
+    "opposite"
+  ],
+  "design": [
+    "p04608",
+    "p07908",
+    "p10432",
+    "p10400",
+    "p01773"
+  ],
+  "floors": [
+    1.2,
+    1.75,
+    1.0
+  ],
+  "limits": [
+    1.242,
+    1.784,
+    1.0
+  ],
+  "calibration": [
+    {
+      "eligible": 21,
+      "patients": 1,
+      "controls": 8,
+      "control_patients": 1,
+      "maximum": 1.221537766423106
+    },
+    {
+      "eligible": 10,
+      "patients": 3,
+      "controls": 4,
+      "control_patients": 2,
+      "maximum": 1.7633958350895962
+    },
+    {
+      "eligible": 3,
+      "patients": 1,
+      "controls": 0,
+      "control_patients": 0,
+      "maximum": null
+    }
+  ]
+}
