@@ -1,0 +1,61 @@
+{
+  "sources": {
+    "src/mcg.py": "e7572702fc1bc02a3547e0a8d5e6ef2338a98ae315ef4676d1cc0ac63fe18aaf",
+    "src/mcg_features.py": "1bce49e9c483679c80176d51caa16485bac9722f1d9ba3c29dd7199f3a5d3b03",
+    "src/arf.py": "f1cb7f750caf9f86e90b9e5c30720dc59da8afb13b99ce190f3fdd7c8b3aa1c3",
+    "src/lav.py": "3180cf2e50c9acd9b4f94f52e7c9b7de604ccf6c3213d25bea8eba63fe1bd64c",
+    "src/lav_features.py": "e43effd1e7c54a7b668ab768dca499335d3f0f55cdbf996d1da7023c20eb61fc",
+    "src/arr.py": "b2d199b6ff4ba01a2b83f87cd4e043acbc3efd3db92d09e9b7fcf87cf4fa3aed",
+    "scripts/mcg_cache.py": "7dac8451be592b63067a366f0cbc5d00bf873195b0f72949ff6ea02e31b35725",
+    "scripts/mcg_train.py": "e151970607c9a2136e382e6204ce7ba21413be0c164d94cc6190f0991bb5d6a9",
+    "scripts/mcg_data.py": "62ebd06e39651e2b408c7c546dd1ad985860ae066869ae58c2232e457363c808",
+    "docs/research/results/arf-results.json": "1cd98d6c7f132f9e06a831e5d4dd2b6f3f64e4be9243f4883926308fc3f853ca",
+    "docs/research/results/arf-frozen.json": "a48b0c1f1930c842a0bfac03ef1d3abc89020d637a4eb0acb0db000a1423da2d",
+    "docs/research/results/lav-bank.json": "f1522663fb625cc911b3d170f5b542a1aa549b4bd7b6ffb573b32602d7832cce"
+  },
+  "routes": [
+    "amplitude",
+    "learned"
+  ],
+  "excluded": "p09482",
+  "limits": [
+    1.74,
+    0.58
+  ],
+  "model": {
+    "coef": [
+      1.815593428189709,
+      -0.0013254189219465264,
+      -0.06426127055730949,
+      0.10091852784821084,
+      0.0431186540082319,
+      -0.5590594053305143,
+      0.1969576373602734,
+      1.1697189052828398,
+      0.9303446985850579,
+      0.3674274438748989,
+      0.7139169507023687,
+      -0.0015733308862036016,
+      -0.30026747822049715,
+      -0.2246653680457766,
+      0.07390006804001427,
+      -0.6192124838772607
+    ],
+    "intercept": -1.2190618404527092
+  },
+  "patients": 35,
+  "training_counts": [
+    334,
+    9
+  ],
+  "positive_patients": 5,
+  "negative_patients": [
+    33,
+    9
+  ],
+  "refit": {
+    "changes": 5,
+    "unsafe": 0,
+    "patients": []
+  }
+}
