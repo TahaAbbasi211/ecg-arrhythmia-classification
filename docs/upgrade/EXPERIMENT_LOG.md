@@ -799,3 +799,14 @@ The full policy made no changes in 26 eligible new records out of 160.
 Without retrieval the policy corrected two new errors but lost seven
 development S. Keep the [disagreements](../research/results/lav-disagreement.csv)
 separate from automatic corrections.
+
+## Adaptive retrieval weighting
+
+Commit `e98fd6a` fixed the [patient-calibrated fusion rule](../research/adaptive_retrieval_fusion.md)
+before new scoring. It recovered seven V across 487 development
+records. A fixed retrieval weight recovered four and local evidence
+alone recovered seven. Removing the candidate count penalty lost
+20 S. All seven corrections survived individual donor removal at
+the new stage. No changes occurred in 14 eligible new patients
+out of 160 screened. The [event audit](../research/results/arf-events.csv)
+records seven new V-to-S errors in p09482 at both tolerances.

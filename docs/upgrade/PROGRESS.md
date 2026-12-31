@@ -895,3 +895,12 @@ development patients. No N or S was lost under the frozen limits.
 None of four new errors was corrected automatically in 26 eligible
 patients. Two were flagged in a subsequent disagreement audit.
 F remains unverified. The deployed classifier is unchanged.
+
+## Adaptive retrieval and patient-level calibration
+
+PARTIALLY VERIFIED. [Adaptive fusion](../research/adaptive_retrieval_fusion.md)
+corrected seven V-to-S errors in five development patients, including
+all four previous evaluation errors. No scored N or S was lost.
+On 14 newly eligible patients there were no changes. All seven
+V-to-S errors in p09482 failed the entry criteria. F remains
+unverified. Deployment and mobile assets are unchanged.
