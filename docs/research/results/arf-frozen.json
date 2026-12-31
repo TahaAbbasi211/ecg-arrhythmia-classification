@@ -1,0 +1,96 @@
+{
+  "sources": {
+    "src/arf.py": "f1cb7f750caf9f86e90b9e5c30720dc59da8afb13b99ce190f3fdd7c8b3aa1c3",
+    "src/lav.py": "3180cf2e50c9acd9b4f94f52e7c9b7de604ccf6c3213d25bea8eba63fe1bd64c",
+    "src/lav_features.py": "e43effd1e7c54a7b668ab768dca499335d3f0f55cdbf996d1da7023c20eb61fc",
+    "src/lav_retrieval.py": "90553c740acddc90fe8afb16da25eb85eb48e6da773a622236d894b3213a4c72",
+    "src/vq.py": "05b2812310c040f2444c1c105e56ea033a19d6e75222a32c6d5d05aad585da28",
+    "src/vq_features.py": "6d99f79f43dfb2d7bc7b20fe95567fd553bcbb81a6023e105044166421b0cce7",
+    "scripts/arf_cache.py": "a595d82ca7761ebd387f01397cbfcbe7614b8b574aedaafe5f96a7829ad70e6d",
+    "scripts/arf_train.py": "4839eb9b0cec7eb2463c72a172164de71565151bb64c3c804dd88bc0772c8c7e",
+    "scripts/arf_data.py": "ecdeafa9f67a3ba617d2bc62fe6b54ccba32962b039db30b6635b21ecbc44733",
+    "docs/research/results/lav-results.json": "557695fc46b8f2ab6ed6aa95346e64d4ac73a37959c3fe3e104f49864f523102",
+    "docs/research/results/lav-bank.json": "f1522663fb625cc911b3d170f5b542a1aa549b4bd7b6ffb573b32602d7832cce",
+    "docs/research/results/lav-frozen.json": "9d68b4fb183b5234403074533fb0315f6bc8f729d6c664d70f67b6bec1e9e554"
+  },
+  "routes": [
+    "repeated",
+    "broad",
+    "large"
+  ],
+  "limits": [
+    2.34,
+    1.87,
+    2.09
+  ],
+  "excluded": [
+    "p00433",
+    "p00633",
+    "p03534"
+  ],
+  "calibration_patients": 299,
+  "maxima": {
+    "repeated": [
+      1.5669536297339004,
+      1.7269558734717996,
+      1.8128495056875988,
+      2.0026495616565767,
+      2.0252914542738476,
+      2.1215676364897633,
+      2.1408839638752353,
+      2.206270575791334,
+      2.234714296203982
+    ],
+    "broad": [
+      0.927026576801469,
+      0.968771279179737,
+      1.1738226683151889,
+      1.2225788392483812,
+      1.5214680328205654,
+      1.6556021697855305,
+      1.7061606754076717,
+      1.7415678219613413,
+      1.7612432915059932
+    ],
+    "large": [
+      1.2682186189705638,
+      1.709114562643668,
+      1.7480274754495984,
+      1.8923793140991916,
+      1.9017036416345365,
+      1.9892425499848947
+    ]
+  },
+  "threshold_omission": {
+    "changes": 3,
+    "unsafe": 0,
+    "patients": [],
+    "minimum": [
+      2.31,
+      1.85,
+      2.01
+    ]
+  },
+  "donor_omission": {
+    "donors": 272,
+    "ever_unsafe": 0,
+    "always_retained": [
+      906432,
+      764187,
+      1231382,
+      79037,
+      443496,
+      102919,
+      477515
+    ],
+    "patients": [
+      "p04397",
+      "p05581",
+      "p05581",
+      "p00433",
+      "p00433",
+      "p00633",
+      "p03534"
+    ]
+  }
+}
