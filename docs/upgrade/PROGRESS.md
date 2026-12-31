@@ -926,3 +926,14 @@ V-to-S error to recover in that sample. A separate non-sparse
 experiment recovered two V in p10432 and changed one unscored
 call in p01773. Patient coverage did not increase. F remains unverified.
 The deployed model and mobile assets are unchanged.
+
+## Patient-adaptive pauses and low-amplitude verification
+
+PARTIALLY VERIFIED. [Adaptive pause verification](../research/patient_adaptive_pauses.md)
+corrected eight of 21 V-to-S errors in p04608 and seven of 12
+previous native errors. Those cases are now development data.
+On 24 held-out native patients it recovered four V across three
+patients. The 27 independent sparse recordings had no changes.
+No scored N or S was lost, and the number of patients with a
+correct V was unchanged. F remains unverified. The deployed model
+and mobile assets are unchanged.

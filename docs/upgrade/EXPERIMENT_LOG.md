@@ -837,3 +837,16 @@ uses a separate baseline on 12 non-sparse recordings.
 It reduced V-to-S errors from 14 to 12, both gains on p10432.
 One additional change on p01773 had no scorable reference.
 Coverage remained at eight patients with a correct V.
+
+## Patient-adaptive pauses and local versus cross-patient evidence
+
+Commit `5904c5b` froze the [three routes](../research/patient_adaptive_pauses.md)
+before independent scoring. Adaptive pauses recovered eight V in
+p04608 versus one with a fixed 950 ms threshold. The native routes
+recovered four in p07908 and three in p10432. The independent
+native comparison reduced V-to-S errors from 93 to 89 and increased
+S precision from 56.30% to 56.78%. Both gains in S precision and
+V recall had bootstrap intervals including zero. The only independent
+sparse error remained in p07819. Increasing local agreement by
+0.05 in a [development perturbation](../research/results/apv-stress.json)
+changed an S prediction to V on one reference N beat.
