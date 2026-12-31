@@ -737,3 +737,15 @@ found two additional development withdrawals from contrast versus
 recalibrated local rhythm. Eleven of 43 refits lost true S with fixed
 thresholds. Raising both by 0.005 prevented these losses across refits.
 Future testing should separate candidate coverage from threshold risk.
+
+## Patient-balanced rhythm learning and guarded calibration
+
+Commit `53b5d32` froze an ensemble and three empirical thresholds.
+The first independent screen lost eight S for one corrected N.
+Commit `887e00d` added recurrence and model omission checks.
+In [development](../research/adaptive_expansion.md) the guarded policy
+corrected 85 beats compared with 31 under previous eligibility.
+In a second screen of 80 new participants, 14 qualified and none
+received corrections. Two patients with high scatter accounted for
+311 of 331 remaining false S. Reserve new patients for future tests
+of high-scatter rhythms.

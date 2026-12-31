@@ -838,3 +838,15 @@ All 186 recovery and rhythm tests passed in the locked environment.
 The global run passed 162 earlier and 24 new tests with a Dash
 deprecation warning. Ruff, formatting, model verification, both raw
 CSV replays and the 23 independent timeline checks passed.
+
+## Adaptive S-to-N correction
+
+The [guarded research policy](../research/adaptive_expansion.md)
+corrected 85 false S across p02571, p08330 and p09392. All 173
+correct S remained. The initial rule lost eight S on p09770.
+A recurrence guard prevented the loss on replay. Among 14 newly
+eligible participants, no calls passed candidate selection and
+all 331 false S remained. No production assets changed.
+
+All 218 recovery and rhythm tests, Ruff, formatting, asset verification
+and four raw single-lead replays passed.
