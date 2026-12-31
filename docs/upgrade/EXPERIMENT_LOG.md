@@ -810,3 +810,14 @@ alone recovered seven. Removing the candidate count penalty lost
 the new stage. No changes occurred in 14 eligible new patients
 out of 160 screened. The [event audit](../research/results/arf-events.csv)
 records seven new V-to-S errors in p09482 at both tolerances.
+
+## Patient-specific relaxation of candidate thresholds
+
+Commit `9911024` froze the [consensus model](../research/morphology_consensus.md)
+before independent scoring. The fixed gate recovered five V and the
+adaptive gate recovered 12 across 501 development patients. All seven
+p09482 changes survived removal of any single peer. On p05428,
+13 of 24 such trials retained the correction. Of 160 newly screened
+patients, 22 qualified. No labels changed and one V-to-S error
+remained in p06042. The [event audit](../research/results/mcg-events.csv)
+includes detections and residual errors at both matching tolerances.

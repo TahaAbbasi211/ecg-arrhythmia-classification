@@ -904,3 +904,13 @@ all four previous evaluation errors. No scored N or S was lost.
 On 14 newly eligible patients there were no changes. All seven
 V-to-S errors in p09482 failed the entry criteria. F remains
 unverified. Deployment and mobile assets are unchanged.
+
+## Adaptive candidate gating and morphology consensus
+
+PARTIALLY VERIFIED. [Morphology consensus](../research/morphology_consensus.md)
+corrected all seven V-to-S errors in the design case p09482 and
+five more in two other development patients. No scored N or S was
+lost. The number of development patients with a correctly detected V
+rose from 170 to 172. On 22 new eligible patients the only V-to-S
+error remained in p06042. Independent coverage was unchanged.
+F remains unverified. Deployment and mobile assets are unchanged.

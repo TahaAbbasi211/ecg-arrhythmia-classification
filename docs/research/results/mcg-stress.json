@@ -1,0 +1,60 @@
+{
+  "sources": {
+    "scripts/mcg_stress.py": "f1e29e33a2b52409bb34f764abe2dcd0aa2dbebb098c1919c185926cd39ef605",
+    "docs/research/results/mcg-frozen.json": "be8bf7545f521c968833dddfb7273bd3c5c56a04f9139bc4702e1599b3df30be",
+    "docs/research/results/mcg-results.json": "ec1b6eededb9c467bec832195c1183f0f2e51d4511af80b809d20d9d68029d9c"
+  },
+  "records": {
+    "p04727": {
+      "calls": 20,
+      "opportunities": 19,
+      "changed": [
+        1288089
+      ],
+      "retained": [
+        16
+      ],
+      "additional": []
+    },
+    "p05428": {
+      "calls": 7,
+      "opportunities": 6,
+      "changed": [
+        42651,
+        65307,
+        79740,
+        1506076
+      ],
+      "retained": [
+        3,
+        4,
+        3,
+        3
+      ],
+      "additional": []
+    },
+    "p09482": {
+      "calls": 8,
+      "opportunities": 7,
+      "changed": [
+        375049,
+        451238,
+        468298,
+        651873,
+        680536,
+        772659,
+        1176255
+      ],
+      "retained": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "additional": []
+    }
+  }
+}
