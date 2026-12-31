@@ -1,0 +1,42 @@
+{
+  "sources": {
+    "src/vq.py": "05b2812310c040f2444c1c105e56ea033a19d6e75222a32c6d5d05aad585da28",
+    "src/vq_features.py": "6d99f79f43dfb2d7bc7b20fe95567fd553bcbb81a6023e105044166421b0cce7",
+    "src/regime.py": "6e35a63b4a9764427bff4e1878ad4f98b0a5c7ef483873a1480a0b6e4daf1c41",
+    "src/rsn.py": "b097bfa52ebc334fb30c08fa5067293b773c32fa0e385f7247dac798cd64239f",
+    "src/arr.py": "b2d199b6ff4ba01a2b83f87cd4e043acbc3efd3db92d09e9b7fcf87cf4fa3aed",
+    "scripts/vq_data.py": "f454c270432e2b8d9b43716c9b678a78505ca27fa6e9d6761e9cf7108d336052",
+    "scripts/vq_development.py": "bb64d57c6bc17339ea6ea85f70798cf2efd7fe100b81524a3b85892fd9078d7c",
+    "scripts/vq_cache.py": "f61a34b3838b1a1c689643a887d85e4f893ba0cf12d3b87d4e43b9b325409662",
+    "scripts/vq_train.py": "505564cb59da8edca3cefacab179ffbf79ec17fb0a0cc37b1fbf51baa9ff5d88",
+    "docs/research/results/regime-guard.json": "b5256ee39820f1eb0c304036aa9e12a4bacb47877b9b31b02810a0ca732e083b",
+    "docs/research/results/regime-guard-results.json": "bf78f01084256f57c339924527fecffa502e677647a026db112bcf0f6c24b96b",
+    "docs/research/results/regime-frozen.json": "fae9d3716edf41442a8b4065f9542ae2727e70c29135bb43966b5ba5b7689eb5"
+  },
+  "excluded": "p00705",
+  "calibration_patients": 272,
+  "routes": [
+    "tall",
+    "wide"
+  ],
+  "limits": [
+    2.4499999999999997,
+    3.07
+  ],
+  "negative_patients": [
+    4,
+    8
+  ],
+  "omitted_patient_check": {
+    "changes": 26,
+    "unsafe": 4,
+    "patients": [
+      "p02982",
+      "p09241"
+    ],
+    "minimum_limits": [
+      2.25,
+      2.9499999999999997
+    ]
+  }
+}
