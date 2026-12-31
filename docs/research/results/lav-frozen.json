@@ -1,0 +1,72 @@
+{
+  "sources": {
+    "src/lav.py": "3180cf2e50c9acd9b4f94f52e7c9b7de604ccf6c3213d25bea8eba63fe1bd64c",
+    "src/lav_features.py": "e43effd1e7c54a7b668ab768dca499335d3f0f55cdbf996d1da7023c20eb61fc",
+    "src/lav_retrieval.py": "90553c740acddc90fe8afb16da25eb85eb48e6da773a622236d894b3213a4c72",
+    "src/vq.py": "05b2812310c040f2444c1c105e56ea033a19d6e75222a32c6d5d05aad585da28",
+    "src/vq_features.py": "6d99f79f43dfb2d7bc7b20fe95567fd553bcbb81a6023e105044166421b0cce7",
+    "src/rsn.py": "b097bfa52ebc334fb30c08fa5067293b773c32fa0e385f7247dac798cd64239f",
+    "src/arr.py": "b2d199b6ff4ba01a2b83f87cd4e043acbc3efd3db92d09e9b7fcf87cf4fa3aed",
+    "scripts/lav_data.py": "02bda8d9a5043b60b29a7ba42343e21fbb6be3ed4b48f213ca8440ee0b34273a",
+    "scripts/lav_cache.py": "671a51140549dd58bcd6af36d66ecacd99071c8ff611b8a38d0cc9b6a3f7c299",
+    "scripts/lav_bank.py": "c699eed91028bf10ae5034f44c106e0362c555347c5e48de818733de144b679b",
+    "scripts/lav_train.py": "3136a57d6fcb383d2c4ebc02ea10948e1cf6b726b46d04ac2807f8bb06a76b70",
+    "docs/research/results/vq-frozen.json": "5c90f27776e45816b7460676ca6a8fb70da391ee02fc1322b6967f129d1606c6",
+    "docs/research/results/vq-results.json": "d3fd3e2598db3d7f5c38b60de0efbd8ba7ad72293a62ab5208438b3bbc9a8912",
+    "docs/research/results/vq-repeat.json": "28c14b067795ac0104a1cb2c445426b2964ada98af4c3bd68cc7e04b536fb275",
+    "docs/research/results/lav-bank.json": "f1522663fb625cc911b3d170f5b542a1aa549b4bd7b6ffb573b32602d7832cce"
+  },
+  "routes": [
+    "low",
+    "recurrent",
+    "atypical"
+  ],
+  "limits": [
+    1.37,
+    1.39,
+    1.07
+  ],
+  "excluded": [
+    "p06293",
+    "p08616",
+    "p09998"
+  ],
+  "calibration_patients": 287,
+  "negative_patients": [
+    6,
+    22,
+    4
+  ],
+  "threshold_omission": {
+    "changes": 11,
+    "unsafe": 4,
+    "patients": [
+      "p01204",
+      "p05581"
+    ],
+    "references": [
+      2,
+      2,
+      7,
+      0,
+      0,
+      0
+    ]
+  },
+  "donor_omission": {
+    "donors": 272,
+    "ever_unsafe": 0,
+    "always_retained": [
+      47666,
+      938451,
+      1170265,
+      909680
+    ],
+    "patients": [
+      "p05428",
+      "p05581",
+      "p06293",
+      "p09998"
+    ]
+  }
+}
