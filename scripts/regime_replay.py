@@ -31,13 +31,19 @@ def replay(key):
         x, fs = load(key)
         with threadpool_limits(1):
             rows = list(review(x, fs, "icentia-" + key))
+        frozen = read("regime-frozen")
+        frozen["limits"] = read("regime-guard")["limits"]
         with np.load(cache(key)) as f:
-            g, _ = policy(dict(f), read("regime-frozen"))
+            g, _ = policy(dict(f), frozen)
         for name, j in (("previous", 1), ("adaptive", -1)):
             p, pred = g[name]
             np.testing.assert_equal([r[0] for r in rows], p)
             np.testing.assert_equal([r[j] for r in rows], [LABELS[i] for i in pred])
-        return dict(peaks=len(rows), changes=sum(r[1] != r[-1] for r in rows))
+        return dict(
+            peaks=len(rows),
+            changes=sum(r[1] != r[-1] for r in rows),
+            review=sum(bool(r[-2]) for r in rows),
+        )
     from hashlib import sha256
 
     cfg = spec("incartdb")
@@ -76,6 +82,7 @@ def sources():
         Path("scripts/regime_review.py"),
         Path("src/regime.py"),
         REPORT / "regime-frozen.json",
+        REPORT / "regime-guard.json",
         REPORT / "hvr-replay.json",
     ]
     return {p.as_posix(): digest(p) for p in paths}

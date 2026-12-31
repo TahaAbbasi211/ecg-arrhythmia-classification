@@ -8,20 +8,29 @@ from scripts.dro_report import read
 from scripts.hvr_review import extract_features, LABELS
 from src.regime import policy, FIELDS
 
-HEADER = ("peak_360hz", "previous", *FIELDS, "eligible", "route", "adaptive")
+HEADER = ("peak_360hz", "previous", *FIELDS, "eligible", "route", "review", "adaptive")
 
 
 def review(signal, fs, person):
     frozen = read("regime-frozen")
+    original = np.asarray(frozen["limits"])
+    limits = np.asarray(read("regime-guard")["limits"])
+    if limits.shape != original.shape or (limits < original).any():
+        raise ValueError("Invalid episode guard")
+    frozen["limits"] = limits
     grids, d = policy(extract_features(signal, fs, person), frozen)
     previous = grids["previous"][1]
     by_index = {j: i for i, j in enumerate(np.flatnonzero(previous == 1))}
     for j, (peak, label) in enumerate(zip(*grids["adaptive"], strict=True)):
         i = by_index.get(j)
         if i is None:
-            detail = [""] * (len(FIELDS) + 2)
+            detail = [""] * (len(FIELDS) + 3)
         else:
-            detail = [*[d[k][i] for k in FIELDS], d["eligible"][i], d["route"][i]]
+            route = d["route"][i]
+            review_needed = (
+                d["eligible"][i] and label == 1 and d["score"][i] > original[route] - d["shift"][i]
+            )
+            detail = [*[d[k][i] for k in FIELDS], d["eligible"][i], route, review_needed]
         yield peak, LABELS[previous[j]], *detail, LABELS[label]
 
 
