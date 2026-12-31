@@ -877,3 +877,12 @@ second 21 patients one correction was automatic, one was retained
 for review and no scored N, S or V recall declined. Removing the
 sole beneficiary removed the independent gain. F performance and
 broader transfer remain unresolved. Deployment assets are unchanged.
+
+## Ventricular verification of residual S calls
+
+PARTIALLY VERIFIED. [Patient-specific QRS verification](../research/ventricular_verification.md)
+recovered the ten V-to-S errors in p00705 and 22 in three other
+development patients. No scored N or S was lost under the frozen
+limits. Two independent screens yielded 28 eligible patients and four
+V-to-S errors. None passed verification. No independent gain was
+demonstrated. F remains unverified. Deployment assets are unchanged.

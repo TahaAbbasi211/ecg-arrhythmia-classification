@@ -775,3 +775,15 @@ fold replay. In replication it retained the p02741 correction and
 routed p08896 to review. Ten of 16 remaining false S were V in p00705.
 Keep this replication separate from future assessment after further
 design work on those records.
+
+## Patient-specific ventricular morphology
+
+Commit `0ce8389` fixed the two QRS routes and worst-patient thresholds.
+The [development comparison and independent screens](../research/ventricular_verification.md)
+showed 32 confirmed S-to-V changes on 433 development records, including
+all ten targeted errors in p00705. Omitting patients from calibration
+exposed two S losses and two unscored changes. The fixed thresholds
+made no changes on 19 eligible new patients or nine additional mixed
+patients. The separate impulse challenge contained no V-to-S errors.
+The [opportunity ledger](../research/results/vq-opportunities.csv)
+accounts for all four independent misses at both matching tolerances.
