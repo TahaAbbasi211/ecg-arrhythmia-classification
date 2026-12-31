@@ -886,3 +886,12 @@ development patients. No scored N or S was lost under the frozen
 limits. Two independent screens yielded 28 eligible patients and four
 V-to-S errors. None passed verification. No independent gain was
 demonstrated. F remains unverified. Deployment assets are unchanged.
+
+## Low-amplitude verification and cross-patient morphology
+
+PARTIALLY VERIFIED. The [expanded QRS templates](../research/low_amplitude_verification.md)
+corrected all four prior V-to-S errors and four others on 461
+development patients. No N or S was lost under the frozen limits.
+None of four new errors was corrected automatically in 26 eligible
+patients. Two were flagged in a subsequent disagreement audit.
+F remains unverified. The deployed classifier is unchanged.

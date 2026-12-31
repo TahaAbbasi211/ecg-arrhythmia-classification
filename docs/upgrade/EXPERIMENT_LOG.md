@@ -787,3 +787,15 @@ made no changes on 19 eligible new patients or nine additional mixed
 patients. The separate impulse challenge contained no V-to-S errors.
 The [opportunity ledger](../research/results/vq-opportunities.csv)
 accounts for all four independent misses at both matching tolerances.
+
+## Low-amplitude ventricular recovery
+
+Commit `1d6d506` fixed the morphology archive, adaptive templates
+and risk thresholds. The [comparison](../research/low_amplitude_verification.md)
+recovered eight V across six development patients, including the
+four in p06293, p08616 and p09998. Four changes survived every
+single-donor removal. Threshold refits lost two S and switched two N.
+The full policy made no changes in 26 eligible new records out of 160.
+Without retrieval the policy corrected two new errors but lost seven
+development S. Keep the [disagreements](../research/results/lav-disagreement.csv)
+separate from automatic corrections.
