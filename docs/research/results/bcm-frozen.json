@@ -1,0 +1,60 @@
+{
+  "sources": {
+    "src/bcm.py": "62d56fa759570f34bfd8abdb8155b6cb99254bfd190dfef31ccb20e234a5fead",
+    "src/bcm_features.py": "70532bb967b5f9d592e725e2a72cd30901791fb764afad3dafcb0557ded1d5bb",
+    "src/apv.py": "a1165e84ddce608f544e33acd873f281050183b45fc46d9879fcdf758727273e",
+    "src/apv_features.py": "c3463c698f64714a73fc7fb522b2d2ececcc4254a154dd59c814a7b60dd5b726",
+    "src/ibv_features.py": "4182d49970c530001e4e4d8c72cd8ef5a108bb9801f761a5207810444693e187",
+    "scripts/bcm_cache.py": "9411a962f163ba7142d703293d3ee307c2de646af9e73739a1414c7ce1a790a6",
+    "scripts/bcm_train.py": "6b63517b5f48cfb728bec0c944a33699fdc20ae320a3c8ed4d92567fd852442a",
+    "scripts/bcm_data.py": "07e4117d52f98237e1ee2d816c78afe7269caec6e40b8d8f74835238b98d6877",
+    "scripts/bcm_native.py": "42cf3a663b493d28086c39b3136c35fdfbc3bb46a8e94c8879f8e71966068b5a",
+    "docs/research/results/apv-frozen.json": "bd0fe6f10444056f5b043ce0f0a90780d34c2e06ed22fc1aa9edb009d4ba9d00",
+    "docs/research/results/apv-results.json": "56d8acd50893a0a817429717cf4f1a9658190019e90c2e87386cd18e4e5e94fe",
+    "configs/bcm-native.json": "b06d166798c19b6966546cd96dfc4d6d56c5954d6276a6b24301d5094c4c9116",
+    "configs/ibv-followup.json": "cb3cb09f504d62c8bb30c35746efa3aa1dce2ab4947dbe820f05a2836aad7503"
+  },
+  "routes": [
+    "ambiguous",
+    "distinct",
+    "large"
+  ],
+  "design": [
+    "p07991",
+    "p06487",
+    "p04608"
+  ],
+  "floors": [
+    0.0,
+    0.45,
+    0.94
+  ],
+  "limits": [
+    0.013,
+    0.45,
+    0.957
+  ],
+  "calibration": [
+    {
+      "eligible": 64,
+      "patients": 3,
+      "controls": 13,
+      "control_patients": 3,
+      "maximum": -0.007797081489569046
+    },
+    {
+      "eligible": 10,
+      "patients": 1,
+      "controls": 0,
+      "control_patients": 0,
+      "maximum": null
+    },
+    {
+      "eligible": 13,
+      "patients": 1,
+      "controls": 4,
+      "control_patients": 1,
+      "maximum": 0.936554300549056
+    }
+  ]
+}
