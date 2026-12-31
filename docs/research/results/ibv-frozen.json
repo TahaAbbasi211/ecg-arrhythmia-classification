@@ -1,0 +1,45 @@
+{
+  "sources": {
+    "src/ibv.py": "ad665151531ea87262726b8af7e5d80c62666af698ad1098bb71eee98f7007e5",
+    "src/ibv_features.py": "4182d49970c530001e4e4d8c72cd8ef5a108bb9801f761a5207810444693e187",
+    "src/ibv_retrieval.py": "ed74a67bb521cfcaaae07404dbbc4a149e9a0ef70f0be9ab55eb65224d73127a",
+    "src/mcg.py": "e7572702fc1bc02a3547e0a8d5e6ef2338a98ae315ef4676d1cc0ac63fe18aaf",
+    "src/mcg_features.py": "1bce49e9c483679c80176d51caa16485bac9722f1d9ba3c29dd7199f3a5d3b03",
+    "scripts/ibv_cache.py": "53ae5aa24ecd0f6ff923ef11721204e4d97e210d58e8158f43488e72ce8de780",
+    "scripts/ibv_train.py": "d85d411de9f82af3179e990bc44d9a2cab6ea3e1499c982928dc8eb107f4cac9",
+    "scripts/ibv_data.py": "4a288ea30cdc30b5d6f48cc9c714384889f4276705eb2b489c6f75ec19e0ea50",
+    "docs/research/results/ibv-bank.json": "89c4525c5f662d04cc09712dbcebd8ac802cff9c275cdb0d0e759895782139c5",
+    "docs/research/results/mcg-results.json": "ec1b6eededb9c467bec832195c1183f0f2e51d4511af80b809d20d9d68029d9c",
+    "docs/research/results/mcg-frozen.json": "be8bf7545f521c968833dddfb7273bd3c5c56a04f9139bc4702e1599b3df30be",
+    "docs/research/results/lav-bank.json": "f1522663fb625cc911b3d170f5b542a1aa549b4bd7b6ffb573b32602d7832cce"
+  },
+  "routes": [
+    "displaced",
+    "recurrent",
+    "isolated"
+  ],
+  "limits": [
+    0.05,
+    0.01,
+    0.8
+  ],
+  "excluded": [
+    "p04608",
+    "p06042"
+  ],
+  "negatives": [
+    0,
+    1,
+    7
+  ],
+  "max_negative": [
+    null,
+    0.007130311186881344,
+    0.6921881526520903
+  ],
+  "negative_patients": [
+    0,
+    1,
+    6
+  ]
+}
