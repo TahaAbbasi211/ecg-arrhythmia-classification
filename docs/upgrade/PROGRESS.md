@@ -937,3 +937,13 @@ patients. The 27 independent sparse recordings had no changes.
 No scored N or S was lost, and the number of patients with a
 correct V was unchanged. F remains unverified. The deployed model
 and mobile assets are unchanged.
+
+## Intermediate amplitudes and beat context
+
+PARTIALLY VERIFIED. [Beat context and morphology](../research/beat_context_morphology.md)
+corrected 43 of 62 V-to-S errors in p07991, ten of 12 in p06487
+and eight of 13 in p04608. These are development results. Among
+36 independent native and 20 independent sparse patients only one
+V was recovered, in p07897. No N or S was lost, patient coverage
+was unchanged and F remains unverified. Production assets remain
+unchanged.

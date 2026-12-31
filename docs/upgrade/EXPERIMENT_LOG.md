@@ -850,3 +850,14 @@ V recall had bootstrap intervals including zero. The only independent
 sparse error remained in p07819. Increasing local agreement by
 0.05 in a [development perturbation](../research/results/apv-stress.json)
 changed an S prediction to V on one reference N beat.
+
+## Beat context and competing morphology evidence
+
+Commit `fdd73e6` froze the [local ridge models and decision rules](../research/beat_context_morphology.md)
+before independent scoring. Development corrections totaled 61 V
+across the three design patients. On 36 independent native recordings,
+V-to-S errors fell from 95 to 94 and S precision rose from 36.33%
+to 36.36%. The sole sparse error remained in p09209. All 57 residual
+errors in p09355 lacked close V support. A simulated 0.05 increase
+in relative amplitude lost four development S beats in the
+[sensitivity analysis](../research/results/bcm-stress.json).
