@@ -749,3 +749,16 @@ In a second screen of 80 new participants, 14 qualified and none
 received corrections. Two patients with high scatter accounted for
 311 of 331 remaining false S. Reserve new patients for future tests
 of high-scatter rhythms.
+
+## Multiscale irregular RR and distributionally robust calibration
+
+Commit `51e0d69` froze the [study](../research/high_variability_rhythm.md)
+at a 0.070 lower-score threshold. The two targets informed design and
+were excluded from threshold fitting. The 160-patient screen yielded
+34 independent sparse-detector records. False S fell from 447 to 87.
+Excluding p03991 leaves 82 confirmed corrections. The patient bootstrap
+interval for the precision gain included zero. Treating unscored calls
+as adverse in calibration raised the cutoff to 0.132 and removed every
+independent correction. Retain the coverage and missing-label sensitivity
+results together. Test mixed N/S episodes in new patients before
+considering any deployment change.

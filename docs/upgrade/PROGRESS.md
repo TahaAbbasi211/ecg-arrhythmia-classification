@@ -850,3 +850,19 @@ all 331 false S remained. No production assets changed.
 
 All 218 recovery and rhythm tests, Ruff, formatting, asset verification
 and four raw single-lead replays passed.
+
+## High-variability rhythm modeling
+
+The [offline study](../research/high_variability_rhythm.md) corrected 257
+of 311 N-to-S errors on p10915 and p10602. The frozen rule made 360
+confirmed corrections and four unscored switches on three of 34 new
+patients. None of the 11 new patients with S received corrections.
+S and V recall stayed unchanged and N recall improved. Generalization
+to mixed rhythms remains unverified. Production assets are unchanged.
+
+The Python suites passed 896 distinct tests across environments.
+The base environment passed 832 existing tests, 13 Streamlit tests
+and 22 new tests. All 29 optional Torch tests skipped in the base
+environment passed separately with CPU Torch. That run emitted a Dash
+plugin deprecation warning. Formatting, lint and deployment asset
+verification passed.
