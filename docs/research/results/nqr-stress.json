@@ -1,0 +1,420 @@
+{
+  "sources": {
+    "scripts/nqr_stress.py": "fbc45f65aba8b42c3840e185414518b77aeedc45170741914a47a3fe174d5bc3",
+    "docs/research/results/nqr-frozen.json": "1641c7c3783d73fc71408d45fc6d99101b08a677263df8bbe99f47de6e8c547b"
+  },
+  "donors": [
+    {
+      "patients": 62,
+      "counts": [
+        793,
+        405,
+        481
+      ],
+      "full": [
+        {
+          "auc": 0.9727606158879802,
+          "patient_spread_over_gap": 0.23217316688586612
+        },
+        {
+          "auc": 0.9601344934678269,
+          "patient_spread_over_gap": 0.257403621369467
+        }
+      ],
+      "unconditioned": [
+        {
+          "auc": 0.9731014359009316,
+          "patient_spread_over_gap": 0.2299663317860291
+        },
+        {
+          "auc": 0.9658735658735659,
+          "patient_spread_over_gap": 0.25769302453493964
+        }
+      ],
+      "unpenalized": [
+        {
+          "auc": 0.9751647078254896,
+          "patient_spread_over_gap": 0.23488220958001044
+        },
+        {
+          "auc": 0.9687379687379688,
+          "patient_spread_over_gap": 0.25020079895221453
+        }
+      ]
+    },
+    {
+      "patients": 62,
+      "counts": [
+        786,
+        409,
+        433
+      ],
+      "full": [
+        {
+          "auc": 0.9584295612009237,
+          "patient_spread_over_gap": 0.2661886798534237
+        },
+        {
+          "auc": 0.9323929823768895,
+          "patient_spread_over_gap": 0.2952078542093717
+        }
+      ],
+      "unconditioned": [
+        {
+          "auc": 0.9589878297457234,
+          "patient_spread_over_gap": 0.2674146226679836
+        },
+        {
+          "auc": 0.9406483452571189,
+          "patient_spread_over_gap": 0.2965961830926952
+        }
+      ],
+      "unpenalized": [
+        {
+          "auc": 0.9620289241871316,
+          "patient_spread_over_gap": 0.26722930697968544
+        },
+        {
+          "auc": 0.9406257587649706,
+          "patient_spread_over_gap": 0.292906181029528
+        }
+      ]
+    },
+    {
+      "patients": 62,
+      "counts": [
+        789,
+        381,
+        521
+      ],
+      "full": [
+        {
+          "auc": 0.9721263340217824,
+          "patient_spread_over_gap": 0.22599746291062156
+        },
+        {
+          "auc": 0.9269373957813816,
+          "patient_spread_over_gap": 0.3635791101585712
+        }
+      ],
+      "unconditioned": [
+        {
+          "auc": 0.9735689142212135,
+          "patient_spread_over_gap": 0.22229008733659913
+        },
+        {
+          "auc": 0.9295419166654072,
+          "patient_spread_over_gap": 0.3691677398320777
+        }
+      ],
+      "unpenalized": [
+        {
+          "auc": 0.9743011513882097,
+          "patient_spread_over_gap": 0.23025143320941036
+        },
+        {
+          "auc": 0.9253908040765537,
+          "patient_spread_over_gap": 0.37750000645437365
+        }
+      ]
+    },
+    {
+      "patients": 62,
+      "counts": [
+        799,
+        350,
+        457
+      ],
+      "full": [
+        {
+          "auc": 0.9852441372284283,
+          "patient_spread_over_gap": 0.19435186638762628
+        },
+        {
+          "auc": 0.9643075961237887,
+          "patient_spread_over_gap": 0.3046379906310145
+        }
+      ],
+      "unconditioned": [
+        {
+          "auc": 0.9844910076326261,
+          "patient_spread_over_gap": 0.1920151227155398
+        },
+        {
+          "auc": 0.9691778680837762,
+          "patient_spread_over_gap": 0.29159293095337996
+        }
+      ],
+      "unpenalized": [
+        {
+          "auc": 0.9858274703335406,
+          "patient_spread_over_gap": 0.19784709740322415
+        },
+        {
+          "auc": 0.9708033760550172,
+          "patient_spread_over_gap": 0.3034971220228891
+        }
+      ]
+    },
+    {
+      "patients": 61,
+      "counts": [
+        791,
+        347,
+        344
+      ],
+      "full": [
+        {
+          "auc": 0.9745832475818068,
+          "patient_spread_over_gap": 0.2017013025836982
+        },
+        {
+          "auc": 0.9539407546411098,
+          "patient_spread_over_gap": 0.2825505793596532
+        }
+      ],
+      "unconditioned": [
+        {
+          "auc": 0.9759797724399495,
+          "patient_spread_over_gap": 0.20118965113452789
+        },
+        {
+          "auc": 0.9577860062998458,
+          "patient_spread_over_gap": 0.27238442200298024
+        }
+      ],
+      "unpenalized": [
+        {
+          "auc": 0.9769720401023138,
+          "patient_spread_over_gap": 0.2046468805577865
+        },
+        {
+          "auc": 0.959503384491656,
+          "patient_spread_over_gap": 0.283254049282973
+        }
+      ]
+    }
+  ],
+  "trials": {
+    "flank_-1": {
+      "retained": 135,
+      "additional": 0,
+      "references": {
+        "ref36": [
+          0,
+          0,
+          135,
+          0,
+          0,
+          0
+        ],
+        "ref54": [
+          0,
+          0,
+          135,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "flank_+1": {
+      "retained": 152,
+      "additional": 15,
+      "references": {
+        "ref36": [
+          1,
+          0,
+          164,
+          0,
+          2,
+          0
+        ],
+        "ref54": [
+          1,
+          0,
+          164,
+          0,
+          2,
+          0
+        ]
+      }
+    },
+    "near_v_-1": {
+      "retained": 150,
+      "additional": 0,
+      "references": {
+        "ref36": [
+          0,
+          0,
+          150,
+          0,
+          0,
+          0
+        ],
+        "ref54": [
+          0,
+          0,
+          150,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "near_v_+1": {
+      "retained": 152,
+      "additional": 2,
+      "references": {
+        "ref36": [
+          0,
+          0,
+          153,
+          0,
+          1,
+          0
+        ],
+        "ref54": [
+          0,
+          0,
+          153,
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    "pause_-1": {
+      "retained": 145,
+      "additional": 0,
+      "references": {
+        "ref36": [
+          0,
+          0,
+          145,
+          0,
+          0,
+          0
+        ],
+        "ref54": [
+          0,
+          0,
+          145,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "pause_+1": {
+      "retained": 150,
+      "additional": 6,
+      "references": {
+        "ref36": [
+          0,
+          1,
+          155,
+          0,
+          0,
+          0
+        ],
+        "ref54": [
+          0,
+          1,
+          155,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "post_error_-1": {
+      "retained": 152,
+      "additional": 4,
+      "references": {
+        "ref36": [
+          0,
+          0,
+          156,
+          0,
+          0,
+          0
+        ],
+        "ref54": [
+          0,
+          0,
+          156,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "post_error_+1": {
+      "retained": 148,
+      "additional": 1,
+      "references": {
+        "ref36": [
+          0,
+          0,
+          149,
+          0,
+          0,
+          0
+        ],
+        "ref54": [
+          0,
+          0,
+          149,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "width_rel_-1": {
+      "retained": 150,
+      "additional": 0,
+      "references": {
+        "ref36": [
+          0,
+          0,
+          150,
+          0,
+          0,
+          0
+        ],
+        "ref54": [
+          0,
+          0,
+          150,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "width_rel_+1": {
+      "retained": 152,
+      "additional": 0,
+      "references": {
+        "ref36": [
+          0,
+          0,
+          152,
+          0,
+          0,
+          0
+        ],
+        "ref54": [
+          0,
+          0,
+          152,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  }
+}
