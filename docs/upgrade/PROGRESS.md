@@ -1017,3 +1017,13 @@ and all eight on p09782. Reference gaps precluded separate pause
 verification in p00980. On 62 independent patients one of 25 errors
 was recovered with no observed loss in N, S or V. The second sample
 had zero changes. F was unverified. Deployment assets are unchanged.
+
+## Non-compensatory ventricular timing
+
+RESEARCH ONLY. [Multi-beat tracking and local calibration](../research/non_compensatory_ventricular.md)
+corrected all eight residual V-to-S errors on p09497, five on p03151
+and four on p02993. These three patients informed design. The policy
+recovered 23 V in seven development patients overall. Across two
+independent samples of 41 and 24 patients, all 46 errors remained.
+N, S and V metrics were unchanged in both samples. No F references
+were available. Production and mobile assets remain unchanged.

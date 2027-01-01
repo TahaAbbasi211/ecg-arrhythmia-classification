@@ -942,3 +942,15 @@ the combined policy recovered 38. The first independent comparison
 recovered one V in p10672. Commit `395c2c8` reserved 24 additional
 patients with short intervals. All 14 errors remained. Reference
 timing in p10672 confirmed a following interval at 69% of typical RR.
+
+## Multi-beat tracking and patient-specific RR variation
+
+Commit `3e71183` froze the [NCV verifier](../research/non_compensatory_ventricular.md).
+The fixed spread recovered 16 development V and the single-beat
+variant recovered 18. The full model recovered 23, including all 17
+target errors. Fourteen target beats had short reference intervals
+and three had longer intervals. All seven errors in the first
+independent sample scored below threshold. Commit `0926d4c` reserved
+later segments from 24 other patients before replication. Of 39
+additional errors, four failed eligibility and 35 fell below the
+limits. Pooled independent V recall remained 906/1,074 at ±100 ms.

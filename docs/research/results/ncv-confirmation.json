@@ -1,0 +1,8109 @@
+{
+  "sources": {
+    "configs/ncv-confirmation.json": "471a46782e3f1e7f20721d3ef07fc3d6cb64e8d445b6c4cd26d7fa1b218f1b7c",
+    "docs/research/results/ncv-confirmation-patients.csv": "d59c939608eefb7cfc55db21dbd4cb380d96acfbfbaf628f573f08a7bd452974",
+    "docs/research/results/ncv-frozen.json": "88adfb3b7652baf62dceb5379fb478b20d3c21a77d76415b72ee8e803405a5fb",
+    "docs/research/results/ncv-results.json": "54e9d01665a7833d9e3cda7ec42ce49e322a05e664e67897d7553a81b6da8f3f",
+    "scripts/ncv_reserve.py": "c9bfabb08c253f23741009c3b3c775199aa487e8f907748d1124e679b446aca6",
+    "scripts/ncv_confirmation.py": "5a05ec1ab9916c73951dc6014c4caa6cd6b3bb35e773cdf14efa96514a2b5b57",
+    "scripts/ncv_review.py": "4fadf9ef614a28e72017b04aa4660623eb585e55cfe29a89d2a37492ddc32f72"
+  },
+  "group": {
+    "patients": 24,
+    "dense": 24,
+    "candidates": 2423,
+    "36": {
+      "previous": {
+        "N": {
+          "precision": 0.9956148989768098,
+          "recall": 0.9728919324121723,
+          "f1": 0.9841222672521122,
+          "support": 98716,
+          "predicted": 96463
+        },
+        "S": {
+          "precision": 0.010017421602787456,
+          "recall": 0.6764705882352942,
+          "f1": 0.019742489270386267,
+          "support": 34,
+          "predicted": 2296,
+          "correct": 23,
+          "unscored": 127,
+          "covered": 6,
+          "supported": 9,
+          "first": 0,
+          "lost": 0,
+          "helped": 0,
+          "harmed": 0,
+          "precision_losses": 0,
+          "delta": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "largest": 0,
+          "largest_share": null,
+          "gain_without_largest": 0,
+          "recall_gain_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "V": {
+          "precision": 0.5588235294117647,
+          "recall": 0.882640586797066,
+          "f1": 0.6843601895734597,
+          "support": 818,
+          "predicted": 1292,
+          "correct": 722,
+          "unscored": 1117,
+          "covered": 24,
+          "supported": 24,
+          "first": 0,
+          "lost": 0,
+          "helped": 0,
+          "harmed": 0,
+          "precision_losses": 0,
+          "delta": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "largest": 0,
+          "largest_share": null,
+          "gain_without_largest": 0,
+          "recall_gain_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "F": {
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "support": 0,
+          "predicted": 0
+        },
+        "V_to_F": 0,
+        "F_to_V": 0,
+        "confusions": 0
+      },
+      "adaptive": {
+        "N": {
+          "precision": 0.9956148989768098,
+          "recall": 0.9728919324121723,
+          "f1": 0.9841222672521122,
+          "support": 98716,
+          "predicted": 96463
+        },
+        "S": {
+          "precision": 0.010017421602787456,
+          "recall": 0.6764705882352942,
+          "f1": 0.019742489270386267,
+          "support": 34,
+          "predicted": 2296,
+          "correct": 23,
+          "unscored": 127,
+          "covered": 6,
+          "supported": 9,
+          "first": 0,
+          "lost": 0,
+          "helped": 0,
+          "harmed": 0,
+          "precision_losses": 0,
+          "delta": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "largest": 0,
+          "largest_share": null,
+          "gain_without_largest": 0,
+          "recall_gain_ci": [
+            0.0,
+            0.0
+          ],
+          "precision_gain": {
+            "valid": 10000,
+            "draws": 10000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "fp_reduced": 0,
+          "patients_improved": 0,
+          "fp_without_largest": 0,
+          "fp_reduction_per_patient_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "V": {
+          "precision": 0.5588235294117647,
+          "recall": 0.882640586797066,
+          "f1": 0.6843601895734597,
+          "support": 818,
+          "predicted": 1292,
+          "correct": 722,
+          "unscored": 1117,
+          "covered": 24,
+          "supported": 24,
+          "first": 0,
+          "lost": 0,
+          "helped": 0,
+          "harmed": 0,
+          "precision_losses": 0,
+          "delta": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "largest": 0,
+          "largest_share": null,
+          "gain_without_largest": 0,
+          "recall_gain_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "F": {
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "support": 0,
+          "predicted": 0
+        },
+        "V_to_F": 0,
+        "F_to_V": 0,
+        "confusions": 0
+      },
+      "coverage": {
+        "errors": 39,
+        "eligible": 35,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 15,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "patients_with_errors": 8
+    },
+    "54": {
+      "previous": {
+        "N": {
+          "precision": 0.996503387667438,
+          "recall": 0.9729121925523725,
+          "f1": 0.9845664932468797,
+          "support": 98716,
+          "predicted": 96379
+        },
+        "S": {
+          "precision": 0.01002615518744551,
+          "recall": 0.6764705882352942,
+          "f1": 0.019759450171821305,
+          "support": 34,
+          "predicted": 2294,
+          "correct": 23,
+          "unscored": 129,
+          "covered": 6,
+          "supported": 9,
+          "first": 0,
+          "lost": 0,
+          "helped": 0,
+          "harmed": 0,
+          "precision_losses": 0,
+          "delta": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "largest": 0,
+          "largest_share": null,
+          "gain_without_largest": 0,
+          "recall_gain_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "V": {
+          "precision": 0.5698500394632992,
+          "recall": 0.882640586797066,
+          "f1": 0.6925659472422062,
+          "support": 818,
+          "predicted": 1267,
+          "correct": 722,
+          "unscored": 1142,
+          "covered": 24,
+          "supported": 24,
+          "first": 0,
+          "lost": 0,
+          "helped": 0,
+          "harmed": 0,
+          "precision_losses": 0,
+          "delta": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "largest": 0,
+          "largest_share": null,
+          "gain_without_largest": 0,
+          "recall_gain_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "F": {
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "support": 0,
+          "predicted": 0
+        },
+        "V_to_F": 0,
+        "F_to_V": 0,
+        "confusions": 0
+      },
+      "adaptive": {
+        "N": {
+          "precision": 0.996503387667438,
+          "recall": 0.9729121925523725,
+          "f1": 0.9845664932468797,
+          "support": 98716,
+          "predicted": 96379
+        },
+        "S": {
+          "precision": 0.01002615518744551,
+          "recall": 0.6764705882352942,
+          "f1": 0.019759450171821305,
+          "support": 34,
+          "predicted": 2294,
+          "correct": 23,
+          "unscored": 129,
+          "covered": 6,
+          "supported": 9,
+          "first": 0,
+          "lost": 0,
+          "helped": 0,
+          "harmed": 0,
+          "precision_losses": 0,
+          "delta": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "largest": 0,
+          "largest_share": null,
+          "gain_without_largest": 0,
+          "recall_gain_ci": [
+            0.0,
+            0.0
+          ],
+          "precision_gain": {
+            "valid": 10000,
+            "draws": 10000,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "fp_reduced": 0,
+          "patients_improved": 0,
+          "fp_without_largest": 0,
+          "fp_reduction_per_patient_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "V": {
+          "precision": 0.5698500394632992,
+          "recall": 0.882640586797066,
+          "f1": 0.6925659472422062,
+          "support": 818,
+          "predicted": 1267,
+          "correct": 722,
+          "unscored": 1142,
+          "covered": 24,
+          "supported": 24,
+          "first": 0,
+          "lost": 0,
+          "helped": 0,
+          "harmed": 0,
+          "precision_losses": 0,
+          "delta": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "largest": 0,
+          "largest_share": null,
+          "gain_without_largest": 0,
+          "recall_gain_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "F": {
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "support": 0,
+          "predicted": 0
+        },
+        "V_to_F": 0,
+        "F_to_V": 0,
+        "confusions": 0
+      },
+      "coverage": {
+        "errors": 39,
+        "eligible": 35,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 15,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "patients_with_errors": 8
+    },
+    "eligible": 2233
+  },
+  "records": {
+    "p00870": {
+      "dense": true,
+      "candidates": 20,
+      "eligible": 19,
+      "events": [
+        {
+          "peak": 517273,
+          "reference": [
+            2,
+            2
+          ],
+          "changed": false,
+          "eligible": true,
+          "route": "recurrent",
+          "margin": -2.107608253433411,
+          "timing": {
+            "anchors": 65,
+            "median_seconds": 1.2722222222222221,
+            "coupling": 0.44759825327510916,
+            "following": 0.7270742358078603,
+            "cycle": 1.1746724890829694,
+            "short": true,
+            "short_cycle": true
+          }
+        }
+      ],
+      "36": {
+        "previous": {
+          "cm": [
+            [
+              3711,
+              9,
+              54,
+              0,
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              6,
+              1,
+              67,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              20,
+              4,
+              4,
+              0,
+              17,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            20,
+            172
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              3711,
+              9,
+              54,
+              0,
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              6,
+              1,
+              67,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              20,
+              4,
+              4,
+              0,
+              17,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            20,
+            172
+          ]
+        }
+      },
+      "audit36": {
+        "errors": 1,
+        "eligible": 1,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "54": {
+        "previous": {
+          "cm": [
+            [
+              3712,
+              9,
+              54,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              6,
+              1,
+              67,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              17,
+              4,
+              4,
+              0,
+              17,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            20,
+            172
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              3712,
+              9,
+              54,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              6,
+              1,
+              67,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              17,
+              4,
+              4,
+              0,
+              17,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            20,
+            172
+          ]
+        }
+      },
+      "audit54": {
+        "errors": 1,
+        "eligible": 1,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p07975": {
+      "dense": true,
+      "candidates": 17,
+      "eligible": 10,
+      "events": [],
+      "36": {
+        "previous": {
+          "cm": [
+            [
+              3827,
+              5,
+              4,
+              0,
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              51,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              19,
+              0,
+              1,
+              0,
+              99,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            17,
+            77
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              3827,
+              5,
+              4,
+              0,
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              51,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              19,
+              0,
+              1,
+              0,
+              99,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            17,
+            77
+          ]
+        }
+      },
+      "audit36": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "54": {
+        "previous": {
+          "cm": [
+            [
+              3827,
+              5,
+              4,
+              0,
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              51,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              13,
+              0,
+              1,
+              0,
+              94,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            17,
+            77
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              3827,
+              5,
+              4,
+              0,
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              51,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              13,
+              0,
+              1,
+              0,
+              94,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            17,
+            77
+          ]
+        }
+      },
+      "audit54": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p07203": {
+      "dense": true,
+      "candidates": 30,
+      "eligible": 28,
+      "events": [
+        {
+          "peak": 4207,
+          "reference": [
+            2,
+            2
+          ],
+          "changed": false,
+          "eligible": true,
+          "route": "preserved",
+          "margin": -0.8227604485676319,
+          "timing": {
+            "anchors": 49,
+            "median_seconds": 1.0777777777777777,
+            "coupling": 0.5154639175257733,
+            "following": 0.5953608247422681,
+            "cycle": 1.1108247422680413,
+            "short": true,
+            "short_cycle": true
+          }
+        },
+        {
+          "peak": 43882,
+          "reference": [
+            2,
+            2
+          ],
+          "changed": false,
+          "eligible": true,
+          "route": "preserved",
+          "margin": -0.6066570939947156,
+          "timing": {
+            "anchors": 79,
+            "median_seconds": 1.1111111111111112,
+            "coupling": 0.51,
+            "following": 0.5575,
+            "cycle": 1.0675,
+            "short": true,
+            "short_cycle": true
+          }
+        },
+        {
+          "peak": 329543,
+          "reference": [
+            2,
+            2
+          ],
+          "changed": false,
+          "eligible": true,
+          "route": "preserved",
+          "margin": -0.6471195087908054,
+          "timing": {
+            "anchors": 77,
+            "median_seconds": 1.1388888888888888,
+            "coupling": 0.4829268292682927,
+            "following": 0.5609756097560975,
+            "cycle": 1.0439024390243903,
+            "short": true,
+            "short_cycle": true
+          }
+        },
+        {
+          "peak": 340300,
+          "reference": [
+            2,
+            2
+          ],
+          "changed": false,
+          "eligible": true,
+          "route": "preserved",
+          "margin": -0.6779582543185506,
+          "timing": {
+            "anchors": 77,
+            "median_seconds": 1.1388888888888888,
+            "coupling": 0.4804878048780489,
+            "following": 0.5634146341463415,
+            "cycle": 1.0439024390243903,
+            "short": true,
+            "short_cycle": true
+          }
+        },
+        {
+          "peak": 379921,
+          "reference": [
+            2,
+            2
+          ],
+          "changed": false,
+          "eligible": true,
+          "route": "preserved",
+          "margin": -0.5722478573208363,
+          "timing": {
+            "anchors": 79,
+            "median_seconds": 1.1277777777777778,
+            "coupling": 0.5172413793103449,
+            "following": 0.5960591133004927,
+            "cycle": 1.1133004926108376,
+            "short": true,
+            "short_cycle": true
+          }
+        },
+        {
+          "peak": 777718,
+          "reference": [
+            2,
+            2
+          ],
+          "changed": false,
+          "eligible": true,
+          "route": "preserved",
+          "margin": -2.584004273289626,
+          "timing": {
+            "anchors": 73,
+            "median_seconds": 1.1527777777777777,
+            "coupling": 0.5132530120481928,
+            "following": 1.113253012048193,
+            "cycle": 1.6265060240963858,
+            "short": false,
+            "short_cycle": true
+          }
+        },
+        {
+          "peak": 782092,
+          "reference": [
+            2,
+            2
+          ],
+          "changed": false,
+          "eligible": true,
+          "route": "preserved",
+          "margin": -9.433518401710403,
+          "timing": {
+            "anchors": 73,
+            "median_seconds": 1.15,
+            "coupling": 0.9130434782608696,
+            "following": 0.9323671497584541,
+            "cycle": 1.8454106280193239,
+            "short": false,
+            "short_cycle": true
+          }
+        },
+        {
+          "peak": 1083029,
+          "reference": [
+            2,
+            2
+          ],
+          "changed": false,
+          "eligible": true,
+          "route": "preserved",
+          "margin": -0.38188893207110974,
+          "timing": {
+            "anchors": 79,
+            "median_seconds": 1.1944444444444444,
+            "coupling": 0.458139534883721,
+            "following": 0.5069767441860464,
+            "cycle": 0.9651162790697674,
+            "short": true,
+            "short_cycle": true
+          }
+        },
+        {
+          "peak": 1132848,
+          "reference": [
+            2,
+            2
+          ],
+          "changed": false,
+          "eligible": true,
+          "route": "preserved",
+          "margin": -0.7192762252381248,
+          "timing": {
+            "anchors": 77,
+            "median_seconds": 1.1916666666666667,
+            "coupling": 0.4731934731934732,
+            "following": 0.5011655011655012,
+            "cycle": 0.9743589743589745,
+            "short": true,
+            "short_cycle": true
+          }
+        },
+        {
+          "peak": 1478998,
+          "reference": [
+            2,
+            2
+          ],
+          "changed": false,
+          "eligible": true,
+          "route": "preserved",
+          "margin": -0.7995176222703433,
+          "timing": {
+            "anchors": 79,
+            "median_seconds": 1.0194444444444444,
+            "coupling": 0.5204359673024523,
+            "following": 0.6130790190735695,
+            "cycle": 1.1335149863760219,
+            "short": true,
+            "short_cycle": true
+          }
+        }
+      ],
+      "36": {
+        "previous": {
+          "cm": [
+            [
+              3672,
+              9,
+              0,
+              0,
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              8,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              10,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              1,
+              0,
+              4,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            30,
+            3
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              3672,
+              9,
+              0,
+              0,
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              8,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              10,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              1,
+              0,
+              4,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            30,
+            3
+          ]
+        }
+      },
+      "audit36": {
+        "errors": 10,
+        "eligible": 10,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 8,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "54": {
+        "previous": {
+          "cm": [
+            [
+              3672,
+              9,
+              0,
+              0,
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              8,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              10,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              1,
+              0,
+              4,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            30,
+            3
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              3672,
+              9,
+              0,
+              0,
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              8,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              10,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              1,
+              0,
+              4,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            30,
+            3
+          ]
+        }
+      },
+      "audit54": {
+        "errors": 10,
+        "eligible": 10,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 8,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p02727": {
+      "dense": true,
+      "candidates": 57,
+      "eligible": 35,
+      "events": [
+        {
+          "peak": 827957,
+          "reference": [
+            2,
+            2
+          ],
+          "changed": false,
+          "eligible": true,
+          "route": "preserved",
+          "margin": -1.728570369508787,
+          "timing": {
+            "anchors": 77,
+            "median_seconds": 0.7,
+            "coupling": 0.7539682539682541,
+            "following": 0.7380952380952382,
+            "cycle": 1.4920634920634923,
+            "short": true,
+            "short_cycle": true
+          }
+        },
+        {
+          "peak": 831245,
+          "reference": [
+            2,
+            2
+          ],
+          "changed": false,
+          "eligible": true,
+          "route": "preserved",
+          "margin": -1.7783628799658693,
+          "timing": {
+            "anchors": 75,
+            "median_seconds": 0.6944444444444444,
+            "coupling": 0.7160000000000001,
+            "following": 0.804,
+            "cycle": 1.52,
+            "short": true,
+            "short_cycle": true
+          }
+        },
+        {
+          "peak": 838717,
+          "reference": [
+            2,
+            2
+          ],
+          "changed": false,
+          "eligible": true,
+          "route": "preserved",
+          "margin": -1.6413716105690173,
+          "timing": {
+            "anchors": 75,
+            "median_seconds": 0.7,
+            "coupling": 0.7182539682539683,
+            "following": 0.7658730158730159,
+            "cycle": 1.4841269841269842,
+            "short": true,
+            "short_cycle": true
+          }
+        },
+        {
+          "peak": 869357,
+          "reference": [
+            2,
+            2
+          ],
+          "changed": false,
+          "eligible": true,
+          "route": "attenuated",
+          "margin": -1.9114090486953719,
+          "timing": {
+            "anchors": 79,
+            "median_seconds": 0.7138888888888889,
+            "coupling": 0.6342412451361867,
+            "following": 0.6381322957198443,
+            "cycle": 1.272373540856031,
+            "short": true,
+            "short_cycle": true
+          }
+        }
+      ],
+      "36": {
+        "previous": {
+          "cm": [
+            [
+              6304,
+              52,
+              0,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              12,
+              4,
+              14,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            57,
+            14
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              6304,
+              52,
+              0,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              12,
+              4,
+              14,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            57,
+            14
+          ]
+        }
+      },
+      "audit36": {
+        "errors": 4,
+        "eligible": 4,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 4,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "54": {
+        "previous": {
+          "cm": [
+            [
+              6304,
+              52,
+              0,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              12,
+              4,
+              14,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            57,
+            14
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              6304,
+              52,
+              0,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              12,
+              4,
+              14,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            57,
+            14
+          ]
+        }
+      },
+      "audit54": {
+        "errors": 4,
+        "eligible": 4,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 4,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p03786": {
+      "dense": true,
+      "candidates": 44,
+      "eligible": 13,
+      "events": [
+        {
+          "peak": 169484,
+          "reference": [
+            2,
+            2
+          ],
+          "changed": false,
+          "eligible": true,
+          "route": "preserved",
+          "margin": -4.227185235568156,
+          "timing": {
+            "anchors": 64,
+            "median_seconds": 1.1805555555555556,
+            "coupling": 0.4635294117647059,
+            "following": 1.3294117647058823,
+            "cycle": 1.7929411764705883,
+            "short": false,
+            "short_cycle": true
+          }
+        },
+        {
+          "peak": 206049,
+          "reference": [
+            2,
+            2
+          ],
+          "changed": false,
+          "eligible": true,
+          "route": "recurrent",
+          "margin": -5.480834347689843,
+          "timing": {
+            "anchors": 76,
+            "median_seconds": 1.125,
+            "coupling": 0.49876543209876545,
+            "following": 1.308641975308642,
+            "cycle": 1.8074074074074074,
+            "short": false,
+            "short_cycle": true
+          }
+        },
+        {
+          "peak": 354040,
+          "reference": [
+            2,
+            2
+          ],
+          "changed": false,
+          "eligible": true,
+          "route": "recurrent",
+          "margin": -4.4453573877593575,
+          "timing": {
+            "anchors": 46,
+            "median_seconds": 1.1097222222222223,
+            "coupling": 0.5381727158948686,
+            "following": 1.2565707133917396,
+            "cycle": 1.7947434292866082,
+            "short": false,
+            "short_cycle": true
+          }
+        },
+        {
+          "peak": 401437,
+          "reference": [
+            2,
+            2
+          ],
+          "changed": false,
+          "eligible": true,
+          "route": "preserved",
+          "margin": -7.502681270231045,
+          "timing": {
+            "anchors": 61,
+            "median_seconds": 1.0333333333333334,
+            "coupling": 0.5215053763440859,
+            "following": 1.3413978494623655,
+            "cycle": 1.8629032258064515,
+            "short": false,
+            "short_cycle": true
+          }
+        },
+        {
+          "peak": 932599,
+          "reference": [
+            2,
+            2
+          ],
+          "changed": false,
+          "eligible": false,
+          "route": "attenuated",
+          "margin": -1.8879363242442333,
+          "timing": {
+            "anchors": 68,
+            "median_seconds": 1.5194444444444444,
+            "coupling": 0.3930530164533821,
+            "following": 0.8391224862888482,
+            "cycle": 1.2321755027422303,
+            "short": true,
+            "short_cycle": true
+          }
+        },
+        {
+          "peak": 1091608,
+          "reference": [
+            2,
+            2
+          ],
+          "changed": false,
+          "eligible": false,
+          "route": "attenuated",
+          "margin": -10.40986161313344,
+          "timing": {
+            "anchors": 54,
+            "median_seconds": 1.2916666666666667,
+            "coupling": 0.45161290322580644,
+            "following": 1.2688172043010753,
+            "cycle": 1.7204301075268817,
+            "short": false,
+            "short_cycle": true
+          }
+        }
+      ],
+      "36": {
+        "previous": {
+          "cm": [
+            [
+              2529,
+              32,
+              7,
+              0,
+              0,
+              4,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              6,
+              6,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              18,
+              1,
+              2,
+              0,
+              54,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            44,
+            17
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              2529,
+              32,
+              7,
+              0,
+              0,
+              4,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              6,
+              6,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              18,
+              1,
+              2,
+              0,
+              54,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            44,
+            17
+          ]
+        }
+      },
+      "audit36": {
+        "errors": 6,
+        "eligible": 4,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 1,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "54": {
+        "previous": {
+          "cm": [
+            [
+              2529,
+              32,
+              7,
+              0,
+              0,
+              4,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              6,
+              6,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              15,
+              1,
+              2,
+              0,
+              52,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            44,
+            17
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              2529,
+              32,
+              7,
+              0,
+              0,
+              4,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              6,
+              6,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              15,
+              1,
+              2,
+              0,
+              52,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            44,
+            17
+          ]
+        }
+      },
+      "audit54": {
+        "errors": 6,
+        "eligible": 4,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 1,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p00666": {
+      "dense": true,
+      "candidates": 2,
+      "eligible": 2,
+      "events": [],
+      "36": {
+        "previous": {
+          "cm": [
+            [
+              4361,
+              1,
+              2,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              9,
+              0,
+              0,
+              0,
+              20,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            2,
+            8
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              4361,
+              1,
+              2,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              9,
+              0,
+              0,
+              0,
+              20,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            2,
+            8
+          ]
+        }
+      },
+      "audit36": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "54": {
+        "previous": {
+          "cm": [
+            [
+              4361,
+              1,
+              2,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              9,
+              0,
+              0,
+              0,
+              17,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            2,
+            8
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              4361,
+              1,
+              2,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              9,
+              0,
+              0,
+              0,
+              17,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            2,
+            8
+          ]
+        }
+      },
+      "audit54": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p07416": {
+      "dense": true,
+      "candidates": 20,
+      "eligible": 18,
+      "events": [
+        {
+          "peak": 179071,
+          "reference": [
+            2,
+            2
+          ],
+          "changed": false,
+          "eligible": true,
+          "route": "recurrent",
+          "margin": -1.7518467564381,
+          "timing": {
+            "anchors": 77,
+            "median_seconds": 0.8055555555555556,
+            "coupling": 0.7275862068965517,
+            "following": 1.2827586206896553,
+            "cycle": 2.010344827586207,
+            "short": false,
+            "short_cycle": false
+          }
+        },
+        {
+          "peak": 272797,
+          "reference": [
+            2,
+            2
+          ],
+          "changed": false,
+          "eligible": true,
+          "route": "recurrent",
+          "margin": -1.4071066041555649,
+          "timing": {
+            "anchors": 79,
+            "median_seconds": 0.7611111111111111,
+            "coupling": 0.7773722627737227,
+            "following": 1.2481751824817517,
+            "cycle": 2.0255474452554747,
+            "short": false,
+            "short_cycle": false
+          }
+        },
+        {
+          "peak": 366950,
+          "reference": [
+            2,
+            2
+          ],
+          "changed": false,
+          "eligible": true,
+          "route": "recurrent",
+          "margin": -1.339008734879525,
+          "timing": {
+            "anchors": 77,
+            "median_seconds": 0.8083333333333333,
+            "coupling": 0.7250859106529209,
+            "following": 1.2439862542955327,
+            "cycle": 1.9690721649484537,
+            "short": false,
+            "short_cycle": false
+          }
+        },
+        {
+          "peak": 557480,
+          "reference": [
+            2,
+            2
+          ],
+          "changed": false,
+          "eligible": true,
+          "route": "paired",
+          "margin": -0.9019210336388195,
+          "timing": {
+            "anchors": 75,
+            "median_seconds": 0.8472222222222222,
+            "coupling": 0.7081967213114754,
+            "following": 0.5901639344262295,
+            "cycle": 1.2983606557377048,
+            "short": true,
+            "short_cycle": true
+          }
+        },
+        {
+          "peak": 781441,
+          "reference": [
+            2,
+            2
+          ],
+          "changed": false,
+          "eligible": true,
+          "route": "recurrent",
+          "margin": -1.640356987100332,
+          "timing": {
+            "anchors": 72,
+            "median_seconds": 0.8263888888888888,
+            "coupling": 0.8,
+            "following": 1.1260504201680672,
+            "cycle": 1.9260504201680673,
+            "short": false,
+            "short_cycle": false
+          }
+        },
+        {
+          "peak": 841423,
+          "reference": [
+            2,
+            2
+          ],
+          "changed": false,
+          "eligible": true,
+          "route": "recurrent",
+          "margin": -1.9158029168214505,
+          "timing": {
+            "anchors": 75,
+            "median_seconds": 0.8416666666666667,
+            "coupling": 0.8151815181518152,
+            "following": 1.188118811881188,
+            "cycle": 2.003300330033003,
+            "short": false,
+            "short_cycle": false
+          }
+        },
+        {
+          "peak": 1109757,
+          "reference": [
+            2,
+            2
+          ],
+          "changed": false,
+          "eligible": true,
+          "route": "recurrent",
+          "margin": -1.7006681112515398,
+          "timing": {
+            "anchors": 73,
+            "median_seconds": 0.8027777777777778,
+            "coupling": 0.8131487889273357,
+            "following": 1.2249134948096885,
+            "cycle": 2.038062283737024,
+            "short": false,
+            "short_cycle": false
+          }
+        },
+        {
+          "peak": 1145157,
+          "reference": [
+            2,
+            2
+          ],
+          "changed": false,
+          "eligible": true,
+          "route": "recurrent",
+          "margin": -1.2615434498667235,
+          "timing": {
+            "anchors": 79,
+            "median_seconds": 0.8083333333333333,
+            "coupling": 0.8213058419243986,
+            "following": 1.2130584192439862,
+            "cycle": 2.0343642611683848,
+            "short": false,
+            "short_cycle": false
+          }
+        },
+        {
+          "peak": 1160724,
+          "reference": [
+            2,
+            2
+          ],
+          "changed": false,
+          "eligible": true,
+          "route": "recurrent",
+          "margin": -1.341935204447951,
+          "timing": {
+            "anchors": 79,
+            "median_seconds": 0.8222222222222222,
+            "coupling": 0.7364864864864865,
+            "following": 1.3108108108108107,
+            "cycle": 2.0472972972972974,
+            "short": false,
+            "short_cycle": false
+          }
+        },
+        {
+          "peak": 1211807,
+          "reference": [
+            2,
+            2
+          ],
+          "changed": false,
+          "eligible": true,
+          "route": "recurrent",
+          "margin": -1.1203332419784091,
+          "timing": {
+            "anchors": 79,
+            "median_seconds": 0.8,
+            "coupling": 0.8229166666666666,
+            "following": 1.2569444444444444,
+            "cycle": 2.079861111111111,
+            "short": false,
+            "short_cycle": false
+          }
+        },
+        {
+          "peak": 1321896,
+          "reference": [
+            2,
+            2
+          ],
+          "changed": false,
+          "eligible": true,
+          "route": "recurrent",
+          "margin": -1.5085829209695807,
+          "timing": {
+            "anchors": 79,
+            "median_seconds": 0.8083333333333333,
+            "coupling": 0.7491408934707903,
+            "following": 1.261168384879725,
+            "cycle": 2.0103092783505154,
+            "short": false,
+            "short_cycle": false
+          }
+        },
+        {
+          "peak": 1353455,
+          "reference": [
+            2,
+            2
+          ],
+          "changed": false,
+          "eligible": false,
+          "route": "paired",
+          "margin": -1.5606676014083776,
+          "timing": {
+            "anchors": 77,
+            "median_seconds": 0.8,
+            "coupling": 0.8715277777777777,
+            "following": 0.4895833333333333,
+            "cycle": 1.361111111111111,
+            "short": true,
+            "short_cycle": true
+          }
+        },
+        {
+          "peak": 1404991,
+          "reference": [
+            2,
+            2
+          ],
+          "changed": false,
+          "eligible": true,
+          "route": "recurrent",
+          "margin": -1.1461854169843775,
+          "timing": {
+            "anchors": 77,
+            "median_seconds": 0.7916666666666666,
+            "coupling": 0.8035087719298245,
+            "following": 1.301754385964912,
+            "cycle": 2.1052631578947367,
+            "short": false,
+            "short_cycle": false
+          }
+        },
+        {
+          "peak": 1408696,
+          "reference": [
+            2,
+            2
+          ],
+          "changed": false,
+          "eligible": false,
+          "route": "recurrent",
+          "margin": -1.3892449162140017,
+          "timing": {
+            "anchors": 77,
+            "median_seconds": 0.7833333333333333,
+            "coupling": 0.8546099290780141,
+            "following": 1.124113475177305,
+            "cycle": 1.978723404255319,
+            "short": false,
+            "short_cycle": false
+          }
+        }
+      ],
+      "36": {
+        "previous": {
+          "cm": [
+            [
+              4930,
+              4,
+              6,
+              0,
+              0,
+              5,
+              4
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              7,
+              14,
+              21,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              4,
+              0,
+              57,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            20,
+            65
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              4930,
+              4,
+              6,
+              0,
+              0,
+              5,
+              4
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              7,
+              14,
+              21,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              4,
+              0,
+              57,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            20,
+            65
+          ]
+        }
+      },
+      "audit36": {
+        "errors": 14,
+        "eligible": 12,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 2,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "54": {
+        "previous": {
+          "cm": [
+            [
+              4930,
+              4,
+              7,
+              0,
+              0,
+              4,
+              4
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              7,
+              14,
+              21,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              3,
+              0,
+              53,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            20,
+            65
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              4930,
+              4,
+              7,
+              0,
+              0,
+              4,
+              4
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              7,
+              14,
+              21,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              3,
+              0,
+              53,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            20,
+            65
+          ]
+        }
+      },
+      "audit54": {
+        "errors": 14,
+        "eligible": 12,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 2,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p03019": {
+      "dense": true,
+      "candidates": 1,
+      "eligible": 1,
+      "events": [],
+      "36": {
+        "previous": {
+          "cm": [
+            [
+              2448,
+              0,
+              30,
+              0,
+              3,
+              2,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              178,
+              0,
+              3,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              17,
+              0,
+              10,
+              0,
+              1085,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            1,
+            436
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              2448,
+              0,
+              30,
+              0,
+              3,
+              2,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              178,
+              0,
+              3,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              17,
+              0,
+              10,
+              0,
+              1085,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            1,
+            436
+          ]
+        }
+      },
+      "audit36": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "54": {
+        "previous": {
+          "cm": [
+            [
+              2448,
+              0,
+              30,
+              0,
+              3,
+              2,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              178,
+              0,
+              3,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              12,
+              0,
+              9,
+              0,
+              944,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            1,
+            436
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              2448,
+              0,
+              30,
+              0,
+              3,
+              2,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              178,
+              0,
+              3,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              12,
+              0,
+              9,
+              0,
+              944,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            1,
+            436
+          ]
+        }
+      },
+      "audit54": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p00328": {
+      "dense": true,
+      "candidates": 564,
+      "eligible": 533,
+      "events": [],
+      "36": {
+        "previous": {
+          "cm": [
+            [
+              4796,
+              564,
+              83,
+              0,
+              0,
+              4,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              53,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            564,
+            137
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              4796,
+              564,
+              83,
+              0,
+              0,
+              4,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              53,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            564,
+            137
+          ]
+        }
+      },
+      "audit36": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "54": {
+        "previous": {
+          "cm": [
+            [
+              4796,
+              564,
+              83,
+              0,
+              0,
+              4,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              53,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            564,
+            137
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              4796,
+              564,
+              83,
+              0,
+              0,
+              4,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              53,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            564,
+            137
+          ]
+        }
+      },
+      "audit54": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p02862": {
+      "dense": true,
+      "candidates": 500,
+      "eligible": 473,
+      "events": [],
+      "36": {
+        "previous": {
+          "cm": [
+            [
+              4670,
+              456,
+              27,
+              0,
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              30,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              19,
+              1,
+              4,
+              0,
+              100,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            500,
+            76
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              4670,
+              456,
+              27,
+              0,
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              30,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              19,
+              1,
+              4,
+              0,
+              100,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            500,
+            76
+          ]
+        }
+      },
+      "audit36": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "54": {
+        "previous": {
+          "cm": [
+            [
+              4670,
+              456,
+              27,
+              0,
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              30,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              12,
+              1,
+              3,
+              0,
+              95,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            500,
+            76
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              4670,
+              456,
+              27,
+              0,
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              30,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              12,
+              1,
+              3,
+              0,
+              95,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            500,
+            76
+          ]
+        }
+      },
+      "audit54": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p03288": {
+      "dense": true,
+      "candidates": 1077,
+      "eligible": 1029,
+      "events": [],
+      "36": {
+        "previous": {
+          "cm": [
+            [
+              4206,
+              1024,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              25,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              53,
+              4,
+              10,
+              0,
+              74,
+              0,
+              1
+            ]
+          ],
+          "calls": [
+            1077,
+            87
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              4206,
+              1024,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              25,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              53,
+              4,
+              10,
+              0,
+              74,
+              0,
+              1
+            ]
+          ],
+          "calls": [
+            1077,
+            87
+          ]
+        }
+      },
+      "audit36": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "54": {
+        "previous": {
+          "cm": [
+            [
+              4206,
+              1024,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              25,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              40,
+              3,
+              4,
+              0,
+              65,
+              0,
+              1
+            ]
+          ],
+          "calls": [
+            1077,
+            87
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              4206,
+              1024,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              25,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              40,
+              3,
+              4,
+              0,
+              65,
+              0,
+              1
+            ]
+          ],
+          "calls": [
+            1077,
+            87
+          ]
+        }
+      },
+      "audit54": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p02108": {
+      "dense": true,
+      "candidates": 19,
+      "eligible": 18,
+      "events": [],
+      "36": {
+        "previous": {
+          "cm": [
+            [
+              5322,
+              19,
+              21,
+              0,
+              0,
+              3,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              19,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              8,
+              0,
+              3,
+              0,
+              83,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            19,
+            56
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              5322,
+              19,
+              21,
+              0,
+              0,
+              3,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              19,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              8,
+              0,
+              3,
+              0,
+              83,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            19,
+            56
+          ]
+        }
+      },
+      "audit36": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "54": {
+        "previous": {
+          "cm": [
+            [
+              5323,
+              19,
+              21,
+              0,
+              0,
+              2,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              19,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              3,
+              0,
+              82,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            19,
+            56
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              5323,
+              19,
+              21,
+              0,
+              0,
+              2,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              19,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              3,
+              0,
+              82,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            19,
+            56
+          ]
+        }
+      },
+      "audit54": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p08159": {
+      "dense": true,
+      "candidates": 9,
+      "eligible": 6,
+      "events": [],
+      "36": {
+        "previous": {
+          "cm": [
+            [
+              5606,
+              8,
+              16,
+              0,
+              0,
+              4,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              16,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              39,
+              0,
+              9,
+              0,
+              118,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            9,
+            54
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              5606,
+              8,
+              16,
+              0,
+              0,
+              4,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              16,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              39,
+              0,
+              9,
+              0,
+              118,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            9,
+            54
+          ]
+        }
+      },
+      "audit36": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "54": {
+        "previous": {
+          "cm": [
+            [
+              5606,
+              8,
+              16,
+              0,
+              0,
+              4,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              16,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              24,
+              0,
+              9,
+              0,
+              115,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            9,
+            54
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              5606,
+              8,
+              16,
+              0,
+              0,
+              4,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              16,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              24,
+              0,
+              9,
+              0,
+              115,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            9,
+            54
+          ]
+        }
+      },
+      "audit54": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p08565": {
+      "dense": true,
+      "candidates": 2,
+      "eligible": 1,
+      "events": [],
+      "36": {
+        "previous": {
+          "cm": [
+            [
+              4454,
+              1,
+              17,
+              0,
+              0,
+              4,
+              1
+            ],
+            [
+              2,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              56,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              7,
+              1,
+              3,
+              0,
+              7,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            2,
+            79
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              4454,
+              1,
+              17,
+              0,
+              0,
+              4,
+              1
+            ],
+            [
+              2,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              56,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              7,
+              1,
+              3,
+              0,
+              7,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            2,
+            79
+          ]
+        }
+      },
+      "audit36": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "54": {
+        "previous": {
+          "cm": [
+            [
+              4454,
+              1,
+              19,
+              0,
+              0,
+              2,
+              1
+            ],
+            [
+              2,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              56,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              5,
+              0,
+              1,
+              0,
+              6,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            2,
+            79
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              4454,
+              1,
+              19,
+              0,
+              0,
+              2,
+              1
+            ],
+            [
+              2,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              56,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              5,
+              0,
+              1,
+              0,
+              6,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            2,
+            79
+          ]
+        }
+      },
+      "audit54": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p06244": {
+      "dense": true,
+      "candidates": 0,
+      "eligible": 0,
+      "events": [],
+      "36": {
+        "previous": {
+          "cm": [
+            [
+              5280,
+              0,
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              35,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              89,
+              0,
+              5199,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            0,
+            137
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              5280,
+              0,
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              35,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              89,
+              0,
+              5199,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            0,
+            137
+          ]
+        }
+      },
+      "audit36": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "54": {
+        "previous": {
+          "cm": [
+            [
+              5280,
+              0,
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              35,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              89,
+              0,
+              5196,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            0,
+            137
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              5280,
+              0,
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              35,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              89,
+              0,
+              5196,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            0,
+            137
+          ]
+        }
+      },
+      "audit54": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p08788": {
+      "dense": true,
+      "candidates": 18,
+      "eligible": 15,
+      "events": [
+        {
+          "peak": 252901,
+          "reference": [
+            2,
+            2
+          ],
+          "changed": false,
+          "eligible": true,
+          "route": "recurrent",
+          "margin": -1.650046628275364,
+          "timing": {
+            "anchors": 79,
+            "median_seconds": 1.0083333333333333,
+            "coupling": 0.7134986225895317,
+            "following": 1.0495867768595042,
+            "cycle": 1.7630853994490359,
+            "short": false,
+            "short_cycle": true
+          }
+        }
+      ],
+      "36": {
+        "previous": {
+          "cm": [
+            [
+              3980,
+              5,
+              0,
+              0,
+              0,
+              3,
+              1
+            ],
+            [
+              0,
+              9,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              31,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              3,
+              1,
+              0,
+              0,
+              2,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            18,
+            34
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              3980,
+              5,
+              0,
+              0,
+              0,
+              3,
+              1
+            ],
+            [
+              0,
+              9,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              31,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              3,
+              1,
+              0,
+              0,
+              2,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            18,
+            34
+          ]
+        }
+      },
+      "audit36": {
+        "errors": 1,
+        "eligible": 1,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "54": {
+        "previous": {
+          "cm": [
+            [
+              3980,
+              5,
+              0,
+              0,
+              0,
+              3,
+              1
+            ],
+            [
+              0,
+              9,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              31,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              3,
+              1,
+              0,
+              0,
+              2,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            18,
+            34
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              3980,
+              5,
+              0,
+              0,
+              0,
+              3,
+              1
+            ],
+            [
+              0,
+              9,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              31,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              3,
+              1,
+              0,
+              0,
+              2,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            18,
+            34
+          ]
+        }
+      },
+      "audit54": {
+        "errors": 1,
+        "eligible": 1,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p03125": {
+      "dense": true,
+      "candidates": 4,
+      "eligible": 3,
+      "events": [],
+      "36": {
+        "previous": {
+          "cm": [
+            [
+              1785,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              31,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              40,
+              1,
+              3,
+              0,
+              358,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            4,
+            89
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              1785,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              31,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              40,
+              1,
+              3,
+              0,
+              358,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            4,
+            89
+          ]
+        }
+      },
+      "audit36": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "54": {
+        "previous": {
+          "cm": [
+            [
+              1785,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              31,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              29,
+              1,
+              3,
+              0,
+              344,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            4,
+            89
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              1785,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              31,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              29,
+              1,
+              3,
+              0,
+              344,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            4,
+            89
+          ]
+        }
+      },
+      "audit54": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p01528": {
+      "dense": true,
+      "candidates": 29,
+      "eligible": 25,
+      "events": [
+        {
+          "peak": 99638,
+          "reference": [
+            2,
+            2
+          ],
+          "changed": false,
+          "eligible": true,
+          "route": "recurrent",
+          "margin": -6.36434289230002,
+          "timing": {
+            "anchors": 79,
+            "median_seconds": 0.9694444444444444,
+            "coupling": 0.5787965616045845,
+            "following": 1.2836676217765044,
+            "cycle": 1.8624641833810889,
+            "short": false,
+            "short_cycle": true
+          }
+        },
+        {
+          "peak": 293758,
+          "reference": [
+            2,
+            2
+          ],
+          "changed": false,
+          "eligible": true,
+          "route": "recurrent",
+          "margin": -8.572013240116577,
+          "timing": {
+            "anchors": 74,
+            "median_seconds": 0.9916666666666667,
+            "coupling": 0.5406162464985994,
+            "following": 0.8095238095238095,
+            "cycle": 1.350140056022409,
+            "short": true,
+            "short_cycle": true
+          }
+        }
+      ],
+      "36": {
+        "previous": {
+          "cm": [
+            [
+              4201,
+              26,
+              0,
+              0,
+              1,
+              5,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              3,
+              2,
+              21,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              1,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            29,
+            22
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              4201,
+              26,
+              0,
+              0,
+              1,
+              5,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              3,
+              2,
+              21,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              1,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            29,
+            22
+          ]
+        }
+      },
+      "audit36": {
+        "errors": 2,
+        "eligible": 2,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "54": {
+        "previous": {
+          "cm": [
+            [
+              4201,
+              26,
+              0,
+              0,
+              1,
+              5,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              3,
+              2,
+              21,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              1,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            29,
+            22
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              4201,
+              26,
+              0,
+              0,
+              1,
+              5,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              3,
+              2,
+              21,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              1,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            29,
+            22
+          ]
+        }
+      },
+      "audit54": {
+        "errors": 2,
+        "eligible": 2,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p09779": {
+      "dense": true,
+      "candidates": 1,
+      "eligible": 0,
+      "events": [],
+      "36": {
+        "previous": {
+          "cm": [
+            [
+              2271,
+              1,
+              67,
+              0,
+              8,
+              12,
+              5
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              24,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              59,
+              0,
+              67,
+              0,
+              1296,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            1,
+            741
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              2271,
+              1,
+              67,
+              0,
+              8,
+              12,
+              5
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              24,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              59,
+              0,
+              67,
+              0,
+              1296,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            1,
+            741
+          ]
+        }
+      },
+      "audit36": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "54": {
+        "previous": {
+          "cm": [
+            [
+              2271,
+              1,
+              67,
+              0,
+              11,
+              9,
+              5
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              24,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              54,
+              0,
+              51,
+              0,
+              1137,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            1,
+            741
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              2271,
+              1,
+              67,
+              0,
+              11,
+              9,
+              5
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              24,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              54,
+              0,
+              51,
+              0,
+              1137,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            1,
+            741
+          ]
+        }
+      },
+      "audit54": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p05534": {
+      "dense": true,
+      "candidates": 3,
+      "eligible": 2,
+      "events": [
+        {
+          "peak": 1294947,
+          "reference": [
+            2,
+            2
+          ],
+          "changed": false,
+          "eligible": true,
+          "route": "preserved",
+          "margin": -5.739834374511904,
+          "timing": {
+            "anchors": 67,
+            "median_seconds": 0.8888888888888888,
+            "coupling": 0.75,
+            "following": 1.1625,
+            "cycle": 1.9125,
+            "short": false,
+            "short_cycle": false
+          }
+        }
+      ],
+      "36": {
+        "previous": {
+          "cm": [
+            [
+              3929,
+              0,
+              1,
+              0,
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              6,
+              1,
+              9,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              3,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            3,
+            11
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              3929,
+              0,
+              1,
+              0,
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              6,
+              1,
+              9,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              3,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            3,
+            11
+          ]
+        }
+      },
+      "audit36": {
+        "errors": 1,
+        "eligible": 1,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "54": {
+        "previous": {
+          "cm": [
+            [
+              3929,
+              0,
+              1,
+              0,
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              6,
+              1,
+              9,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              3,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            3,
+            11
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              3929,
+              0,
+              1,
+              0,
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              6,
+              1,
+              9,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              3,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            3,
+            11
+          ]
+        }
+      },
+      "audit54": {
+        "errors": 1,
+        "eligible": 1,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p01651": {
+      "dense": true,
+      "candidates": 0,
+      "eligible": 0,
+      "events": [],
+      "36": {
+        "previous": {
+          "cm": [
+            [
+              2806,
+              0,
+              4,
+              0,
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              10,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              47,
+              0,
+              3,
+              0,
+              1596,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            0,
+            31
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              2806,
+              0,
+              4,
+              0,
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              10,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              47,
+              0,
+              3,
+              0,
+              1596,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            0,
+            31
+          ]
+        }
+      },
+      "audit36": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "54": {
+        "previous": {
+          "cm": [
+            [
+              2806,
+              0,
+              4,
+              0,
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              10,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              36,
+              0,
+              3,
+              0,
+              1572,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            0,
+            31
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              2806,
+              0,
+              4,
+              0,
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              10,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              36,
+              0,
+              3,
+              0,
+              1572,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            0,
+            31
+          ]
+        }
+      },
+      "audit54": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p03760": {
+      "dense": true,
+      "candidates": 4,
+      "eligible": 1,
+      "events": [],
+      "36": {
+        "previous": {
+          "cm": [
+            [
+              4152,
+              1,
+              0,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              4,
+              0,
+              0,
+              7,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              5,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            4,
+            9
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              4152,
+              1,
+              0,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              4,
+              0,
+              0,
+              7,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              5,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            4,
+            9
+          ]
+        }
+      },
+      "audit36": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "54": {
+        "previous": {
+          "cm": [
+            [
+              4152,
+              1,
+              0,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              4,
+              0,
+              0,
+              7,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              5,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            4,
+            9
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              4152,
+              1,
+              0,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              4,
+              0,
+              0,
+              7,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              5,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            4,
+            9
+          ]
+        }
+      },
+      "audit54": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p09958": {
+      "dense": true,
+      "candidates": 1,
+      "eligible": 1,
+      "events": [],
+      "36": {
+        "previous": {
+          "cm": [
+            [
+              4681,
+              1,
+              1,
+              0,
+              1,
+              3,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              10,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              2138,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            1,
+            23
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              4681,
+              1,
+              1,
+              0,
+              1,
+              3,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              10,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              2138,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            1,
+            23
+          ]
+        }
+      },
+      "audit36": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "54": {
+        "previous": {
+          "cm": [
+            [
+              4681,
+              1,
+              1,
+              0,
+              2,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              10,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              2131,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            1,
+            23
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              4681,
+              1,
+              1,
+              0,
+              2,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              10,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              2131,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            1,
+            23
+          ]
+        }
+      },
+      "audit54": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p01049": {
+      "dense": true,
+      "candidates": 1,
+      "eligible": 0,
+      "events": [],
+      "36": {
+        "previous": {
+          "cm": [
+            [
+              2119,
+              0,
+              4,
+              0,
+              0,
+              3,
+              0
+            ],
+            [
+              7,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              6,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              8,
+              1,
+              2,
+              0,
+              18,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            1,
+            31
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              2119,
+              0,
+              4,
+              0,
+              0,
+              3,
+              0
+            ],
+            [
+              7,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              6,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              8,
+              1,
+              2,
+              0,
+              18,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            1,
+            31
+          ]
+        }
+      },
+      "audit36": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "54": {
+        "previous": {
+          "cm": [
+            [
+              2119,
+              0,
+              4,
+              0,
+              0,
+              3,
+              0
+            ],
+            [
+              7,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              6,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              7,
+              1,
+              2,
+              0,
+              18,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            1,
+            31
+          ]
+        },
+        "adaptive": {
+          "cm": [
+            [
+              2119,
+              0,
+              4,
+              0,
+              0,
+              3,
+              0
+            ],
+            [
+              7,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              6,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              7,
+              1,
+              2,
+              0,
+              18,
+              0,
+              0
+            ]
+          ],
+          "calls": [
+            1,
+            31
+          ]
+        }
+      },
+      "audit54": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    }
+  }
+}
