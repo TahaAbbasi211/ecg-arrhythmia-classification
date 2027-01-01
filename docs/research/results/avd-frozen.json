@@ -1,0 +1,101 @@
+{
+  "routes": [
+    "smooth",
+    "dense",
+    "weak",
+    "unstable",
+    "broad",
+    "narrow",
+    "reject",
+    "review",
+    "gap"
+  ],
+  "floors": [
+    3.25,
+    4.8,
+    5.75,
+    5.85,
+    5.5,
+    5.5,
+    5.6,
+    4.25,
+    3.5
+  ],
+  "limits": [
+    3.25,
+    4.8,
+    5.75,
+    5.85,
+    5.5,
+    5.5,
+    5.62,
+    4.25,
+    3.5
+  ],
+  "controls": [
+    17,
+    9,
+    266,
+    666,
+    0,
+    2,
+    1,
+    0,
+    5
+  ],
+  "full": {
+    "total": 14116,
+    "unsafe": 0,
+    "target": 4825,
+    "per_route": [
+      8930,
+      3155,
+      1257,
+      413,
+      2,
+      1,
+      1,
+      2,
+      355
+    ]
+  },
+  "omit_targets": {
+    "total": 14116,
+    "unsafe": 0,
+    "target": 4825,
+    "per_route": [
+      8930,
+      3155,
+      1257,
+      413,
+      2,
+      1,
+      1,
+      2,
+      355
+    ]
+  },
+  "leave_one_out": {
+    "total": 14116,
+    "unsafe": 0,
+    "target": 4825,
+    "per_route": [
+      8930,
+      3155,
+      1257,
+      413,
+      2,
+      1,
+      1,
+      2,
+      355
+    ]
+  },
+  "sources": {
+    "src/avd_guard.py": "c8d3bba462b40fd1e0b90004e4897051e2d20a5c78748701b72c24ccf85a0505",
+    "scripts/avd_calibrate.py": "ebc2690d2e27457b0f0ae92eba7226a91218a4b89523f76b0eed31f25269ce7c",
+    "scripts/avd_reserve.py": "155d9493106a3ea6f8ca5640122d173b355981331cfea3e3fa291efeaeeb1969",
+    "configs/avd.json": "3b06c11693f3ed0007a6737a883bf0acc36c47896a5d707ec99e7e10f27537dc",
+    "docs/research/results/avd-trees.json": "d521522e0a5584856a6398686b288bf73a132ff4b8cb64aa4e32e937d0ad6718"
+  }
+}
