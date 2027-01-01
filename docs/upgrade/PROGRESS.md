@@ -957,3 +957,13 @@ rule lost one S on 66 independent patients. The strict arm avoided
 that loss but corrected zero of 33 errors. In a separate 36-patient
 confirmation it corrected zero of 392 errors and changed one
 unscored call. F remains unverified. Production assets are unchanged.
+
+## Rhythm-conditioned ventricular detection
+
+RESEARCH ONLY. The [revised rule](../research/rhythm_conditioned_ventricular_detection.md)
+corrected 69 of 210 errors in p08868, 20 of 67 in p08600 and
+34 of 60 in p00267. All three informed development. Additional
+checks prevented 12 incorrect S-to-V changes retrospectively.
+On the final 24 independent patients no prediction changed and
+all 28 V-to-S errors remained. F was unverified. Production and
+mobile assets remain unchanged.

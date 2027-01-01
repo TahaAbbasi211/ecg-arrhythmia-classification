@@ -873,3 +873,16 @@ change was unscored in p00267. No independent V was recovered.
 The [exploratory cross-validation](../research/results/cpt-crossfit.json)
 found no unanimous decision across four patient-disjoint fits per
 test fold.
+
+## Rhythm-conditioned morphology and narrow QRS complexes
+
+Commit `0bd56d9` froze [two patient-balanced contrasts](../research/rhythm_conditioned_ventricular_detection.md)
+learned from 309 donors. The initial limits recovered 14 V and
+changed two N and one correct S to V on 48 patients. The strict
+arm retained 11 recoveries with no additional changes. After
+`179a7bc` it lost 12 S in p04795 and recovered zero of 299 V
+in a separate 36 patients. Commit `f411af3` added relative width
+and local V support checks, removing all 12 errors and nine correct
+recoveries in retrospective replay. In the [final sample](../research/results/nqr-guard.json)
+only one of 250 residual S calls was eligible. None exceeded the
+decision limit. All 28 V-to-S errors remained across three patients.

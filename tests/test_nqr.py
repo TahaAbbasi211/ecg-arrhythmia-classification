@@ -5,6 +5,10 @@ import numpy as np
 import pytest
 from scripts.nqr_cache import TARGETS
 from scripts.nqr_influence import sources as influence_sources
+from scripts.nqr_guard import select as reserve_guard, sources as guard_sources, FILE as GUARD
+from scripts.nqr_guard_report import audit as guard_groups, withheld, sources as summary_sources
+from scripts.nqr_guard_replay import CASES, sources as guard_replay_sources
+from src.nqr_guard import accepts, guarded
 from src.nqr_model import fit, project
 from scripts.cpt_strict import groups as prior_groups
 from scripts.nqr_report import verify_split, sources, table, log, summarize, initial
@@ -216,6 +220,8 @@ def test_replication_and_strict_ledgers():
     assert report["sources"] == strict_sources()
     np.testing.assert_allclose(report["limits"], np.array(read("nqr-frozen")["limits"]) + 0.025)
     rows = strict_groups()
+    errors = [(k, e[2], e[3]) for k, r in rows["replication"].items() for e in r["events"]]
+    assert errors == [("p04795", "S", "S")] * 12
     assert report["groups"]["replication"] == replication["summary"]
     for name, group in rows.items():
         assert report["groups"][name] == json.loads(
@@ -235,3 +241,70 @@ def test_replication_and_strict_ledgers():
             render({"replication": rows["replication"]})
             == (REPORT / f"nqr-replication-{kind}.csv").read_text()
         )
+
+
+def test_guard_requires_both_width_and_an_external_query_match():
+    assert not accepts("narrow", 1.1, 0.95)
+    assert not accepts("narrow", 1.2, 0.85)
+    assert not accepts("narrow", 1.2, -1)
+    assert accepts("narrow", 1.2, 0.95)
+    with pytest.raises(ValueError):
+        accepts("unrecognized", 1.2, 0.95)
+    p = np.arange(6) * 360
+    before = np.array([0, 1, 1, 2, 1, 1])
+    grids = {"previous": (p, before), "strict": (p, np.array([0, 2, 2, 2, 2, 1]))}
+    info = dict(width_rel=[1, 1.3, 1.3, 1.4], near_v=[0.95, -1, 0.91, 0.94], route=[0] * 4)
+    np.testing.assert_equal(guarded(grids, info)[1], [0, 1, 1, 2, 2, 1])
+
+
+def test_guard_cohort_is_new():
+    data = reserve_guard()
+    assert data == json.loads(GUARD.read_text())
+    assert len(data["records"]) == 24
+    previous = verify_split(read("nqr-frozen"))
+    previous["replication"] = select()["records"]
+    hashes = {r["hashes"]["dat"] for group in previous.values() for r in group.values()}
+    assert len({r["hashes"]["dat"] for r in data["records"].values()} - hashes) == 24
+    assert not set(data["records"]) & set().union(
+        *previous.values(), read("nqr-frozen")["model"]["patients"]
+    )
+
+
+def test_guarded_results_and_confirmation():
+    report = read("nqr-guard")
+    assert report["sources"] == guard_sources()
+    assert set(report["records"]) == set(reserve_guard()["records"])
+    result = read("nqr-guard-summary")
+    assert result["sources"] == summary_sources()
+    rows = guard_groups()
+    assert [len(rows["development"][k]["events"]) for k in TARGETS] == [69, 20, 34]
+    assert sum(len(r["events"]) for r in rows["fresh"].values()) == 11
+    assert not any(r["events"] for r in rows["replication"].values())
+    assert len(rows["replication"]["p04795"]["withheld"]) == 12
+    for role, records in rows.items():
+        assert result["groups"][role] == json.loads(
+            json.dumps(summarize(records), default=lambda v: v.tolist())
+        )
+        for r in records.values():
+            for i, t in enumerate(("36", "54"), 2):
+                cm = np.array(r[t]["previous"]["cm"])
+                for e in r["events"]:
+                    j = "NSVFQU".index(e[i])
+                    if j != 4:
+                        cm[j, 1] -= 1
+                        cm[j, 2] += 1
+                np.testing.assert_equal(cm, r[t]["adaptive"]["cm"])
+    for name, render in (("patients", table), ("events", log), ("withheld", withheld)):
+        assert render(rows) == (REPORT / f"nqr-guard-all-{name}.csv").read_text()
+        if name != "withheld":
+            assert render({"guard": rows["guard"]}) == (REPORT / f"nqr-guard-{name}.csv").read_text()
+
+
+def test_guarded_signal_replay():
+    r = read("nqr-guard-replay")
+    assert r["sources"] == guard_replay_sources()
+    assert set(r["records"]) == set(CASES)
+    records = {k: row for g in guard_groups().values() for k, row in g.items()}
+    for k, row in r["records"].items():
+        assert row["changes"] == [e[0] for e in records[k]["events"]]
+        assert row["withheld"] == [e[0] for e in records[k]["withheld"]]
