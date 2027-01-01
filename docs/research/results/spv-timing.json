@@ -1,0 +1,469 @@
+{
+  "sources": {
+    "scripts/spv_timing.py": "a8e151a07bf2dd6fef7bea00474ea35a0d65edb80c3ae7a2a9fda6c902f3427d",
+    "scripts/evaluate_ds2.py": "ac1a058142f9095509647189c76243620347b5f4300fa41cf7751302e1c40570",
+    "docs/research/results/spv-events.csv": "109c1d927ce8988b7c493fa3146840be5ba711fb94122ce299cbf6499e6c4515",
+    "docs/research/results/spv-confirmation-events.csv": "424c5a1cb172f4efda4759a14eed1437b17a1eb3b0902d3630230cca2660fa77"
+  },
+  "groups": {
+    "held": {
+      "changes": 1,
+      "confirmed": 1,
+      "assessed": 1,
+      "short": 1,
+      "short_cycle": 1,
+      "events": [
+        {
+          "patient": "p10672",
+          "peak": 138459,
+          "verified": true,
+          "reference_offset_ms": 8.333333333333334,
+          "timing": {
+            "anchors": 47,
+            "median_seconds": 1.1194444444444445,
+            "coupling": 0.37220843672456577,
+            "following": 0.6898263027295286,
+            "cycle": 1.0620347394540943,
+            "short": true,
+            "short_cycle": true
+          }
+        }
+      ]
+    },
+    "development": {
+      "changes": 38,
+      "confirmed": 38,
+      "assessed": 19,
+      "short": 12,
+      "short_cycle": 19,
+      "events": [
+        {
+          "patient": "p00267",
+          "peak": 985275,
+          "verified": true,
+          "reference_offset_ms": -30.555555555555557,
+          "timing": {
+            "anchors": 56,
+            "median_seconds": 1.0083333333333333,
+            "coupling": 0.5647382920110193,
+            "following": 1.0716253443526171,
+            "cycle": 1.6363636363636365,
+            "short": false,
+            "short_cycle": true
+          }
+        },
+        {
+          "patient": "p00267",
+          "peak": 1503723,
+          "verified": true,
+          "reference_offset_ms": -55.55555555555556,
+          "timing": {
+            "anchors": 37,
+            "median_seconds": 1.1527777777777777,
+            "coupling": 0.4481927710843374,
+            "following": 1.216867469879518,
+            "cycle": 1.6650602409638555,
+            "short": false,
+            "short_cycle": true
+          }
+        },
+        {
+          "patient": "p00980",
+          "peak": 974957,
+          "verified": true,
+          "reference_offset_ms": -2.7777777777777777,
+          "timing": null
+        },
+        {
+          "patient": "p00980",
+          "peak": 1034653,
+          "verified": true,
+          "reference_offset_ms": 0.0,
+          "timing": null
+        },
+        {
+          "patient": "p00980",
+          "peak": 1035644,
+          "verified": true,
+          "reference_offset_ms": 0.0,
+          "timing": null
+        },
+        {
+          "patient": "p00980",
+          "peak": 1054904,
+          "verified": true,
+          "reference_offset_ms": -41.66666666666667,
+          "timing": null
+        },
+        {
+          "patient": "p00980",
+          "peak": 1058115,
+          "verified": true,
+          "reference_offset_ms": 0.0,
+          "timing": null
+        },
+        {
+          "patient": "p00980",
+          "peak": 1059666,
+          "verified": true,
+          "reference_offset_ms": 0.0,
+          "timing": null
+        },
+        {
+          "patient": "p00980",
+          "peak": 1103406,
+          "verified": true,
+          "reference_offset_ms": -44.44444444444444,
+          "timing": null
+        },
+        {
+          "patient": "p00980",
+          "peak": 1127249,
+          "verified": true,
+          "reference_offset_ms": -44.44444444444444,
+          "timing": null
+        },
+        {
+          "patient": "p00980",
+          "peak": 1128335,
+          "verified": true,
+          "reference_offset_ms": 0.0,
+          "timing": null
+        },
+        {
+          "patient": "p00980",
+          "peak": 1209620,
+          "verified": true,
+          "reference_offset_ms": 0.0,
+          "timing": null
+        },
+        {
+          "patient": "p00980",
+          "peak": 1218625,
+          "verified": true,
+          "reference_offset_ms": -2.7777777777777777,
+          "timing": null
+        },
+        {
+          "patient": "p00980",
+          "peak": 1244070,
+          "verified": true,
+          "reference_offset_ms": 2.7777777777777777,
+          "timing": null
+        },
+        {
+          "patient": "p00980",
+          "peak": 1245405,
+          "verified": true,
+          "reference_offset_ms": -2.7777777777777777,
+          "timing": null
+        },
+        {
+          "patient": "p00980",
+          "peak": 1271977,
+          "verified": true,
+          "reference_offset_ms": -2.7777777777777777,
+          "timing": null
+        },
+        {
+          "patient": "p00980",
+          "peak": 1272893,
+          "verified": true,
+          "reference_offset_ms": -2.7777777777777777,
+          "timing": null
+        },
+        {
+          "patient": "p00980",
+          "peak": 1283523,
+          "verified": true,
+          "reference_offset_ms": -2.7777777777777777,
+          "timing": null
+        },
+        {
+          "patient": "p00980",
+          "peak": 1304865,
+          "verified": true,
+          "reference_offset_ms": 0.0,
+          "timing": null
+        },
+        {
+          "patient": "p00980",
+          "peak": 1305723,
+          "verified": true,
+          "reference_offset_ms": -36.111111111111114,
+          "timing": null
+        },
+        {
+          "patient": "p00980",
+          "peak": 1490865,
+          "verified": true,
+          "reference_offset_ms": 0.0,
+          "timing": null
+        },
+        {
+          "patient": "p02249",
+          "peak": 37691,
+          "verified": true,
+          "reference_offset_ms": 0.0,
+          "timing": {
+            "anchors": 24,
+            "median_seconds": 1.2180555555555554,
+            "coupling": 0.4310148232611175,
+            "following": 0.8893956670467503,
+            "cycle": 1.320410490307868,
+            "short": false,
+            "short_cycle": true
+          }
+        },
+        {
+          "patient": "p02249",
+          "peak": 184460,
+          "verified": true,
+          "reference_offset_ms": 0.0,
+          "timing": {
+            "anchors": 44,
+            "median_seconds": 1.5013888888888889,
+            "coupling": 0.3330249768732655,
+            "following": 0.9565217391304348,
+            "cycle": 1.2895467160037004,
+            "short": false,
+            "short_cycle": true
+          }
+        },
+        {
+          "patient": "p02249",
+          "peak": 214804,
+          "verified": true,
+          "reference_offset_ms": -2.7777777777777777,
+          "timing": {
+            "anchors": 12,
+            "median_seconds": 1.5083333333333333,
+            "coupling": 0.3278084714548803,
+            "following": 0.9281767955801105,
+            "cycle": 1.2559852670349907,
+            "short": false,
+            "short_cycle": true
+          }
+        },
+        {
+          "patient": "p02249",
+          "peak": 579449,
+          "verified": true,
+          "reference_offset_ms": 0.0,
+          "timing": {
+            "anchors": 27,
+            "median_seconds": 1.1888888888888889,
+            "coupling": 0.4252336448598131,
+            "following": 0.9649532710280373,
+            "cycle": 1.3901869158878504,
+            "short": false,
+            "short_cycle": true
+          }
+        },
+        {
+          "patient": "p05384",
+          "peak": 282921,
+          "verified": true,
+          "reference_offset_ms": -2.7777777777777777,
+          "timing": {
+            "anchors": 77,
+            "median_seconds": 1.0611111111111111,
+            "coupling": 0.5130890052356021,
+            "following": 0.5235602094240838,
+            "cycle": 1.0366492146596857,
+            "short": true,
+            "short_cycle": true
+          }
+        },
+        {
+          "patient": "p05384",
+          "peak": 319942,
+          "verified": true,
+          "reference_offset_ms": -2.7777777777777777,
+          "timing": {
+            "anchors": 66,
+            "median_seconds": 1.075,
+            "coupling": 0.5322997416020672,
+            "following": 0.5012919896640827,
+            "cycle": 1.0335917312661498,
+            "short": true,
+            "short_cycle": true
+          }
+        },
+        {
+          "patient": "p05384",
+          "peak": 453936,
+          "verified": true,
+          "reference_offset_ms": 0.0,
+          "timing": {
+            "anchors": 79,
+            "median_seconds": 1.0611111111111111,
+            "coupling": 0.5340314136125655,
+            "following": 0.5078534031413612,
+            "cycle": 1.0418848167539267,
+            "short": true,
+            "short_cycle": true
+          }
+        },
+        {
+          "patient": "p05384",
+          "peak": 1027889,
+          "verified": true,
+          "reference_offset_ms": 0.0,
+          "timing": {
+            "anchors": 77,
+            "median_seconds": 1.1222222222222222,
+            "coupling": 0.4975247524752475,
+            "following": 0.49009900990099015,
+            "cycle": 0.9876237623762376,
+            "short": true,
+            "short_cycle": true
+          }
+        },
+        {
+          "patient": "p05384",
+          "peak": 1290923,
+          "verified": true,
+          "reference_offset_ms": 0.0,
+          "timing": {
+            "anchors": 79,
+            "median_seconds": 1.113888888888889,
+            "coupling": 0.5037406483790523,
+            "following": 0.5187032418952617,
+            "cycle": 1.022443890274314,
+            "short": true,
+            "short_cycle": true
+          }
+        },
+        {
+          "patient": "p09782",
+          "peak": 699007,
+          "verified": true,
+          "reference_offset_ms": 2.7777777777777777,
+          "timing": {
+            "anchors": 69,
+            "median_seconds": 1.0194444444444444,
+            "coupling": 0.4904632152588556,
+            "following": 0.43051771117166215,
+            "cycle": 0.9209809264305178,
+            "short": true,
+            "short_cycle": true
+          }
+        },
+        {
+          "patient": "p09782",
+          "peak": 699165,
+          "verified": true,
+          "reference_offset_ms": 2.7777777777777777,
+          "timing": {
+            "anchors": 69,
+            "median_seconds": 1.025,
+            "coupling": 0.4281842818428185,
+            "following": 0.4281842818428185,
+            "cycle": 0.856368563685637,
+            "short": true,
+            "short_cycle": true
+          }
+        },
+        {
+          "patient": "p09782",
+          "peak": 699324,
+          "verified": true,
+          "reference_offset_ms": 0.0,
+          "timing": {
+            "anchors": 69,
+            "median_seconds": 1.0277777777777777,
+            "coupling": 0.42702702702702705,
+            "following": 0.4297297297297298,
+            "cycle": 0.8567567567567569,
+            "short": true,
+            "short_cycle": true
+          }
+        },
+        {
+          "patient": "p09782",
+          "peak": 699483,
+          "verified": true,
+          "reference_offset_ms": 0.0,
+          "timing": {
+            "anchors": 69,
+            "median_seconds": 1.0277777777777777,
+            "coupling": 0.4297297297297298,
+            "following": 0.445945945945946,
+            "cycle": 0.8756756756756758,
+            "short": true,
+            "short_cycle": true
+          }
+        },
+        {
+          "patient": "p09782",
+          "peak": 699648,
+          "verified": true,
+          "reference_offset_ms": 0.0,
+          "timing": {
+            "anchors": 69,
+            "median_seconds": 1.0305555555555554,
+            "coupling": 0.4447439353099731,
+            "following": 0.45822102425876016,
+            "cycle": 0.9029649595687332,
+            "short": true,
+            "short_cycle": true
+          }
+        },
+        {
+          "patient": "p09782",
+          "peak": 699819,
+          "verified": true,
+          "reference_offset_ms": -2.7777777777777777,
+          "timing": {
+            "anchors": 69,
+            "median_seconds": 1.0305555555555554,
+            "coupling": 0.45822102425876016,
+            "following": 0.45552560646900275,
+            "cycle": 0.9137466307277629,
+            "short": true,
+            "short_cycle": true
+          }
+        },
+        {
+          "patient": "p09782",
+          "peak": 699987,
+          "verified": true,
+          "reference_offset_ms": 0.0,
+          "timing": {
+            "anchors": 69,
+            "median_seconds": 1.0305555555555554,
+            "coupling": 0.45552560646900275,
+            "following": 0.45283018867924535,
+            "cycle": 0.9083557951482482,
+            "short": true,
+            "short_cycle": true
+          }
+        },
+        {
+          "patient": "p09782",
+          "peak": 700155,
+          "verified": true,
+          "reference_offset_ms": 0.0,
+          "timing": {
+            "anchors": 69,
+            "median_seconds": 1.0305555555555554,
+            "coupling": 0.45283018867924535,
+            "following": 1.3315363881401618,
+            "cycle": 1.7843665768194072,
+            "short": false,
+            "short_cycle": true
+          }
+        }
+      ]
+    },
+    "confirmation": {
+      "changes": 0,
+      "confirmed": 0,
+      "assessed": 0,
+      "short": 0,
+      "short_cycle": 0,
+      "events": []
+    }
+  }
+}

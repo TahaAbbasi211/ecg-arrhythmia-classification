@@ -1008,3 +1008,12 @@ patients survived all single-patient calibration exclusions. On 54
 independent patients the model made no changes and all 56 errors
 remained. No N, S or V metric declined. F had no references.
 Production and mobile assets are unchanged.
+
+## Short-pause ventricular verification
+
+RESEARCH ONLY. [Local RR modeling and waveform alignment](../research/short_pause_ventricular.md)
+corrected 19 of 22 V-to-S errors on p00980, four of nine on p02249
+and all eight on p09782. Reference gaps precluded separate pause
+verification in p00980. On 62 independent patients one of 25 errors
+was recovered with no observed loss in N, S or V. The second sample
+had zero changes. F was unverified. Deployment assets are unchanged.

@@ -932,3 +932,13 @@ following intervals, two failed coupling criteria, one lacked valid
 inputs and 21 scored below the base thresholds. Removing the Bayesian
 penalty introduced one incorrect V and two unscored changes without
 recovering any V in this sample.
+
+## Short-pause detection and alignment
+
+Commit `e2de35d` froze the [dual-window verifier](../research/short_pause_ventricular.md).
+The global RR comparison recovered 13 development V, local RR with
+original windows recovered 32, aligned windows recovered 34 and
+the combined policy recovered 38. The first independent comparison
+recovered one V in p10672. Commit `395c2c8` reserved 24 additional
+patients with short intervals. All 14 errors remained. Reference
+timing in p10672 confirmed a following interval at 69% of typical RR.
