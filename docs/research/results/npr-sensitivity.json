@@ -1,0 +1,79 @@
+{
+  "sources": {
+    "docs/research/results/npr-patients.csv": "089c815e13d0673c42ef1ecf1e3469ca3581183f2acb2ea9c8b2bf82c5f0b74b",
+    "docs/research/results/npr-changes.csv": "23a15400222181fed89acc002d9ecf232e0b9ae48bec7029557a1f18de6236f0",
+    "docs/research/results/npr-results.json": "fe193128a5deec3a64c51d2e0470499581b577a30b64e449120da21f41013ab2",
+    "scripts/npr_sensitivity.py": "9403eec41e60bf67693d2f48b8278f4f037c70626162e0ad1a38b913ee9b7ff0",
+    "scripts/pnm_sensitivity.py": "a7e1449179f5e306c0ece184d2eadb38b33cd7f723238b12120f3cdd45f4476b"
+  },
+  "groups": {
+    "100": {
+      "patients": 40,
+      "before_tp": 215,
+      "before_fp": 568,
+      "after_tp": 215,
+      "after_fp": 500,
+      "support": 245,
+      "patients_with_fp": 31,
+      "patients_with_tp": 40,
+      "fewer_fp": 14,
+      "patients_losing_v": 0,
+      "without_largest": 29,
+      "precision_gain": 0.02611437094195712,
+      "usable_resamples": 20000,
+      "percentiles": [
+        0.00742186947071685,
+        0.053657467797266344
+      ],
+      "x_to_n": {
+        "available": 248,
+        "correct": 14,
+        "from_prior_v": 7,
+        "patients": 6,
+        "without_largest": 9
+      },
+      "x_to_s": {
+        "available": 1,
+        "correct": 0,
+        "from_prior_v": 0,
+        "patients": 0,
+        "without_largest": 0
+      }
+    },
+    "150": {
+      "patients": 40,
+      "before_tp": 215,
+      "before_fp": 529,
+      "after_tp": 215,
+      "after_fp": 465,
+      "support": 245,
+      "patients_with_fp": 31,
+      "patients_with_tp": 40,
+      "fewer_fp": 12,
+      "patients_losing_v": 0,
+      "without_largest": 25,
+      "precision_gain": 0.027197975964579346,
+      "usable_resamples": 20000,
+      "percentiles": [
+        0.006373986652587957,
+        0.05630867948623425
+      ],
+      "x_to_n": {
+        "available": 335,
+        "correct": 14,
+        "from_prior_v": 7,
+        "patients": 6,
+        "without_largest": 9
+      },
+      "x_to_s": {
+        "available": 4,
+        "correct": 0,
+        "from_prior_v": 0,
+        "patients": 0,
+        "without_largest": 0
+      }
+    }
+  },
+  "seed": 42,
+  "draws": 20000
+}

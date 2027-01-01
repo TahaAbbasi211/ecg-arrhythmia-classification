@@ -996,3 +996,11 @@ restoration to repeated wide morphology and reserved 24 more patients.
 Confirmation had ten fewer false V with no lost V or new false N.
 Pooled precision rose from 62.988% to 63.819% with 1,113/1,212 recall.
 No independent patient received an automatic N under the revised rule.
+
+## Cross-patient retrieval and uncertainty-calibrated reclassification
+
+Commit `808b2da` fixed [retrieval and verification](../research/normal_template_retrieval.md)
+before independent evaluation. At ±100 ms, 54 false V became correct N
+and 14 extra peaks became X. Fourteen X became correct N. No correct V
+was lost at either tolerance. Of the 68 fewer false V, 39 came from
+p06781. Only one S was labeled X at ±100 ms and it remained X.

@@ -1065,3 +1065,11 @@ independent patients the unchanged suppression rule reduced false V
 from 654 to 631 at ±100 ms and retained 1,113 correct V. All 23 became X.
 N and S metrics were unchanged with restricted N restoration. No F
 references were available. The deployment artifacts are unchanged.
+
+## Cross-patient normal templates and P-wave verification
+
+RESEARCH ONLY. [Selective reclassification](../research/normal_template_retrieval.md)
+reduced false V from 138 to 18 on p03890 and from 568 to 500 on 40
+independent patients at ±100 ms. V recall held at 215/245 on the latter.
+Fourteen unclassified beats across six patients became correct N.
+No independent X became S. Deployment artifacts remain unchanged.
