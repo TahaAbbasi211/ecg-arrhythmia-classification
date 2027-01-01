@@ -1,11 +1,12 @@
 """Confirm the pre-existing strict arm on a separate set of unscored s00 patients."""
 
+import argparse
 import json
 from concurrent.futures import ProcessPoolExecutor, as_completed
 from pathlib import Path
 import numpy as np
-from scripts.apv_native import build as predict
-from scripts.cpt_cache import build as restore
+from scripts.apv_native import build as predict, waveform
+from scripts.cpt_cache import build as restore, load
 from scripts.cpt_report import verify_split, audit, table, log, summarize
 from scripts.bcm_data import initial, relative
 from scripts.dro_report import read
@@ -65,10 +66,16 @@ def sources():
     return {f.as_posix(): digest(f) for f in files}
 
 
-def evaluate(item):
+def evaluate(item, reuse=False):
     k, r = item
-    predict(item)
-    restore(item)
+    if reuse:
+        saved = load(k)
+        x, fs = waveform(r)
+        np.testing.assert_equal(saved["x"], x)
+        np.testing.assert_equal(saved["fs"], fs)
+    else:
+        predict(item)
+        restore(item)
     cfg = read("cpt-frozen")
     cfg["limits"] = np.array(cfg["limits"]) + 0.025
     row = audit(k, cfg)
@@ -80,13 +87,16 @@ def evaluate(item):
 
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--reuse", action="store_true", help="Verify and reuse completed signal caches")
+    args = parser.parse_args()
     data = select()
     if FILE.exists() and json.loads(FILE.read_text()) != data:
         raise ValueError("Changed replication cohort")
     save(FILE, data)
     records = data["records"]
     with ProcessPoolExecutor(4) as pool:
-        jobs = {pool.submit(evaluate, item): item[0] for item in records.items()}
+        jobs = {pool.submit(evaluate, item, args.reuse): item[0] for item in records.items()}
         results = {}
         for future in as_completed(jobs):
             k = jobs[future]

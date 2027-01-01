@@ -1,0 +1,1503 @@
+{
+  "sources": {
+    "scripts/cpt_strict.py": "8866c704926ee2cd9281ebc96d5d3f1d7ae2af25cc80b6e3923ff6adce90f5f8",
+    "docs/research/results/cpt-results.json": "69b0dbc8375d75fdaf1f85bbc95ca11a21299d046cdc5fd686e64441993e075f",
+    "docs/research/results/cpt-replication.json": "109215e60af3058e1108817e036466d92dd67144cb0c4d2ab03e40b884f92f33",
+    "docs/research/results/cpt-frozen.json": "bb17bc4cb4dbb680a8caa14833eb3bf783cb9e0d4f0f88825b1673b8656a604f",
+    "docs/research/results/cpt-stress.json": "af88f94bbab1fb947d3791f1daf1b7b50839063c0954e25bfecf347b45613b51"
+  },
+  "limits": [
+    -0.07500000000000001,
+    0.404,
+    1.3379999999999999
+  ],
+  "groups": {
+    "development": {
+      "patients": 72,
+      "dense": 72,
+      "candidates": 2010,
+      "36": {
+        "previous": {
+          "N": {
+            "precision": 0.9901846665799366,
+            "recall": 0.9838288869008541,
+            "f1": 0.9869965448108178,
+            "support": 293981,
+            "predicted": 292094
+          },
+          "S": {
+            "precision": 0.4673076923076923,
+            "recall": 0.5762845849802372,
+            "f1": 0.5161061946902655,
+            "support": 1265,
+            "predicted": 1560,
+            "correct": 729,
+            "unscored": 450,
+            "covered": 36,
+            "supported": 44,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.6961140620631814,
+            "recall": 0.9142647328804847,
+            "f1": 0.790413459249266,
+            "support": 10894,
+            "predicted": 14308,
+            "correct": 9960,
+            "unscored": 2836,
+            "covered": 59,
+            "supported": 60,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "adaptive": {
+          "N": {
+            "precision": 0.9901846665799366,
+            "recall": 0.9838288869008541,
+            "f1": 0.9869965448108178,
+            "support": 293981,
+            "predicted": 292094
+          },
+          "S": {
+            "precision": 0.4882786336235767,
+            "recall": 0.5762845849802372,
+            "f1": 0.5286439448875997,
+            "support": 1265,
+            "predicted": 1493,
+            "correct": 729,
+            "unscored": 450,
+            "covered": 36,
+            "supported": 44,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              -67,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ],
+            "precision_gain": {
+              "valid": 10000,
+              "draws": 10000,
+              "interval": [
+                0.0,
+                0.06601451952386335
+              ]
+            },
+            "fp_reduced": 67,
+            "patients_improved": 3,
+            "fp_without_largest": 21,
+            "fp_reduction_per_patient_ci": [
+              0.0,
+              2.5
+            ]
+          },
+          "V": {
+            "precision": 0.6975304347826087,
+            "recall": 0.9204149072884157,
+            "f1": 0.7936206418932289,
+            "support": 10894,
+            "predicted": 14375,
+            "correct": 10027,
+            "unscored": 2836,
+            "covered": 59,
+            "supported": 60,
+            "first": 0,
+            "lost": 0,
+            "helped": 3,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              67,
+              0,
+              0,
+              0
+            ],
+            "largest": 46,
+            "largest_share": 0.6865671641791045,
+            "gain_without_largest": 21,
+            "recall_gain_ci": [
+              0.0,
+              0.01933291628108886
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        }
+      },
+      "54": {
+        "previous": {
+          "N": {
+            "precision": 0.9916583810470737,
+            "recall": 0.9838629027045965,
+            "f1": 0.9877452612562772,
+            "support": 293981,
+            "predicted": 291670
+          },
+          "S": {
+            "precision": 0.4682080924855491,
+            "recall": 0.5762845849802372,
+            "f1": 0.5166548547129696,
+            "support": 1265,
+            "predicted": 1557,
+            "correct": 729,
+            "unscored": 453,
+            "covered": 36,
+            "supported": 44,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.6985551970823397,
+            "recall": 0.9142647328804847,
+            "f1": 0.7919847328244275,
+            "support": 10894,
+            "predicted": 14258,
+            "correct": 9960,
+            "unscored": 2886,
+            "covered": 59,
+            "supported": 60,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "adaptive": {
+          "N": {
+            "precision": 0.9916583810470737,
+            "recall": 0.9838629027045965,
+            "f1": 0.9877452612562772,
+            "support": 293981,
+            "predicted": 291670
+          },
+          "S": {
+            "precision": 0.489261744966443,
+            "recall": 0.5762845849802372,
+            "f1": 0.5292196007259529,
+            "support": 1265,
+            "predicted": 1490,
+            "correct": 729,
+            "unscored": 453,
+            "covered": 36,
+            "supported": 44,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              -67,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ],
+            "precision_gain": {
+              "valid": 10000,
+              "draws": 10000,
+              "interval": [
+                0.0,
+                0.06638943296733148
+              ]
+            },
+            "fp_reduced": 67,
+            "patients_improved": 3,
+            "fp_without_largest": 21,
+            "fp_reduction_per_patient_ci": [
+              0.0,
+              2.5
+            ]
+          },
+          "V": {
+            "precision": 0.6999650959860384,
+            "recall": 0.9204149072884157,
+            "f1": 0.7951940996867441,
+            "support": 10894,
+            "predicted": 14325,
+            "correct": 10027,
+            "unscored": 2886,
+            "covered": 59,
+            "supported": 60,
+            "first": 0,
+            "lost": 0,
+            "helped": 3,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              67,
+              0,
+              0,
+              0
+            ],
+            "largest": 46,
+            "largest_share": 0.6865671641791045,
+            "gain_without_largest": 21,
+            "recall_gain_ci": [
+              0.0,
+              0.01933291628108886
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        }
+      }
+    },
+    "fresh": {
+      "patients": 66,
+      "dense": 66,
+      "candidates": 698,
+      "36": {
+        "previous": {
+          "N": {
+            "precision": 0.9954624330035405,
+            "recall": 0.9921406728895057,
+            "f1": 0.9937987772187576,
+            "support": 286793,
+            "predicted": 285836
+          },
+          "S": {
+            "precision": 0.3935969868173258,
+            "recall": 0.7084745762711865,
+            "f1": 0.5060532687651331,
+            "support": 295,
+            "predicted": 531,
+            "correct": 209,
+            "unscored": 167,
+            "covered": 33,
+            "supported": 40,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.2104523084134052,
+            "recall": 0.8568702290076335,
+            "f1": 0.3379115710253998,
+            "support": 1048,
+            "predicted": 4267,
+            "correct": 898,
+            "unscored": 1263,
+            "covered": 62,
+            "supported": 63,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "adaptive": {
+          "N": {
+            "precision": 0.9954624330035405,
+            "recall": 0.9921406728895057,
+            "f1": 0.9937987772187576,
+            "support": 286793,
+            "predicted": 285836
+          },
+          "S": {
+            "precision": 0.3935969868173258,
+            "recall": 0.7084745762711865,
+            "f1": 0.5060532687651331,
+            "support": 295,
+            "predicted": 531,
+            "correct": 209,
+            "unscored": 167,
+            "covered": 33,
+            "supported": 40,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ],
+            "precision_gain": {
+              "valid": 10000,
+              "draws": 10000,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            },
+            "fp_reduced": 0,
+            "patients_improved": 0,
+            "fp_without_largest": 0,
+            "fp_reduction_per_patient_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.2104523084134052,
+            "recall": 0.8568702290076335,
+            "f1": 0.3379115710253998,
+            "support": 1048,
+            "predicted": 4267,
+            "correct": 898,
+            "unscored": 1263,
+            "covered": 62,
+            "supported": 63,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        }
+      },
+      "54": {
+        "previous": {
+          "N": {
+            "precision": 0.9966689317463765,
+            "recall": 0.9921546202313166,
+            "f1": 0.9944066526061225,
+            "support": 286793,
+            "predicted": 285494
+          },
+          "S": {
+            "precision": 0.396584440227704,
+            "recall": 0.7084745762711865,
+            "f1": 0.5085158150851582,
+            "support": 295,
+            "predicted": 527,
+            "correct": 209,
+            "unscored": 171,
+            "covered": 33,
+            "supported": 40,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.21204250295159385,
+            "recall": 0.8568702290076335,
+            "f1": 0.3399583569941321,
+            "support": 1048,
+            "predicted": 4235,
+            "correct": 898,
+            "unscored": 1295,
+            "covered": 62,
+            "supported": 63,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "adaptive": {
+          "N": {
+            "precision": 0.9966689317463765,
+            "recall": 0.9921546202313166,
+            "f1": 0.9944066526061225,
+            "support": 286793,
+            "predicted": 285494
+          },
+          "S": {
+            "precision": 0.396584440227704,
+            "recall": 0.7084745762711865,
+            "f1": 0.5085158150851582,
+            "support": 295,
+            "predicted": 527,
+            "correct": 209,
+            "unscored": 171,
+            "covered": 33,
+            "supported": 40,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ],
+            "precision_gain": {
+              "valid": 10000,
+              "draws": 10000,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            },
+            "fp_reduced": 0,
+            "patients_improved": 0,
+            "fp_without_largest": 0,
+            "fp_reduction_per_patient_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.21204250295159385,
+            "recall": 0.8568702290076335,
+            "f1": 0.3399583569941321,
+            "support": 1048,
+            "predicted": 4235,
+            "correct": 898,
+            "unscored": 1295,
+            "covered": 62,
+            "supported": 63,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        }
+      }
+    },
+    "replication": {
+      "patients": 36,
+      "dense": 36,
+      "candidates": 976,
+      "36": {
+        "previous": {
+          "N": {
+            "precision": 0.9852319212369133,
+            "recall": 0.9945282178532799,
+            "f1": 0.9898582433831609,
+            "support": 157170,
+            "predicted": 158653
+          },
+          "S": {
+            "precision": 0.31476683937823835,
+            "recall": 0.7714285714285715,
+            "f1": 0.44710211591536336,
+            "support": 315,
+            "predicted": 772,
+            "correct": 243,
+            "unscored": 204,
+            "covered": 19,
+            "supported": 20,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.815831254252665,
+            "recall": 0.8402242466713384,
+            "f1": 0.8278481012658228,
+            "support": 4281,
+            "predicted": 4409,
+            "correct": 3597,
+            "unscored": 1995,
+            "covered": 32,
+            "supported": 32,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "adaptive": {
+          "N": {
+            "precision": 0.9852319212369133,
+            "recall": 0.9945282178532799,
+            "f1": 0.9898582433831609,
+            "support": 157170,
+            "predicted": 158653
+          },
+          "S": {
+            "precision": 0.31476683937823835,
+            "recall": 0.7714285714285715,
+            "f1": 0.44710211591536336,
+            "support": 315,
+            "predicted": 772,
+            "correct": 243,
+            "unscored": 203,
+            "covered": 19,
+            "supported": 20,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ],
+            "precision_gain": {
+              "valid": 10000,
+              "draws": 10000,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            },
+            "fp_reduced": 0,
+            "patients_improved": 0,
+            "fp_without_largest": 0,
+            "fp_reduction_per_patient_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.815831254252665,
+            "recall": 0.8402242466713384,
+            "f1": 0.8278481012658228,
+            "support": 4281,
+            "predicted": 4409,
+            "correct": 3597,
+            "unscored": 1996,
+            "covered": 32,
+            "supported": 32,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        }
+      },
+      "54": {
+        "previous": {
+          "N": {
+            "precision": 0.9871798920079573,
+            "recall": 0.9945600305401794,
+            "f1": 0.9908562191971856,
+            "support": 157170,
+            "predicted": 158345
+          },
+          "S": {
+            "precision": 0.31476683937823835,
+            "recall": 0.7714285714285715,
+            "f1": 0.44710211591536336,
+            "support": 315,
+            "predicted": 772,
+            "correct": 243,
+            "unscored": 204,
+            "covered": 19,
+            "supported": 20,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.828078250863061,
+            "recall": 0.8404578369539827,
+            "f1": 0.8342221191745884,
+            "support": 4281,
+            "predicted": 4345,
+            "correct": 3598,
+            "unscored": 2059,
+            "covered": 32,
+            "supported": 32,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "adaptive": {
+          "N": {
+            "precision": 0.9871798920079573,
+            "recall": 0.9945600305401794,
+            "f1": 0.9908562191971856,
+            "support": 157170,
+            "predicted": 158345
+          },
+          "S": {
+            "precision": 0.31476683937823835,
+            "recall": 0.7714285714285715,
+            "f1": 0.44710211591536336,
+            "support": 315,
+            "predicted": 772,
+            "correct": 243,
+            "unscored": 203,
+            "covered": 19,
+            "supported": 20,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ],
+            "precision_gain": {
+              "valid": 10000,
+              "draws": 10000,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            },
+            "fp_reduced": 0,
+            "patients_improved": 0,
+            "fp_without_largest": 0,
+            "fp_reduction_per_patient_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.828078250863061,
+            "recall": 0.8404578369539827,
+            "f1": 0.8342221191745884,
+            "support": 4281,
+            "predicted": 4345,
+            "correct": 3598,
+            "unscored": 2060,
+            "covered": 32,
+            "supported": 32,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        }
+      }
+    }
+  },
+  "trials": {
+    "floor": {
+      "retained": 67,
+      "additional": 0,
+      "references": {
+        "ref36": [
+          0,
+          0,
+          67,
+          0,
+          0,
+          0
+        ],
+        "ref54": [
+          0,
+          0,
+          67,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "mean": {
+      "retained": 67,
+      "additional": 3,
+      "references": {
+        "ref36": [
+          0,
+          0,
+          70,
+          0,
+          0,
+          0
+        ],
+        "ref54": [
+          0,
+          0,
+          70,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "relative_span_-1": {
+      "retained": 67,
+      "additional": 0,
+      "references": {
+        "ref36": [
+          0,
+          0,
+          67,
+          0,
+          0,
+          0
+        ],
+        "ref54": [
+          0,
+          0,
+          67,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "relative_span_+1": {
+      "retained": 67,
+      "additional": 1,
+      "references": {
+        "ref36": [
+          0,
+          0,
+          68,
+          0,
+          0,
+          0
+        ],
+        "ref54": [
+          0,
+          0,
+          68,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "slope_delta_-1": {
+      "retained": 67,
+      "additional": 3,
+      "references": {
+        "ref36": [
+          0,
+          0,
+          70,
+          0,
+          0,
+          0
+        ],
+        "ref54": [
+          0,
+          0,
+          70,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "slope_delta_+1": {
+      "retained": 67,
+      "additional": 0,
+      "references": {
+        "ref36": [
+          0,
+          0,
+          67,
+          0,
+          0,
+          0
+        ],
+        "ref54": [
+          0,
+          0,
+          67,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "tail_power_-1": {
+      "retained": 67,
+      "additional": 3,
+      "references": {
+        "ref36": [
+          0,
+          0,
+          70,
+          0,
+          0,
+          0
+        ],
+        "ref54": [
+          0,
+          0,
+          70,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "tail_power_+1": {
+      "retained": 65,
+      "additional": 2,
+      "references": {
+        "ref36": [
+          0,
+          0,
+          67,
+          0,
+          0,
+          0
+        ],
+        "ref54": [
+          0,
+          0,
+          67,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "discordance_-1": {
+      "retained": 67,
+      "additional": 0,
+      "references": {
+        "ref36": [
+          0,
+          0,
+          67,
+          0,
+          0,
+          0
+        ],
+        "ref54": [
+          0,
+          0,
+          67,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "discordance_+1": {
+      "retained": 67,
+      "additional": 2,
+      "references": {
+        "ref36": [
+          0,
+          0,
+          69,
+          0,
+          0,
+          0
+        ],
+        "ref54": [
+          0,
+          0,
+          69,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "early_rr_-1": {
+      "retained": 67,
+      "additional": 2,
+      "references": {
+        "ref36": [
+          0,
+          0,
+          69,
+          0,
+          0,
+          0
+        ],
+        "ref54": [
+          0,
+          0,
+          69,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "early_rr_+1": {
+      "retained": 67,
+      "additional": 0,
+      "references": {
+        "ref36": [
+          0,
+          0,
+          67,
+          0,
+          0,
+          0
+        ],
+        "ref54": [
+          0,
+          0,
+          67,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "late_rr_-1": {
+      "retained": 67,
+      "additional": 0,
+      "references": {
+        "ref36": [
+          0,
+          0,
+          67,
+          0,
+          0,
+          0
+        ],
+        "ref54": [
+          0,
+          0,
+          67,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "late_rr_+1": {
+      "retained": 66,
+      "additional": 2,
+      "references": {
+        "ref36": [
+          0,
+          0,
+          68,
+          0,
+          0,
+          0
+        ],
+        "ref54": [
+          0,
+          0,
+          68,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "neighbor_delta_-1": {
+      "retained": 67,
+      "additional": 0,
+      "references": {
+        "ref36": [
+          0,
+          0,
+          67,
+          0,
+          0,
+          0
+        ],
+        "ref54": [
+          0,
+          0,
+          67,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "neighbor_delta_+1": {
+      "retained": 67,
+      "additional": 0,
+      "references": {
+        "ref36": [
+          0,
+          0,
+          67,
+          0,
+          0,
+          0
+        ],
+        "ref54": [
+          0,
+          0,
+          67,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "combined_-1": {
+      "retained": 63,
+      "additional": 0,
+      "references": {
+        "ref36": [
+          0,
+          0,
+          63,
+          0,
+          0,
+          0
+        ],
+        "ref54": [
+          0,
+          0,
+          63,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "combined_+1": {
+      "retained": 66,
+      "additional": 6,
+      "references": {
+        "ref36": [
+          0,
+          0,
+          72,
+          0,
+          0,
+          0
+        ],
+        "ref54": [
+          0,
+          0,
+          72,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  }
+}

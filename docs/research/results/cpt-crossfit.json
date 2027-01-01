@@ -1,0 +1,1596 @@
+{
+  "sources": {
+    "scripts/cpt_crossfit.py": "7ea7b974cdeca502350c6117e42bf0b5effc862a60d2ae35e3fc5b847210be8d",
+    "scripts/cpt_inputs.py": "77d027b309711162d953a1245f58cbfeb32dd25db4a4e67e5cdd19a3de162054",
+    "docs/research/results/cpt-frozen.json": "bb17bc4cb4dbb680a8caa14833eb3bf783cb9e0d4f0f88825b1673b8656a604f",
+    "docs/research/results/cpt-results.json": "69b0dbc8375d75fdaf1f85bbc95ca11a21299d046cdc5fd686e64441993e075f",
+    "docs/research/results/cpt-replication.json": "109215e60af3058e1108817e036466d92dd67144cb0c4d2ab03e40b884f92f33"
+  },
+  "records": {
+    "p10400": {
+      "fold": 4,
+      "candidates": 1,
+      "votes": []
+    },
+    "p09255": {
+      "fold": 3,
+      "candidates": 3,
+      "votes": []
+    },
+    "p09376": {
+      "fold": 0,
+      "candidates": 3,
+      "votes": []
+    },
+    "p10599": {
+      "fold": 0,
+      "candidates": 9,
+      "votes": []
+    },
+    "p07908": {
+      "fold": 3,
+      "candidates": 0,
+      "votes": []
+    },
+    "p05315": {
+      "fold": 2,
+      "candidates": 0,
+      "votes": []
+    },
+    "p10432": {
+      "fold": 2,
+      "candidates": 10,
+      "votes": []
+    },
+    "p01773": {
+      "fold": 2,
+      "candidates": 4,
+      "votes": []
+    },
+    "p06153": {
+      "fold": 0,
+      "candidates": 2,
+      "votes": []
+    },
+    "p06326": {
+      "fold": 4,
+      "candidates": 56,
+      "votes": []
+    },
+    "p10693": {
+      "fold": 3,
+      "candidates": 54,
+      "votes": []
+    },
+    "p10074": {
+      "fold": 1,
+      "candidates": 38,
+      "votes": []
+    },
+    "p02296": {
+      "fold": 1,
+      "candidates": 2,
+      "votes": []
+    },
+    "p10338": {
+      "fold": 4,
+      "candidates": 11,
+      "votes": [
+        [
+          1114336,
+          1,
+          2,
+          2
+        ],
+        [
+          1386591,
+          1,
+          2,
+          2
+        ],
+        [
+          1428332,
+          1,
+          2,
+          2
+        ]
+      ]
+    },
+    "p10384": {
+      "fold": 0,
+      "candidates": 7,
+      "votes": []
+    },
+    "p00337": {
+      "fold": 4,
+      "candidates": 8,
+      "votes": [
+        [
+          165799,
+          1,
+          0,
+          0
+        ]
+      ]
+    },
+    "p06487": {
+      "fold": 4,
+      "candidates": 10,
+      "votes": []
+    },
+    "p08189": {
+      "fold": 4,
+      "candidates": 46,
+      "votes": [
+        [
+          48125,
+          1,
+          4,
+          4
+        ],
+        [
+          101307,
+          1,
+          0,
+          0
+        ],
+        [
+          305229,
+          1,
+          2,
+          2
+        ],
+        [
+          377434,
+          1,
+          0,
+          0
+        ],
+        [
+          443728,
+          1,
+          0,
+          0
+        ],
+        [
+          465985,
+          1,
+          0,
+          0
+        ],
+        [
+          552302,
+          1,
+          5,
+          5
+        ],
+        [
+          579747,
+          1,
+          5,
+          5
+        ],
+        [
+          632550,
+          1,
+          0,
+          0
+        ],
+        [
+          645421,
+          1,
+          4,
+          4
+        ],
+        [
+          660644,
+          1,
+          0,
+          0
+        ],
+        [
+          670127,
+          1,
+          0,
+          0
+        ],
+        [
+          679139,
+          1,
+          0,
+          0
+        ],
+        [
+          688462,
+          1,
+          0,
+          0
+        ],
+        [
+          713912,
+          2,
+          0,
+          0
+        ],
+        [
+          743311,
+          1,
+          0,
+          0
+        ],
+        [
+          812241,
+          1,
+          0,
+          0
+        ],
+        [
+          1039790,
+          2,
+          0,
+          0
+        ],
+        [
+          1183425,
+          2,
+          0,
+          0
+        ],
+        [
+          1205958,
+          1,
+          0,
+          0
+        ],
+        [
+          1444214,
+          1,
+          0,
+          0
+        ],
+        [
+          1470940,
+          2,
+          0,
+          0
+        ]
+      ]
+    },
+    "p07991": {
+      "fold": 3,
+      "candidates": 39,
+      "votes": []
+    },
+    "p06462": {
+      "fold": 0,
+      "candidates": 2,
+      "votes": []
+    },
+    "p01275": {
+      "fold": 0,
+      "candidates": 0,
+      "votes": []
+    },
+    "p09999": {
+      "fold": 4,
+      "candidates": 11,
+      "votes": []
+    },
+    "p09862": {
+      "fold": 3,
+      "candidates": 24,
+      "votes": []
+    },
+    "p01081": {
+      "fold": 0,
+      "candidates": 3,
+      "votes": []
+    },
+    "p09856": {
+      "fold": 2,
+      "candidates": 0,
+      "votes": []
+    },
+    "p00076": {
+      "fold": 4,
+      "candidates": 16,
+      "votes": []
+    },
+    "p01535": {
+      "fold": 3,
+      "candidates": 1,
+      "votes": []
+    },
+    "p09125": {
+      "fold": 4,
+      "candidates": 6,
+      "votes": [
+        [
+          74757,
+          1,
+          2,
+          2
+        ],
+        [
+          349290,
+          1,
+          2,
+          2
+        ]
+      ]
+    },
+    "p08839": {
+      "fold": 1,
+      "candidates": 25,
+      "votes": []
+    },
+    "p09321": {
+      "fold": 3,
+      "candidates": 19,
+      "votes": []
+    },
+    "p00837": {
+      "fold": 0,
+      "candidates": 90,
+      "votes": []
+    },
+    "p02495": {
+      "fold": 2,
+      "candidates": 142,
+      "votes": [
+        [
+          73220,
+          1,
+          4,
+          4
+        ],
+        [
+          106588,
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "p06918": {
+      "fold": 3,
+      "candidates": 0,
+      "votes": []
+    },
+    "p09624": {
+      "fold": 1,
+      "candidates": 24,
+      "votes": []
+    },
+    "p08442": {
+      "fold": 1,
+      "candidates": 15,
+      "votes": []
+    },
+    "p06219": {
+      "fold": 2,
+      "candidates": 17,
+      "votes": []
+    },
+    "p00986": {
+      "fold": 1,
+      "candidates": 1,
+      "votes": []
+    },
+    "p09995": {
+      "fold": 0,
+      "candidates": 2,
+      "votes": []
+    },
+    "p00802": {
+      "fold": 0,
+      "candidates": 19,
+      "votes": [
+        [
+          522777,
+          1,
+          2,
+          2
+        ],
+        [
+          1241947,
+          1,
+          4,
+          4
+        ],
+        [
+          1247171,
+          1,
+          2,
+          2
+        ],
+        [
+          1270526,
+          1,
+          2,
+          2
+        ],
+        [
+          1271921,
+          1,
+          2,
+          2
+        ],
+        [
+          1284012,
+          1,
+          2,
+          2
+        ],
+        [
+          1285634,
+          1,
+          2,
+          2
+        ]
+      ]
+    },
+    "p10001": {
+      "fold": 2,
+      "candidates": 4,
+      "votes": []
+    },
+    "p10010": {
+      "fold": 1,
+      "candidates": 10,
+      "votes": []
+    },
+    "p10723": {
+      "fold": 0,
+      "candidates": 15,
+      "votes": []
+    },
+    "p08933": {
+      "fold": 0,
+      "candidates": 2,
+      "votes": []
+    },
+    "p00638": {
+      "fold": 0,
+      "candidates": 9,
+      "votes": []
+    },
+    "p00127": {
+      "fold": 2,
+      "candidates": 3,
+      "votes": []
+    },
+    "p01205": {
+      "fold": 0,
+      "candidates": 14,
+      "votes": []
+    },
+    "p03161": {
+      "fold": 1,
+      "candidates": 7,
+      "votes": []
+    },
+    "p00668": {
+      "fold": 1,
+      "candidates": 4,
+      "votes": []
+    },
+    "p06560": {
+      "fold": 4,
+      "candidates": 20,
+      "votes": []
+    },
+    "p00075": {
+      "fold": 1,
+      "candidates": 206,
+      "votes": []
+    },
+    "p10489": {
+      "fold": 0,
+      "candidates": 0,
+      "votes": []
+    },
+    "p07118": {
+      "fold": 1,
+      "candidates": 177,
+      "votes": []
+    },
+    "p10417": {
+      "fold": 1,
+      "candidates": 29,
+      "votes": []
+    },
+    "p07897": {
+      "fold": 2,
+      "candidates": 3,
+      "votes": []
+    },
+    "p01109": {
+      "fold": 4,
+      "candidates": 0,
+      "votes": []
+    },
+    "p03608": {
+      "fold": 3,
+      "candidates": 0,
+      "votes": []
+    },
+    "p07153": {
+      "fold": 2,
+      "candidates": 203,
+      "votes": []
+    },
+    "p08106": {
+      "fold": 1,
+      "candidates": 6,
+      "votes": [
+        [
+          1250216,
+          1,
+          2,
+          2
+        ]
+      ]
+    },
+    "p08183": {
+      "fold": 3,
+      "candidates": 3,
+      "votes": []
+    },
+    "p08493": {
+      "fold": 3,
+      "candidates": 29,
+      "votes": []
+    },
+    "p09355": {
+      "fold": 1,
+      "candidates": 141,
+      "votes": []
+    },
+    "p09165": {
+      "fold": 3,
+      "candidates": 85,
+      "votes": []
+    },
+    "p06182": {
+      "fold": 0,
+      "candidates": 98,
+      "votes": []
+    },
+    "p08883": {
+      "fold": 3,
+      "candidates": 20,
+      "votes": []
+    },
+    "p09046": {
+      "fold": 2,
+      "candidates": 70,
+      "votes": []
+    },
+    "p00432": {
+      "fold": 2,
+      "candidates": 66,
+      "votes": []
+    },
+    "p08429": {
+      "fold": 4,
+      "candidates": 28,
+      "votes": []
+    },
+    "p07925": {
+      "fold": 2,
+      "candidates": 26,
+      "votes": [
+        [
+          1394264,
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "p04745": {
+      "fold": 3,
+      "candidates": 0,
+      "votes": []
+    },
+    "p09042": {
+      "fold": 2,
+      "candidates": 7,
+      "votes": []
+    },
+    "p10738": {
+      "fold": 1,
+      "candidates": 5,
+      "votes": []
+    },
+    "p02567": {
+      "fold": 4,
+      "candidates": 0,
+      "votes": []
+    },
+    "p00174": {
+      "fold": 0,
+      "candidates": 1,
+      "votes": []
+    },
+    "p00336": {
+      "fold": 3,
+      "candidates": 24,
+      "votes": []
+    },
+    "p00570": {
+      "fold": 2,
+      "candidates": 3,
+      "votes": [
+        [
+          905321,
+          1,
+          2,
+          2
+        ]
+      ]
+    },
+    "p00995": {
+      "fold": 1,
+      "candidates": 7,
+      "votes": []
+    },
+    "p01106": {
+      "fold": 1,
+      "candidates": 2,
+      "votes": []
+    },
+    "p01201": {
+      "fold": 3,
+      "candidates": 11,
+      "votes": []
+    },
+    "p01357": {
+      "fold": 1,
+      "candidates": 24,
+      "votes": [
+        [
+          561277,
+          2,
+          0,
+          0
+        ],
+        [
+          710130,
+          3,
+          2,
+          2
+        ],
+        [
+          713516,
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    "p01373": {
+      "fold": 3,
+      "candidates": 0,
+      "votes": []
+    },
+    "p01381": {
+      "fold": 0,
+      "candidates": 1,
+      "votes": []
+    },
+    "p01523": {
+      "fold": 3,
+      "candidates": 82,
+      "votes": []
+    },
+    "p01836": {
+      "fold": 2,
+      "candidates": 1,
+      "votes": []
+    },
+    "p02131": {
+      "fold": 3,
+      "candidates": 22,
+      "votes": []
+    },
+    "p02166": {
+      "fold": 0,
+      "candidates": 94,
+      "votes": [
+        [
+          827097,
+          1,
+          4,
+          4
+        ]
+      ]
+    },
+    "p02184": {
+      "fold": 3,
+      "candidates": 4,
+      "votes": []
+    },
+    "p03501": {
+      "fold": 2,
+      "candidates": 10,
+      "votes": [
+        [
+          948625,
+          2,
+          2,
+          2
+        ],
+        [
+          1015174,
+          1,
+          4,
+          4
+        ]
+      ]
+    },
+    "p04676": {
+      "fold": 4,
+      "candidates": 23,
+      "votes": []
+    },
+    "p04754": {
+      "fold": 4,
+      "candidates": 23,
+      "votes": [
+        [
+          793187,
+          2,
+          1,
+          1
+        ],
+        [
+          797343,
+          2,
+          1,
+          1
+        ],
+        [
+          967913,
+          2,
+          1,
+          1
+        ]
+      ]
+    },
+    "p04757": {
+      "fold": 0,
+      "candidates": 2,
+      "votes": []
+    },
+    "p04778": {
+      "fold": 1,
+      "candidates": 11,
+      "votes": []
+    },
+    "p04877": {
+      "fold": 2,
+      "candidates": 0,
+      "votes": []
+    },
+    "p06052": {
+      "fold": 4,
+      "candidates": 2,
+      "votes": []
+    },
+    "p06211": {
+      "fold": 4,
+      "candidates": 6,
+      "votes": []
+    },
+    "p06236": {
+      "fold": 4,
+      "candidates": 16,
+      "votes": []
+    },
+    "p06501": {
+      "fold": 3,
+      "candidates": 7,
+      "votes": []
+    },
+    "p06685": {
+      "fold": 3,
+      "candidates": 1,
+      "votes": []
+    },
+    "p06719": {
+      "fold": 0,
+      "candidates": 21,
+      "votes": [
+        [
+          698688,
+          1,
+          1,
+          1
+        ],
+        [
+          992118,
+          1,
+          1,
+          1
+        ],
+        [
+          1194230,
+          2,
+          2,
+          2
+        ],
+        [
+          1204523,
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    "p06786": {
+      "fold": 2,
+      "candidates": 2,
+      "votes": []
+    },
+    "p06898": {
+      "fold": 2,
+      "candidates": 4,
+      "votes": []
+    },
+    "p07019": {
+      "fold": 2,
+      "candidates": 1,
+      "votes": []
+    },
+    "p07109": {
+      "fold": 0,
+      "candidates": 4,
+      "votes": []
+    },
+    "p07467": {
+      "fold": 3,
+      "candidates": 0,
+      "votes": []
+    },
+    "p07520": {
+      "fold": 1,
+      "candidates": 8,
+      "votes": []
+    },
+    "p07651": {
+      "fold": 2,
+      "candidates": 3,
+      "votes": []
+    },
+    "p07876": {
+      "fold": 3,
+      "candidates": 24,
+      "votes": []
+    },
+    "p07959": {
+      "fold": 2,
+      "candidates": 14,
+      "votes": []
+    },
+    "p07988": {
+      "fold": 4,
+      "candidates": 5,
+      "votes": []
+    },
+    "p08042": {
+      "fold": 4,
+      "candidates": 14,
+      "votes": [
+        [
+          970037,
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "p08178": {
+      "fold": 2,
+      "candidates": 2,
+      "votes": []
+    },
+    "p08349": {
+      "fold": 0,
+      "candidates": 8,
+      "votes": []
+    },
+    "p08388": {
+      "fold": 2,
+      "candidates": 12,
+      "votes": []
+    },
+    "p08552": {
+      "fold": 3,
+      "candidates": 17,
+      "votes": []
+    },
+    "p08751": {
+      "fold": 1,
+      "candidates": 8,
+      "votes": []
+    },
+    "p08793": {
+      "fold": 1,
+      "candidates": 5,
+      "votes": []
+    },
+    "p08803": {
+      "fold": 4,
+      "candidates": 1,
+      "votes": []
+    },
+    "p08837": {
+      "fold": 0,
+      "candidates": 11,
+      "votes": []
+    },
+    "p09110": {
+      "fold": 4,
+      "candidates": 27,
+      "votes": []
+    },
+    "p09207": {
+      "fold": 1,
+      "candidates": 15,
+      "votes": []
+    },
+    "p09386": {
+      "fold": 4,
+      "candidates": 10,
+      "votes": []
+    },
+    "p09514": {
+      "fold": 1,
+      "candidates": 1,
+      "votes": []
+    },
+    "p09545": {
+      "fold": 4,
+      "candidates": 12,
+      "votes": []
+    },
+    "p09549": {
+      "fold": 3,
+      "candidates": 3,
+      "votes": []
+    },
+    "p09584": {
+      "fold": 0,
+      "candidates": 7,
+      "votes": []
+    },
+    "p09587": {
+      "fold": 3,
+      "candidates": 7,
+      "votes": []
+    },
+    "p09707": {
+      "fold": 3,
+      "candidates": 4,
+      "votes": []
+    },
+    "p09816": {
+      "fold": 1,
+      "candidates": 7,
+      "votes": []
+    },
+    "p09875": {
+      "fold": 3,
+      "candidates": 4,
+      "votes": []
+    },
+    "p09930": {
+      "fold": 0,
+      "candidates": 1,
+      "votes": []
+    },
+    "p10025": {
+      "fold": 1,
+      "candidates": 6,
+      "votes": []
+    },
+    "p10057": {
+      "fold": 4,
+      "candidates": 12,
+      "votes": []
+    },
+    "p10386": {
+      "fold": 0,
+      "candidates": 2,
+      "votes": []
+    },
+    "p10392": {
+      "fold": 2,
+      "candidates": 8,
+      "votes": []
+    },
+    "p10659": {
+      "fold": 4,
+      "candidates": 3,
+      "votes": []
+    },
+    "p10682": {
+      "fold": 3,
+      "candidates": 9,
+      "votes": []
+    },
+    "p10692": {
+      "fold": 2,
+      "candidates": 4,
+      "votes": []
+    },
+    "p10916": {
+      "fold": 2,
+      "candidates": 14,
+      "votes": []
+    },
+    "p10946": {
+      "fold": 1,
+      "candidates": 1,
+      "votes": []
+    },
+    "p10586": {
+      "fold": 1,
+      "candidates": 16,
+      "votes": []
+    },
+    "p10736": {
+      "fold": 4,
+      "candidates": 26,
+      "votes": []
+    },
+    "p10848": {
+      "fold": 1,
+      "candidates": 18,
+      "votes": []
+    },
+    "p00142": {
+      "fold": 3,
+      "candidates": 21,
+      "votes": []
+    },
+    "p09756": {
+      "fold": 0,
+      "candidates": 10,
+      "votes": []
+    },
+    "p07738": {
+      "fold": 1,
+      "candidates": 22,
+      "votes": []
+    },
+    "p00244": {
+      "fold": 4,
+      "candidates": 16,
+      "votes": []
+    },
+    "p01488": {
+      "fold": 0,
+      "candidates": 8,
+      "votes": []
+    },
+    "p01707": {
+      "fold": 2,
+      "candidates": 14,
+      "votes": []
+    },
+    "p08238": {
+      "fold": 2,
+      "candidates": 4,
+      "votes": []
+    },
+    "p10684": {
+      "fold": 4,
+      "candidates": 7,
+      "votes": []
+    },
+    "p06801": {
+      "fold": 0,
+      "candidates": 13,
+      "votes": []
+    },
+    "p07078": {
+      "fold": 0,
+      "candidates": 10,
+      "votes": []
+    },
+    "p07577": {
+      "fold": 3,
+      "candidates": 20,
+      "votes": []
+    },
+    "p07665": {
+      "fold": 0,
+      "candidates": 3,
+      "votes": []
+    },
+    "p08902": {
+      "fold": 0,
+      "candidates": 7,
+      "votes": []
+    },
+    "p00827": {
+      "fold": 2,
+      "candidates": 0,
+      "votes": []
+    },
+    "p01425": {
+      "fold": 1,
+      "candidates": 2,
+      "votes": []
+    },
+    "p10607": {
+      "fold": 2,
+      "candidates": 1,
+      "votes": []
+    },
+    "p08600": {
+      "fold": 1,
+      "candidates": 78,
+      "votes": [
+        [
+          7024,
+          1,
+          2,
+          2
+        ],
+        [
+          237810,
+          1,
+          2,
+          2
+        ],
+        [
+          288452,
+          1,
+          2,
+          2
+        ],
+        [
+          473591,
+          2,
+          2,
+          2
+        ],
+        [
+          599593,
+          1,
+          2,
+          2
+        ],
+        [
+          866120,
+          2,
+          2,
+          2
+        ],
+        [
+          888765,
+          1,
+          2,
+          2
+        ],
+        [
+          1300956,
+          1,
+          2,
+          2
+        ],
+        [
+          1414137,
+          3,
+          4,
+          4
+        ],
+        [
+          1461040,
+          1,
+          2,
+          2
+        ]
+      ]
+    },
+    "p09879": {
+      "fold": 2,
+      "candidates": 60,
+      "votes": [
+        [
+          4306,
+          1,
+          2,
+          2
+        ]
+      ]
+    },
+    "p09265": {
+      "fold": 0,
+      "candidates": 1,
+      "votes": []
+    },
+    "p03488": {
+      "fold": 3,
+      "candidates": 9,
+      "votes": []
+    },
+    "p09020": {
+      "fold": 1,
+      "candidates": 2,
+      "votes": []
+    },
+    "p02233": {
+      "fold": 3,
+      "candidates": 8,
+      "votes": []
+    },
+    "p00267": {
+      "fold": 1,
+      "candidates": 94,
+      "votes": [
+        [
+          659663,
+          1,
+          2,
+          2
+        ],
+        [
+          741328,
+          1,
+          2,
+          2
+        ],
+        [
+          959491,
+          2,
+          2,
+          2
+        ],
+        [
+          1119399,
+          1,
+          2,
+          2
+        ],
+        [
+          1327002,
+          1,
+          2,
+          2
+        ]
+      ]
+    },
+    "p04964": {
+      "fold": 4,
+      "candidates": 16,
+      "votes": [
+        [
+          493676,
+          1,
+          4,
+          4
+        ],
+        [
+          706058,
+          1,
+          4,
+          4
+        ],
+        [
+          1421692,
+          1,
+          2,
+          2
+        ]
+      ]
+    },
+    "p01168": {
+      "fold": 1,
+      "candidates": 13,
+      "votes": [
+        [
+          380,
+          1,
+          4,
+          4
+        ]
+      ]
+    },
+    "p01353": {
+      "fold": 4,
+      "candidates": 4,
+      "votes": []
+    },
+    "p00437": {
+      "fold": 2,
+      "candidates": 1,
+      "votes": []
+    },
+    "p08783": {
+      "fold": 0,
+      "candidates": 19,
+      "votes": [
+        [
+          131482,
+          1,
+          2,
+          2
+        ],
+        [
+          133094,
+          1,
+          2,
+          2
+        ],
+        [
+          239008,
+          1,
+          2,
+          2
+        ],
+        [
+          766810,
+          1,
+          2,
+          2
+        ],
+        [
+          1020154,
+          1,
+          2,
+          2
+        ],
+        [
+          1196308,
+          1,
+          2,
+          2
+        ],
+        [
+          1261263,
+          1,
+          2,
+          2
+        ],
+        [
+          1432129,
+          1,
+          2,
+          2
+        ],
+        [
+          1434567,
+          1,
+          2,
+          2
+        ],
+        [
+          1503215,
+          1,
+          2,
+          2
+        ]
+      ]
+    },
+    "p08868": {
+      "fold": 4,
+      "candidates": 269,
+      "votes": []
+    },
+    "p10385": {
+      "fold": 3,
+      "candidates": 37,
+      "votes": []
+    },
+    "p10455": {
+      "fold": 4,
+      "candidates": 50,
+      "votes": [
+        [
+          906631,
+          1,
+          4,
+          4
+        ]
+      ]
+    },
+    "p08334": {
+      "fold": 4,
+      "candidates": 61,
+      "votes": []
+    },
+    "p08796": {
+      "fold": 2,
+      "candidates": 36,
+      "votes": []
+    }
+  },
+  "fits": [
+    {
+      "test": 0,
+      "calibration": 1,
+      "training_beats": 2154,
+      "controls": 811,
+      "maximum": 0.6153979575619953,
+      "limit": 0.6253979575619953,
+      "selected": 0
+    },
+    {
+      "test": 1,
+      "calibration": 0,
+      "training_beats": 2154,
+      "controls": 459,
+      "maximum": 0.5268404059744669,
+      "limit": 0.5368404059744669,
+      "selected": 9
+    },
+    {
+      "test": 0,
+      "calibration": 2,
+      "training_beats": 2435,
+      "controls": 709,
+      "maximum": 0.6118312723002498,
+      "limit": 0.6218312723002498,
+      "selected": 3
+    },
+    {
+      "test": 2,
+      "calibration": 0,
+      "training_beats": 2435,
+      "controls": 459,
+      "maximum": 0.6184086351706389,
+      "limit": 0.6284086351706389,
+      "selected": 2
+    },
+    {
+      "test": 0,
+      "calibration": 3,
+      "training_beats": 2593,
+      "controls": 567,
+      "maximum": 0.5446469485495992,
+      "limit": 0.5546469485495992,
+      "selected": 21
+    },
+    {
+      "test": 3,
+      "calibration": 0,
+      "training_beats": 2593,
+      "controls": 459,
+      "maximum": 0.6072924032170907,
+      "limit": 0.6172924032170907,
+      "selected": 0
+    },
+    {
+      "test": 0,
+      "calibration": 4,
+      "training_beats": 2370,
+      "controls": 577,
+      "maximum": 0.7662455987231401,
+      "limit": 0.7762455987231401,
+      "selected": 0
+    },
+    {
+      "test": 4,
+      "calibration": 0,
+      "training_beats": 2370,
+      "controls": 459,
+      "maximum": 0.675976874552562,
+      "limit": 0.685976874552562,
+      "selected": 7
+    },
+    {
+      "test": 1,
+      "calibration": 2,
+      "training_beats": 1903,
+      "controls": 709,
+      "maximum": 0.5353181608694145,
+      "limit": 0.5453181608694145,
+      "selected": 3
+    },
+    {
+      "test": 2,
+      "calibration": 1,
+      "training_beats": 1903,
+      "controls": 811,
+      "maximum": 0.5932211747147417,
+      "limit": 0.6032211747147417,
+      "selected": 0
+    },
+    {
+      "test": 1,
+      "calibration": 3,
+      "training_beats": 2061,
+      "controls": 567,
+      "maximum": 0.45607232861353264,
+      "limit": 0.5,
+      "selected": 6
+    },
+    {
+      "test": 3,
+      "calibration": 1,
+      "training_beats": 2061,
+      "controls": 811,
+      "maximum": 0.597705312575056,
+      "limit": 0.607705312575056,
+      "selected": 0
+    },
+    {
+      "test": 1,
+      "calibration": 4,
+      "training_beats": 1838,
+      "controls": 577,
+      "maximum": 0.5252392086230964,
+      "limit": 0.5352392086230964,
+      "selected": 11
+    },
+    {
+      "test": 4,
+      "calibration": 1,
+      "training_beats": 1838,
+      "controls": 811,
+      "maximum": 0.5959972254520555,
+      "limit": 0.6059972254520555,
+      "selected": 0
+    },
+    {
+      "test": 2,
+      "calibration": 3,
+      "training_beats": 2342,
+      "controls": 567,
+      "maximum": 0.48017615537927244,
+      "limit": 0.5,
+      "selected": 6
+    },
+    {
+      "test": 3,
+      "calibration": 2,
+      "training_beats": 2342,
+      "controls": 709,
+      "maximum": 0.6462309475306244,
+      "limit": 0.6562309475306244,
+      "selected": 0
+    },
+    {
+      "test": 2,
+      "calibration": 4,
+      "training_beats": 2119,
+      "controls": 577,
+      "maximum": 0.7763338547633554,
+      "limit": 0.7863338547633554,
+      "selected": 0
+    },
+    {
+      "test": 4,
+      "calibration": 2,
+      "training_beats": 2119,
+      "controls": 709,
+      "maximum": 0.7804739046186806,
+      "limit": 0.7904739046186806,
+      "selected": 0
+    },
+    {
+      "test": 3,
+      "calibration": 4,
+      "training_beats": 2277,
+      "controls": 577,
+      "maximum": 0.7724030618241243,
+      "limit": 0.7824030618241243,
+      "selected": 0
+    },
+    {
+      "test": 4,
+      "calibration": 3,
+      "training_beats": 2277,
+      "controls": 567,
+      "maximum": 0.4578527113601218,
+      "limit": 0.5,
+      "selected": 36
+    }
+  ],
+  "minimum_votes": 4
+}

@@ -947,3 +947,13 @@ and eight of 13 in p04608. These are development results. Among
 V was recovered, in p07897. No N or S was lost, patient coverage
 was unchanged and F remains unverified. Production assets remain
 unchanged.
+
+## Cross-patient waveform transfer
+
+RESEARCH ONLY. The [stricter ventricular rule](../research/cross_patient_waveform_transfer.md)
+corrected 46 of 57 errors in p09355, 16 of 17 in p00802 and
+five of 19 in p07991. All three informed development. The initial
+rule lost one S on 66 independent patients. The strict arm avoided
+that loss but corrected zero of 33 errors. In a separate 36-patient
+confirmation it corrected zero of 392 errors and changed one
+unscored call. F remains unverified. Production assets are unchanged.

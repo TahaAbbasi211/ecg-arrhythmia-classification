@@ -861,3 +861,15 @@ to 36.36%. The sole sparse error remained in p09209. All 57 residual
 errors in p09355 lacked close V support. A simulated 0.05 increase
 in relative amplitude lost four development S beats in the
 [sensitivity analysis](../research/results/bcm-stress.json).
+
+## Direct morphology transfer and robust calibration
+
+Commit `6d5473a` froze the [transfer models and calibration](../research/cross_patient_waveform_transfer.md).
+The initial rule recovered 74 of 93 development errors and mislabeled
+one true S in p02131. Raising all three limits by 0.025 preserved
+67 development corrections and avoided that loss. Commit `c8d7dec`
+reserved 36 additional patients to test this choice. Their only
+change was unscored in p00267. No independent V was recovered.
+The [exploratory cross-validation](../research/results/cpt-crossfit.json)
+found no unanimous decision across four patient-disjoint fits per
+test fold.

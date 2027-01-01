@@ -9,7 +9,7 @@ from scripts.dro_report import read
 from src.cpt_features import extract
 from src.cpt import policy, FIELDS, ROUTES
 
-HEADER = ("peak_360hz", "previous", *FIELDS, "eligible", "route", "adaptive")
+HEADER = ("peak_360hz", "previous", *FIELDS, "eligible", "route", "strict_limit", "initial", "strict")
 
 
 def infer(signal, fs, person):
@@ -24,10 +24,10 @@ def review(signal, fs, person):
     grids, d = infer(signal, fs, person)
     previous = grids["previous"][1]
     by_index = {j: i for i, j in enumerate(np.flatnonzero(previous == 1))}
-    for j, (peak, label) in enumerate(zip(*grids["adaptive"], strict=True)):
+    for j, (peak, label) in enumerate(zip(*grids["strict"], strict=True)):
         i = by_index.get(j)
         if i is None:
-            detail = [""] * (len(FIELDS) + 2)
+            detail = [""] * (len(FIELDS) + 3)
         else:
             route = d["route"][i]
             eligible = d["eligible"][i]
@@ -35,8 +35,9 @@ def review(signal, fs, person):
                 *[d[k][i] if eligible or k not in ("score", "limit") else "" for k in FIELDS],
                 eligible,
                 ROUTES[route] if eligible else "",
+                d["limit"][i] + 0.025 if eligible else "",
             ]
-        yield peak, LABELS[previous[j]], *detail, LABELS[label]
+        yield peak, LABELS[previous[j]], *detail, LABELS[grids["adaptive"][1][j]], LABELS[label]
 
 
 if __name__ == "__main__":
