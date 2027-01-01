@@ -21,10 +21,16 @@ def bundle():
     return model, cfg["config"]
 
 
+def restrict(info):
+    """Reserve automatic N calls for the recurring wide morphology route."""
+    allowed = info["route"] == ROUTES.index("repetitive")
+    return dict(info, initial=info["restore"], restore=info["restore"] & allowed)
+
+
 def verify(grid, pos, x):
     model, cfg = bundle()
     z = scores(x, model)
-    info = decide(x, z, cfg)
+    info = restrict(decide(x, z, cfg))
     return apply(grid, pos, info), dict(info, z=z)
 
 

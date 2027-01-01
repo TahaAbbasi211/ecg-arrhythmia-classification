@@ -7,12 +7,13 @@ from pathlib import Path
 import numpy as np
 from scripts.pnm_cache import load, split, held, REPORT, digest
 from scripts.pnm_reserve import PATH
+from scripts.pnm_confirm_data import FILE, confirmation
 from scripts.pnm_review import FROZEN, verify, apply, ROUTES
 from scripts.avd_report import REF, aggregate
 from scripts.rsn_metrics import measure
 from src.research import save
 
-ARMS = ("previous", "screened", "restored")
+ARMS = ("previous", "screened", "initial", "restored")
 TOLS = ((36, 100), (54, 150))
 
 
@@ -24,6 +25,7 @@ def audit(item):
     (_, after), info = verify(grid, peaks, x)
     active = info["active"]
     _, screen = apply(grid, peaks, info, restore=False)
+    _, initial = apply(grid, peaks, dict(info, restore=info["initial"]))
     assert np.array_equal(after != q, screen != q)
     rows = []
     for i in np.flatnonzero(active):
@@ -32,6 +34,7 @@ def audit(item):
                 role,
                 k,
                 int(peaks[i]),
+                "N" if info["initial"][i] else "X",
                 "N" if info["restore"][i] else "X",
                 ROUTES[info["route"][i]],
                 *map(float, info["z"][i]),
@@ -45,7 +48,7 @@ def audit(item):
     for tol, ms in TOLS:
         cm = measure(p, t, y, tol, q)["cm"]
         arms = {"previous": cm}
-        for arm, calls in (("screened", screen), ("restored", after)):
+        for arm, calls in (("screened", screen), ("initial", initial), ("restored", after)):
             current = cm.copy()
             for i in np.flatnonzero(active):
                 ref = row[f"ref{tol}"][i]
@@ -54,7 +57,7 @@ def audit(item):
                     current[ref, calls[np.searchsorted(p, peaks[i])]] += 1
             if (current < 0).any():
                 raise ValueError("Invalid change ledger")
-            if active.any() and (arm == "restored" or role in ("target", "held")):
+            if active.any() and (arm == "restored" or role in ("target", "held", "confirmation")):
                 np.testing.assert_equal(current, measure(p, t, y, tol, calls)["cm"])
             arms[arm] = current
         matrices[str(ms)] = arms
@@ -101,15 +104,26 @@ def check(records, independent):
     for k, data in replication["records"].items():
         for ms, row in data.items():
             np.testing.assert_equal(records[k][ms]["previous"], row["combined"])
-    counts = json.loads(PATH.read_text())["counts"]
+    check_support(records, independent, PATH)
+
+
+def check_support(records, independent, manifest):
+    counts = json.loads(manifest.read_text())["counts"]
     for k, r in independent.items():
         c = counts[r["segment"]]
         for _, ms in TOLS:
             np.testing.assert_equal(records[k][str(ms)]["previous"].sum(1)[:3], [c[n] for n in "NSV"])
 
 
-def run():
+def run(confirm=False):
     parts = split() | dict(held=held())
+    prefix = "pnm"
+    if confirm:
+        extra = confirmation()
+        if set(extra).intersection(set().union(*parts.values())):
+            raise ValueError("Repeated confirmation patient")
+        parts = dict(confirmation=extra)
+        prefix = "pnm-confirmation"
     if len(set().union(*parts.values())) != sum(map(len, parts.values())):
         raise ValueError("Overlapping samples")
     records, results = {}, {}
@@ -134,9 +148,14 @@ def run():
                 {n: int(m[n]) for n in ("removed", "helped", "gained_n", "new_n_fp", "lost")},
                 flush=True,
             )
-    check(records, parts["held"])
+    if confirm:
+        check_support(records, extra, FILE)
+    else:
+        check(records, parts["held"])
     files = [
         FROZEN,
+        FILE,
+        Path("scripts/pnm_confirm_data.py"),
         Path("scripts/pnm_report.py"),
         Path("scripts/pnm_review.py"),
         Path("scripts/rsn_metrics.py"),
@@ -147,21 +166,23 @@ def run():
         ("patients", "sample patient tolerance_ms arm class references tp fp", patients),
         (
             "changes",
-            "sample patient peak_360hz after route v_logit n_logit artifact_logit reject_margin normal_margin ref100 ref150",
+            "sample patient peak_360hz initial after route v_logit n_logit artifact_logit reject_margin normal_margin ref100 ref150",
             changes,
         ),
     ):
-        path = REPORT / f"pnm-{tag}.csv"
+        path = REPORT / f"{prefix}-{tag}.csv"
         files.append(path)
         with path.open("w", encoding="utf-8", newline="") as stream:
             writer = csv.writer(stream, lineterminator="\n")
             writer.writerow(header.split())
             writer.writerows(rows)
     save(
-        REPORT / "pnm-results.json",
+        REPORT / f"{prefix}-results.json",
         dict(sources={p.as_posix(): digest(p) for p in files}, groups=results),
     )
 
 
 if __name__ == "__main__":
-    run()
+    import sys
+
+    run("--confirmation" in sys.argv)
