@@ -1,0 +1,1330 @@
+{
+  "sources": {
+    "src/cmr_strict.py": "52ef7f3811cae664d4375f721f8325f6c3a387b7fcb295fe6b9de5e8562b7e1f",
+    "scripts/cmr_strict.py": "fa36366804970a5e223f883c307c6c33897bf6266d236f26d29b76b0f932b11b",
+    "docs/research/results/cmr-results.json": "26fa4dc84410d552e743c422c25674eedac48cc8235ef086ff9ac309b27543c1",
+    "docs/research/results/cmr-events.csv": "b7117f9d2ea5650b54b0161fac3819f2b79295f345dbe9023d8b30c31722b2eb"
+  },
+  "buffer": 0.08,
+  "retained": {
+    "p09879": [
+      49067,
+      764555,
+      769414
+    ],
+    "p00267": [
+      817462
+    ],
+    "p04964": [
+      1411173
+    ],
+    "p08783": [
+      131482,
+      257323,
+      766810,
+      1196308,
+      1261263,
+      1434567,
+      1468713,
+      1495703,
+      1503215
+    ],
+    "p06187": [
+      14199,
+      27042,
+      59175,
+      61158,
+      63123,
+      66362,
+      70234,
+      78219,
+      86660,
+      140012,
+      142064,
+      156102,
+      524812,
+      564072,
+      580572,
+      587470,
+      617925,
+      698027,
+      723195,
+      971544,
+      984069,
+      1246569,
+      1364962
+    ],
+    "p08734": [
+      198477,
+      259845,
+      277916,
+      299968,
+      864653,
+      881293,
+      883260,
+      963924,
+      1323967,
+      1335260,
+      1417253
+    ],
+    "p01278": [
+      1197045,
+      1300552,
+      1369543,
+      1409316
+    ]
+  },
+  "groups": {
+    "development": {
+      "patients": 374,
+      "dense": 374,
+      "candidates": 6297,
+      "36": {
+        "previous": {
+          "N": {
+            "precision": 0.9892070507858424,
+            "recall": 0.9886291700799179,
+            "f1": 0.9889180260107964,
+            "support": 1514929,
+            "predicted": 1514044
+          },
+          "S": {
+            "precision": 0.40726817042606517,
+            "recall": 0.6590064210882055,
+            "f1": 0.5034206789725055,
+            "support": 2959,
+            "predicted": 4788,
+            "correct": 1950,
+            "unscored": 1509,
+            "covered": 193,
+            "supported": 222,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.6970838687196463,
+            "recall": 0.8730565708362883,
+            "f1": 0.7752091936206542,
+            "support": 36662,
+            "predicted": 45917,
+            "correct": 32008,
+            "unscored": 23938,
+            "covered": 323,
+            "supported": 327,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "adaptive": {
+          "N": {
+            "precision": 0.9892070507858424,
+            "recall": 0.9886291700799179,
+            "f1": 0.9889180260107964,
+            "support": 1514929,
+            "predicted": 1514044
+          },
+          "S": {
+            "precision": 0.41173986486486486,
+            "recall": 0.6590064210882055,
+            "f1": 0.50682261208577,
+            "support": 2959,
+            "predicted": 4736,
+            "correct": 1950,
+            "unscored": 1509,
+            "covered": 193,
+            "supported": 222,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              -52,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ],
+            "precision_gain": {
+              "valid": 10000,
+              "draws": 10000,
+              "interval": [
+                0.0007317480554791437,
+                0.010470240240274637
+              ]
+            },
+            "fp_reduced": 52,
+            "patients_improved": 7,
+            "fp_without_largest": 29,
+            "fp_reduction_per_patient_ci": [
+              0.02406417112299465,
+              0.29953208556149635
+            ]
+          },
+          "V": {
+            "precision": 0.6974265265722552,
+            "recall": 0.8744749331733129,
+            "f1": 0.7759799590952549,
+            "support": 36662,
+            "predicted": 45969,
+            "correct": 32060,
+            "unscored": 23938,
+            "covered": 323,
+            "supported": 327,
+            "first": 0,
+            "lost": 0,
+            "helped": 7,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              52,
+              0,
+              0,
+              0
+            ],
+            "largest": 23,
+            "largest_share": 0.4423076923076923,
+            "gain_without_largest": 29,
+            "recall_gain_ci": [
+              0.00023839994304738837,
+              0.0031482474380489377
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "coverage": {
+          "missed": 1003,
+          "prior": 254,
+          "eligible": 997,
+          "raw": [
+            19,
+            8,
+            134,
+            0,
+            15,
+            0
+          ],
+          "accepted": [
+            0,
+            0,
+            52,
+            0,
+            0,
+            0
+          ]
+        },
+        "patients_with_opportunities": {
+          "missed": 70,
+          "prior": 27,
+          "eligible": 70
+        }
+      },
+      "54": {
+        "previous": {
+          "N": {
+            "precision": 0.9912598728492179,
+            "recall": 0.9886641552178352,
+            "f1": 0.9899603125162142,
+            "support": 1514929,
+            "predicted": 1510962
+          },
+          "S": {
+            "precision": 0.4089765100671141,
+            "recall": 0.6590064210882055,
+            "f1": 0.5047236961304516,
+            "support": 2959,
+            "predicted": 4768,
+            "correct": 1950,
+            "unscored": 1529,
+            "covered": 193,
+            "supported": 222,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.7040318325712276,
+            "recall": 0.8735202662157002,
+            "f1": 0.7796713329275715,
+            "support": 36662,
+            "predicted": 45488,
+            "correct": 32025,
+            "unscored": 24367,
+            "covered": 323,
+            "supported": 327,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "adaptive": {
+          "N": {
+            "precision": 0.9912598728492179,
+            "recall": 0.9886641552178352,
+            "f1": 0.9899603125162142,
+            "support": 1514929,
+            "predicted": 1510962
+          },
+          "S": {
+            "precision": 0.41348600508905853,
+            "recall": 0.6590064210882055,
+            "f1": 0.50814332247557,
+            "support": 2959,
+            "predicted": 4716,
+            "correct": 1950,
+            "unscored": 1529,
+            "covered": 193,
+            "supported": 222,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              -52,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ],
+            "precision_gain": {
+              "valid": 10000,
+              "draws": 10000,
+              "interval": [
+                0.0007387644597114067,
+                0.010564675106772779
+              ]
+            },
+            "fp_reduced": 52,
+            "patients_improved": 7,
+            "fp_without_largest": 29,
+            "fp_reduction_per_patient_ci": [
+              0.02406417112299465,
+              0.29953208556149635
+            ]
+          },
+          "V": {
+            "precision": 0.7043697848045675,
+            "recall": 0.8749386285527249,
+            "f1": 0.7804432982165884,
+            "support": 36662,
+            "predicted": 45540,
+            "correct": 32077,
+            "unscored": 24367,
+            "covered": 323,
+            "supported": 327,
+            "first": 0,
+            "lost": 0,
+            "helped": 7,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              52,
+              0,
+              0,
+              0
+            ],
+            "largest": 23,
+            "largest_share": 0.4423076923076923,
+            "gain_without_largest": 29,
+            "recall_gain_ci": [
+              0.00023839994304738837,
+              0.0031482474380489377
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "coverage": {
+          "missed": 1003,
+          "prior": 254,
+          "eligible": 997,
+          "raw": [
+            19,
+            8,
+            134,
+            0,
+            15,
+            0
+          ],
+          "accepted": [
+            0,
+            0,
+            52,
+            0,
+            0,
+            0
+          ]
+        },
+        "patients_with_opportunities": {
+          "missed": 70,
+          "prior": 27,
+          "eligible": 70
+        }
+      },
+      "eligible": 5938,
+      "brier": 0.10399451215047742
+    },
+    "held": {
+      "patients": 64,
+      "dense": 64,
+      "candidates": 984,
+      "36": {
+        "previous": {
+          "N": {
+            "precision": 0.9748903929524914,
+            "recall": 0.9751252516261275,
+            "f1": 0.975007808146193,
+            "support": 244907,
+            "predicted": 244966
+          },
+          "S": {
+            "precision": 0.14002478314745972,
+            "recall": 0.5,
+            "f1": 0.21878025169409487,
+            "support": 226,
+            "predicted": 807,
+            "correct": 113,
+            "unscored": 177,
+            "covered": 26,
+            "supported": 42,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.3784783895796329,
+            "recall": 0.8799036476256022,
+            "f1": 0.5292900020699648,
+            "support": 2906,
+            "predicted": 6756,
+            "correct": 2557,
+            "unscored": 4348,
+            "covered": 56,
+            "supported": 56,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "adaptive": {
+          "N": {
+            "precision": 0.9748903929524914,
+            "recall": 0.9751252516261275,
+            "f1": 0.975007808146193,
+            "support": 244907,
+            "predicted": 244966
+          },
+          "S": {
+            "precision": 0.14002478314745972,
+            "recall": 0.5,
+            "f1": 0.21878025169409487,
+            "support": 226,
+            "predicted": 807,
+            "correct": 113,
+            "unscored": 177,
+            "covered": 26,
+            "supported": 42,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ],
+            "precision_gain": {
+              "valid": 10000,
+              "draws": 10000,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            },
+            "fp_reduced": 0,
+            "patients_improved": 0,
+            "fp_without_largest": 0,
+            "fp_reduction_per_patient_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.3784783895796329,
+            "recall": 0.8799036476256022,
+            "f1": 0.5292900020699648,
+            "support": 2906,
+            "predicted": 6756,
+            "correct": 2557,
+            "unscored": 4348,
+            "covered": 56,
+            "supported": 56,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "coverage": {
+          "missed": 74,
+          "prior": 3,
+          "eligible": 74,
+          "raw": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "accepted": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "patients_with_opportunities": {
+          "missed": 3,
+          "prior": 2,
+          "eligible": 3
+        }
+      },
+      "54": {
+        "previous": {
+          "N": {
+            "precision": 0.9781137886407942,
+            "recall": 0.9751783329998734,
+            "f1": 0.9766438550827167,
+            "support": 244907,
+            "predicted": 244172
+          },
+          "S": {
+            "precision": 0.1401985111662531,
+            "recall": 0.5,
+            "f1": 0.2189922480620155,
+            "support": 226,
+            "predicted": 806,
+            "correct": 113,
+            "unscored": 178,
+            "covered": 26,
+            "supported": 42,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.383703481392557,
+            "recall": 0.8799036476256022,
+            "f1": 0.5343782654127481,
+            "support": 2906,
+            "predicted": 6664,
+            "correct": 2557,
+            "unscored": 4440,
+            "covered": 56,
+            "supported": 56,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "adaptive": {
+          "N": {
+            "precision": 0.9781137886407942,
+            "recall": 0.9751783329998734,
+            "f1": 0.9766438550827167,
+            "support": 244907,
+            "predicted": 244172
+          },
+          "S": {
+            "precision": 0.1401985111662531,
+            "recall": 0.5,
+            "f1": 0.2189922480620155,
+            "support": 226,
+            "predicted": 806,
+            "correct": 113,
+            "unscored": 178,
+            "covered": 26,
+            "supported": 42,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ],
+            "precision_gain": {
+              "valid": 10000,
+              "draws": 10000,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            },
+            "fp_reduced": 0,
+            "patients_improved": 0,
+            "fp_without_largest": 0,
+            "fp_reduction_per_patient_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.383703481392557,
+            "recall": 0.8799036476256022,
+            "f1": 0.5343782654127481,
+            "support": 2906,
+            "predicted": 6664,
+            "correct": 2557,
+            "unscored": 4440,
+            "covered": 56,
+            "supported": 56,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "coverage": {
+          "missed": 74,
+          "prior": 3,
+          "eligible": 74,
+          "raw": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "accepted": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "patients_with_opportunities": {
+          "missed": 3,
+          "prior": 2,
+          "eligible": 3
+        }
+      },
+      "eligible": 955,
+      "brier": 0.062229230003122
+    },
+    "without_targets": {
+      "patients": 371,
+      "dense": 371,
+      "candidates": 6188,
+      "36": {
+        "previous": {
+          "N": {
+            "precision": 0.9891985308563456,
+            "recall": 0.9885908479192375,
+            "f1": 0.9888945960314018,
+            "support": 1502478,
+            "predicted": 1501555
+          },
+          "S": {
+            "precision": 0.4155124653739612,
+            "recall": 0.6590064210882055,
+            "f1": 0.5096706743335075,
+            "support": 2959,
+            "predicted": 4693,
+            "correct": 1950,
+            "unscored": 1495,
+            "covered": 193,
+            "supported": 222,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.6961931209411147,
+            "recall": 0.8757804978682437,
+            "f1": 0.7757284865022902,
+            "support": 36355,
+            "predicted": 45733,
+            "correct": 31839,
+            "unscored": 23869,
+            "covered": 320,
+            "supported": 324,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "adaptive": {
+          "N": {
+            "precision": 0.9891985308563456,
+            "recall": 0.9885908479192375,
+            "f1": 0.9888945960314018,
+            "support": 1502478,
+            "predicted": 1501555
+          },
+          "S": {
+            "precision": 0.4167557170335542,
+            "recall": 0.6590064210882055,
+            "f1": 0.5106048703849175,
+            "support": 2959,
+            "predicted": 4679,
+            "correct": 1950,
+            "unscored": 1495,
+            "covered": 193,
+            "supported": 222,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              -14,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ],
+            "precision_gain": {
+              "valid": 10000,
+              "draws": 10000,
+              "interval": [
+                8.005182029694887e-05,
+                0.003462275749559233
+              ]
+            },
+            "fp_reduced": 14,
+            "patients_improved": 4,
+            "fp_without_largest": 5,
+            "fp_reduction_per_patient_ci": [
+              0.0026954177897574125,
+              0.09703504043126684
+            ]
+          },
+          "V": {
+            "precision": 0.6962860952630774,
+            "recall": 0.8761655893274652,
+            "f1": 0.7759372487880929,
+            "support": 36355,
+            "predicted": 45747,
+            "correct": 31853,
+            "unscored": 23869,
+            "covered": 320,
+            "supported": 324,
+            "first": 0,
+            "lost": 0,
+            "helped": 4,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              14,
+              0,
+              0,
+              0
+            ],
+            "largest": 9,
+            "largest_share": 0.6428571428571429,
+            "gain_without_largest": 5,
+            "recall_gain_ci": [
+              2.5923408015712415e-05,
+              0.0010246992725458028
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "coverage": {
+          "missed": 915,
+          "prior": 249,
+          "eligible": 911,
+          "raw": [
+            19,
+            8,
+            67,
+            0,
+            11,
+            0
+          ],
+          "accepted": [
+            0,
+            0,
+            14,
+            0,
+            0,
+            0
+          ]
+        },
+        "patients_with_opportunities": {
+          "missed": 67,
+          "prior": 24,
+          "eligible": 67
+        }
+      },
+      "54": {
+        "previous": {
+          "N": {
+            "precision": 0.9912552085696821,
+            "recall": 0.9886254574110237,
+            "f1": 0.9899385865236907,
+            "support": 1502478,
+            "predicted": 1498492
+          },
+          "S": {
+            "precision": 0.41729081960196873,
+            "recall": 0.6590064210882055,
+            "f1": 0.5110062893081762,
+            "support": 2959,
+            "predicted": 4673,
+            "correct": 1950,
+            "unscored": 1515,
+            "covered": 193,
+            "supported": 222,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.7031608687974572,
+            "recall": 0.8762481089258699,
+            "f1": 0.7802201839356347,
+            "support": 36355,
+            "predicted": 45304,
+            "correct": 31856,
+            "unscored": 24298,
+            "covered": 320,
+            "supported": 324,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "adaptive": {
+          "N": {
+            "precision": 0.9912552085696821,
+            "recall": 0.9886254574110237,
+            "f1": 0.9899385865236907,
+            "support": 1502478,
+            "predicted": 1498492
+          },
+          "S": {
+            "precision": 0.41854475209272374,
+            "recall": 0.6590064210882055,
+            "f1": 0.5119453924914675,
+            "support": 2959,
+            "predicted": 4659,
+            "correct": 1950,
+            "unscored": 1515,
+            "covered": 193,
+            "supported": 222,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              -14,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ],
+            "precision_gain": {
+              "valid": 10000,
+              "draws": 10000,
+              "interval": [
+                8.056981209878939e-05,
+                0.0034933623381448826
+              ]
+            },
+            "fp_reduced": 14,
+            "patients_improved": 4,
+            "fp_without_largest": 5,
+            "fp_reduction_per_patient_ci": [
+              0.0026954177897574125,
+              0.09703504043126684
+            ]
+          },
+          "V": {
+            "precision": 0.7032525707224503,
+            "recall": 0.8766332003850914,
+            "f1": 0.7804292728319029,
+            "support": 36355,
+            "predicted": 45318,
+            "correct": 31870,
+            "unscored": 24298,
+            "covered": 320,
+            "supported": 324,
+            "first": 0,
+            "lost": 0,
+            "helped": 4,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              14,
+              0,
+              0,
+              0
+            ],
+            "largest": 9,
+            "largest_share": 0.6428571428571429,
+            "gain_without_largest": 5,
+            "recall_gain_ci": [
+              2.5923408015712415e-05,
+              0.0010246992725458028
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "coverage": {
+          "missed": 915,
+          "prior": 249,
+          "eligible": 911,
+          "raw": [
+            19,
+            8,
+            67,
+            0,
+            11,
+            0
+          ],
+          "accepted": [
+            0,
+            0,
+            14,
+            0,
+            0,
+            0
+          ]
+        },
+        "patients_with_opportunities": {
+          "missed": 67,
+          "prior": 24,
+          "eligible": 67
+        }
+      },
+      "eligible": 5833,
+      "brier": 0.1030409749995368
+    }
+  }
+}
