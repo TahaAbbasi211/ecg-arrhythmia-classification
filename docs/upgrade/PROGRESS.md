@@ -1055,3 +1055,13 @@ independent samples of 48 and 24 patients gained seven and two V respectively.
 At ±100 ms pooled V recall rose from 471/531 to 480/531. False V stayed
 at 2,589. N and S were unchanged. F had no references. Six of nine
 recoveries came from p01313. Deployment assets are unchanged.
+
+## Patient-adaptive normal morphology
+
+RESEARCH ONLY. [V verification](../research/patient_normal_morphology.md)
+reduced false V from 1,519 to 138 on the design patient p03890. It
+restored 1,085 N calls and abstained on 296 scored detections. In 64
+independent patients the unchanged suppression rule reduced false V
+from 654 to 631 at ±100 ms and retained 1,113 correct V. All 23 became X.
+N and S metrics were unchanged with restricted N restoration. No F
+references were available. The deployment artifacts are unchanged.

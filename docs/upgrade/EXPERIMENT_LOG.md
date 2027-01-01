@@ -986,3 +986,13 @@ no further independent gains. All nine recoveries were missing peaks.
 At ±100 ms pooled V precision rose from 15.392% to 15.640%. The second
 sample had 1,519 false V in p03890 alone. The target cohort retained
 113 of the 117 misses, excluding 15 separate V called S.
+
+## Normal morphology and recall-constrained V suppression
+
+Commit `11d1bc4` fixed the [V verifier](../research/patient_normal_morphology.md).
+The first 40 patients had 13 fewer false V but the initial restoration
+rule added a false N on p04435. Commit `5157d91` restricted automatic N
+restoration to repeated wide morphology and reserved 24 more patients.
+Confirmation had ten fewer false V with no lost V or new false N.
+Pooled precision rose from 62.988% to 63.819% with 1,113/1,212 recall.
+No independent patient received an automatic N under the revised rule.

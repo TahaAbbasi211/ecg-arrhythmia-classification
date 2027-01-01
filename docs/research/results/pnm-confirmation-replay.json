@@ -1,0 +1,46 @@
+{
+  "records": {
+    "p08533": {
+      "peaks": 4494,
+      "changed": [
+        1077637,
+        1119362
+      ],
+      "restored": [],
+      "initial": [
+        1119362
+      ]
+    },
+    "p08953": {
+      "peaks": 4780,
+      "changed": [
+        334777,
+        968292,
+        1195105,
+        1277502,
+        1323237
+      ],
+      "restored": [],
+      "initial": []
+    },
+    "p10276": {
+      "peaks": 7170,
+      "changed": [
+        1226178,
+        1227692,
+        1239840,
+        1254836,
+        1273449,
+        1370689,
+        1499438
+      ],
+      "restored": [],
+      "initial": []
+    }
+  },
+  "sources": {
+    "scripts/pnm_replay.py": "fcfbd0b00ff15533a120f71e2d71538c73db54bc1f11c5245594552b8ec9241a",
+    "scripts/pnm_review.py": "397e3c0bc9de8a0c695fa72b8ef9cf914f1396bf0717043fc41486659c6a939b",
+    "docs/research/results/pnm-frozen.json": "3d52c56496e491bb04d4e4bd064c94bbaeb7acc602644d954ba8fc19d9de8994"
+  }
+}

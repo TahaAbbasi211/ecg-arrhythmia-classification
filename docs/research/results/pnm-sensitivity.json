@@ -1,0 +1,131 @@
+{
+  "sources": {
+    "scripts/pnm_sensitivity.py": "a7e1449179f5e306c0ece184d2eadb38b33cd7f723238b12120f3cdd45f4476b",
+    "docs/research/results/pnm-patients.csv": "1530562fc60115c5a1fc51a6c81509dc2a74d122cf2de15c70e1ee3e182e34af",
+    "docs/research/results/pnm-confirmation-patients.csv": "978073c3701def2dac277628931f80b947a7d781e0baaa336d70c56f53f107ab"
+  },
+  "groups": {
+    "held": {
+      "100": {
+        "patients": 40,
+        "before_tp": 128,
+        "before_fp": 255,
+        "after_tp": 128,
+        "after_fp": 242,
+        "support": 141,
+        "patients_with_fp": 31,
+        "patients_with_tp": 34,
+        "fewer_fp": 11,
+        "patients_losing_v": 0,
+        "without_largest": 11,
+        "precision_gain": 0.011742290593465543,
+        "usable_resamples": 20000,
+        "percentiles": [
+          0.005734043828078257,
+          0.01978798970312223
+        ]
+      },
+      "150": {
+        "patients": 40,
+        "before_tp": 128,
+        "before_fp": 239,
+        "after_tp": 128,
+        "after_fp": 227,
+        "support": 141,
+        "patients_with_fp": 31,
+        "patients_with_tp": 34,
+        "fewer_fp": 10,
+        "patients_losing_v": 0,
+        "without_largest": 10,
+        "precision_gain": 0.011789538319837312,
+        "usable_resamples": 20000,
+        "percentiles": [
+          0.005755044886503405,
+          0.01944715238901462
+        ]
+      }
+    },
+    "confirmation": {
+      "100": {
+        "patients": 24,
+        "before_tp": 985,
+        "before_fp": 399,
+        "after_tp": 985,
+        "after_fp": 389,
+        "support": 1071,
+        "patients_with_fp": 19,
+        "patients_with_tp": 23,
+        "fewer_fp": 6,
+        "patients_losing_v": 0,
+        "without_largest": 7,
+        "precision_gain": 0.0051798049658816625,
+        "usable_resamples": 20000,
+        "percentiles": [
+          0.0012607325438189266,
+          0.01405211259179225
+        ]
+      },
+      "150": {
+        "patients": 24,
+        "before_tp": 985,
+        "before_fp": 386,
+        "after_tp": 985,
+        "after_fp": 379,
+        "support": 1071,
+        "patients_with_fp": 19,
+        "patients_with_tp": 23,
+        "fewer_fp": 5,
+        "patients_losing_v": 0,
+        "without_largest": 4,
+        "precision_gain": 0.0036870790206006143,
+        "usable_resamples": 20000,
+        "percentiles": [
+          0.0007031251009655931,
+          0.010549355618262552
+        ]
+      }
+    },
+    "pooled": {
+      "100": {
+        "patients": 64,
+        "before_tp": 1113,
+        "before_fp": 654,
+        "after_tp": 1113,
+        "after_fp": 631,
+        "support": 1212,
+        "patients_with_fp": 50,
+        "patients_with_tp": 57,
+        "fewer_fp": 17,
+        "patients_losing_v": 0,
+        "without_largest": 20,
+        "precision_gain": 0.008306918895344406,
+        "usable_resamples": 20000,
+        "percentiles": [
+          0.0036753409557016433,
+          0.01588152586171505
+        ]
+      },
+      "150": {
+        "patients": 64,
+        "before_tp": 1113,
+        "before_fp": 625,
+        "after_tp": 1113,
+        "after_fp": 606,
+        "support": 1212,
+        "patients_with_fp": 50,
+        "patients_with_tp": 57,
+        "fewer_fp": 15,
+        "patients_losing_v": 0,
+        "without_largest": 16,
+        "precision_gain": 0.007078204672478661,
+        "usable_resamples": 20000,
+        "percentiles": [
+          0.002994558765258336,
+          0.01392171104537716
+        ]
+      }
+    }
+  },
+  "seed": 42,
+  "draws": 20000
+}
