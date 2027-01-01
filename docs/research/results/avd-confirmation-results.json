@@ -1,0 +1,1028 @@
+{
+  "sources": {
+    "scripts/avd_report.py": "6e3228e08b66d50b948f7e45930a7d45ef78ec9a4c0baba450b83298830f7175",
+    "scripts/avd_review.py": "587ea0426e61a1f93d3c13560cb6d1a2915edf4ca901e4bebb0bebd650aa198f",
+    "scripts/rsn_metrics.py": "6aa21bf36cc1b1e239a544083ed32a5c9ae98775471187afa714c0c6395cd696",
+    "scripts/evaluate_ds2.py": "ac1a058142f9095509647189c76243620347b5f4300fa41cf7751302e1c40570",
+    "scripts/qv_freeze.py": "bb8dbbc4219ecae7be281ec900f7ef714e00720550032640240157cc5457640e",
+    "docs/research/results/avd-frozen.json": "103a2f77228198fed55c01b46719f021cb52abf18aed2e6e999c4339ccec8ee1",
+    "docs/research/results/cld-patients.csv": "95bd8f56cc04f7e0f93343974f18219a96bdef2a5b39eab17e25502615ad1a83",
+    "docs/research/results/cld-second-patients.csv": "d3946b6bd54ea0164e8f3bdd348e2db0266fb82a25b357bf482fdfaaeff70ec9",
+    "configs/avd-confirmation.json": "2365f02e861ceb9e85769129971360bbb0551504eafef6c1c1803c02811b7b15",
+    "scripts/avd_confirm_data.py": "71301afc52f85fb334007f378f5a76bfadd785841ef69182e0842176eb38dace",
+    "docs/research/results/avd-results.json": "91bfef2ded9d1eba87607c2744c087aa81355c61a53d4e61ba4f79455826fe65",
+    "docs/research/results/avd-confirmation-changes.csv": "4c21766b61c2f077d6f005637e8c6e202f490fd1e6cc94db4be7ebbeafe9c6b2",
+    "docs/research/results/avd-confirmation-misses.csv": "aff1f6933a48dc9873fa0cf68a7e0dd0837f908536a38429600d604df7f2df0f",
+    "docs/research/results/avd-confirmation-patients.csv": "150753cafb28b35bea3595906bd87324179243581d53c901ddae8754ecafd9d5"
+  },
+  "groups": {
+    "confirmation": {
+      "patients": 32,
+      "candidates": [
+        51911,
+        0,
+        1452,
+        0,
+        18333,
+        34061,
+        84
+      ],
+      "changes": 16,
+      "protected": 0,
+      "36": {
+        "previous": {
+          "cm": [
+            [
+              121588,
+              182,
+              294,
+              0,
+              567,
+              1092,
+              54
+            ],
+            [
+              66,
+              628,
+              63,
+              0,
+              3,
+              5,
+              0
+            ],
+            [
+              19,
+              4,
+              254,
+              0,
+              12,
+              19,
+              4
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1182,
+              8,
+              134,
+              0,
+              15074,
+              0,
+              0
+            ]
+          ],
+          "N": {
+            "precision": 0.9896870294249318,
+            "recall": 0.9823149696631845,
+            "f1": 0.985987219825489,
+            "support": 123777,
+            "predicted": 122855
+          },
+          "S": {
+            "precision": 0.7639902676399026,
+            "recall": 0.8209150326797385,
+            "f1": 0.7914303717706365,
+            "support": 765,
+            "predicted": 822
+          },
+          "V": {
+            "precision": 0.3409395973154362,
+            "recall": 0.8141025641025641,
+            "f1": 0.4806054872280038,
+            "support": 312,
+            "predicted": 745
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "correct": 254,
+          "false_positive": 491,
+          "helped": 0,
+          "harmed": 0,
+          "fewer_fp": 0,
+          "more_fp": 0,
+          "fp_reduction_without_largest": 0,
+          "net_gain": 0,
+          "recovered": 0,
+          "lost": 0
+        },
+        "initial": {
+          "cm": [
+            [
+              121588,
+              182,
+              293,
+              0,
+              568,
+              1092,
+              54
+            ],
+            [
+              66,
+              628,
+              63,
+              0,
+              3,
+              5,
+              0
+            ],
+            [
+              19,
+              4,
+              257,
+              0,
+              12,
+              16,
+              4
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1182,
+              8,
+              132,
+              0,
+              15076,
+              0,
+              0
+            ]
+          ],
+          "N": {
+            "precision": 0.9896870294249318,
+            "recall": 0.9823149696631845,
+            "f1": 0.985987219825489,
+            "support": 123777,
+            "predicted": 122855
+          },
+          "S": {
+            "precision": 0.7639902676399026,
+            "recall": 0.8209150326797385,
+            "f1": 0.7914303717706365,
+            "support": 765,
+            "predicted": 822
+          },
+          "V": {
+            "precision": 0.34496644295302015,
+            "recall": 0.8237179487179487,
+            "f1": 0.48628192999053926,
+            "support": 312,
+            "predicted": 745
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "correct": 257,
+          "false_positive": 488,
+          "helped": 1,
+          "harmed": 0,
+          "fewer_fp": 3,
+          "more_fp": 0,
+          "fp_reduction_without_largest": 2,
+          "net_gain": 3,
+          "recovered": 3,
+          "lost": 0
+        },
+        "screened": {
+          "cm": [
+            [
+              121588,
+              182,
+              293,
+              0,
+              568,
+              1092,
+              54
+            ],
+            [
+              66,
+              628,
+              63,
+              0,
+              3,
+              5,
+              0
+            ],
+            [
+              19,
+              4,
+              254,
+              0,
+              12,
+              19,
+              4
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1182,
+              8,
+              132,
+              0,
+              15076,
+              0,
+              0
+            ]
+          ],
+          "N": {
+            "precision": 0.9896870294249318,
+            "recall": 0.9823149696631845,
+            "f1": 0.985987219825489,
+            "support": 123777,
+            "predicted": 122855
+          },
+          "S": {
+            "precision": 0.7639902676399026,
+            "recall": 0.8209150326797385,
+            "f1": 0.7914303717706365,
+            "support": 765,
+            "predicted": 822
+          },
+          "V": {
+            "precision": 0.3423180592991914,
+            "recall": 0.8141025641025641,
+            "f1": 0.4819734345351044,
+            "support": 312,
+            "predicted": 742
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "correct": 254,
+          "false_positive": 488,
+          "helped": 0,
+          "harmed": 0,
+          "fewer_fp": 3,
+          "more_fp": 0,
+          "fp_reduction_without_largest": 2,
+          "net_gain": 0,
+          "recovered": 0,
+          "lost": 0
+        },
+        "verified": {
+          "cm": [
+            [
+              121588,
+              182,
+              293,
+              0,
+              568,
+              1092,
+              54
+            ],
+            [
+              66,
+              628,
+              63,
+              0,
+              3,
+              5,
+              0
+            ],
+            [
+              19,
+              4,
+              254,
+              0,
+              12,
+              19,
+              4
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1182,
+              8,
+              132,
+              0,
+              15076,
+              0,
+              0
+            ]
+          ],
+          "N": {
+            "precision": 0.9896870294249318,
+            "recall": 0.9823149696631845,
+            "f1": 0.985987219825489,
+            "support": 123777,
+            "predicted": 122855
+          },
+          "S": {
+            "precision": 0.7639902676399026,
+            "recall": 0.8209150326797385,
+            "f1": 0.7914303717706365,
+            "support": 765,
+            "predicted": 822
+          },
+          "V": {
+            "precision": 0.3423180592991914,
+            "recall": 0.8141025641025641,
+            "f1": 0.4819734345351044,
+            "support": 312,
+            "predicted": 742
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "correct": 254,
+          "false_positive": 488,
+          "helped": 0,
+          "harmed": 0,
+          "fewer_fp": 3,
+          "more_fp": 0,
+          "fp_reduction_without_largest": 2,
+          "net_gain": 0,
+          "recovered": 0,
+          "lost": 0
+        },
+        "expanded": {
+          "cm": [
+            [
+              121588,
+              182,
+              293,
+              0,
+              568,
+              1092,
+              54
+            ],
+            [
+              66,
+              628,
+              63,
+              0,
+              3,
+              5,
+              0
+            ],
+            [
+              19,
+              4,
+              257,
+              0,
+              12,
+              16,
+              4
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1182,
+              8,
+              132,
+              0,
+              15076,
+              0,
+              0
+            ]
+          ],
+          "N": {
+            "precision": 0.9896870294249318,
+            "recall": 0.9823149696631845,
+            "f1": 0.985987219825489,
+            "support": 123777,
+            "predicted": 122855
+          },
+          "S": {
+            "precision": 0.7639902676399026,
+            "recall": 0.8209150326797385,
+            "f1": 0.7914303717706365,
+            "support": 765,
+            "predicted": 822
+          },
+          "V": {
+            "precision": 0.34496644295302015,
+            "recall": 0.8237179487179487,
+            "f1": 0.48628192999053926,
+            "support": 312,
+            "predicted": 745
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "correct": 257,
+          "false_positive": 488,
+          "helped": 1,
+          "harmed": 0,
+          "fewer_fp": 3,
+          "more_fp": 0,
+          "fp_reduction_without_largest": 2,
+          "net_gain": 3,
+          "recovered": 3,
+          "lost": 0
+        }
+      },
+      "54": {
+        "previous": {
+          "cm": [
+            [
+              121588,
+              182,
+              295,
+              0,
+              585,
+              1073,
+              54
+            ],
+            [
+              66,
+              628,
+              63,
+              0,
+              4,
+              4,
+              0
+            ],
+            [
+              19,
+              4,
+              254,
+              0,
+              12,
+              19,
+              4
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              926,
+              7,
+              104,
+              0,
+              14639,
+              0,
+              0
+            ]
+          ],
+          "N": {
+            "precision": 0.9917536032104667,
+            "recall": 0.9823149696631845,
+            "f1": 0.9870117219209663,
+            "support": 123777,
+            "predicted": 122599
+          },
+          "S": {
+            "precision": 0.7649208282582217,
+            "recall": 0.8209150326797385,
+            "f1": 0.7919293820933165,
+            "support": 765,
+            "predicted": 821
+          },
+          "V": {
+            "precision": 0.3547486033519553,
+            "recall": 0.8141025641025641,
+            "f1": 0.49416342412451364,
+            "support": 312,
+            "predicted": 716
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "correct": 254,
+          "false_positive": 462,
+          "helped": 0,
+          "harmed": 0,
+          "fewer_fp": 0,
+          "more_fp": 0,
+          "fp_reduction_without_largest": 0,
+          "net_gain": 0,
+          "recovered": 0,
+          "lost": 0
+        },
+        "initial": {
+          "cm": [
+            [
+              121588,
+              182,
+              293,
+              0,
+              587,
+              1073,
+              54
+            ],
+            [
+              66,
+              628,
+              63,
+              0,
+              4,
+              4,
+              0
+            ],
+            [
+              19,
+              4,
+              257,
+              0,
+              12,
+              16,
+              4
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              926,
+              7,
+              103,
+              0,
+              14640,
+              0,
+              0
+            ]
+          ],
+          "N": {
+            "precision": 0.9917536032104667,
+            "recall": 0.9823149696631845,
+            "f1": 0.9870117219209663,
+            "support": 123777,
+            "predicted": 122599
+          },
+          "S": {
+            "precision": 0.7649208282582217,
+            "recall": 0.8209150326797385,
+            "f1": 0.7919293820933165,
+            "support": 765,
+            "predicted": 821
+          },
+          "V": {
+            "precision": 0.35893854748603354,
+            "recall": 0.8237179487179487,
+            "f1": 0.5,
+            "support": 312,
+            "predicted": 716
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "correct": 257,
+          "false_positive": 459,
+          "helped": 1,
+          "harmed": 0,
+          "fewer_fp": 3,
+          "more_fp": 0,
+          "fp_reduction_without_largest": 2,
+          "net_gain": 3,
+          "recovered": 3,
+          "lost": 0
+        },
+        "screened": {
+          "cm": [
+            [
+              121588,
+              182,
+              293,
+              0,
+              587,
+              1073,
+              54
+            ],
+            [
+              66,
+              628,
+              63,
+              0,
+              4,
+              4,
+              0
+            ],
+            [
+              19,
+              4,
+              254,
+              0,
+              12,
+              19,
+              4
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              926,
+              7,
+              103,
+              0,
+              14640,
+              0,
+              0
+            ]
+          ],
+          "N": {
+            "precision": 0.9917536032104667,
+            "recall": 0.9823149696631845,
+            "f1": 0.9870117219209663,
+            "support": 123777,
+            "predicted": 122599
+          },
+          "S": {
+            "precision": 0.7649208282582217,
+            "recall": 0.8209150326797385,
+            "f1": 0.7919293820933165,
+            "support": 765,
+            "predicted": 821
+          },
+          "V": {
+            "precision": 0.35624123422159887,
+            "recall": 0.8141025641025641,
+            "f1": 0.49560975609756097,
+            "support": 312,
+            "predicted": 713
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "correct": 254,
+          "false_positive": 459,
+          "helped": 0,
+          "harmed": 0,
+          "fewer_fp": 3,
+          "more_fp": 0,
+          "fp_reduction_without_largest": 2,
+          "net_gain": 0,
+          "recovered": 0,
+          "lost": 0
+        },
+        "verified": {
+          "cm": [
+            [
+              121588,
+              182,
+              293,
+              0,
+              587,
+              1073,
+              54
+            ],
+            [
+              66,
+              628,
+              63,
+              0,
+              4,
+              4,
+              0
+            ],
+            [
+              19,
+              4,
+              254,
+              0,
+              12,
+              19,
+              4
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              926,
+              7,
+              103,
+              0,
+              14640,
+              0,
+              0
+            ]
+          ],
+          "N": {
+            "precision": 0.9917536032104667,
+            "recall": 0.9823149696631845,
+            "f1": 0.9870117219209663,
+            "support": 123777,
+            "predicted": 122599
+          },
+          "S": {
+            "precision": 0.7649208282582217,
+            "recall": 0.8209150326797385,
+            "f1": 0.7919293820933165,
+            "support": 765,
+            "predicted": 821
+          },
+          "V": {
+            "precision": 0.35624123422159887,
+            "recall": 0.8141025641025641,
+            "f1": 0.49560975609756097,
+            "support": 312,
+            "predicted": 713
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "correct": 254,
+          "false_positive": 459,
+          "helped": 0,
+          "harmed": 0,
+          "fewer_fp": 3,
+          "more_fp": 0,
+          "fp_reduction_without_largest": 2,
+          "net_gain": 0,
+          "recovered": 0,
+          "lost": 0
+        },
+        "expanded": {
+          "cm": [
+            [
+              121588,
+              182,
+              293,
+              0,
+              587,
+              1073,
+              54
+            ],
+            [
+              66,
+              628,
+              63,
+              0,
+              4,
+              4,
+              0
+            ],
+            [
+              19,
+              4,
+              257,
+              0,
+              12,
+              16,
+              4
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              926,
+              7,
+              103,
+              0,
+              14640,
+              0,
+              0
+            ]
+          ],
+          "N": {
+            "precision": 0.9917536032104667,
+            "recall": 0.9823149696631845,
+            "f1": 0.9870117219209663,
+            "support": 123777,
+            "predicted": 122599
+          },
+          "S": {
+            "precision": 0.7649208282582217,
+            "recall": 0.8209150326797385,
+            "f1": 0.7919293820933165,
+            "support": 765,
+            "predicted": 821
+          },
+          "V": {
+            "precision": 0.35893854748603354,
+            "recall": 0.8237179487179487,
+            "f1": 0.5,
+            "support": 312,
+            "predicted": 716
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "correct": 257,
+          "false_positive": 459,
+          "helped": 1,
+          "harmed": 0,
+          "fewer_fp": 3,
+          "more_fp": 0,
+          "fp_reduction_without_largest": 2,
+          "net_gain": 3,
+          "recovered": 3,
+          "lost": 0
+        }
+      }
+    }
+  }
+}

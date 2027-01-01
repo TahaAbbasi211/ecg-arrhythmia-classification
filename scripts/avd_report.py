@@ -50,7 +50,7 @@ def audit(item):
     d = load(k)
     p, q, t, y, peaks, types, x = [d[n] for n in ("p", "q", "t", "y", "peaks", "types", "x")]
     cfg, version = bundle()
-    cached = None if role == "held" else scores(k, version)
+    cached = scores(k, version) if role in ("training", "target") else None
     (out, calls), info = verify((p, q), peaks, types, x, cfg, cached)
     active = info["active"]
     changes = [
@@ -207,7 +207,7 @@ def run(confirm=False):
         for k, r in records["confirmation"].items():
             c = counts[data["records"][k]["segment"]]
             for t in ("36", "54"):
-                np.testing.assert_equal(r[t]["previous"]["cm"].sum(1)[:3], [c[n] for n in "NSV"])
+                np.testing.assert_equal(r[t]["previous"].sum(1)[:3], [c[n] for n in "NSV"])
     else:
         check(records)
     files = [

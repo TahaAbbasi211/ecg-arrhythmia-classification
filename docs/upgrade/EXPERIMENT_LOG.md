@@ -965,3 +965,13 @@ errors, 14 scored below threshold and one was ineligible. Commit
 `029bb69` reserved 24 more patients. They had no V-to-S errors
 and no label changes. Across 60 independent patients V recall stayed
 at 1,997/2,139 and V precision at 1,997/8,621 at ±100 ms.
+
+## Artifact rejection and patient-adaptive peak expansion
+
+Commit `926f95e` fixed the [first verifier](../research/artifact_ventricular_detection.md)
+and reserved 48 patients. It recovered three V and lost one in p00962.
+Commit `dad5b76` added a morphology and timing safeguard before testing
+32 other patients. At ±100 ms the revised model recovered three V in
+p04558, lost none and suppressed three scored false V across three
+other patients. The 60 design patients retained 117 of the 127 target
+misses. Three patients accounted for 3,830 of 3,878 fewer false V there.

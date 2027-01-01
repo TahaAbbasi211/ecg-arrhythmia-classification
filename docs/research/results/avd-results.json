@@ -1,16 +1,16 @@
 {
   "sources": {
-    "scripts/avd_report.py": "1b6cd2fb539cb5c8e40ad14e5d601affdd15eb2a3362f1deeb224157e49a94bb",
-    "scripts/avd_review.py": "483f85329f6ac4a71e51384a84f71963179ecbb60da69609062de18ea751926b",
+    "scripts/avd_report.py": "6e3228e08b66d50b948f7e45930a7d45ef78ec9a4c0baba450b83298830f7175",
+    "scripts/avd_review.py": "587ea0426e61a1f93d3c13560cb6d1a2915edf4ca901e4bebb0bebd650aa198f",
     "scripts/rsn_metrics.py": "6aa21bf36cc1b1e239a544083ed32a5c9ae98775471187afa714c0c6395cd696",
     "scripts/evaluate_ds2.py": "ac1a058142f9095509647189c76243620347b5f4300fa41cf7751302e1c40570",
     "scripts/qv_freeze.py": "bb8dbbc4219ecae7be281ec900f7ef714e00720550032640240157cc5457640e",
     "docs/research/results/avd-frozen.json": "103a2f77228198fed55c01b46719f021cb52abf18aed2e6e999c4339ccec8ee1",
     "docs/research/results/cld-patients.csv": "95bd8f56cc04f7e0f93343974f18219a96bdef2a5b39eab17e25502615ad1a83",
     "docs/research/results/cld-second-patients.csv": "d3946b6bd54ea0164e8f3bdd348e2db0266fb82a25b357bf482fdfaaeff70ec9",
-    "docs/research/results/avd-changes.csv": "372b20cefb8d78436729cdde3743e07275942a4a971136b246e929eb659dcf79",
-    "docs/research/results/avd-misses.csv": "f8e580710371789d9ef26965a6cda517d6af400dffd0343249f1ef24c44af48e",
-    "docs/research/results/avd-patients.csv": "5897aabfa1e789dbbd1d055fb8a3529dd8d56b148b2ffeeb904a86655db9ac2a"
+    "docs/research/results/avd-changes.csv": "761d2b4463f8da400ff0c4e122945952c6447aa8d008433bdf9989440b2b436d",
+    "docs/research/results/avd-misses.csv": "3d779e9378d10cb2baf2e31e3fa2e58379875fdefdb72befca761b18761ed9a2",
+    "docs/research/results/avd-patients.csv": "e9e54028c69a4e9886938a35effeb581df815950e9f4fe8f26bc4ea909aa65ba"
   },
   "groups": {
     "held": {
@@ -24,7 +24,8 @@
         43949,
         246
       ],
-      "changes": 57,
+      "changes": 56,
+      "protected": 1,
       "36": {
         "previous": {
           "cm": [
@@ -121,206 +122,11 @@
           "fewer_fp": 0,
           "more_fp": 0,
           "fp_reduction_without_largest": 0,
+          "net_gain": 0,
           "recovered": 0,
           "lost": 0
         },
-        "screened": {
-          "cm": [
-            [
-              178258,
-              942,
-              396,
-              0,
-              840,
-              2450,
-              121
-            ],
-            [
-              333,
-              413,
-              61,
-              0,
-              7,
-              13,
-              4
-            ],
-            [
-              26,
-              47,
-              1164,
-              0,
-              30,
-              24,
-              29
-            ],
-            [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0
-            ],
-            [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0
-            ],
-            [
-              1663,
-              13,
-              521,
-              0,
-              46090,
-              0,
-              3
-            ]
-          ],
-          "N": {
-            "precision": 0.988784113601065,
-            "recall": 0.9740501729442044,
-            "f1": 0.9813618433910379,
-            "support": 183007,
-            "predicted": 180280
-          },
-          "S": {
-            "precision": 0.2918727915194346,
-            "recall": 0.4969915764139591,
-            "f1": 0.36776491540516476,
-            "support": 831,
-            "predicted": 1415
-          },
-          "V": {
-            "precision": 0.5434173669467787,
-            "recall": 0.8818181818181818,
-            "f1": 0.6724436741767764,
-            "support": 1320,
-            "predicted": 2142
-          },
-          "F": {
-            "precision": null,
-            "recall": null,
-            "f1": null,
-            "support": 0,
-            "predicted": 0
-          },
-          "V_to_F": 0,
-          "F_to_V": 0,
-          "confusions": 0,
-          "correct": 1164,
-          "false_positive": 978,
-          "helped": 0,
-          "harmed": 1,
-          "fewer_fp": 12,
-          "more_fp": 0,
-          "fp_reduction_without_largest": 30,
-          "recovered": 0,
-          "lost": 1
-        },
-        "verified": {
-          "cm": [
-            [
-              178258,
-              942,
-              396,
-              0,
-              840,
-              2450,
-              121
-            ],
-            [
-              333,
-              413,
-              61,
-              0,
-              7,
-              13,
-              4
-            ],
-            [
-              26,
-              47,
-              1164,
-              0,
-              30,
-              24,
-              29
-            ],
-            [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0
-            ],
-            [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0
-            ],
-            [
-              1663,
-              13,
-              521,
-              0,
-              46090,
-              0,
-              3
-            ]
-          ],
-          "N": {
-            "precision": 0.988784113601065,
-            "recall": 0.9740501729442044,
-            "f1": 0.9813618433910379,
-            "support": 183007,
-            "predicted": 180280
-          },
-          "S": {
-            "precision": 0.2918727915194346,
-            "recall": 0.4969915764139591,
-            "f1": 0.36776491540516476,
-            "support": 831,
-            "predicted": 1415
-          },
-          "V": {
-            "precision": 0.5434173669467787,
-            "recall": 0.8818181818181818,
-            "f1": 0.6724436741767764,
-            "support": 1320,
-            "predicted": 2142
-          },
-          "F": {
-            "precision": null,
-            "recall": null,
-            "f1": null,
-            "support": 0,
-            "predicted": 0
-          },
-          "V_to_F": 0,
-          "F_to_V": 0,
-          "confusions": 0,
-          "correct": 1164,
-          "false_positive": 978,
-          "helped": 0,
-          "harmed": 1,
-          "fewer_fp": 12,
-          "more_fp": 0,
-          "fp_reduction_without_largest": 30,
-          "recovered": 0,
-          "lost": 1
-        },
-        "expanded": {
+        "initial": {
           "cm": [
             [
               178258,
@@ -415,7 +221,305 @@
           "fewer_fp": 12,
           "more_fp": 0,
           "fp_reduction_without_largest": 30,
-          "recovered": 2,
+          "net_gain": 2,
+          "recovered": 3,
+          "lost": 1
+        },
+        "screened": {
+          "cm": [
+            [
+              178258,
+              942,
+              396,
+              0,
+              840,
+              2450,
+              121
+            ],
+            [
+              333,
+              413,
+              61,
+              0,
+              7,
+              13,
+              4
+            ],
+            [
+              26,
+              47,
+              1165,
+              0,
+              29,
+              24,
+              29
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1663,
+              13,
+              521,
+              0,
+              46090,
+              0,
+              3
+            ]
+          ],
+          "N": {
+            "precision": 0.988784113601065,
+            "recall": 0.9740501729442044,
+            "f1": 0.9813618433910379,
+            "support": 183007,
+            "predicted": 180280
+          },
+          "S": {
+            "precision": 0.2918727915194346,
+            "recall": 0.4969915764139591,
+            "f1": 0.36776491540516476,
+            "support": 831,
+            "predicted": 1415
+          },
+          "V": {
+            "precision": 0.5436304246383574,
+            "recall": 0.8825757575757576,
+            "f1": 0.6728270285879295,
+            "support": 1320,
+            "predicted": 2143
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "correct": 1165,
+          "false_positive": 978,
+          "helped": 0,
+          "harmed": 0,
+          "fewer_fp": 12,
+          "more_fp": 0,
+          "fp_reduction_without_largest": 30,
+          "net_gain": 0,
+          "recovered": 0,
+          "lost": 0
+        },
+        "verified": {
+          "cm": [
+            [
+              178258,
+              942,
+              396,
+              0,
+              840,
+              2450,
+              121
+            ],
+            [
+              333,
+              413,
+              61,
+              0,
+              7,
+              13,
+              4
+            ],
+            [
+              26,
+              47,
+              1165,
+              0,
+              29,
+              24,
+              29
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1663,
+              13,
+              521,
+              0,
+              46090,
+              0,
+              3
+            ]
+          ],
+          "N": {
+            "precision": 0.988784113601065,
+            "recall": 0.9740501729442044,
+            "f1": 0.9813618433910379,
+            "support": 183007,
+            "predicted": 180280
+          },
+          "S": {
+            "precision": 0.2918727915194346,
+            "recall": 0.4969915764139591,
+            "f1": 0.36776491540516476,
+            "support": 831,
+            "predicted": 1415
+          },
+          "V": {
+            "precision": 0.5436304246383574,
+            "recall": 0.8825757575757576,
+            "f1": 0.6728270285879295,
+            "support": 1320,
+            "predicted": 2143
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "correct": 1165,
+          "false_positive": 978,
+          "helped": 0,
+          "harmed": 0,
+          "fewer_fp": 12,
+          "more_fp": 0,
+          "fp_reduction_without_largest": 30,
+          "net_gain": 0,
+          "recovered": 0,
+          "lost": 0
+        },
+        "expanded": {
+          "cm": [
+            [
+              178258,
+              942,
+              396,
+              0,
+              840,
+              2450,
+              121
+            ],
+            [
+              333,
+              413,
+              61,
+              0,
+              7,
+              13,
+              4
+            ],
+            [
+              26,
+              47,
+              1168,
+              0,
+              29,
+              21,
+              29
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1663,
+              13,
+              521,
+              0,
+              46090,
+              0,
+              3
+            ]
+          ],
+          "N": {
+            "precision": 0.988784113601065,
+            "recall": 0.9740501729442044,
+            "f1": 0.9813618433910379,
+            "support": 183007,
+            "predicted": 180280
+          },
+          "S": {
+            "precision": 0.2918727915194346,
+            "recall": 0.4969915764139591,
+            "f1": 0.36776491540516476,
+            "support": 831,
+            "predicted": 1415
+          },
+          "V": {
+            "precision": 0.5442684063373718,
+            "recall": 0.8848484848484849,
+            "f1": 0.6739757645701097,
+            "support": 1320,
+            "predicted": 2146
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "correct": 1168,
+          "false_positive": 978,
+          "helped": 2,
+          "harmed": 0,
+          "fewer_fp": 12,
+          "more_fp": 0,
+          "fp_reduction_without_largest": 30,
+          "net_gain": 3,
+          "recovered": 3,
           "lost": 0
         }
       },
@@ -515,206 +619,11 @@
           "fewer_fp": 0,
           "more_fp": 0,
           "fp_reduction_without_largest": 0,
+          "net_gain": 0,
           "recovered": 0,
           "lost": 0
         },
-        "screened": {
-          "cm": [
-            [
-              178261,
-              942,
-              397,
-              0,
-              851,
-              2435,
-              121
-            ],
-            [
-              333,
-              413,
-              61,
-              0,
-              7,
-              13,
-              4
-            ],
-            [
-              26,
-              47,
-              1166,
-              0,
-              30,
-              22,
-              29
-            ],
-            [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0
-            ],
-            [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0
-            ],
-            [
-              1295,
-              13,
-              463,
-              0,
-              44316,
-              0,
-              3
-            ]
-          ],
-          "N": {
-            "precision": 0.9908067698635467,
-            "recall": 0.9740665657597797,
-            "f1": 0.9823653567433223,
-            "support": 183007,
-            "predicted": 179915
-          },
-          "S": {
-            "precision": 0.2918727915194346,
-            "recall": 0.4969915764139591,
-            "f1": 0.36776491540516476,
-            "support": 831,
-            "predicted": 1415
-          },
-          "V": {
-            "precision": 0.5586966938188788,
-            "recall": 0.8833333333333333,
-            "f1": 0.6844731435280306,
-            "support": 1320,
-            "predicted": 2087
-          },
-          "F": {
-            "precision": null,
-            "recall": null,
-            "f1": null,
-            "support": 0,
-            "predicted": 0
-          },
-          "V_to_F": 0,
-          "F_to_V": 0,
-          "confusions": 0,
-          "correct": 1166,
-          "false_positive": 921,
-          "helped": 0,
-          "harmed": 1,
-          "fewer_fp": 11,
-          "more_fp": 0,
-          "fp_reduction_without_largest": 27,
-          "recovered": 0,
-          "lost": 1
-        },
-        "verified": {
-          "cm": [
-            [
-              178261,
-              942,
-              397,
-              0,
-              851,
-              2435,
-              121
-            ],
-            [
-              333,
-              413,
-              61,
-              0,
-              7,
-              13,
-              4
-            ],
-            [
-              26,
-              47,
-              1166,
-              0,
-              30,
-              22,
-              29
-            ],
-            [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0
-            ],
-            [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0
-            ],
-            [
-              1295,
-              13,
-              463,
-              0,
-              44316,
-              0,
-              3
-            ]
-          ],
-          "N": {
-            "precision": 0.9908067698635467,
-            "recall": 0.9740665657597797,
-            "f1": 0.9823653567433223,
-            "support": 183007,
-            "predicted": 179915
-          },
-          "S": {
-            "precision": 0.2918727915194346,
-            "recall": 0.4969915764139591,
-            "f1": 0.36776491540516476,
-            "support": 831,
-            "predicted": 1415
-          },
-          "V": {
-            "precision": 0.5586966938188788,
-            "recall": 0.8833333333333333,
-            "f1": 0.6844731435280306,
-            "support": 1320,
-            "predicted": 2087
-          },
-          "F": {
-            "precision": null,
-            "recall": null,
-            "f1": null,
-            "support": 0,
-            "predicted": 0
-          },
-          "V_to_F": 0,
-          "F_to_V": 0,
-          "confusions": 0,
-          "correct": 1166,
-          "false_positive": 921,
-          "helped": 0,
-          "harmed": 1,
-          "fewer_fp": 11,
-          "more_fp": 0,
-          "fp_reduction_without_largest": 27,
-          "recovered": 0,
-          "lost": 1
-        },
-        "expanded": {
+        "initial": {
           "cm": [
             [
               178261,
@@ -809,7 +718,305 @@
           "fewer_fp": 11,
           "more_fp": 0,
           "fp_reduction_without_largest": 27,
-          "recovered": 2,
+          "net_gain": 2,
+          "recovered": 3,
+          "lost": 1
+        },
+        "screened": {
+          "cm": [
+            [
+              178261,
+              942,
+              397,
+              0,
+              851,
+              2435,
+              121
+            ],
+            [
+              333,
+              413,
+              61,
+              0,
+              7,
+              13,
+              4
+            ],
+            [
+              26,
+              47,
+              1167,
+              0,
+              29,
+              22,
+              29
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1295,
+              13,
+              463,
+              0,
+              44316,
+              0,
+              3
+            ]
+          ],
+          "N": {
+            "precision": 0.9908067698635467,
+            "recall": 0.9740665657597797,
+            "f1": 0.9823653567433223,
+            "support": 183007,
+            "predicted": 179915
+          },
+          "S": {
+            "precision": 0.2918727915194346,
+            "recall": 0.4969915764139591,
+            "f1": 0.36776491540516476,
+            "support": 831,
+            "predicted": 1415
+          },
+          "V": {
+            "precision": 0.5589080459770115,
+            "recall": 0.884090909090909,
+            "f1": 0.6848591549295775,
+            "support": 1320,
+            "predicted": 2088
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "correct": 1167,
+          "false_positive": 921,
+          "helped": 0,
+          "harmed": 0,
+          "fewer_fp": 11,
+          "more_fp": 0,
+          "fp_reduction_without_largest": 27,
+          "net_gain": 0,
+          "recovered": 0,
+          "lost": 0
+        },
+        "verified": {
+          "cm": [
+            [
+              178261,
+              942,
+              397,
+              0,
+              851,
+              2435,
+              121
+            ],
+            [
+              333,
+              413,
+              61,
+              0,
+              7,
+              13,
+              4
+            ],
+            [
+              26,
+              47,
+              1167,
+              0,
+              29,
+              22,
+              29
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1295,
+              13,
+              463,
+              0,
+              44316,
+              0,
+              3
+            ]
+          ],
+          "N": {
+            "precision": 0.9908067698635467,
+            "recall": 0.9740665657597797,
+            "f1": 0.9823653567433223,
+            "support": 183007,
+            "predicted": 179915
+          },
+          "S": {
+            "precision": 0.2918727915194346,
+            "recall": 0.4969915764139591,
+            "f1": 0.36776491540516476,
+            "support": 831,
+            "predicted": 1415
+          },
+          "V": {
+            "precision": 0.5589080459770115,
+            "recall": 0.884090909090909,
+            "f1": 0.6848591549295775,
+            "support": 1320,
+            "predicted": 2088
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "correct": 1167,
+          "false_positive": 921,
+          "helped": 0,
+          "harmed": 0,
+          "fewer_fp": 11,
+          "more_fp": 0,
+          "fp_reduction_without_largest": 27,
+          "net_gain": 0,
+          "recovered": 0,
+          "lost": 0
+        },
+        "expanded": {
+          "cm": [
+            [
+              178261,
+              942,
+              397,
+              0,
+              851,
+              2435,
+              121
+            ],
+            [
+              333,
+              413,
+              61,
+              0,
+              7,
+              13,
+              4
+            ],
+            [
+              26,
+              47,
+              1170,
+              0,
+              29,
+              19,
+              29
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1295,
+              13,
+              463,
+              0,
+              44316,
+              0,
+              3
+            ]
+          ],
+          "N": {
+            "precision": 0.9908067698635467,
+            "recall": 0.9740665657597797,
+            "f1": 0.9823653567433223,
+            "support": 183007,
+            "predicted": 179915
+          },
+          "S": {
+            "precision": 0.2918727915194346,
+            "recall": 0.4969915764139591,
+            "f1": 0.36776491540516476,
+            "support": 831,
+            "predicted": 1415
+          },
+          "V": {
+            "precision": 0.5595408895265424,
+            "recall": 0.8863636363636364,
+            "f1": 0.6860158311345647,
+            "support": 1320,
+            "predicted": 2091
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "correct": 1170,
+          "false_positive": 921,
+          "helped": 2,
+          "harmed": 0,
+          "fewer_fp": 11,
+          "more_fp": 0,
+          "fp_reduction_without_largest": 27,
+          "net_gain": 3,
+          "recovered": 3,
           "lost": 0
         }
       }
@@ -825,7 +1032,8 @@
         83269,
         462
       ],
-      "changes": 4825,
+      "changes": 3973,
+      "protected": 852,
       "36": {
         "previous": {
           "cm": [
@@ -922,206 +1130,11 @@
           "fewer_fp": 0,
           "more_fp": 0,
           "fp_reduction_without_largest": 0,
+          "net_gain": 0,
           "recovered": 0,
           "lost": 0
         },
-        "screened": {
-          "cm": [
-            [
-              229382,
-              577,
-              1079,
-              0,
-              4327,
-              3915,
-              293
-            ],
-            [
-              278,
-              498,
-              66,
-              0,
-              0,
-              9,
-              2
-            ],
-            [
-              56,
-              15,
-              1997,
-              0,
-              34,
-              29,
-              8
-            ],
-            [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0
-            ],
-            [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0
-            ],
-            [
-              2502,
-              20,
-              754,
-              0,
-              73762,
-              0,
-              9
-            ]
-          ],
-          "N": {
-            "precision": 0.9877873377602081,
-            "recall": 0.9574618174836063,
-            "f1": 0.9723881973161845,
-            "support": 239573,
-            "predicted": 232218
-          },
-          "S": {
-            "precision": 0.4486486486486487,
-            "recall": 0.5838218053927315,
-            "f1": 0.5073866530820174,
-            "support": 853,
-            "predicted": 1110
-          },
-          "V": {
-            "precision": 0.5125770020533881,
-            "recall": 0.9336138382421693,
-            "f1": 0.6618061309030655,
-            "support": 2139,
-            "predicted": 3896
-          },
-          "F": {
-            "precision": null,
-            "recall": null,
-            "f1": null,
-            "support": 0,
-            "predicted": 0
-          },
-          "V_to_F": 0,
-          "F_to_V": 0,
-          "confusions": 0,
-          "correct": 1997,
-          "false_positive": 1899,
-          "helped": 0,
-          "harmed": 0,
-          "fewer_fp": 16,
-          "more_fp": 0,
-          "fp_reduction_without_largest": 2829,
-          "recovered": 0,
-          "lost": 0
-        },
-        "verified": {
-          "cm": [
-            [
-              229382,
-              577,
-              1079,
-              0,
-              4327,
-              3915,
-              293
-            ],
-            [
-              278,
-              498,
-              66,
-              0,
-              0,
-              9,
-              2
-            ],
-            [
-              53,
-              15,
-              2003,
-              0,
-              33,
-              29,
-              6
-            ],
-            [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0
-            ],
-            [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0
-            ],
-            [
-              2502,
-              20,
-              754,
-              0,
-              73762,
-              0,
-              9
-            ]
-          ],
-          "N": {
-            "precision": 0.9878000990461426,
-            "recall": 0.9574618174836063,
-            "f1": 0.9723943805268468,
-            "support": 239573,
-            "predicted": 232215
-          },
-          "S": {
-            "precision": 0.4486486486486487,
-            "recall": 0.5838218053927315,
-            "f1": 0.5073866530820174,
-            "support": 853,
-            "predicted": 1110
-          },
-          "V": {
-            "precision": 0.5133264992311635,
-            "recall": 0.9364188873305282,
-            "f1": 0.6631352425095183,
-            "support": 2139,
-            "predicted": 3902
-          },
-          "F": {
-            "precision": null,
-            "recall": null,
-            "f1": null,
-            "support": 0,
-            "predicted": 0
-          },
-          "V_to_F": 0,
-          "F_to_V": 0,
-          "confusions": 0,
-          "correct": 2003,
-          "false_positive": 1899,
-          "helped": 4,
-          "harmed": 0,
-          "fewer_fp": 16,
-          "more_fp": 0,
-          "fp_reduction_without_largest": 2829,
-          "recovered": 6,
-          "lost": 0
-        },
-        "expanded": {
+        "initial": {
           "cm": [
             [
               229382,
@@ -1216,6 +1229,304 @@
           "fewer_fp": 16,
           "more_fp": 0,
           "fp_reduction_without_largest": 2829,
+          "net_gain": 10,
+          "recovered": 10,
+          "lost": 0
+        },
+        "screened": {
+          "cm": [
+            [
+              229382,
+              577,
+              1080,
+              0,
+              4326,
+              3915,
+              293
+            ],
+            [
+              278,
+              498,
+              66,
+              0,
+              0,
+              9,
+              2
+            ],
+            [
+              56,
+              15,
+              1997,
+              0,
+              34,
+              29,
+              8
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2502,
+              20,
+              1600,
+              0,
+              72916,
+              0,
+              9
+            ]
+          ],
+          "N": {
+            "precision": 0.9877873377602081,
+            "recall": 0.9574618174836063,
+            "f1": 0.9723881973161845,
+            "support": 239573,
+            "predicted": 232218
+          },
+          "S": {
+            "precision": 0.4486486486486487,
+            "recall": 0.5838218053927315,
+            "f1": 0.5073866530820174,
+            "support": 853,
+            "predicted": 1110
+          },
+          "V": {
+            "precision": 0.4210415348935273,
+            "recall": 0.9336138382421693,
+            "f1": 0.5803545480964836,
+            "support": 2139,
+            "predicted": 4743
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "correct": 1997,
+          "false_positive": 2746,
+          "helped": 0,
+          "harmed": 0,
+          "fewer_fp": 16,
+          "more_fp": 0,
+          "fp_reduction_without_largest": 2137,
+          "net_gain": 0,
+          "recovered": 0,
+          "lost": 0
+        },
+        "verified": {
+          "cm": [
+            [
+              229382,
+              577,
+              1080,
+              0,
+              4326,
+              3915,
+              293
+            ],
+            [
+              278,
+              498,
+              66,
+              0,
+              0,
+              9,
+              2
+            ],
+            [
+              53,
+              15,
+              2003,
+              0,
+              33,
+              29,
+              6
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2502,
+              20,
+              1600,
+              0,
+              72916,
+              0,
+              9
+            ]
+          ],
+          "N": {
+            "precision": 0.9878000990461426,
+            "recall": 0.9574618174836063,
+            "f1": 0.9723943805268468,
+            "support": 239573,
+            "predicted": 232215
+          },
+          "S": {
+            "precision": 0.4486486486486487,
+            "recall": 0.5838218053927315,
+            "f1": 0.5073866530820174,
+            "support": 853,
+            "predicted": 1110
+          },
+          "V": {
+            "precision": 0.42177300484312485,
+            "recall": 0.9364188873305282,
+            "f1": 0.5815911730545877,
+            "support": 2139,
+            "predicted": 4749
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "correct": 2003,
+          "false_positive": 2746,
+          "helped": 4,
+          "harmed": 0,
+          "fewer_fp": 16,
+          "more_fp": 0,
+          "fp_reduction_without_largest": 2137,
+          "net_gain": 6,
+          "recovered": 6,
+          "lost": 0
+        },
+        "expanded": {
+          "cm": [
+            [
+              229382,
+              577,
+              1080,
+              0,
+              4326,
+              3915,
+              293
+            ],
+            [
+              278,
+              498,
+              66,
+              0,
+              0,
+              9,
+              2
+            ],
+            [
+              53,
+              15,
+              2007,
+              0,
+              33,
+              25,
+              6
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2502,
+              20,
+              1600,
+              0,
+              72916,
+              0,
+              9
+            ]
+          ],
+          "N": {
+            "precision": 0.9878000990461426,
+            "recall": 0.9574618174836063,
+            "f1": 0.9723943805268468,
+            "support": 239573,
+            "predicted": 232215
+          },
+          "S": {
+            "precision": 0.4486486486486487,
+            "recall": 0.5838218053927315,
+            "f1": 0.5073866530820174,
+            "support": 853,
+            "predicted": 1110
+          },
+          "V": {
+            "precision": 0.42225962549968443,
+            "recall": 0.938288920056101,
+            "f1": 0.5824143934997098,
+            "support": 2139,
+            "predicted": 4753
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "correct": 2007,
+          "false_positive": 2746,
+          "helped": 6,
+          "harmed": 0,
+          "fewer_fp": 16,
+          "more_fp": 0,
+          "fp_reduction_without_largest": 2137,
+          "net_gain": 10,
           "recovered": 10,
           "lost": 0
         }
@@ -1316,206 +1627,11 @@
           "fewer_fp": 0,
           "more_fp": 0,
           "fp_reduction_without_largest": 0,
+          "net_gain": 0,
           "recovered": 0,
           "lost": 0
         },
-        "screened": {
-          "cm": [
-            [
-              229463,
-              577,
-              1088,
-              0,
-              4740,
-              3406,
-              299
-            ],
-            [
-              278,
-              498,
-              66,
-              0,
-              4,
-              5,
-              2
-            ],
-            [
-              56,
-              15,
-              1998,
-              0,
-              35,
-              27,
-              8
-            ],
-            [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0
-            ],
-            [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0
-            ],
-            [
-              2033,
-              16,
-              656,
-              0,
-              71788,
-              0,
-              2
-            ]
-          ],
-          "N": {
-            "precision": 0.9897899322779623,
-            "recall": 0.9577999190225943,
-            "f1": 0.9735322006860372,
-            "support": 239573,
-            "predicted": 231830
-          },
-          "S": {
-            "precision": 0.45027124773960214,
-            "recall": 0.5838218053927315,
-            "f1": 0.5084226646248086,
-            "support": 853,
-            "predicted": 1106
-          },
-          "V": {
-            "precision": 0.5246848739495799,
-            "recall": 0.9340813464235624,
-            "f1": 0.671935429628384,
-            "support": 2139,
-            "predicted": 3808
-          },
-          "F": {
-            "precision": null,
-            "recall": null,
-            "f1": null,
-            "support": 0,
-            "predicted": 0
-          },
-          "V_to_F": 0,
-          "F_to_V": 0,
-          "confusions": 0,
-          "correct": 1998,
-          "false_positive": 1810,
-          "helped": 0,
-          "harmed": 0,
-          "fewer_fp": 16,
-          "more_fp": 0,
-          "fp_reduction_without_largest": 2810,
-          "recovered": 0,
-          "lost": 0
-        },
-        "verified": {
-          "cm": [
-            [
-              229463,
-              577,
-              1088,
-              0,
-              4740,
-              3406,
-              299
-            ],
-            [
-              278,
-              498,
-              66,
-              0,
-              4,
-              5,
-              2
-            ],
-            [
-              53,
-              15,
-              2004,
-              0,
-              34,
-              27,
-              6
-            ],
-            [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0
-            ],
-            [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0
-            ],
-            [
-              2033,
-              16,
-              656,
-              0,
-              71788,
-              0,
-              2
-            ]
-          ],
-          "N": {
-            "precision": 0.9898027408369172,
-            "recall": 0.9577999190225943,
-            "f1": 0.9735383962664403,
-            "support": 239573,
-            "predicted": 231827
-          },
-          "S": {
-            "precision": 0.45027124773960214,
-            "recall": 0.5838218053927315,
-            "f1": 0.5084226646248086,
-            "support": 853,
-            "predicted": 1106
-          },
-          "V": {
-            "precision": 0.5254326166754064,
-            "recall": 0.9368863955119214,
-            "f1": 0.6732739795061313,
-            "support": 2139,
-            "predicted": 3814
-          },
-          "F": {
-            "precision": null,
-            "recall": null,
-            "f1": null,
-            "support": 0,
-            "predicted": 0
-          },
-          "V_to_F": 0,
-          "F_to_V": 0,
-          "confusions": 0,
-          "correct": 2004,
-          "false_positive": 1810,
-          "helped": 4,
-          "harmed": 0,
-          "fewer_fp": 16,
-          "more_fp": 0,
-          "fp_reduction_without_largest": 2810,
-          "recovered": 6,
-          "lost": 0
-        },
-        "expanded": {
+        "initial": {
           "cm": [
             [
               229463,
@@ -1610,6 +1726,304 @@
           "fewer_fp": 16,
           "more_fp": 0,
           "fp_reduction_without_largest": 2810,
+          "net_gain": 10,
+          "recovered": 10,
+          "lost": 0
+        },
+        "screened": {
+          "cm": [
+            [
+              229463,
+              577,
+              1089,
+              0,
+              4739,
+              3406,
+              299
+            ],
+            [
+              278,
+              498,
+              66,
+              0,
+              4,
+              5,
+              2
+            ],
+            [
+              56,
+              15,
+              1998,
+              0,
+              35,
+              27,
+              8
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2033,
+              16,
+              1501,
+              0,
+              70943,
+              0,
+              2
+            ]
+          ],
+          "N": {
+            "precision": 0.9897899322779623,
+            "recall": 0.9577999190225943,
+            "f1": 0.9735322006860372,
+            "support": 239573,
+            "predicted": 231830
+          },
+          "S": {
+            "precision": 0.45027124773960214,
+            "recall": 0.5838218053927315,
+            "f1": 0.5084226646248086,
+            "support": 853,
+            "predicted": 1106
+          },
+          "V": {
+            "precision": 0.4293081220455522,
+            "recall": 0.9340813464235624,
+            "f1": 0.588252612983954,
+            "support": 2139,
+            "predicted": 4654
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "correct": 1998,
+          "false_positive": 2656,
+          "helped": 0,
+          "harmed": 0,
+          "fewer_fp": 15,
+          "more_fp": 0,
+          "fp_reduction_without_largest": 2119,
+          "net_gain": 0,
+          "recovered": 0,
+          "lost": 0
+        },
+        "verified": {
+          "cm": [
+            [
+              229463,
+              577,
+              1089,
+              0,
+              4739,
+              3406,
+              299
+            ],
+            [
+              278,
+              498,
+              66,
+              0,
+              4,
+              5,
+              2
+            ],
+            [
+              53,
+              15,
+              2004,
+              0,
+              34,
+              27,
+              6
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2033,
+              16,
+              1501,
+              0,
+              70943,
+              0,
+              2
+            ]
+          ],
+          "N": {
+            "precision": 0.9898027408369172,
+            "recall": 0.9577999190225943,
+            "f1": 0.9735383962664403,
+            "support": 239573,
+            "predicted": 231827
+          },
+          "S": {
+            "precision": 0.45027124773960214,
+            "recall": 0.5838218053927315,
+            "f1": 0.5084226646248086,
+            "support": 853,
+            "predicted": 1106
+          },
+          "V": {
+            "precision": 0.43004291845493564,
+            "recall": 0.9368863955119214,
+            "f1": 0.5894984556552434,
+            "support": 2139,
+            "predicted": 4660
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "correct": 2004,
+          "false_positive": 2656,
+          "helped": 4,
+          "harmed": 0,
+          "fewer_fp": 15,
+          "more_fp": 0,
+          "fp_reduction_without_largest": 2119,
+          "net_gain": 6,
+          "recovered": 6,
+          "lost": 0
+        },
+        "expanded": {
+          "cm": [
+            [
+              229463,
+              577,
+              1089,
+              0,
+              4739,
+              3406,
+              299
+            ],
+            [
+              278,
+              498,
+              66,
+              0,
+              4,
+              5,
+              2
+            ],
+            [
+              53,
+              15,
+              2008,
+              0,
+              34,
+              23,
+              6
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2033,
+              16,
+              1501,
+              0,
+              70943,
+              0,
+              2
+            ]
+          ],
+          "N": {
+            "precision": 0.9898027408369172,
+            "recall": 0.9577999190225943,
+            "f1": 0.9735383962664403,
+            "support": 239573,
+            "predicted": 231827
+          },
+          "S": {
+            "precision": 0.45027124773960214,
+            "recall": 0.5838218053927315,
+            "f1": 0.5084226646248086,
+            "support": 853,
+            "predicted": 1106
+          },
+          "V": {
+            "precision": 0.4305317324185249,
+            "recall": 0.9387564282374942,
+            "f1": 0.5903277965603411,
+            "support": 2139,
+            "predicted": 4664
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "correct": 2008,
+          "false_positive": 2656,
+          "helped": 6,
+          "harmed": 0,
+          "fewer_fp": 15,
+          "more_fp": 0,
+          "fp_reduction_without_largest": 2119,
+          "net_gain": 10,
           "recovered": 10,
           "lost": 0
         }
@@ -1626,7 +2040,8 @@
         825917,
         5449
       ],
-      "changes": 9291,
+      "changes": 8184,
+      "protected": 1107,
       "36": {
         "previous": {
           "cm": [
@@ -1723,206 +2138,11 @@
           "fewer_fp": 0,
           "more_fp": 0,
           "fp_reduction_without_largest": 0,
+          "net_gain": 0,
           "recovered": 0,
           "lost": 0
         },
-        "screened": {
-          "cm": [
-            [
-              2749750,
-              7077,
-              11989,
-              0,
-              11605,
-              17161,
-              3456
-            ],
-            [
-              1123,
-              2775,
-              341,
-              0,
-              32,
-              65,
-              17
-            ],
-            [
-              2025,
-              988,
-              40648,
-              0,
-              794,
-              1844,
-              573
-            ],
-            [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0
-            ],
-            [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0
-            ],
-            [
-              31059,
-              342,
-              5994,
-              0,
-              468779,
-              0,
-              66
-            ]
-          ],
-          "N": {
-            "precision": 0.9877128130930183,
-            "recall": 0.9816896450530125,
-            "f1": 0.9846920185246361,
-            "support": 2801038,
-            "predicted": 2783957
-          },
-          "S": {
-            "precision": 0.24816669647648007,
-            "recall": 0.6374913852515507,
-            "f1": 0.35725780495654974,
-            "support": 4353,
-            "predicted": 11182
-          },
-          "V": {
-            "precision": 0.689276266702842,
-            "recall": 0.8672128349547704,
-            "f1": 0.7680737689429726,
-            "support": 46872,
-            "predicted": 58972
-          },
-          "F": {
-            "precision": null,
-            "recall": null,
-            "f1": null,
-            "support": 0,
-            "predicted": 0
-          },
-          "V_to_F": 0,
-          "F_to_V": 0,
-          "confusions": 0,
-          "correct": 40648,
-          "false_positive": 18324,
-          "helped": 0,
-          "harmed": 0,
-          "fewer_fp": 151,
-          "more_fp": 0,
-          "fp_reduction_without_largest": 6236,
-          "recovered": 0,
-          "lost": 0
-        },
-        "verified": {
-          "cm": [
-            [
-              2749750,
-              7077,
-              11989,
-              0,
-              11605,
-              17161,
-              3456
-            ],
-            [
-              1123,
-              2775,
-              341,
-              0,
-              32,
-              65,
-              17
-            ],
-            [
-              2025,
-              988,
-              40648,
-              0,
-              794,
-              1844,
-              573
-            ],
-            [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0
-            ],
-            [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0
-            ],
-            [
-              31059,
-              342,
-              5994,
-              0,
-              468779,
-              0,
-              66
-            ]
-          ],
-          "N": {
-            "precision": 0.9877128130930183,
-            "recall": 0.9816896450530125,
-            "f1": 0.9846920185246361,
-            "support": 2801038,
-            "predicted": 2783957
-          },
-          "S": {
-            "precision": 0.24816669647648007,
-            "recall": 0.6374913852515507,
-            "f1": 0.35725780495654974,
-            "support": 4353,
-            "predicted": 11182
-          },
-          "V": {
-            "precision": 0.689276266702842,
-            "recall": 0.8672128349547704,
-            "f1": 0.7680737689429726,
-            "support": 46872,
-            "predicted": 58972
-          },
-          "F": {
-            "precision": null,
-            "recall": null,
-            "f1": null,
-            "support": 0,
-            "predicted": 0
-          },
-          "V_to_F": 0,
-          "F_to_V": 0,
-          "confusions": 0,
-          "correct": 40648,
-          "false_positive": 18324,
-          "helped": 0,
-          "harmed": 0,
-          "fewer_fp": 151,
-          "more_fp": 0,
-          "fp_reduction_without_largest": 6236,
-          "recovered": 0,
-          "lost": 0
-        },
-        "expanded": {
+        "initial": {
           "cm": [
             [
               2749750,
@@ -2017,6 +2237,304 @@
           "fewer_fp": 151,
           "more_fp": 0,
           "fp_reduction_without_largest": 6236,
+          "net_gain": 351,
+          "recovered": 351,
+          "lost": 0
+        },
+        "screened": {
+          "cm": [
+            [
+              2749750,
+              7077,
+              11989,
+              0,
+              11605,
+              17161,
+              3456
+            ],
+            [
+              1123,
+              2775,
+              341,
+              0,
+              32,
+              65,
+              17
+            ],
+            [
+              2025,
+              988,
+              40648,
+              0,
+              794,
+              1844,
+              573
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              31059,
+              342,
+              7087,
+              0,
+              467686,
+              0,
+              66
+            ]
+          ],
+          "N": {
+            "precision": 0.9877128130930183,
+            "recall": 0.9816896450530125,
+            "f1": 0.9846920185246361,
+            "support": 2801038,
+            "predicted": 2783957
+          },
+          "S": {
+            "precision": 0.24816669647648007,
+            "recall": 0.6374913852515507,
+            "f1": 0.35725780495654974,
+            "support": 4353,
+            "predicted": 11182
+          },
+          "V": {
+            "precision": 0.6767335386664447,
+            "recall": 0.8672128349547704,
+            "f1": 0.7602233090511236,
+            "support": 46872,
+            "predicted": 60065
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "correct": 40648,
+          "false_positive": 19417,
+          "helped": 0,
+          "harmed": 0,
+          "fewer_fp": 147,
+          "more_fp": 0,
+          "fp_reduction_without_largest": 5235,
+          "net_gain": 0,
+          "recovered": 0,
+          "lost": 0
+        },
+        "verified": {
+          "cm": [
+            [
+              2749750,
+              7077,
+              11989,
+              0,
+              11605,
+              17161,
+              3456
+            ],
+            [
+              1123,
+              2775,
+              341,
+              0,
+              32,
+              65,
+              17
+            ],
+            [
+              2025,
+              988,
+              40648,
+              0,
+              794,
+              1844,
+              573
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              31059,
+              342,
+              7087,
+              0,
+              467686,
+              0,
+              66
+            ]
+          ],
+          "N": {
+            "precision": 0.9877128130930183,
+            "recall": 0.9816896450530125,
+            "f1": 0.9846920185246361,
+            "support": 2801038,
+            "predicted": 2783957
+          },
+          "S": {
+            "precision": 0.24816669647648007,
+            "recall": 0.6374913852515507,
+            "f1": 0.35725780495654974,
+            "support": 4353,
+            "predicted": 11182
+          },
+          "V": {
+            "precision": 0.6767335386664447,
+            "recall": 0.8672128349547704,
+            "f1": 0.7602233090511236,
+            "support": 46872,
+            "predicted": 60065
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "correct": 40648,
+          "false_positive": 19417,
+          "helped": 0,
+          "harmed": 0,
+          "fewer_fp": 147,
+          "more_fp": 0,
+          "fp_reduction_without_largest": 5235,
+          "net_gain": 0,
+          "recovered": 0,
+          "lost": 0
+        },
+        "expanded": {
+          "cm": [
+            [
+              2749750,
+              7077,
+              11989,
+              0,
+              11605,
+              17161,
+              3456
+            ],
+            [
+              1123,
+              2775,
+              341,
+              0,
+              32,
+              65,
+              17
+            ],
+            [
+              2025,
+              988,
+              40999,
+              0,
+              794,
+              1493,
+              573
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              31059,
+              342,
+              7087,
+              0,
+              467686,
+              0,
+              66
+            ]
+          ],
+          "N": {
+            "precision": 0.9877128130930183,
+            "recall": 0.9816896450530125,
+            "f1": 0.9846920185246361,
+            "support": 2801038,
+            "predicted": 2783957
+          },
+          "S": {
+            "precision": 0.24816669647648007,
+            "recall": 0.6374913852515507,
+            "f1": 0.35725780495654974,
+            "support": 4353,
+            "predicted": 11182
+          },
+          "V": {
+            "precision": 0.678611626059322,
+            "recall": 0.8747013142174432,
+            "f1": 0.764279322943852,
+            "support": 46872,
+            "predicted": 60416
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "correct": 40999,
+          "false_positive": 19417,
+          "helped": 17,
+          "harmed": 0,
+          "fewer_fp": 147,
+          "more_fp": 0,
+          "fp_reduction_without_largest": 5235,
+          "net_gain": 351,
           "recovered": 351,
           "lost": 0
         }
@@ -2117,206 +2635,11 @@
           "fewer_fp": 0,
           "more_fp": 0,
           "fp_reduction_without_largest": 0,
+          "net_gain": 0,
           "recovered": 0,
           "lost": 0
         },
-        "screened": {
-          "cm": [
-            [
-              2749867,
-              7079,
-              12022,
-              0,
-              12023,
-              16590,
-              3457
-            ],
-            [
-              1125,
-              2775,
-              341,
-              0,
-              33,
-              62,
-              17
-            ],
-            [
-              2027,
-              988,
-              40665,
-              0,
-              800,
-              1819,
-              573
-            ],
-            [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0
-            ],
-            [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0
-            ],
-            [
-              24778,
-              305,
-              5174,
-              0,
-              451107,
-              0,
-              55
-            ]
-          ],
-          "N": {
-            "precision": 0.9899452695787345,
-            "recall": 0.9817314152824774,
-            "f1": 0.985821233286161,
-            "support": 2801038,
-            "predicted": 2777797
-          },
-          "S": {
-            "precision": 0.24894590472772943,
-            "recall": 0.6374913852515507,
-            "f1": 0.3580645161290323,
-            "support": 4353,
-            "predicted": 11147
-          },
-          "V": {
-            "precision": 0.698687330332291,
-            "recall": 0.8675755248335894,
-            "f1": 0.7740259245864819,
-            "support": 46872,
-            "predicted": 58202
-          },
-          "F": {
-            "precision": null,
-            "recall": null,
-            "f1": null,
-            "support": 0,
-            "predicted": 0
-          },
-          "V_to_F": 0,
-          "F_to_V": 0,
-          "confusions": 0,
-          "correct": 40665,
-          "false_positive": 17537,
-          "helped": 0,
-          "harmed": 0,
-          "fewer_fp": 133,
-          "more_fp": 0,
-          "fp_reduction_without_largest": 6181,
-          "recovered": 0,
-          "lost": 0
-        },
-        "verified": {
-          "cm": [
-            [
-              2749867,
-              7079,
-              12022,
-              0,
-              12023,
-              16590,
-              3457
-            ],
-            [
-              1125,
-              2775,
-              341,
-              0,
-              33,
-              62,
-              17
-            ],
-            [
-              2027,
-              988,
-              40665,
-              0,
-              800,
-              1819,
-              573
-            ],
-            [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0
-            ],
-            [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0
-            ],
-            [
-              24778,
-              305,
-              5174,
-              0,
-              451107,
-              0,
-              55
-            ]
-          ],
-          "N": {
-            "precision": 0.9899452695787345,
-            "recall": 0.9817314152824774,
-            "f1": 0.985821233286161,
-            "support": 2801038,
-            "predicted": 2777797
-          },
-          "S": {
-            "precision": 0.24894590472772943,
-            "recall": 0.6374913852515507,
-            "f1": 0.3580645161290323,
-            "support": 4353,
-            "predicted": 11147
-          },
-          "V": {
-            "precision": 0.698687330332291,
-            "recall": 0.8675755248335894,
-            "f1": 0.7740259245864819,
-            "support": 46872,
-            "predicted": 58202
-          },
-          "F": {
-            "precision": null,
-            "recall": null,
-            "f1": null,
-            "support": 0,
-            "predicted": 0
-          },
-          "V_to_F": 0,
-          "F_to_V": 0,
-          "confusions": 0,
-          "correct": 40665,
-          "false_positive": 17537,
-          "helped": 0,
-          "harmed": 0,
-          "fewer_fp": 133,
-          "more_fp": 0,
-          "fp_reduction_without_largest": 6181,
-          "recovered": 0,
-          "lost": 0
-        },
-        "expanded": {
+        "initial": {
           "cm": [
             [
               2749867,
@@ -2411,6 +2734,304 @@
           "fewer_fp": 133,
           "more_fp": 0,
           "fp_reduction_without_largest": 6181,
+          "net_gain": 351,
+          "recovered": 351,
+          "lost": 0
+        },
+        "screened": {
+          "cm": [
+            [
+              2749867,
+              7079,
+              12022,
+              0,
+              12023,
+              16590,
+              3457
+            ],
+            [
+              1125,
+              2775,
+              341,
+              0,
+              33,
+              62,
+              17
+            ],
+            [
+              2027,
+              988,
+              40665,
+              0,
+              800,
+              1819,
+              573
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              24778,
+              305,
+              6260,
+              0,
+              450021,
+              0,
+              55
+            ]
+          ],
+          "N": {
+            "precision": 0.9899452695787345,
+            "recall": 0.9817314152824774,
+            "f1": 0.985821233286161,
+            "support": 2801038,
+            "predicted": 2777797
+          },
+          "S": {
+            "precision": 0.24894590472772943,
+            "recall": 0.6374913852515507,
+            "f1": 0.3580645161290323,
+            "support": 4353,
+            "predicted": 11147
+          },
+          "V": {
+            "precision": 0.6858892187289165,
+            "recall": 0.8675755248335894,
+            "f1": 0.7661077618688772,
+            "support": 46872,
+            "predicted": 59288
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "correct": 40665,
+          "false_positive": 18623,
+          "helped": 0,
+          "harmed": 0,
+          "fewer_fp": 127,
+          "more_fp": 0,
+          "fp_reduction_without_largest": 5186,
+          "net_gain": 0,
+          "recovered": 0,
+          "lost": 0
+        },
+        "verified": {
+          "cm": [
+            [
+              2749867,
+              7079,
+              12022,
+              0,
+              12023,
+              16590,
+              3457
+            ],
+            [
+              1125,
+              2775,
+              341,
+              0,
+              33,
+              62,
+              17
+            ],
+            [
+              2027,
+              988,
+              40665,
+              0,
+              800,
+              1819,
+              573
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              24778,
+              305,
+              6260,
+              0,
+              450021,
+              0,
+              55
+            ]
+          ],
+          "N": {
+            "precision": 0.9899452695787345,
+            "recall": 0.9817314152824774,
+            "f1": 0.985821233286161,
+            "support": 2801038,
+            "predicted": 2777797
+          },
+          "S": {
+            "precision": 0.24894590472772943,
+            "recall": 0.6374913852515507,
+            "f1": 0.3580645161290323,
+            "support": 4353,
+            "predicted": 11147
+          },
+          "V": {
+            "precision": 0.6858892187289165,
+            "recall": 0.8675755248335894,
+            "f1": 0.7661077618688772,
+            "support": 46872,
+            "predicted": 59288
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "correct": 40665,
+          "false_positive": 18623,
+          "helped": 0,
+          "harmed": 0,
+          "fewer_fp": 127,
+          "more_fp": 0,
+          "fp_reduction_without_largest": 5186,
+          "net_gain": 0,
+          "recovered": 0,
+          "lost": 0
+        },
+        "expanded": {
+          "cm": [
+            [
+              2749867,
+              7079,
+              12022,
+              0,
+              12023,
+              16590,
+              3457
+            ],
+            [
+              1125,
+              2775,
+              341,
+              0,
+              33,
+              62,
+              17
+            ],
+            [
+              2027,
+              988,
+              41016,
+              0,
+              800,
+              1468,
+              573
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              24778,
+              305,
+              6260,
+              0,
+              450021,
+              0,
+              55
+            ]
+          ],
+          "N": {
+            "precision": 0.9899452695787345,
+            "recall": 0.9817314152824774,
+            "f1": 0.985821233286161,
+            "support": 2801038,
+            "predicted": 2777797
+          },
+          "S": {
+            "precision": 0.24894590472772943,
+            "recall": 0.6374913852515507,
+            "f1": 0.3580645161290323,
+            "support": 4353,
+            "predicted": 11147
+          },
+          "V": {
+            "precision": 0.6877378896359765,
+            "recall": 0.8750640040962622,
+            "f1": 0.7701739726413235,
+            "support": 46872,
+            "predicted": 59639
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "correct": 41016,
+          "false_positive": 18623,
+          "helped": 17,
+          "harmed": 0,
+          "fewer_fp": 127,
+          "more_fp": 0,
+          "fp_reduction_without_largest": 5186,
+          "net_gain": 351,
           "recovered": 351,
           "lost": 0
         }

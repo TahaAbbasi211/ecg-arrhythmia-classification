@@ -1037,3 +1037,12 @@ recovered 35 V across seven development patients. It made no changes
 on 60 independent patients. All 15 target errors remained. N, S and V
 metrics were unchanged in both independent samples. F had no references.
 The deployment assets remain unchanged.
+
+## Artifact-aware ventricular detection
+
+RESEARCH ONLY. [Multi-stage verification](../research/artifact_ventricular_detection.md)
+recovered 10 of 127 targeted V misses on the 60 former CLD test patients
+used for design. V false positives fell from 6,624 to 2,746 at ±100 ms.
+On 32 independent patients the revised model recovered three V in one
+patient and reduced false positives from 491 to 488. N and S metrics
+were unchanged. No F references were available. Deployment is unchanged.
