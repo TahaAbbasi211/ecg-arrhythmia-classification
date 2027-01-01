@@ -18,13 +18,29 @@ def models():
     return trees["models"], cfg["limits"]
 
 
-def verify(grid, peaks, types, x, bundle, score=None):
+def preserve(x):
+    """Keep broad premature beats with a compensating interval and a ventricular match."""
+    f = dict(zip(FIELDS, x.T, strict=True))
+    return (
+        (f["type"] == 2)
+        & (f["width"] >= 80)
+        & (f["pre_rel"] < 0.9)
+        & (f["post_rel"] > 1.1)
+        & (abs(f["cycle"] - 2) <= 0.25)
+        & (f["v_fit"] > 0.75)
+        & (f["advantage"] > 0.25)
+    )
+
+
+def verify(grid, peaks, types, x, bundle, score=None, protect=True):
     if len(peaks) != len(x) or not np.array_equal(types, x[:, -1]):
         raise ValueError("Misaligned features")
     trees, limits = bundle
     if score is None:
         score = predict(x, trees)
     info = decisions(x, score, limits)
+    info["protected"] = info["active"] & preserve(x) & protect
+    info["active"] &= ~info["protected"]
     return apply(grid, peaks, types, info["active"]), dict(info, score=score)
 
 
@@ -39,12 +55,12 @@ def review(signal, fs, person):
     (p, q), (out, calls), peaks, _, info = infer(signal, fs, person)
     prior = dict(zip(p, q, strict=True))
     evidence = {
-        peak: (ROUTES[info["route"][i]], info["score"][i], info["margin"][i])
+        peak: (ROUTES[info["route"][i]], info["score"][i], info["margin"][i], int(info["protected"][i]))
         for i, peak in enumerate(peaks)
         if info["route"][i] >= 0
     }
     for peak, label in zip(out, calls, strict=True):
-        yield int(peak), LABELS[prior.get(peak, 5)], *evidence.get(peak, ("",) * 3), LABELS[label]
+        yield int(peak), LABELS[prior.get(peak, 5)], *evidence.get(peak, ("",) * 4), LABELS[label]
 
 
 if __name__ == "__main__":
@@ -63,5 +79,5 @@ if __name__ == "__main__":
     rows = list(review(signal, args.fs, args.patient))
     with args.output.open("x", encoding="utf-8", newline="") as stream:
         writer = csv.writer(stream)
-        writer.writerow(["peak_360hz", "previous", "route", "logit", "margin", "verified"])
+        writer.writerow(["peak_360hz", "previous", "route", "logit", "margin", "protected", "verified"])
         writer.writerows(rows)
