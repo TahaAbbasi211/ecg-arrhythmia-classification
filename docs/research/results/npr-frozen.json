@@ -1,0 +1,167 @@
+{
+  "limits": {
+    "repeated_n": 7.450858553923309,
+    "regular_n": 4.167907542213753,
+    "prior_n": 2.47046645549649,
+    "isolated_n": 3.793964480045474,
+    "spaced_n": 4.809131375938678,
+    "early_s": 1.3122837771717175,
+    "repeated_x": 0.0,
+    "artifact_x": 2.0761264815690015,
+    "normal_x": 4.68929667149999
+  },
+  "diagnostics": {
+    "calibration": {
+      "repeated_n": {
+        "unsafe_count": 0,
+        "patients": 0,
+        "maximum": null
+      },
+      "regular_n": {
+        "unsafe_count": 9,
+        "patients": 7,
+        "maximum": 4.017907542213752
+      },
+      "prior_n": {
+        "unsafe_count": 0,
+        "patients": 0,
+        "maximum": null
+      },
+      "isolated_n": {
+        "unsafe_count": 1,
+        "patients": 1,
+        "maximum": 3.643964480045474
+      },
+      "spaced_n": {
+        "unsafe_count": 32,
+        "patients": 8,
+        "maximum": 4.32543044613373
+      },
+      "early_s": {
+        "unsafe_count": 13,
+        "patients": 4,
+        "maximum": 1.1622837771717176
+      },
+      "repeated_x": {
+        "unsafe_count": 0,
+        "patients": 0,
+        "maximum": null
+      },
+      "artifact_x": {
+        "unsafe_count": 28,
+        "patients": 20,
+        "maximum": 1.9261264815690016
+      },
+      "normal_x": {
+        "unsafe_count": 405,
+        "patients": 50,
+        "maximum": 2.8997164080970403
+      }
+    },
+    "training": {
+      "repeated_n": {
+        "unsafe_count": 1,
+        "patients": 1,
+        "maximum": 6.237718208738402
+      },
+      "regular_n": {
+        "unsafe_count": 75,
+        "patients": 27,
+        "maximum": 3.7357018580198407
+      },
+      "prior_n": {
+        "unsafe_count": 2,
+        "patients": 2,
+        "maximum": 1.0805484933485676
+      },
+      "isolated_n": {
+        "unsafe_count": 21,
+        "patients": 9,
+        "maximum": 2.790548570458217
+      },
+      "spaced_n": {
+        "unsafe_count": 326,
+        "patients": 36,
+        "maximum": 4.659131375938678
+      },
+      "early_s": {
+        "unsafe_count": 5,
+        "patients": 3,
+        "maximum": 0.016420005060455267
+      },
+      "repeated_x": {
+        "unsafe_count": 0,
+        "patients": 0,
+        "maximum": null
+      },
+      "artifact_x": {
+        "unsafe_count": 85,
+        "patients": 55,
+        "maximum": 1.860344375831887
+      },
+      "normal_x": {
+        "unsafe_count": 3240,
+        "patients": 223,
+        "maximum": 4.53929667149999
+      }
+    },
+    "target": {
+      "repeated_n": {
+        "unsafe_count": 9,
+        "patients": 1,
+        "maximum": 7.300858553923309
+      },
+      "regular_n": {
+        "unsafe_count": 0,
+        "patients": 0,
+        "maximum": null
+      },
+      "prior_n": {
+        "unsafe_count": 4,
+        "patients": 1,
+        "maximum": 2.32046645549649
+      },
+      "isolated_n": {
+        "unsafe_count": 2,
+        "patients": 1,
+        "maximum": 2.32046645549649
+      },
+      "spaced_n": {
+        "unsafe_count": 5,
+        "patients": 1,
+        "maximum": 0.9507133464633082
+      },
+      "early_s": {
+        "unsafe_count": 0,
+        "patients": 0,
+        "maximum": null
+      },
+      "repeated_x": {
+        "unsafe_count": 0,
+        "patients": 0,
+        "maximum": null
+      },
+      "artifact_x": {
+        "unsafe_count": 0,
+        "patients": 0,
+        "maximum": null
+      },
+      "normal_x": {
+        "unsafe_count": 1,
+        "patients": 1,
+        "maximum": 2.445208988754465
+      }
+    }
+  },
+  "sources": {
+    "configs/npr.json": "27b83cf601fe3331b05e9259b9e04fbc729718e6c80a1e1982c833455f3fd0de",
+    "docs/research/results/npr-trees.json": "1a5e6b429a48dcfacfdc787120671a97982749860a0ca5f8fa14d821831c8669",
+    "docs/research/results/npr-templates.json": "82e713bc1b1f5bd62ada0ced408065d404cde411ef85e1aaedf581af71221a48",
+    "scripts/npr_calibrate.py": "5c555388854f0861dc5f2acb93db1cff8ca3e4a4723b0f89e3967ca20bf515d1",
+    "scripts/npr_reserve.py": "d9de7b1168896bf13676cf219a2a41b7ee6f92f89a2dc987f2c037036b993fad",
+    "src/npr_policy.py": "c76fc2bdee6d85d46f48fe5484c4b3c0f9d8d204fc7081aea153a52ebccfc3b0",
+    "src/lqr_policy.py": "87f04b740c49c58e1f61a0138a8131fe84b08502fbc74dc1ccaffac9a79817c3",
+    "src/avd.py": "fb35bee90ef4a954c1910a06edb8b310ae80073b82479d240e3149ae84d38dce",
+    "docs/research/results/pnm-frozen.json": "3d52c56496e491bb04d4e4bd064c94bbaeb7acc602644d954ba8fc19d9de8994"
+  }
+}
