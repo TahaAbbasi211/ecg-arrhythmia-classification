@@ -975,3 +975,14 @@ Commit `dad5b76` added a morphology and timing safeguard before testing
 p04558, lost none and suppressed three scored false V across three
 other patients. The 60 design patients retained 117 of the 127 target
 misses. Three patients accounted for 3,830 of 3,878 fewer false V there.
+
+## Low-amplitude QRS and cross-patient morphology retrieval
+
+Commit `b53e9e6` froze the [local and retrieval rules](../research/low_amplitude_qrs_recovery.md)
+before testing on 48 patients. Both recovered six V in p01313 and one
+in p06728. Commit `79ed484` reserved 24 more patients for the same model.
+Both rules recovered one V each in p04570 and p05068. Their union added
+no further independent gains. All nine recoveries were missing peaks.
+At ±100 ms pooled V precision rose from 15.392% to 15.640%. The second
+sample had 1,519 false V in p03890 alone. The target cohort retained
+113 of the 117 misses, excluding 15 separate V called S.

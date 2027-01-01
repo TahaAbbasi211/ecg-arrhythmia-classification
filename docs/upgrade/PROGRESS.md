@@ -1046,3 +1046,12 @@ used for design. V false positives fell from 6,624 to 2,746 at ±100 ms.
 On 32 independent patients the revised model recovered three V in one
 patient and reduced false positives from 491 to 488. N and S metrics
 were unchanged. No F references were available. Deployment is unchanged.
+
+## Low-amplitude QRS recovery
+
+RESEARCH ONLY. [Patient-balanced recovery](../research/low_amplitude_qrs_recovery.md)
+recovered four of 117 target V misses. Excluding p04558 throughout, two
+independent samples of 48 and 24 patients gained seven and two V respectively.
+At ±100 ms pooled V recall rose from 471/531 to 480/531. False V stayed
+at 2,589. N and S were unchanged. F had no references. Six of nine
+recoveries came from p01313. Deployment assets are unchanged.

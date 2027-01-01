@@ -1,0 +1,84 @@
+{
+  "records": {
+    "p00025": {
+      "previous": 5598,
+      "final": 5598,
+      "changes": []
+    },
+    "p00169": {
+      "previous": 3620,
+      "final": 3620,
+      "changes": []
+    },
+    "p00962": {
+      "previous": 6699,
+      "final": 6700,
+      "changes": [
+        952690
+      ]
+    },
+    "p01313": {
+      "previous": 5517,
+      "final": 5523,
+      "changes": [
+        645326,
+        1222531,
+        1346138,
+        1400819,
+        1404346,
+        1412021
+      ]
+    },
+    "p02294": {
+      "previous": 3517,
+      "final": 3518,
+      "changes": [
+        616044
+      ]
+    },
+    "p03162": {
+      "previous": 5330,
+      "final": 5332,
+      "changes": [
+        660004,
+        698102
+      ]
+    },
+    "p04601": {
+      "previous": 5908,
+      "final": 5909,
+      "changes": [
+        1398097
+      ]
+    },
+    "p06728": {
+      "previous": 7865,
+      "final": 7866,
+      "changes": [
+        797089
+      ]
+    },
+    "p09191": {
+      "previous": 5918,
+      "final": 5921,
+      "changes": [
+        258857,
+        427687,
+        611788
+      ]
+    },
+    "p10225": {
+      "previous": 6459,
+      "final": 6462,
+      "changes": [
+        376754,
+        565304,
+        707600
+      ]
+    }
+  },
+  "sources": {
+    "scripts/lqr_replay.py": "e7fdbc8358fcf893f1cc654863895f1afd451125a966abfe5df5ddf2107cf8d2",
+    "docs/research/results/lqr-results.json": "fbb8b1ebd9bdc239ddf0b7722faced2f35ad2d0a88a9bae89612d9c3b8e46672"
+  }
+}
