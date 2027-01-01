@@ -1,0 +1,68 @@
+{
+  "sources": {
+    "docs/research/results/lqr-patients.csv": "b29cbba64c620ed1e28bb2e49465b777a0d59ec160f9d30610c6f443a53a6135",
+    "docs/research/results/lqr-stages.csv": "b648ac088af429bd4c640cd827c908e23b58b5613de6b957ef168b0308c589e6",
+    "scripts/lqr_failures.py": "6ba642dc4a8ae17fd423ff35bf17ec72d019372bdb09952d04e98d79a9cb896c",
+    "scripts/lqr_sensitivity.py": "77aeb17e6d5c72b9bbb1f154c4464c0ed602397a93b1d130253ebedacde47c84"
+  },
+  "columns": [
+    "recall_gain",
+    "precision_gain"
+  ],
+  "resamples": 20000,
+  "seed": 42,
+  "independent": {
+    "100": {
+      "patients": 48,
+      "patients_with_misses": 16,
+      "helped": 2,
+      "added_fp": 0,
+      "mean_patient_recall_gain": 0.020833333333333332,
+      "leave_one_out_min": [
+        0.002409638554216831,
+        0.0005792745309710634
+      ],
+      "leave_one_out_max": [
+        0.018766756032171594,
+        0.004448349659104345
+      ],
+      "paired_percentiles": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.053097345132743445,
+          0.013145344163942155
+        ]
+      ],
+      "without_largest_gain": 1
+    },
+    "150": {
+      "patients": 48,
+      "patients_with_misses": 16,
+      "helped": 2,
+      "added_fp": 0,
+      "mean_patient_recall_gain": 0.020833333333333332,
+      "leave_one_out_min": [
+        0.002409638554216831,
+        0.0005857184641682722
+      ],
+      "leave_one_out_max": [
+        0.018766756032171594,
+        0.0044845030596240565
+      ],
+      "paired_percentiles": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.053097345132743445,
+          0.013264295065677414
+        ]
+      ],
+      "without_largest_gain": 1
+    }
+  }
+}
