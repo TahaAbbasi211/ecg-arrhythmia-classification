@@ -1,0 +1,2394 @@
+{
+  "sources": {
+    "docs/research/results/pnm-frozen.json": "3d52c56496e491bb04d4e4bd064c94bbaeb7acc602644d954ba8fc19d9de8994",
+    "scripts/pnm_report.py": "58c3bcb6110414591d0fd590d0117813c4c39fd365583f3aa851004536211a14",
+    "scripts/pnm_review.py": "71671e01aa8688769d3469ce41d7690364290363306a909e628621c32e50ec42",
+    "scripts/rsn_metrics.py": "6aa21bf36cc1b1e239a544083ed32a5c9ae98775471187afa714c0c6395cd696",
+    "docs/research/results/lqr-patients.csv": "b29cbba64c620ed1e28bb2e49465b777a0d59ec160f9d30610c6f443a53a6135",
+    "docs/research/results/lqr-replication.json": "3c29c07c9ddeda0ca8d58e30c92a165b61b0e4fdf279def9dcee9021ce550ce2",
+    "docs/research/results/pnm-patients.csv": "482fb0565f34fb23ced274cb738619b7b6d8769d8d775dd3f0c98b6209e81c00",
+    "docs/research/results/pnm-changes.csv": "279830ed7f91bcc9b6bde24465b51ad6db91aaf92b482750f45aaf80dec89c28"
+  },
+  "groups": {
+    "target": {
+      "patients": 1,
+      "100": {
+        "previous": {
+          "cm": [
+            [
+              3069,
+              8,
+              1504,
+              0,
+              139,
+              20,
+              18
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              3,
+              0,
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              15,
+              0,
+              1549,
+              0,
+              0
+            ]
+          ],
+          "N": {
+            "precision": 0.9986983403839896,
+            "recall": 0.6450189155107188,
+            "f1": 0.7838079427914698,
+            "support": 4758,
+            "predicted": 3073
+          },
+          "S": {
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0,
+            "support": 0,
+            "predicted": 8
+          },
+          "V": {
+            "precision": 0.0019710906701708277,
+            "recall": 0.6,
+            "f1": 0.003929273084479371,
+            "support": 5,
+            "predicted": 1522
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "correct": 3,
+          "false_positive": 1519,
+          "lost": 0,
+          "patients_losing_v": 0,
+          "removed": 0,
+          "helped": 0,
+          "without_largest": 0,
+          "gained_n": 0,
+          "new_n_fp": 0
+        },
+        "screened": {
+          "cm": [
+            [
+              3069,
+              8,
+              130,
+              0,
+              1513,
+              20,
+              18
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              3,
+              0,
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              8,
+              0,
+              1556,
+              0,
+              0
+            ]
+          ],
+          "N": {
+            "precision": 0.9986983403839896,
+            "recall": 0.6450189155107188,
+            "f1": 0.7838079427914698,
+            "support": 4758,
+            "predicted": 3073
+          },
+          "S": {
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0,
+            "support": 0,
+            "predicted": 8
+          },
+          "V": {
+            "precision": 0.02127659574468085,
+            "recall": 0.6,
+            "f1": 0.0410958904109589,
+            "support": 5,
+            "predicted": 141
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "correct": 3,
+          "false_positive": 138,
+          "lost": 0,
+          "patients_losing_v": 0,
+          "removed": 1381,
+          "helped": 1,
+          "without_largest": 0,
+          "gained_n": 0,
+          "new_n_fp": 0
+        },
+        "restored": {
+          "cm": [
+            [
+              4154,
+              8,
+              130,
+              0,
+              428,
+              20,
+              18
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              3,
+              0,
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              8,
+              0,
+              1556,
+              0,
+              0
+            ]
+          ],
+          "N": {
+            "precision": 0.9990379990379991,
+            "recall": 0.8730559058427911,
+            "f1": 0.9318079856437864,
+            "support": 4758,
+            "predicted": 4158
+          },
+          "S": {
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0,
+            "support": 0,
+            "predicted": 8
+          },
+          "V": {
+            "precision": 0.02127659574468085,
+            "recall": 0.6,
+            "f1": 0.0410958904109589,
+            "support": 5,
+            "predicted": 141
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "correct": 3,
+          "false_positive": 138,
+          "lost": 0,
+          "patients_losing_v": 0,
+          "removed": 1381,
+          "helped": 1,
+          "without_largest": 0,
+          "gained_n": 1085,
+          "new_n_fp": 0
+        }
+      },
+      "150": {
+        "previous": {
+          "cm": [
+            [
+              3069,
+              8,
+              1505,
+              0,
+              140,
+              18,
+              18
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              3,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              13,
+              0,
+              1524,
+              0,
+              0
+            ]
+          ],
+          "N": {
+            "precision": 0.9990234375,
+            "recall": 0.6450189155107188,
+            "f1": 0.7839080459770115,
+            "support": 4758,
+            "predicted": 3072
+          },
+          "S": {
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0,
+            "support": 0,
+            "predicted": 8
+          },
+          "V": {
+            "precision": 0.0019723865877712033,
+            "recall": 0.6,
+            "f1": 0.003931847968545216,
+            "support": 5,
+            "predicted": 1521
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "correct": 3,
+          "false_positive": 1518,
+          "lost": 0,
+          "patients_losing_v": 0,
+          "removed": 0,
+          "helped": 0,
+          "without_largest": 0,
+          "gained_n": 0,
+          "new_n_fp": 0
+        },
+        "screened": {
+          "cm": [
+            [
+              3069,
+              8,
+              131,
+              0,
+              1514,
+              18,
+              18
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              3,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              6,
+              0,
+              1531,
+              0,
+              0
+            ]
+          ],
+          "N": {
+            "precision": 0.9990234375,
+            "recall": 0.6450189155107188,
+            "f1": 0.7839080459770115,
+            "support": 4758,
+            "predicted": 3072
+          },
+          "S": {
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0,
+            "support": 0,
+            "predicted": 8
+          },
+          "V": {
+            "precision": 0.02142857142857143,
+            "recall": 0.6,
+            "f1": 0.041379310344827586,
+            "support": 5,
+            "predicted": 140
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "correct": 3,
+          "false_positive": 137,
+          "lost": 0,
+          "patients_losing_v": 0,
+          "removed": 1381,
+          "helped": 1,
+          "without_largest": 0,
+          "gained_n": 0,
+          "new_n_fp": 0
+        },
+        "restored": {
+          "cm": [
+            [
+              4154,
+              8,
+              131,
+              0,
+              429,
+              18,
+              18
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              3,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              6,
+              0,
+              1531,
+              0,
+              0
+            ]
+          ],
+          "N": {
+            "precision": 0.9992783257156603,
+            "recall": 0.8730559058427911,
+            "f1": 0.9319125070106562,
+            "support": 4758,
+            "predicted": 4157
+          },
+          "S": {
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0,
+            "support": 0,
+            "predicted": 8
+          },
+          "V": {
+            "precision": 0.02142857142857143,
+            "recall": 0.6,
+            "f1": 0.041379310344827586,
+            "support": 5,
+            "predicted": 140
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "correct": 3,
+          "false_positive": 137,
+          "lost": 0,
+          "patients_losing_v": 0,
+          "removed": 1381,
+          "helped": 1,
+          "without_largest": 0,
+          "gained_n": 1085,
+          "new_n_fp": 0
+        }
+      }
+    },
+    "calibration": {
+      "patients": 210,
+      "100": {
+        "previous": {
+          "cm": [
+            [
+              833162,
+              2603,
+              2621,
+              0,
+              5828,
+              7648,
+              893
+            ],
+            [
+              733,
+              1825,
+              201,
+              0,
+              13,
+              30,
+              6
+            ],
+            [
+              121,
+              75,
+              3908,
+              0,
+              74,
+              55,
+              48
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              7834,
+              68,
+              2456,
+              0,
+              159959,
+              0,
+              19
+            ]
+          ],
+          "N": {
+            "precision": 0.9896798717111124,
+            "recall": 0.977023881419634,
+            "f1": 0.9833111551069423,
+            "support": 852755,
+            "predicted": 841850
+          },
+          "S": {
+            "precision": 0.3992561802669,
+            "recall": 0.6499287749287749,
+            "f1": 0.49464697113430006,
+            "support": 2808,
+            "predicted": 4571
+          },
+          "V": {
+            "precision": 0.4254300021772262,
+            "recall": 0.9128708245736977,
+            "f1": 0.5803816737209475,
+            "support": 4281,
+            "predicted": 9186
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "correct": 3908,
+          "false_positive": 5278,
+          "lost": 0,
+          "patients_losing_v": 0,
+          "removed": 0,
+          "helped": 0,
+          "without_largest": 0,
+          "gained_n": 0,
+          "new_n_fp": 0
+        },
+        "screened": {
+          "cm": [
+            [
+              833162,
+              2603,
+              2546,
+              0,
+              5903,
+              7648,
+              893
+            ],
+            [
+              733,
+              1825,
+              201,
+              0,
+              13,
+              30,
+              6
+            ],
+            [
+              121,
+              75,
+              3908,
+              0,
+              74,
+              55,
+              48
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              7834,
+              68,
+              2198,
+              0,
+              160217,
+              0,
+              19
+            ]
+          ],
+          "N": {
+            "precision": 0.9896798717111124,
+            "recall": 0.977023881419634,
+            "f1": 0.9833111551069423,
+            "support": 852755,
+            "predicted": 841850
+          },
+          "S": {
+            "precision": 0.3992561802669,
+            "recall": 0.6499287749287749,
+            "f1": 0.49464697113430006,
+            "support": 2808,
+            "predicted": 4571
+          },
+          "V": {
+            "precision": 0.4414322828419745,
+            "recall": 0.9128708245736977,
+            "f1": 0.5950966955992082,
+            "support": 4281,
+            "predicted": 8853
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "correct": 3908,
+          "false_positive": 4945,
+          "lost": 0,
+          "patients_losing_v": 0,
+          "removed": 333,
+          "helped": 69,
+          "without_largest": 242,
+          "gained_n": 0,
+          "new_n_fp": 0
+        },
+        "restored": {
+          "cm": [
+            [
+              833196,
+              2603,
+              2546,
+              0,
+              5869,
+              7648,
+              893
+            ],
+            [
+              733,
+              1825,
+              201,
+              0,
+              13,
+              30,
+              6
+            ],
+            [
+              121,
+              75,
+              3908,
+              0,
+              74,
+              55,
+              48
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              7834,
+              68,
+              2198,
+              0,
+              160217,
+              0,
+              19
+            ]
+          ],
+          "N": {
+            "precision": 0.9896802884958023,
+            "recall": 0.9770637521914266,
+            "f1": 0.9833315532098577,
+            "support": 852755,
+            "predicted": 841884
+          },
+          "S": {
+            "precision": 0.3992561802669,
+            "recall": 0.6499287749287749,
+            "f1": 0.49464697113430006,
+            "support": 2808,
+            "predicted": 4571
+          },
+          "V": {
+            "precision": 0.4414322828419745,
+            "recall": 0.9128708245736977,
+            "f1": 0.5950966955992082,
+            "support": 4281,
+            "predicted": 8853
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "correct": 3908,
+          "false_positive": 4945,
+          "lost": 0,
+          "patients_losing_v": 0,
+          "removed": 333,
+          "helped": 69,
+          "without_largest": 242,
+          "gained_n": 34,
+          "new_n_fp": 0
+        }
+      },
+      "150": {
+        "previous": {
+          "cm": [
+            [
+              833251,
+              2603,
+              2631,
+              0,
+              6284,
+              7087,
+              899
+            ],
+            [
+              734,
+              1825,
+              201,
+              0,
+              18,
+              24,
+              6
+            ],
+            [
+              121,
+              75,
+              3911,
+              0,
+              75,
+              51,
+              48
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              6178,
+              60,
+              2241,
+              0,
+              154864,
+              0,
+              11
+            ]
+          ],
+          "N": {
+            "precision": 0.9916302107382742,
+            "recall": 0.97712824902815,
+            "f1": 0.9843258188381957,
+            "support": 852755,
+            "predicted": 840284
+          },
+          "S": {
+            "precision": 0.39995616918693844,
+            "recall": 0.6499287749287749,
+            "f1": 0.49518382851716186,
+            "support": 2808,
+            "predicted": 4563
+          },
+          "V": {
+            "precision": 0.4353294746215494,
+            "recall": 0.9135715954216305,
+            "f1": 0.5896720693554467,
+            "support": 4281,
+            "predicted": 8984
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "correct": 3911,
+          "false_positive": 5073,
+          "lost": 0,
+          "patients_losing_v": 0,
+          "removed": 0,
+          "helped": 0,
+          "without_largest": 0,
+          "gained_n": 0,
+          "new_n_fp": 0
+        },
+        "screened": {
+          "cm": [
+            [
+              833251,
+              2603,
+              2556,
+              0,
+              6359,
+              7087,
+              899
+            ],
+            [
+              734,
+              1825,
+              201,
+              0,
+              18,
+              24,
+              6
+            ],
+            [
+              121,
+              75,
+              3911,
+              0,
+              75,
+              51,
+              48
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              6178,
+              60,
+              1998,
+              0,
+              155107,
+              0,
+              11
+            ]
+          ],
+          "N": {
+            "precision": 0.9916302107382742,
+            "recall": 0.97712824902815,
+            "f1": 0.9843258188381957,
+            "support": 852755,
+            "predicted": 840284
+          },
+          "S": {
+            "precision": 0.39995616918693844,
+            "recall": 0.6499287749287749,
+            "f1": 0.49518382851716186,
+            "support": 2808,
+            "predicted": 4563
+          },
+          "V": {
+            "precision": 0.4513039464574198,
+            "recall": 0.9135715954216305,
+            "f1": 0.6041554027960145,
+            "support": 4281,
+            "predicted": 8666
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "correct": 3911,
+          "false_positive": 4755,
+          "lost": 0,
+          "patients_losing_v": 0,
+          "removed": 318,
+          "helped": 66,
+          "without_largest": 229,
+          "gained_n": 0,
+          "new_n_fp": 0
+        },
+        "restored": {
+          "cm": [
+            [
+              833285,
+              2603,
+              2556,
+              0,
+              6325,
+              7087,
+              899
+            ],
+            [
+              734,
+              1825,
+              201,
+              0,
+              18,
+              24,
+              6
+            ],
+            [
+              121,
+              75,
+              3911,
+              0,
+              75,
+              51,
+              48
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              6178,
+              60,
+              1998,
+              0,
+              155107,
+              0,
+              11
+            ]
+          ],
+          "N": {
+            "precision": 0.9916305493872558,
+            "recall": 0.9771681197999426,
+            "f1": 0.9843462154319395,
+            "support": 852755,
+            "predicted": 840318
+          },
+          "S": {
+            "precision": 0.39995616918693844,
+            "recall": 0.6499287749287749,
+            "f1": 0.49518382851716186,
+            "support": 2808,
+            "predicted": 4563
+          },
+          "V": {
+            "precision": 0.4513039464574198,
+            "recall": 0.9135715954216305,
+            "f1": 0.6041554027960145,
+            "support": 4281,
+            "predicted": 8666
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "correct": 3911,
+          "false_positive": 4755,
+          "lost": 0,
+          "patients_losing_v": 0,
+          "removed": 318,
+          "helped": 66,
+          "without_largest": 229,
+          "gained_n": 34,
+          "new_n_fp": 0
+        }
+      }
+    },
+    "training": {
+      "patients": 715,
+      "100": {
+        "previous": {
+          "cm": [
+            [
+              2749750,
+              7077,
+              11989,
+              0,
+              11605,
+              17161,
+              3456
+            ],
+            [
+              1123,
+              2775,
+              341,
+              0,
+              32,
+              65,
+              17
+            ],
+            [
+              2003,
+              988,
+              41373,
+              0,
+              753,
+              1250,
+              505
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              31059,
+              342,
+              7087,
+              0,
+              467686,
+              0,
+              66
+            ]
+          ],
+          "N": {
+            "precision": 0.9877206184770837,
+            "recall": 0.9816896450530125,
+            "f1": 0.9846958973660213,
+            "support": 2801038,
+            "predicted": 2783935
+          },
+          "S": {
+            "precision": 0.24816669647648007,
+            "recall": 0.6374913852515507,
+            "f1": 0.35725780495654974,
+            "support": 4353,
+            "predicted": 11182
+          },
+          "V": {
+            "precision": 0.6805889126501069,
+            "recall": 0.8826804915514593,
+            "f1": 0.7685720124092066,
+            "support": 46872,
+            "predicted": 60790
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "correct": 41373,
+          "false_positive": 19417,
+          "lost": 0,
+          "patients_losing_v": 0,
+          "removed": 0,
+          "helped": 0,
+          "without_largest": 0,
+          "gained_n": 0,
+          "new_n_fp": 0
+        },
+        "screened": {
+          "cm": [
+            [
+              2749750,
+              7077,
+              11432,
+              0,
+              12162,
+              17161,
+              3456
+            ],
+            [
+              1123,
+              2775,
+              340,
+              0,
+              33,
+              65,
+              17
+            ],
+            [
+              2003,
+              988,
+              41373,
+              0,
+              753,
+              1250,
+              505
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              31059,
+              342,
+              6439,
+              0,
+              468334,
+              0,
+              66
+            ]
+          ],
+          "N": {
+            "precision": 0.9877206184770837,
+            "recall": 0.9816896450530125,
+            "f1": 0.9846958973660213,
+            "support": 2801038,
+            "predicted": 2783935
+          },
+          "S": {
+            "precision": 0.24816669647648007,
+            "recall": 0.6374913852515507,
+            "f1": 0.35725780495654974,
+            "support": 4353,
+            "predicted": 11182
+          },
+          "V": {
+            "precision": 0.6943642588614393,
+            "recall": 0.8826804915514593,
+            "f1": 0.7772788757796648,
+            "support": 46872,
+            "predicted": 59584
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "correct": 41373,
+          "false_positive": 18211,
+          "lost": 0,
+          "patients_losing_v": 0,
+          "removed": 1206,
+          "helped": 236,
+          "without_largest": 1002,
+          "gained_n": 0,
+          "new_n_fp": 0
+        },
+        "restored": {
+          "cm": [
+            [
+              2750105,
+              7077,
+              11432,
+              0,
+              11807,
+              17161,
+              3456
+            ],
+            [
+              1123,
+              2775,
+              340,
+              0,
+              33,
+              65,
+              17
+            ],
+            [
+              2003,
+              988,
+              41373,
+              0,
+              753,
+              1250,
+              505
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              31059,
+              342,
+              6439,
+              0,
+              468334,
+              0,
+              66
+            ]
+          ],
+          "N": {
+            "precision": 0.9877221841115689,
+            "recall": 0.9818163837834403,
+            "f1": 0.9847604294680634,
+            "support": 2801038,
+            "predicted": 2784290
+          },
+          "S": {
+            "precision": 0.24816669647648007,
+            "recall": 0.6374913852515507,
+            "f1": 0.35725780495654974,
+            "support": 4353,
+            "predicted": 11182
+          },
+          "V": {
+            "precision": 0.6943642588614393,
+            "recall": 0.8826804915514593,
+            "f1": 0.7772788757796648,
+            "support": 46872,
+            "predicted": 59584
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "correct": 41373,
+          "false_positive": 18211,
+          "lost": 0,
+          "patients_losing_v": 0,
+          "removed": 1206,
+          "helped": 236,
+          "without_largest": 1002,
+          "gained_n": 355,
+          "new_n_fp": 0
+        }
+      },
+      "150": {
+        "previous": {
+          "cm": [
+            [
+              2749867,
+              7079,
+              12022,
+              0,
+              12023,
+              16590,
+              3457
+            ],
+            [
+              1125,
+              2775,
+              341,
+              0,
+              33,
+              62,
+              17
+            ],
+            [
+              2005,
+              988,
+              41390,
+              0,
+              759,
+              1225,
+              505
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              24778,
+              305,
+              6260,
+              0,
+              450021,
+              0,
+              55
+            ]
+          ],
+          "N": {
+            "precision": 0.9899531099531099,
+            "recall": 0.9817314152824774,
+            "f1": 0.9858251208635241,
+            "support": 2801038,
+            "predicted": 2777775
+          },
+          "S": {
+            "precision": 0.24894590472772943,
+            "recall": 0.6374913852515507,
+            "f1": 0.3580645161290323,
+            "support": 4353,
+            "predicted": 11147
+          },
+          "V": {
+            "precision": 0.689683901821272,
+            "recall": 0.8830431814302782,
+            "f1": 0.7744772418954952,
+            "support": 46872,
+            "predicted": 60013
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "correct": 41390,
+          "false_positive": 18623,
+          "lost": 0,
+          "patients_losing_v": 0,
+          "removed": 0,
+          "helped": 0,
+          "without_largest": 0,
+          "gained_n": 0,
+          "new_n_fp": 0
+        },
+        "screened": {
+          "cm": [
+            [
+              2749867,
+              7079,
+              11463,
+              0,
+              12582,
+              16590,
+              3457
+            ],
+            [
+              1125,
+              2775,
+              340,
+              0,
+              34,
+              62,
+              17
+            ],
+            [
+              2005,
+              988,
+              41390,
+              0,
+              759,
+              1225,
+              505
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              24778,
+              305,
+              5664,
+              0,
+              450617,
+              0,
+              55
+            ]
+          ],
+          "N": {
+            "precision": 0.9899531099531099,
+            "recall": 0.9817314152824774,
+            "f1": 0.9858251208635241,
+            "support": 2801038,
+            "predicted": 2777775
+          },
+          "S": {
+            "precision": 0.24894590472772943,
+            "recall": 0.6374913852515507,
+            "f1": 0.3580645161290323,
+            "support": 4353,
+            "predicted": 11147
+          },
+          "V": {
+            "precision": 0.7032298622084034,
+            "recall": 0.8830431814302782,
+            "f1": 0.7829450765636675,
+            "support": 46872,
+            "predicted": 58857
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "correct": 41390,
+          "false_positive": 17467,
+          "lost": 0,
+          "patients_losing_v": 0,
+          "removed": 1156,
+          "helped": 229,
+          "without_largest": 952,
+          "gained_n": 0,
+          "new_n_fp": 0
+        },
+        "restored": {
+          "cm": [
+            [
+              2750222,
+              7079,
+              11463,
+              0,
+              12227,
+              16590,
+              3457
+            ],
+            [
+              1125,
+              2775,
+              340,
+              0,
+              34,
+              62,
+              17
+            ],
+            [
+              2005,
+              988,
+              41390,
+              0,
+              759,
+              1225,
+              505
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              24778,
+              305,
+              5664,
+              0,
+              450617,
+              0,
+              55
+            ]
+          ],
+          "N": {
+            "precision": 0.9899543937828683,
+            "recall": 0.9818581540129052,
+            "f1": 0.9858896523639367,
+            "support": 2801038,
+            "predicted": 2778130
+          },
+          "S": {
+            "precision": 0.24894590472772943,
+            "recall": 0.6374913852515507,
+            "f1": 0.3580645161290323,
+            "support": 4353,
+            "predicted": 11147
+          },
+          "V": {
+            "precision": 0.7032298622084034,
+            "recall": 0.8830431814302782,
+            "f1": 0.7829450765636675,
+            "support": 46872,
+            "predicted": 58857
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "correct": 41390,
+          "false_positive": 17467,
+          "lost": 0,
+          "patients_losing_v": 0,
+          "removed": 1156,
+          "helped": 229,
+          "without_largest": 952,
+          "gained_n": 355,
+          "new_n_fp": 0
+        }
+      }
+    },
+    "held": {
+      "patients": 40,
+      "100": {
+        "previous": {
+          "cm": [
+            [
+              163580,
+              467,
+              101,
+              0,
+              26,
+              90,
+              92
+            ],
+            [
+              34,
+              75,
+              9,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              5,
+              2,
+              128,
+              0,
+              2,
+              3,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              898,
+              26,
+              145,
+              0,
+              12303,
+              0,
+              2
+            ]
+          ],
+          "N": {
+            "precision": 0.9943045399563571,
+            "recall": 0.9952785417021587,
+            "f1": 0.9947913024176506,
+            "support": 164356,
+            "predicted": 164517
+          },
+          "S": {
+            "precision": 0.13157894736842105,
+            "recall": 0.635593220338983,
+            "f1": 0.2180232558139535,
+            "support": 118,
+            "predicted": 570
+          },
+          "V": {
+            "precision": 0.3342036553524804,
+            "recall": 0.9078014184397163,
+            "f1": 0.48854961832061067,
+            "support": 141,
+            "predicted": 383
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "correct": 128,
+          "false_positive": 255,
+          "lost": 0,
+          "patients_losing_v": 0,
+          "removed": 0,
+          "helped": 0,
+          "without_largest": 0,
+          "gained_n": 0,
+          "new_n_fp": 0
+        },
+        "screened": {
+          "cm": [
+            [
+              163580,
+              467,
+              100,
+              0,
+              27,
+              90,
+              92
+            ],
+            [
+              34,
+              75,
+              8,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              5,
+              2,
+              128,
+              0,
+              2,
+              3,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              898,
+              26,
+              134,
+              0,
+              12314,
+              0,
+              2
+            ]
+          ],
+          "N": {
+            "precision": 0.9943045399563571,
+            "recall": 0.9952785417021587,
+            "f1": 0.9947913024176506,
+            "support": 164356,
+            "predicted": 164517
+          },
+          "S": {
+            "precision": 0.13157894736842105,
+            "recall": 0.635593220338983,
+            "f1": 0.2180232558139535,
+            "support": 118,
+            "predicted": 570
+          },
+          "V": {
+            "precision": 0.34594594594594597,
+            "recall": 0.9078014184397163,
+            "f1": 0.5009784735812133,
+            "support": 141,
+            "predicted": 370
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "correct": 128,
+          "false_positive": 242,
+          "lost": 0,
+          "patients_losing_v": 0,
+          "removed": 13,
+          "helped": 11,
+          "without_largest": 11,
+          "gained_n": 0,
+          "new_n_fp": 0
+        },
+        "restored": {
+          "cm": [
+            [
+              163580,
+              467,
+              100,
+              0,
+              27,
+              90,
+              92
+            ],
+            [
+              35,
+              75,
+              8,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              5,
+              2,
+              128,
+              0,
+              2,
+              3,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              898,
+              26,
+              134,
+              0,
+              12314,
+              0,
+              2
+            ]
+          ],
+          "N": {
+            "precision": 0.9942984962131803,
+            "recall": 0.9952785417021587,
+            "f1": 0.9947882775774308,
+            "support": 164356,
+            "predicted": 164518
+          },
+          "S": {
+            "precision": 0.13157894736842105,
+            "recall": 0.635593220338983,
+            "f1": 0.2180232558139535,
+            "support": 118,
+            "predicted": 570
+          },
+          "V": {
+            "precision": 0.34594594594594597,
+            "recall": 0.9078014184397163,
+            "f1": 0.5009784735812133,
+            "support": 141,
+            "predicted": 370
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "correct": 128,
+          "false_positive": 242,
+          "lost": 0,
+          "patients_losing_v": 0,
+          "removed": 13,
+          "helped": 11,
+          "without_largest": 11,
+          "gained_n": 0,
+          "new_n_fp": 1
+        }
+      },
+      "150": {
+        "previous": {
+          "cm": [
+            [
+              163582,
+              467,
+              101,
+              0,
+              32,
+              82,
+              92
+            ],
+            [
+              34,
+              75,
+              9,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              6,
+              2,
+              128,
+              0,
+              2,
+              2,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              681,
+              24,
+              129,
+              0,
+              11526,
+              0,
+              2
+            ]
+          ],
+          "N": {
+            "precision": 0.995611766066353,
+            "recall": 0.9952907104091119,
+            "f1": 0.9954512123507953,
+            "support": 164356,
+            "predicted": 164303
+          },
+          "S": {
+            "precision": 0.13204225352112675,
+            "recall": 0.635593220338983,
+            "f1": 0.21865889212827988,
+            "support": 118,
+            "predicted": 568
+          },
+          "V": {
+            "precision": 0.34877384196185285,
+            "recall": 0.9078014184397163,
+            "f1": 0.5039370078740157,
+            "support": 141,
+            "predicted": 367
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "correct": 128,
+          "false_positive": 239,
+          "lost": 0,
+          "patients_losing_v": 0,
+          "removed": 0,
+          "helped": 0,
+          "without_largest": 0,
+          "gained_n": 0,
+          "new_n_fp": 0
+        },
+        "screened": {
+          "cm": [
+            [
+              163582,
+              467,
+              100,
+              0,
+              33,
+              82,
+              92
+            ],
+            [
+              34,
+              75,
+              8,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              6,
+              2,
+              128,
+              0,
+              2,
+              2,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              681,
+              24,
+              119,
+              0,
+              11536,
+              0,
+              2
+            ]
+          ],
+          "N": {
+            "precision": 0.995611766066353,
+            "recall": 0.9952907104091119,
+            "f1": 0.9954512123507953,
+            "support": 164356,
+            "predicted": 164303
+          },
+          "S": {
+            "precision": 0.13204225352112675,
+            "recall": 0.635593220338983,
+            "f1": 0.21865889212827988,
+            "support": 118,
+            "predicted": 568
+          },
+          "V": {
+            "precision": 0.36056338028169016,
+            "recall": 0.9078014184397163,
+            "f1": 0.5161290322580645,
+            "support": 141,
+            "predicted": 355
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "correct": 128,
+          "false_positive": 227,
+          "lost": 0,
+          "patients_losing_v": 0,
+          "removed": 12,
+          "helped": 10,
+          "without_largest": 10,
+          "gained_n": 0,
+          "new_n_fp": 0
+        },
+        "restored": {
+          "cm": [
+            [
+              163582,
+              467,
+              100,
+              0,
+              33,
+              82,
+              92
+            ],
+            [
+              35,
+              75,
+              8,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              6,
+              2,
+              128,
+              0,
+              2,
+              2,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              681,
+              24,
+              119,
+              0,
+              11536,
+              0,
+              2
+            ]
+          ],
+          "N": {
+            "precision": 0.995605706495277,
+            "recall": 0.9952907104091119,
+            "f1": 0.9954481835331346,
+            "support": 164356,
+            "predicted": 164304
+          },
+          "S": {
+            "precision": 0.13204225352112675,
+            "recall": 0.635593220338983,
+            "f1": 0.21865889212827988,
+            "support": 118,
+            "predicted": 568
+          },
+          "V": {
+            "precision": 0.36056338028169016,
+            "recall": 0.9078014184397163,
+            "f1": 0.5161290322580645,
+            "support": 141,
+            "predicted": 355
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0,
+          "correct": 128,
+          "false_positive": 227,
+          "lost": 0,
+          "patients_losing_v": 0,
+          "removed": 12,
+          "helped": 10,
+          "without_largest": 10,
+          "gained_n": 0,
+          "new_n_fp": 1
+        }
+      }
+    }
+  }
+}
