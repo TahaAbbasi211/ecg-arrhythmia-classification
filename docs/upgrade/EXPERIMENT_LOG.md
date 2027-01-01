@@ -954,3 +954,14 @@ independent sample scored below threshold. Commit `0926d4c` reserved
 later segments from 24 other patients before replication. Of 39
 additional errors, four failed eligibility and 35 fell below the
 limits. Pooled independent V recall remained 906/1,074 at ±100 ms.
+
+## Cycle-length disentanglement and adaptive margins
+
+Commit `106723b` froze the [CLD model](../research/cycle_length_disentanglement.md).
+The shared threshold recovered 12 development V and removing explicit
+cycle terms recovered 26. The complete model recovered 35. Removing
+transfer exchanged one correct decision for another. Of 15 independent
+errors, 14 scored below threshold and one was ineligible. Commit
+`029bb69` reserved 24 more patients. They had no V-to-S errors
+and no label changes. Across 60 independent patients V recall stayed
+at 1,997/2,139 and V precision at 1,997/8,621 at ±100 ms.

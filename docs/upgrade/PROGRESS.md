@@ -1027,3 +1027,13 @@ recovered 23 V in seven development patients overall. Across two
 independent samples of 41 and 24 patients, all 46 errors remained.
 N, S and V metrics were unchanged in both samples. No F references
 were available. Production and mobile assets remain unchanged.
+
+## Cycle length and morphology transfer
+
+RESEARCH ONLY. [Cycle-conditioned scoring](../research/cycle_length_disentanglement.md)
+corrected 14 of 14 V-to-S errors in p07416, eight of ten in p07203
+and all six in p03786. These patients informed design. The verifier
+recovered 35 V across seven development patients. It made no changes
+on 60 independent patients. All 15 target errors remained. N, S and V
+metrics were unchanged in both independent samples. F had no references.
+The deployment assets remain unchanged.
