@@ -1,0 +1,99 @@
+{
+  "records": {
+    "p10443": {
+      "peaks": 5199,
+      "scored": 7,
+      "changes": []
+    },
+    "p08164": {
+      "peaks": 5354,
+      "scored": 4,
+      "changes": []
+    },
+    "p08758": {
+      "peaks": 5277,
+      "scored": 6,
+      "changes": []
+    },
+    "p07365": {
+      "peaks": 4389,
+      "scored": 237,
+      "changes": []
+    },
+    "p01624": {
+      "peaks": 5064,
+      "scored": 246,
+      "changes": []
+    },
+    "p02993": {
+      "peaks": 4965,
+      "scored": 4,
+      "changes": [
+        39674,
+        315070,
+        786934,
+        804630
+      ]
+    },
+    "p03151": {
+      "peaks": 4268,
+      "scored": 12,
+      "changes": [
+        389183,
+        417764,
+        1127046,
+        1133290,
+        1166068
+      ]
+    },
+    "p09497": {
+      "peaks": 4427,
+      "scored": 15,
+      "changes": [
+        888540,
+        949271,
+        992381,
+        1320570,
+        1352933,
+        1363640,
+        1373499,
+        1479022
+      ]
+    },
+    "p00267": {
+      "peaks": 4471,
+      "scored": 42,
+      "changes": [
+        307869
+      ]
+    },
+    "p03768": {
+      "peaks": 7170,
+      "scored": 19,
+      "changes": [
+        826160,
+        1055720,
+        1456213
+      ]
+    },
+    "p04964": {
+      "peaks": 5132,
+      "scored": 9,
+      "changes": [
+        1505943
+      ]
+    },
+    "p07799": {
+      "peaks": 5151,
+      "scored": 158,
+      "changes": [
+        557508
+      ]
+    }
+  },
+  "sources": {
+    "scripts/ncv_review.py": "4fadf9ef614a28e72017b04aa4660623eb585e55cfe29a89d2a37492ddc32f72",
+    "scripts/ncv_replay.py": "96556ce48200311203c20c9f2a5ee46f8785576f8f50914015cd053d4f0b5a2d",
+    "docs/research/results/ncv-results.json": "54e9d01665a7833d9e3cda7ec42ce49e322a05e664e67897d7553a81b6da8f3f"
+  }
+}

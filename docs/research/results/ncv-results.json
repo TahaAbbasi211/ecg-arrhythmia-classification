@@ -1,0 +1,4153 @@
+{
+  "sources": {
+    "scripts/ncv_report.py": "fb59632e4794cd18e4f0a26084bfe250abe2ca7ab7d3b35e3cb5849cbf8090ec",
+    "scripts/rsn_metrics.py": "6aa21bf36cc1b1e239a544083ed32a5c9ae98775471187afa714c0c6395cd696",
+    "scripts/hbm_report.py": "ddfc29164cc2e382264ba5affe5ea0d365c7fb50ecdd1255ccba1e3c1dff4691",
+    "scripts/spv_timing.py": "a8e151a07bf2dd6fef7bea00474ea35a0d65edb80c3ae7a2a9fda6c902f3427d",
+    "docs/research/results/ncv-frozen.json": "88adfb3b7652baf62dceb5379fb478b20d3c21a77d76415b72ee8e803405a5fb",
+    "docs/research/results/ncv-events.csv": "295f6225ea340072cb3e1b5398569a531d8ccdff6a9729bc16d9d1fd26e37658",
+    "docs/research/results/ncv-patients.csv": "d4e891b986b6e22edfc3435e0291c6987704bfe47f77b43736614685b2ba6789"
+  },
+  "groups": {
+    "held": {
+      "patients": 41,
+      "dense": 41,
+      "candidates": 1384,
+      "36": {
+        "previous": {
+          "N": {
+            "precision": 0.9923560722599616,
+            "recall": 0.9519055609603218,
+            "f1": 0.9717100286265584,
+            "support": 153157,
+            "predicted": 146914
+          },
+          "S": {
+            "precision": 0.11680672268907563,
+            "recall": 0.5864978902953587,
+            "f1": 0.19481429572529782,
+            "support": 237,
+            "predicted": 1190,
+            "correct": 139,
+            "unscored": 194,
+            "covered": 18,
+            "supported": 19,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.14175654853620956,
+            "recall": 0.71875,
+            "f1": 0.23680823680823682,
+            "support": 256,
+            "predicted": 1298,
+            "correct": 184,
+            "unscored": 1343,
+            "covered": 32,
+            "supported": 34,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "adaptive": {
+          "N": {
+            "precision": 0.9923560722599616,
+            "recall": 0.9519055609603218,
+            "f1": 0.9717100286265584,
+            "support": 153157,
+            "predicted": 146914
+          },
+          "S": {
+            "precision": 0.11680672268907563,
+            "recall": 0.5864978902953587,
+            "f1": 0.19481429572529782,
+            "support": 237,
+            "predicted": 1190,
+            "correct": 139,
+            "unscored": 194,
+            "covered": 18,
+            "supported": 19,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ],
+            "precision_gain": {
+              "valid": 10000,
+              "draws": 10000,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            },
+            "fp_reduced": 0,
+            "patients_improved": 0,
+            "fp_without_largest": 0,
+            "fp_reduction_per_patient_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.14175654853620956,
+            "recall": 0.71875,
+            "f1": 0.23680823680823682,
+            "support": 256,
+            "predicted": 1298,
+            "correct": 184,
+            "unscored": 1343,
+            "covered": 32,
+            "supported": 34,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "fixed_scale": {
+          "N": {
+            "precision": 0.9923560722599616,
+            "recall": 0.9519055609603218,
+            "f1": 0.9717100286265584,
+            "support": 153157,
+            "predicted": 146914
+          },
+          "S": {
+            "precision": 0.11680672268907563,
+            "recall": 0.5864978902953587,
+            "f1": 0.19481429572529782,
+            "support": 237,
+            "predicted": 1190,
+            "correct": 139,
+            "unscored": 194,
+            "covered": 18,
+            "supported": 19,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.14175654853620956,
+            "recall": 0.71875,
+            "f1": 0.23680823680823682,
+            "support": 256,
+            "predicted": 1298,
+            "correct": 184,
+            "unscored": 1343,
+            "covered": 32,
+            "supported": 34,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "single_beat": {
+          "N": {
+            "precision": 0.9923560722599616,
+            "recall": 0.9519055609603218,
+            "f1": 0.9717100286265584,
+            "support": 153157,
+            "predicted": 146914
+          },
+          "S": {
+            "precision": 0.11680672268907563,
+            "recall": 0.5864978902953587,
+            "f1": 0.19481429572529782,
+            "support": 237,
+            "predicted": 1190,
+            "correct": 139,
+            "unscored": 194,
+            "covered": 18,
+            "supported": 19,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.14175654853620956,
+            "recall": 0.71875,
+            "f1": 0.23680823680823682,
+            "support": 256,
+            "predicted": 1298,
+            "correct": 184,
+            "unscored": 1343,
+            "covered": 32,
+            "supported": 34,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "coverage": {
+          "errors": 7,
+          "eligible": 7,
+          "accepted": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "short_errors": 3,
+          "short_recovered": 0,
+          "short_cycle": 0
+        },
+        "patients_with_errors": 5
+      },
+      "54": {
+        "previous": {
+          "N": {
+            "precision": 0.9937563475996701,
+            "recall": 0.9519186194558525,
+            "f1": 0.9723876664910327,
+            "support": 153157,
+            "predicted": 146709
+          },
+          "S": {
+            "precision": 0.11720067453625632,
+            "recall": 0.5864978902953587,
+            "f1": 0.19536191145467321,
+            "support": 237,
+            "predicted": 1186,
+            "correct": 139,
+            "unscored": 198,
+            "covered": 18,
+            "supported": 19,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.14386239249413604,
+            "recall": 0.71875,
+            "f1": 0.23973941368078175,
+            "support": 256,
+            "predicted": 1279,
+            "correct": 184,
+            "unscored": 1362,
+            "covered": 32,
+            "supported": 34,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "adaptive": {
+          "N": {
+            "precision": 0.9937563475996701,
+            "recall": 0.9519186194558525,
+            "f1": 0.9723876664910327,
+            "support": 153157,
+            "predicted": 146709
+          },
+          "S": {
+            "precision": 0.11720067453625632,
+            "recall": 0.5864978902953587,
+            "f1": 0.19536191145467321,
+            "support": 237,
+            "predicted": 1186,
+            "correct": 139,
+            "unscored": 198,
+            "covered": 18,
+            "supported": 19,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ],
+            "precision_gain": {
+              "valid": 10000,
+              "draws": 10000,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            },
+            "fp_reduced": 0,
+            "patients_improved": 0,
+            "fp_without_largest": 0,
+            "fp_reduction_per_patient_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.14386239249413604,
+            "recall": 0.71875,
+            "f1": 0.23973941368078175,
+            "support": 256,
+            "predicted": 1279,
+            "correct": 184,
+            "unscored": 1362,
+            "covered": 32,
+            "supported": 34,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "fixed_scale": {
+          "N": {
+            "precision": 0.9937563475996701,
+            "recall": 0.9519186194558525,
+            "f1": 0.9723876664910327,
+            "support": 153157,
+            "predicted": 146709
+          },
+          "S": {
+            "precision": 0.11720067453625632,
+            "recall": 0.5864978902953587,
+            "f1": 0.19536191145467321,
+            "support": 237,
+            "predicted": 1186,
+            "correct": 139,
+            "unscored": 198,
+            "covered": 18,
+            "supported": 19,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.14386239249413604,
+            "recall": 0.71875,
+            "f1": 0.23973941368078175,
+            "support": 256,
+            "predicted": 1279,
+            "correct": 184,
+            "unscored": 1362,
+            "covered": 32,
+            "supported": 34,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "single_beat": {
+          "N": {
+            "precision": 0.9937563475996701,
+            "recall": 0.9519186194558525,
+            "f1": 0.9723876664910327,
+            "support": 153157,
+            "predicted": 146709
+          },
+          "S": {
+            "precision": 0.11720067453625632,
+            "recall": 0.5864978902953587,
+            "f1": 0.19536191145467321,
+            "support": 237,
+            "predicted": 1186,
+            "correct": 139,
+            "unscored": 198,
+            "covered": 18,
+            "supported": 19,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.14386239249413604,
+            "recall": 0.71875,
+            "f1": 0.23973941368078175,
+            "support": 256,
+            "predicted": 1279,
+            "correct": 184,
+            "unscored": 1362,
+            "covered": 32,
+            "supported": 34,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "coverage": {
+          "errors": 7,
+          "eligible": 7,
+          "accepted": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "short_errors": 3,
+          "short_recovered": 0,
+          "short_cycle": 0
+        },
+        "patients_with_errors": 5
+      },
+      "eligible": 1258
+    },
+    "development": {
+      "patients": 650,
+      "dense": 650,
+      "candidates": 10340,
+      "36": {
+        "previous": {
+          "N": {
+            "precision": 0.987144274142125,
+            "recall": 0.9838197998168028,
+            "f1": 0.9854792332425298,
+            "support": 2549165,
+            "predicted": 2540580
+          },
+          "S": {
+            "precision": 0.33698736136187774,
+            "recall": 0.6401273885350318,
+            "f1": 0.44153430212909767,
+            "support": 4082,
+            "predicted": 7754,
+            "correct": 2613,
+            "unscored": 2586,
+            "covered": 305,
+            "supported": 373,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.6111718593583958,
+            "recall": 0.8665007205554828,
+            "f1": 0.7167769960895519,
+            "support": 45798,
+            "predicted": 64931,
+            "correct": 39684,
+            "unscored": 40139,
+            "covered": 557,
+            "supported": 567,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "adaptive": {
+          "N": {
+            "precision": 0.987144274142125,
+            "recall": 0.9838197998168028,
+            "f1": 0.9854792332425298,
+            "support": 2549165,
+            "predicted": 2540580
+          },
+          "S": {
+            "precision": 0.33798991074893286,
+            "recall": 0.6401273885350318,
+            "f1": 0.4423939727418945,
+            "support": 4082,
+            "predicted": 7731,
+            "correct": 2613,
+            "unscored": 2586,
+            "covered": 305,
+            "supported": 373,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              -23,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ],
+            "precision_gain": {
+              "valid": 10000,
+              "draws": 10000,
+              "interval": [
+                0.0002122961469754242,
+                0.0023334527065085107
+              ]
+            },
+            "fp_reduced": 23,
+            "patients_improved": 7,
+            "fp_without_largest": 15,
+            "fp_reduction_per_patient_ci": [
+              0.007692307692307693,
+              0.07230769230769231
+            ]
+          },
+          "V": {
+            "precision": 0.6113095421375127,
+            "recall": 0.8670029258919604,
+            "f1": 0.7170434845420399,
+            "support": 45798,
+            "predicted": 64954,
+            "correct": 39707,
+            "unscored": 40139,
+            "covered": 558,
+            "supported": 567,
+            "first": 1,
+            "lost": 0,
+            "helped": 7,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              23,
+              0,
+              0,
+              0
+            ],
+            "largest": 8,
+            "largest_share": 0.34782608695652173,
+            "gain_without_largest": 15,
+            "recall_gain_ci": [
+              0.00011325315798197372,
+              0.0010590926679206745
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "fixed_scale": {
+          "N": {
+            "precision": 0.987144274142125,
+            "recall": 0.9838197998168028,
+            "f1": 0.9854792332425298,
+            "support": 2549165,
+            "predicted": 2540580
+          },
+          "S": {
+            "precision": 0.3376841561126906,
+            "recall": 0.6401273885350318,
+            "f1": 0.4421319796954315,
+            "support": 4082,
+            "predicted": 7738,
+            "correct": 2613,
+            "unscored": 2586,
+            "covered": 305,
+            "supported": 373,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              -16,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.6112676490061126,
+            "recall": 0.8668500807895542,
+            "f1": 0.716962391078604,
+            "support": 45798,
+            "predicted": 64947,
+            "correct": 39700,
+            "unscored": 40139,
+            "covered": 557,
+            "supported": 567,
+            "first": 0,
+            "lost": 0,
+            "helped": 5,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              16,
+              0,
+              0,
+              0
+            ],
+            "largest": 8,
+            "largest_share": 0.5,
+            "gain_without_largest": 8,
+            "recall_gain_ci": [
+              3.524942891917545e-05,
+              0.0008420708446475493
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "single_beat": {
+          "N": {
+            "precision": 0.987144274142125,
+            "recall": 0.9838197998168028,
+            "f1": 0.9854792332425298,
+            "support": 2549165,
+            "predicted": 2540580
+          },
+          "S": {
+            "precision": 0.3377714581178904,
+            "recall": 0.6401273885350318,
+            "f1": 0.4422068031815874,
+            "support": 4082,
+            "predicted": 7736,
+            "correct": 2613,
+            "unscored": 2586,
+            "covered": 305,
+            "supported": 373,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              -18,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.6112796193936781,
+            "recall": 0.866893750818813,
+            "f1": 0.7169855616856439,
+            "support": 45798,
+            "predicted": 64949,
+            "correct": 39702,
+            "unscored": 40139,
+            "covered": 558,
+            "supported": 567,
+            "first": 1,
+            "lost": 0,
+            "helped": 5,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              18,
+              0,
+              0,
+              0
+            ],
+            "largest": 8,
+            "largest_share": 0.4444444444444444,
+            "gain_without_largest": 10,
+            "recall_gain_ci": [
+              4.3134121983338385e-05,
+              0.0009021408412858347
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "coverage": {
+          "errors": 1000,
+          "eligible": 969,
+          "accepted": [
+            0,
+            0,
+            23,
+            0,
+            0,
+            0
+          ],
+          "short_errors": 178,
+          "short_recovered": 15,
+          "short_cycle": 15
+        },
+        "patients_with_errors": 99
+      },
+      "54": {
+        "previous": {
+          "N": {
+            "precision": 0.9894753204411236,
+            "recall": 0.9838641280576189,
+            "f1": 0.9866617465342374,
+            "support": 2549165,
+            "predicted": 2534709
+          },
+          "S": {
+            "precision": 0.338252427184466,
+            "recall": 0.6401273885350318,
+            "f1": 0.44261878546624883,
+            "support": 4082,
+            "predicted": 7725,
+            "correct": 2613,
+            "unscored": 2615,
+            "covered": 305,
+            "supported": 373,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.6189162223677236,
+            "recall": 0.8668719158041835,
+            "f1": 0.7222040311431274,
+            "support": 45798,
+            "predicted": 64146,
+            "correct": 39701,
+            "unscored": 40924,
+            "covered": 557,
+            "supported": 567,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "adaptive": {
+          "N": {
+            "precision": 0.9894753204411236,
+            "recall": 0.9838641280576189,
+            "f1": 0.9866617465342374,
+            "support": 2549165,
+            "predicted": 2534709
+          },
+          "S": {
+            "precision": 0.3392625292131914,
+            "recall": 0.6401273885350318,
+            "f1": 0.4434826883910387,
+            "support": 4082,
+            "predicted": 7702,
+            "correct": 2613,
+            "unscored": 2615,
+            "covered": 305,
+            "supported": 373,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              -23,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ],
+            "precision_gain": {
+              "valid": 10000,
+              "draws": 10000,
+              "interval": [
+                0.00021404873780929702,
+                0.0023527241169803217
+              ]
+            },
+            "fp_reduced": 23,
+            "patients_improved": 7,
+            "fp_without_largest": 15,
+            "fp_reduction_per_patient_ci": [
+              0.007692307692307693,
+              0.07230769230769231
+            ]
+          },
+          "V": {
+            "precision": 0.6190528136639187,
+            "recall": 0.8673741211406611,
+            "f1": 0.7224712868405976,
+            "support": 45798,
+            "predicted": 64169,
+            "correct": 39724,
+            "unscored": 40924,
+            "covered": 558,
+            "supported": 567,
+            "first": 1,
+            "lost": 0,
+            "helped": 7,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              23,
+              0,
+              0,
+              0
+            ],
+            "largest": 8,
+            "largest_share": 0.34782608695652173,
+            "gain_without_largest": 15,
+            "recall_gain_ci": [
+              0.00011325315798197372,
+              0.0010590926679206745
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "fixed_scale": {
+          "N": {
+            "precision": 0.9894753204411236,
+            "recall": 0.9838641280576189,
+            "f1": 0.9866617465342374,
+            "support": 2549165,
+            "predicted": 2534709
+          },
+          "S": {
+            "precision": 0.33895446880269814,
+            "recall": 0.6401273885350318,
+            "f1": 0.4432194046306505,
+            "support": 4082,
+            "predicted": 7709,
+            "correct": 2613,
+            "unscored": 2615,
+            "covered": 305,
+            "supported": 373,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              -16,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.619011252766435,
+            "recall": 0.8672212760382549,
+            "f1": 0.7223899599854493,
+            "support": 45798,
+            "predicted": 64162,
+            "correct": 39717,
+            "unscored": 40924,
+            "covered": 557,
+            "supported": 567,
+            "first": 0,
+            "lost": 0,
+            "helped": 5,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              16,
+              0,
+              0,
+              0
+            ],
+            "largest": 8,
+            "largest_share": 0.5,
+            "gain_without_largest": 8,
+            "recall_gain_ci": [
+              3.524942891917545e-05,
+              0.0008420708446475493
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "single_beat": {
+          "N": {
+            "precision": 0.9894753204411236,
+            "recall": 0.9838641280576189,
+            "f1": 0.9866617465342374,
+            "support": 2549165,
+            "predicted": 2534709
+          },
+          "S": {
+            "precision": 0.3390424289606851,
+            "recall": 0.6401273885350318,
+            "f1": 0.44329459665790144,
+            "support": 4082,
+            "predicted": 7707,
+            "correct": 2613,
+            "unscored": 2615,
+            "covered": 305,
+            "supported": 373,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              -18,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.6190231282339006,
+            "recall": 0.8672649460675139,
+            "f1": 0.7224131972863352,
+            "support": 45798,
+            "predicted": 64164,
+            "correct": 39719,
+            "unscored": 40924,
+            "covered": 558,
+            "supported": 567,
+            "first": 1,
+            "lost": 0,
+            "helped": 5,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              18,
+              0,
+              0,
+              0
+            ],
+            "largest": 8,
+            "largest_share": 0.4444444444444444,
+            "gain_without_largest": 10,
+            "recall_gain_ci": [
+              4.3134121983338385e-05,
+              0.0009021408412858347
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "coverage": {
+          "errors": 1000,
+          "eligible": 969,
+          "accepted": [
+            0,
+            0,
+            23,
+            0,
+            0,
+            0
+          ],
+          "short_errors": 178,
+          "short_recovered": 15,
+          "short_cycle": 15
+        },
+        "patients_with_errors": 99
+      },
+      "eligible": 9014
+    },
+    "without_targets": {
+      "patients": 647,
+      "dense": 647,
+      "candidates": 10308,
+      "36": {
+        "previous": {
+          "N": {
+            "precision": 0.9870912740951219,
+            "recall": 0.9837603199936947,
+            "f1": 0.9854229822065841,
+            "support": 2537550,
+            "predicted": 2528987
+          },
+          "S": {
+            "precision": 0.33812111801242234,
+            "recall": 0.6402842440578289,
+            "f1": 0.4425438225082564,
+            "support": 4081,
+            "predicted": 7728,
+            "correct": 2613,
+            "unscored": 2580,
+            "covered": 305,
+            "supported": 372,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.611344829180343,
+            "recall": 0.866901208399799,
+            "f1": 0.717032967032967,
+            "support": 45763,
+            "predicted": 64893,
+            "correct": 39672,
+            "unscored": 40121,
+            "covered": 555,
+            "supported": 564,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "adaptive": {
+          "N": {
+            "precision": 0.9870912740951219,
+            "recall": 0.9837603199936947,
+            "f1": 0.9854229822065841,
+            "support": 2537550,
+            "predicted": 2528987
+          },
+          "S": {
+            "precision": 0.3383838383838384,
+            "recall": 0.6402842440578289,
+            "f1": 0.4427687875963738,
+            "support": 4081,
+            "predicted": 7722,
+            "correct": 2613,
+            "unscored": 2580,
+            "covered": 305,
+            "supported": 372,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              -6,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ],
+            "precision_gain": {
+              "valid": 10000,
+              "draws": 10000,
+              "interval": [
+                3.455503781050057e-05,
+                0.0006706031113122483
+              ]
+            },
+            "fp_reduced": 6,
+            "patients_improved": 4,
+            "fp_without_largest": 3,
+            "fp_reduction_per_patient_ci": [
+              0.0015455950540958269,
+              0.021638330757341576
+            ]
+          },
+          "V": {
+            "precision": 0.6113807608745897,
+            "recall": 0.8670323186854009,
+            "f1": 0.7171025284198731,
+            "support": 45763,
+            "predicted": 64899,
+            "correct": 39678,
+            "unscored": 40121,
+            "covered": 555,
+            "supported": 564,
+            "first": 0,
+            "lost": 0,
+            "helped": 4,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              6,
+              0,
+              0,
+              0
+            ],
+            "largest": 3,
+            "largest_share": 0.5,
+            "gain_without_largest": 3,
+            "recall_gain_ci": [
+              1.9725977337816053e-05,
+              0.0003075365685125093
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "fixed_scale": {
+          "N": {
+            "precision": 0.9870912740951219,
+            "recall": 0.9837603199936947,
+            "f1": 0.9854229822065841,
+            "support": 2537550,
+            "predicted": 2528987
+          },
+          "S": {
+            "precision": 0.338252427184466,
+            "recall": 0.6402842440578289,
+            "f1": 0.4426562764695917,
+            "support": 4081,
+            "predicted": 7725,
+            "correct": 2613,
+            "unscored": 2580,
+            "covered": 305,
+            "supported": 372,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              -3,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.6113627958579881,
+            "recall": 0.8669667635425999,
+            "f1": 0.7170677486693355,
+            "support": 45763,
+            "predicted": 64896,
+            "correct": 39675,
+            "unscored": 40121,
+            "covered": 555,
+            "supported": 564,
+            "first": 0,
+            "lost": 0,
+            "helped": 3,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              3,
+              0,
+              0,
+              0
+            ],
+            "largest": 1,
+            "largest_share": 0.3333333333333333,
+            "gain_without_largest": 2,
+            "recall_gain_ci": [
+              0.0,
+              0.00015223969267016147
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "single_beat": {
+          "N": {
+            "precision": 0.9870912740951219,
+            "recall": 0.9837603199936947,
+            "f1": 0.9854229822065841,
+            "support": 2537550,
+            "predicted": 2528987
+          },
+          "S": {
+            "precision": 0.33820864612995083,
+            "recall": 0.6402842440578289,
+            "f1": 0.44261878546624883,
+            "support": 4081,
+            "predicted": 7726,
+            "correct": 2613,
+            "unscored": 2580,
+            "covered": 305,
+            "supported": 372,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              -2,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.6113568071500115,
+            "recall": 0.8669449118283329,
+            "f1": 0.7170561550000903,
+            "support": 45763,
+            "predicted": 64895,
+            "correct": 39674,
+            "unscored": 40121,
+            "covered": 555,
+            "supported": 564,
+            "first": 0,
+            "lost": 0,
+            "helped": 2,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              2,
+              0,
+              0,
+              0
+            ],
+            "largest": 1,
+            "largest_share": 0.5,
+            "gain_without_largest": 1,
+            "recall_gain_ci": [
+              0.0,
+              0.00011552613625372826
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "coverage": {
+          "errors": 983,
+          "eligible": 952,
+          "accepted": [
+            0,
+            0,
+            6,
+            0,
+            0,
+            0
+          ],
+          "short_errors": 164,
+          "short_recovered": 1,
+          "short_cycle": 1
+        },
+        "patients_with_errors": 96
+      },
+      "54": {
+        "previous": {
+          "N": {
+            "precision": 0.9894321232697004,
+            "recall": 0.9838048511359382,
+            "f1": 0.9866104632827128,
+            "support": 2537550,
+            "predicted": 2523118
+          },
+          "S": {
+            "precision": 0.33939472658786857,
+            "recall": 0.6402842440578289,
+            "f1": 0.44363327674023767,
+            "support": 4081,
+            "predicted": 7699,
+            "correct": 2613,
+            "unscored": 2609,
+            "covered": 305,
+            "supported": 372,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.6190959006676234,
+            "recall": 0.8672726875423377,
+            "f1": 0.722465436739449,
+            "support": 45763,
+            "predicted": 64108,
+            "correct": 39689,
+            "unscored": 40906,
+            "covered": 555,
+            "supported": 564,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "adaptive": {
+          "N": {
+            "precision": 0.9894321232697004,
+            "recall": 0.9838048511359382,
+            "f1": 0.9866104632827128,
+            "support": 2537550,
+            "predicted": 2523118
+          },
+          "S": {
+            "precision": 0.3396594306512414,
+            "recall": 0.6402842440578289,
+            "f1": 0.44385935111262104,
+            "support": 4081,
+            "predicted": 7693,
+            "correct": 2613,
+            "unscored": 2609,
+            "covered": 305,
+            "supported": 372,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              -6,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ],
+            "precision_gain": {
+              "valid": 10000,
+              "draws": 10000,
+              "interval": [
+                3.4890247452326614e-05,
+                0.0006771228991722097
+              ]
+            },
+            "fp_reduced": 6,
+            "patients_improved": 4,
+            "fp_without_largest": 3,
+            "fp_reduction_per_patient_ci": [
+              0.0015455950540958269,
+              0.021638330757341576
+            ]
+          },
+          "V": {
+            "precision": 0.6191315469320273,
+            "recall": 0.8674037978279396,
+            "f1": 0.722535198449175,
+            "support": 45763,
+            "predicted": 64114,
+            "correct": 39695,
+            "unscored": 40906,
+            "covered": 555,
+            "supported": 564,
+            "first": 0,
+            "lost": 0,
+            "helped": 4,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              6,
+              0,
+              0,
+              0
+            ],
+            "largest": 3,
+            "largest_share": 0.5,
+            "gain_without_largest": 3,
+            "recall_gain_ci": [
+              1.9725977337816053e-05,
+              0.0003075365685125093
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "fixed_scale": {
+          "N": {
+            "precision": 0.9894321232697004,
+            "recall": 0.9838048511359382,
+            "f1": 0.9866104632827128,
+            "support": 2537550,
+            "predicted": 2523118
+          },
+          "S": {
+            "precision": 0.33952702702702703,
+            "recall": 0.6402842440578289,
+            "f1": 0.443746285132037,
+            "support": 4081,
+            "predicted": 7696,
+            "correct": 2613,
+            "unscored": 2609,
+            "covered": 305,
+            "supported": 372,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              -3,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.6191137246338382,
+            "recall": 0.8673382426851386,
+            "f1": 0.7225003185466989,
+            "support": 45763,
+            "predicted": 64111,
+            "correct": 39692,
+            "unscored": 40906,
+            "covered": 555,
+            "supported": 564,
+            "first": 0,
+            "lost": 0,
+            "helped": 3,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              3,
+              0,
+              0,
+              0
+            ],
+            "largest": 1,
+            "largest_share": 0.3333333333333333,
+            "gain_without_largest": 2,
+            "recall_gain_ci": [
+              0.0,
+              0.00015223969267016147
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "single_beat": {
+          "N": {
+            "precision": 0.9894321232697004,
+            "recall": 0.9838048511359382,
+            "f1": 0.9866104632827128,
+            "support": 2537550,
+            "predicted": 2523118
+          },
+          "S": {
+            "precision": 0.3394829154215928,
+            "recall": 0.6402842440578289,
+            "f1": 0.44370860927152317,
+            "support": 4081,
+            "predicted": 7697,
+            "correct": 2613,
+            "unscored": 2609,
+            "covered": 305,
+            "supported": 372,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              -2,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.6191077834971144,
+            "recall": 0.8673163909708717,
+            "f1": 0.7224886914892649,
+            "support": 45763,
+            "predicted": 64110,
+            "correct": 39691,
+            "unscored": 40906,
+            "covered": 555,
+            "supported": 564,
+            "first": 0,
+            "lost": 0,
+            "helped": 2,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              2,
+              0,
+              0,
+              0
+            ],
+            "largest": 1,
+            "largest_share": 0.5,
+            "gain_without_largest": 1,
+            "recall_gain_ci": [
+              0.0,
+              0.00011552613625372826
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "coverage": {
+          "errors": 983,
+          "eligible": 952,
+          "accepted": [
+            0,
+            0,
+            6,
+            0,
+            0,
+            0
+          ],
+          "short_errors": 164,
+          "short_recovered": 1,
+          "short_cycle": 1
+        },
+        "patients_with_errors": 96
+      },
+      "eligible": 8983
+    }
+  },
+  "timing": {
+    "held": {
+      "changes": 0,
+      "confirmed": 0,
+      "assessed": 0,
+      "short": 0,
+      "short_cycle": 0,
+      "events": []
+    },
+    "development": {
+      "changes": 23,
+      "confirmed": 23,
+      "assessed": 23,
+      "short": 15,
+      "short_cycle": 15,
+      "events": [
+        {
+          "patient": "p00267",
+          "peak": 307869,
+          "verified": true,
+          "reference_offset_ms": 0.0,
+          "timing": {
+            "anchors": 67,
+            "median_seconds": 0.9333333333333333,
+            "coupling": 0.5982142857142857,
+            "following": 1.4107142857142856,
+            "cycle": 2.008928571428571,
+            "short": false,
+            "short_cycle": false
+          }
+        },
+        {
+          "patient": "p02993",
+          "peak": 39674,
+          "verified": true,
+          "reference_offset_ms": -2.7777777777777777,
+          "timing": {
+            "anchors": 79,
+            "median_seconds": 0.825,
+            "coupling": 0.47474747474747475,
+            "following": 0.6026936026936027,
+            "cycle": 1.0774410774410774,
+            "short": true,
+            "short_cycle": true
+          }
+        },
+        {
+          "patient": "p02993",
+          "peak": 315070,
+          "verified": true,
+          "reference_offset_ms": 2.7777777777777777,
+          "timing": {
+            "anchors": 79,
+            "median_seconds": 0.8166666666666667,
+            "coupling": 0.47278911564625853,
+            "following": 0.5714285714285714,
+            "cycle": 1.0442176870748299,
+            "short": true,
+            "short_cycle": true
+          }
+        },
+        {
+          "patient": "p02993",
+          "peak": 786934,
+          "verified": true,
+          "reference_offset_ms": 0.0,
+          "timing": {
+            "anchors": 79,
+            "median_seconds": 0.8722222222222222,
+            "coupling": 0.47770700636942676,
+            "following": 0.5605095541401274,
+            "cycle": 1.0382165605095541,
+            "short": true,
+            "short_cycle": true
+          }
+        },
+        {
+          "patient": "p02993",
+          "peak": 804630,
+          "verified": true,
+          "reference_offset_ms": 0.0,
+          "timing": {
+            "anchors": 79,
+            "median_seconds": 0.8805555555555555,
+            "coupling": 0.4637223974763407,
+            "following": 0.555205047318612,
+            "cycle": 1.0189274447949526,
+            "short": true,
+            "short_cycle": true
+          }
+        },
+        {
+          "patient": "p03151",
+          "peak": 389183,
+          "verified": true,
+          "reference_offset_ms": -30.555555555555557,
+          "timing": {
+            "anchors": 69,
+            "median_seconds": 1.0444444444444445,
+            "coupling": 0.5,
+            "following": 0.553191489361702,
+            "cycle": 1.053191489361702,
+            "short": true,
+            "short_cycle": true
+          }
+        },
+        {
+          "patient": "p03151",
+          "peak": 417764,
+          "verified": true,
+          "reference_offset_ms": 0.0,
+          "timing": {
+            "anchors": 79,
+            "median_seconds": 1.0472222222222223,
+            "coupling": 0.49336870026525204,
+            "following": 0.519893899204244,
+            "cycle": 1.013262599469496,
+            "short": true,
+            "short_cycle": true
+          }
+        },
+        {
+          "patient": "p03151",
+          "peak": 1127046,
+          "verified": true,
+          "reference_offset_ms": 0.0,
+          "timing": {
+            "anchors": 77,
+            "median_seconds": 0.7416666666666667,
+            "coupling": 0.7265917602996254,
+            "following": 1.2584269662921348,
+            "cycle": 1.9850187265917603,
+            "short": false,
+            "short_cycle": false
+          }
+        },
+        {
+          "patient": "p03151",
+          "peak": 1133290,
+          "verified": true,
+          "reference_offset_ms": 0.0,
+          "timing": {
+            "anchors": 75,
+            "median_seconds": 0.75,
+            "coupling": 0.6777777777777777,
+            "following": 1.3851851851851853,
+            "cycle": 2.062962962962963,
+            "short": false,
+            "short_cycle": false
+          }
+        },
+        {
+          "patient": "p03151",
+          "peak": 1166068,
+          "verified": true,
+          "reference_offset_ms": 2.7777777777777777,
+          "timing": {
+            "anchors": 62,
+            "median_seconds": 0.7763888888888889,
+            "coupling": 0.6511627906976744,
+            "following": 1.3846153846153846,
+            "cycle": 2.035778175313059,
+            "short": false,
+            "short_cycle": false
+          }
+        },
+        {
+          "patient": "p03768",
+          "peak": 826160,
+          "verified": true,
+          "reference_offset_ms": 0.0,
+          "timing": {
+            "anchors": 79,
+            "median_seconds": 0.5555555555555556,
+            "coupling": 0.7449999999999999,
+            "following": 1.295,
+            "cycle": 2.04,
+            "short": false,
+            "short_cycle": false
+          }
+        },
+        {
+          "patient": "p03768",
+          "peak": 1055720,
+          "verified": true,
+          "reference_offset_ms": 0.0,
+          "timing": {
+            "anchors": 79,
+            "median_seconds": 0.5638888888888889,
+            "coupling": 0.7241379310344828,
+            "following": 1.2561576354679804,
+            "cycle": 1.980295566502463,
+            "short": false,
+            "short_cycle": false
+          }
+        },
+        {
+          "patient": "p03768",
+          "peak": 1456213,
+          "verified": true,
+          "reference_offset_ms": 0.0,
+          "timing": {
+            "anchors": 75,
+            "median_seconds": 0.5722222222222222,
+            "coupling": 0.6699029126213593,
+            "following": 1.3640776699029127,
+            "cycle": 2.033980582524272,
+            "short": false,
+            "short_cycle": false
+          }
+        },
+        {
+          "patient": "p04964",
+          "peak": 1505943,
+          "verified": true,
+          "reference_offset_ms": 0.0,
+          "timing": {
+            "anchors": 40,
+            "median_seconds": 0.8638888888888889,
+            "coupling": 0.6463022508038585,
+            "following": 1.3247588424437298,
+            "cycle": 1.9710610932475883,
+            "short": false,
+            "short_cycle": false
+          }
+        },
+        {
+          "patient": "p07799",
+          "peak": 557508,
+          "verified": true,
+          "reference_offset_ms": -5.555555555555555,
+          "timing": {
+            "anchors": 53,
+            "median_seconds": 0.9111111111111111,
+            "coupling": 0.4603658536585366,
+            "following": 0.6798780487804879,
+            "cycle": 1.1402439024390245,
+            "short": true,
+            "short_cycle": true
+          }
+        },
+        {
+          "patient": "p09497",
+          "peak": 888540,
+          "verified": true,
+          "reference_offset_ms": -2.7777777777777777,
+          "timing": {
+            "anchors": 69,
+            "median_seconds": 0.9472222222222222,
+            "coupling": 0.469208211143695,
+            "following": 0.6422287390029325,
+            "cycle": 1.1114369501466275,
+            "short": true,
+            "short_cycle": true
+          }
+        },
+        {
+          "patient": "p09497",
+          "peak": 949271,
+          "verified": true,
+          "reference_offset_ms": -2.7777777777777777,
+          "timing": {
+            "anchors": 40,
+            "median_seconds": 0.9708333333333333,
+            "coupling": 0.46351931330472107,
+            "following": 0.6380543633762518,
+            "cycle": 1.1015736766809727,
+            "short": true,
+            "short_cycle": true
+          }
+        },
+        {
+          "patient": "p09497",
+          "peak": 992381,
+          "verified": true,
+          "reference_offset_ms": -5.555555555555555,
+          "timing": {
+            "anchors": 58,
+            "median_seconds": 0.9138888888888889,
+            "coupling": 0.46504559270516715,
+            "following": 0.6170212765957447,
+            "cycle": 1.082066869300912,
+            "short": true,
+            "short_cycle": true
+          }
+        },
+        {
+          "patient": "p09497",
+          "peak": 1320570,
+          "verified": true,
+          "reference_offset_ms": -2.7777777777777777,
+          "timing": {
+            "anchors": 72,
+            "median_seconds": 1.0166666666666666,
+            "coupling": 0.4672131147540984,
+            "following": 0.639344262295082,
+            "cycle": 1.1065573770491803,
+            "short": true,
+            "short_cycle": true
+          }
+        },
+        {
+          "patient": "p09497",
+          "peak": 1352933,
+          "verified": true,
+          "reference_offset_ms": 0.0,
+          "timing": {
+            "anchors": 68,
+            "median_seconds": 0.9916666666666667,
+            "coupling": 0.45098039215686275,
+            "following": 0.6218487394957983,
+            "cycle": 1.072829131652661,
+            "short": true,
+            "short_cycle": true
+          }
+        },
+        {
+          "patient": "p09497",
+          "peak": 1363640,
+          "verified": true,
+          "reference_offset_ms": 0.0,
+          "timing": {
+            "anchors": 75,
+            "median_seconds": 0.9861111111111112,
+            "coupling": 0.48450704225352115,
+            "following": 0.6225352112676057,
+            "cycle": 1.1070422535211268,
+            "short": true,
+            "short_cycle": true
+          }
+        },
+        {
+          "patient": "p09497",
+          "peak": 1373499,
+          "verified": true,
+          "reference_offset_ms": -2.7777777777777777,
+          "timing": {
+            "anchors": 77,
+            "median_seconds": 0.9916666666666667,
+            "coupling": 0.44817927170868344,
+            "following": 0.6358543417366946,
+            "cycle": 1.084033613445378,
+            "short": true,
+            "short_cycle": true
+          }
+        },
+        {
+          "patient": "p09497",
+          "peak": 1479022,
+          "verified": true,
+          "reference_offset_ms": 2.7777777777777777,
+          "timing": {
+            "anchors": 77,
+            "median_seconds": 1.0194444444444444,
+            "coupling": 0.4904632152588556,
+            "following": 0.5940054495912807,
+            "cycle": 1.0844686648501363,
+            "short": true,
+            "short_cycle": true
+          }
+        }
+      ]
+    }
+  },
+  "cases": {
+    "p10443": {
+      "changes": [],
+      "at100": {
+        "errors": 3,
+        "eligible": 3,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "at150": {
+        "errors": 3,
+        "eligible": 3,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p09226": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p02323": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p08805": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p09798": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p08308": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p09874": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p08164": {
+      "changes": [],
+      "at100": {
+        "errors": 1,
+        "eligible": 1,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 1,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "at150": {
+        "errors": 1,
+        "eligible": 1,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 1,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p08758": {
+      "changes": [],
+      "at100": {
+        "errors": 1,
+        "eligible": 1,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 1,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "at150": {
+        "errors": 1,
+        "eligible": 1,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 1,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p08882": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p10978": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p04289": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p10619": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p08553": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p07337": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p02098": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p04793": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p00575": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p10173": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p08117": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p01364": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p03330": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p02983": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p07045": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p01041": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p02653": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p03085": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p07329": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p00119": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p08241": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p00446": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p07365": {
+      "changes": [],
+      "at100": {
+        "errors": 1,
+        "eligible": 1,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "at150": {
+        "errors": 1,
+        "eligible": 1,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p01624": {
+      "changes": [],
+      "at100": {
+        "errors": 1,
+        "eligible": 1,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 1,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "at150": {
+        "errors": 1,
+        "eligible": 1,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 1,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p06862": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p04162": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p04872": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p06428": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p06738": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p07067": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p07114": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p07146": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p02993": {
+      "changes": [
+        39674,
+        315070,
+        786934,
+        804630
+      ],
+      "at100": {
+        "errors": 4,
+        "eligible": 4,
+        "accepted": [
+          0,
+          0,
+          4,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 4,
+        "short_recovered": 4,
+        "short_cycle": 4
+      },
+      "at150": {
+        "errors": 4,
+        "eligible": 4,
+        "accepted": [
+          0,
+          0,
+          4,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 4,
+        "short_recovered": 4,
+        "short_cycle": 4
+      }
+    },
+    "p03151": {
+      "changes": [
+        389183,
+        417764,
+        1127046,
+        1133290,
+        1166068
+      ],
+      "at100": {
+        "errors": 5,
+        "eligible": 5,
+        "accepted": [
+          0,
+          0,
+          5,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 2,
+        "short_recovered": 2,
+        "short_cycle": 2
+      },
+      "at150": {
+        "errors": 5,
+        "eligible": 5,
+        "accepted": [
+          0,
+          0,
+          5,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 2,
+        "short_recovered": 2,
+        "short_cycle": 2
+      }
+    },
+    "p09497": {
+      "changes": [
+        888540,
+        949271,
+        992381,
+        1320570,
+        1352933,
+        1363640,
+        1373499,
+        1479022
+      ],
+      "at100": {
+        "errors": 8,
+        "eligible": 8,
+        "accepted": [
+          0,
+          0,
+          8,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 8,
+        "short_recovered": 8,
+        "short_cycle": 8
+      },
+      "at150": {
+        "errors": 8,
+        "eligible": 8,
+        "accepted": [
+          0,
+          0,
+          8,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 8,
+        "short_recovered": 8,
+        "short_cycle": 8
+      }
+    },
+    "p00267": {
+      "changes": [
+        307869
+      ],
+      "at100": {
+        "errors": 16,
+        "eligible": 16,
+        "accepted": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 1,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "at150": {
+        "errors": 16,
+        "eligible": 16,
+        "accepted": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 1,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p03768": {
+      "changes": [
+        826160,
+        1055720,
+        1456213
+      ],
+      "at100": {
+        "errors": 18,
+        "eligible": 18,
+        "accepted": [
+          0,
+          0,
+          3,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "at150": {
+        "errors": 18,
+        "eligible": 18,
+        "accepted": [
+          0,
+          0,
+          3,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p04964": {
+      "changes": [
+        1505943
+      ],
+      "at100": {
+        "errors": 2,
+        "eligible": 2,
+        "accepted": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      },
+      "at150": {
+        "errors": 2,
+        "eligible": 2,
+        "accepted": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 0,
+        "short_recovered": 0,
+        "short_cycle": 0
+      }
+    },
+    "p07799": {
+      "changes": [
+        557508
+      ],
+      "at100": {
+        "errors": 57,
+        "eligible": 57,
+        "accepted": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 35,
+        "short_recovered": 1,
+        "short_cycle": 1
+      },
+      "at150": {
+        "errors": 57,
+        "eligible": 57,
+        "accepted": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "short_errors": 35,
+        "short_recovered": 1,
+        "short_cycle": 1
+      }
+    }
+  }
+}
