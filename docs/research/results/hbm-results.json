@@ -1,0 +1,4333 @@
+{
+  "sources": {
+    "scripts/hbm_report.py": "ddfc29164cc2e382264ba5affe5ea0d365c7fb50ecdd1255ccba1e3c1dff4691",
+    "docs/research/results/hbm-frozen.json": "33644034432d1a548705a39d1dc7b7c2a9eac20dafcc1eb9cee8a7c262e17a73",
+    "docs/research/results/hbm-events.csv": "ec343450cfced582101847d37ca8c4bc6040d82043afff938b975b820c7ca972",
+    "docs/research/results/hbm-patients.csv": "457dae72ebbd943d111c8e9efbf72e3e4264fd6c17dd4e0eaf93fdf768f77de6",
+    "scripts/rsn_metrics.py": "6aa21bf36cc1b1e239a544083ed32a5c9ae98775471187afa714c0c6395cd696"
+  },
+  "groups": {
+    "held": {
+      "patients": 54,
+      "dense": 54,
+      "candidates": 1228,
+      "36": {
+        "previous": {
+          "N": {
+            "precision": 0.9878407775515906,
+            "recall": 0.9741153664488703,
+            "f1": 0.9809300620305594,
+            "support": 203248,
+            "predicted": 200424
+          },
+          "S": {
+            "precision": 0.31398416886543534,
+            "recall": 0.6055979643765903,
+            "f1": 0.4135534317984361,
+            "support": 393,
+            "predicted": 758,
+            "correct": 238,
+            "unscored": 470,
+            "covered": 30,
+            "supported": 34,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.44786096256684493,
+            "recall": 0.5156490507952797,
+            "f1": 0.4793703792034343,
+            "support": 1949,
+            "predicted": 2244,
+            "correct": 1005,
+            "unscored": 1925,
+            "covered": 45,
+            "supported": 46,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "single": {
+          "N": {
+            "precision": 0.9878407775515906,
+            "recall": 0.9741153664488703,
+            "f1": 0.9809300620305594,
+            "support": 203248,
+            "predicted": 200424
+          },
+          "S": {
+            "precision": 0.31398416886543534,
+            "recall": 0.6055979643765903,
+            "f1": 0.4135534317984361,
+            "support": 393,
+            "predicted": 758,
+            "correct": 238,
+            "unscored": 470,
+            "covered": 30,
+            "supported": 34,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.44786096256684493,
+            "recall": 0.5156490507952797,
+            "f1": 0.4793703792034343,
+            "support": 1949,
+            "predicted": 2244,
+            "correct": 1005,
+            "unscored": 1925,
+            "covered": 45,
+            "supported": 46,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "adaptive": {
+          "N": {
+            "precision": 0.9878407775515906,
+            "recall": 0.9741153664488703,
+            "f1": 0.9809300620305594,
+            "support": 203248,
+            "predicted": 200424
+          },
+          "S": {
+            "precision": 0.31398416886543534,
+            "recall": 0.6055979643765903,
+            "f1": 0.4135534317984361,
+            "support": 393,
+            "predicted": 758,
+            "correct": 238,
+            "unscored": 470,
+            "covered": 30,
+            "supported": 34,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ],
+            "precision_gain": {
+              "valid": 10000,
+              "draws": 10000,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            },
+            "fp_reduced": 0,
+            "patients_improved": 0,
+            "fp_without_largest": 0,
+            "fp_reduction_per_patient_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.44786096256684493,
+            "recall": 0.5156490507952797,
+            "f1": 0.4793703792034343,
+            "support": 1949,
+            "predicted": 2244,
+            "correct": 1005,
+            "unscored": 1925,
+            "covered": 45,
+            "supported": 46,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "coverage": {
+          "errors": 56,
+          "eligible": 21,
+          "accepted": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "single": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "patients_with_errors": 10
+      },
+      "54": {
+        "previous": {
+          "N": {
+            "precision": 0.9897917864373734,
+            "recall": 0.9741448870345588,
+            "f1": 0.9819060064520448,
+            "support": 203248,
+            "predicted": 200035
+          },
+          "S": {
+            "precision": 0.3156498673740053,
+            "recall": 0.6055979643765903,
+            "f1": 0.4149956408020924,
+            "support": 393,
+            "predicted": 754,
+            "correct": 238,
+            "unscored": 474,
+            "covered": 30,
+            "supported": 34,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.4582763337893297,
+            "recall": 0.5156490507952797,
+            "f1": 0.4852728150651859,
+            "support": 1949,
+            "predicted": 2193,
+            "correct": 1005,
+            "unscored": 1976,
+            "covered": 45,
+            "supported": 46,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "single": {
+          "N": {
+            "precision": 0.9897917864373734,
+            "recall": 0.9741448870345588,
+            "f1": 0.9819060064520448,
+            "support": 203248,
+            "predicted": 200035
+          },
+          "S": {
+            "precision": 0.3156498673740053,
+            "recall": 0.6055979643765903,
+            "f1": 0.4149956408020924,
+            "support": 393,
+            "predicted": 754,
+            "correct": 238,
+            "unscored": 474,
+            "covered": 30,
+            "supported": 34,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.4582763337893297,
+            "recall": 0.5156490507952797,
+            "f1": 0.4852728150651859,
+            "support": 1949,
+            "predicted": 2193,
+            "correct": 1005,
+            "unscored": 1976,
+            "covered": 45,
+            "supported": 46,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "adaptive": {
+          "N": {
+            "precision": 0.9897917864373734,
+            "recall": 0.9741448870345588,
+            "f1": 0.9819060064520448,
+            "support": 203248,
+            "predicted": 200035
+          },
+          "S": {
+            "precision": 0.3156498673740053,
+            "recall": 0.6055979643765903,
+            "f1": 0.4149956408020924,
+            "support": 393,
+            "predicted": 754,
+            "correct": 238,
+            "unscored": 474,
+            "covered": 30,
+            "supported": 34,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ],
+            "precision_gain": {
+              "valid": 10000,
+              "draws": 10000,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            },
+            "fp_reduced": 0,
+            "patients_improved": 0,
+            "fp_without_largest": 0,
+            "fp_reduction_per_patient_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.4582763337893297,
+            "recall": 0.5156490507952797,
+            "f1": 0.4852728150651859,
+            "support": 1949,
+            "predicted": 2193,
+            "correct": 1005,
+            "unscored": 1976,
+            "covered": 45,
+            "supported": 46,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "coverage": {
+          "errors": 56,
+          "eligible": 21,
+          "accepted": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "single": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "patients_with_errors": 10
+      },
+      "eligible": 944
+    },
+    "development": {
+      "patients": 534,
+      "dense": 534,
+      "candidates": 8433,
+      "36": {
+        "previous": {
+          "N": {
+            "precision": 0.9867818706183029,
+            "recall": 0.9859514788829404,
+            "f1": 0.9863664999803127,
+            "support": 2134246,
+            "predicted": 2132450
+          },
+          "S": {
+            "precision": 0.34692935200861935,
+            "recall": 0.6456602692638213,
+            "f1": 0.4513416099319183,
+            "support": 3491,
+            "predicted": 6497,
+            "correct": 2254,
+            "unscored": 1936,
+            "covered": 256,
+            "supported": 310,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.6271155834988591,
+            "recall": 0.8819781133120931,
+            "f1": 0.7330256833379705,
+            "support": 43314,
+            "predicted": 60917,
+            "correct": 38202,
+            "unscored": 34765,
+            "covered": 460,
+            "supported": 465,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "single": {
+          "N": {
+            "precision": 0.9867818706183029,
+            "recall": 0.9859514788829404,
+            "f1": 0.9863664999803127,
+            "support": 2134246,
+            "predicted": 2132450
+          },
+          "S": {
+            "precision": 0.34778583551921,
+            "recall": 0.6456602692638213,
+            "f1": 0.4520657841957481,
+            "support": 3491,
+            "predicted": 6481,
+            "correct": 2254,
+            "unscored": 1936,
+            "covered": 256,
+            "supported": 310,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              -16,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.6272134967915579,
+            "recall": 0.882347508888581,
+            "f1": 0.733220140627548,
+            "support": 43314,
+            "predicted": 60933,
+            "correct": 38218,
+            "unscored": 34765,
+            "covered": 460,
+            "supported": 465,
+            "first": 0,
+            "lost": 0,
+            "helped": 5,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              16,
+              0,
+              0,
+              0
+            ],
+            "largest": 4,
+            "largest_share": 0.25,
+            "gain_without_largest": 12,
+            "recall_gain_ci": [
+              7.593300304615902e-05,
+              0.000746723637466004
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "adaptive": {
+          "N": {
+            "precision": 0.9867818706183029,
+            "recall": 0.9859514788829404,
+            "f1": 0.9863664999803127,
+            "support": 2134246,
+            "predicted": 2132450
+          },
+          "S": {
+            "precision": 0.34853873511674655,
+            "recall": 0.6456602692638213,
+            "f1": 0.4527013456517373,
+            "support": 3491,
+            "predicted": 6467,
+            "correct": 2254,
+            "unscored": 1936,
+            "covered": 256,
+            "supported": 310,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              -30,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ],
+            "precision_gain": {
+              "valid": 10000,
+              "draws": 10000,
+              "interval": [
+                0.00026542683411371617,
+                0.004098962597731285
+              ]
+            },
+            "fp_reduced": 30,
+            "patients_improved": 6,
+            "fp_without_largest": 14,
+            "fp_reduction_per_patient_ci": [
+              0.009363295880149813,
+              0.13108614232209737
+            ]
+          },
+          "V": {
+            "precision": 0.6272991287512101,
+            "recall": 0.882670730018008,
+            "f1": 0.7333902417970286,
+            "support": 43314,
+            "predicted": 60947,
+            "correct": 38232,
+            "unscored": 34765,
+            "covered": 460,
+            "supported": 465,
+            "first": 0,
+            "lost": 0,
+            "helped": 6,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              30,
+              0,
+              0,
+              0
+            ],
+            "largest": 16,
+            "largest_share": 0.5333333333333333,
+            "gain_without_largest": 14,
+            "recall_gain_ci": [
+              0.0001106256747217604,
+              0.0016324663445854472
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "coverage": {
+          "errors": 988,
+          "eligible": 830,
+          "accepted": [
+            0,
+            0,
+            30,
+            0,
+            0,
+            0
+          ],
+          "single": [
+            0,
+            0,
+            16,
+            0,
+            0,
+            0
+          ]
+        },
+        "patients_with_errors": 83
+      },
+      "54": {
+        "previous": {
+          "N": {
+            "precision": 0.9891749984723064,
+            "recall": 0.9859973967387077,
+            "f1": 0.9875836415874092,
+            "support": 2134246,
+            "predicted": 2127390
+          },
+          "S": {
+            "precision": 0.348215665070292,
+            "recall": 0.6456602692638213,
+            "f1": 0.45242874347651546,
+            "support": 3491,
+            "predicted": 6473,
+            "correct": 2254,
+            "unscored": 1960,
+            "covered": 256,
+            "supported": 310,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.6342244569456199,
+            "recall": 0.8823705961121115,
+            "f1": 0.7379966208061791,
+            "support": 43314,
+            "predicted": 60261,
+            "correct": 38219,
+            "unscored": 35421,
+            "covered": 460,
+            "supported": 465,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "single": {
+          "N": {
+            "precision": 0.9891749984723064,
+            "recall": 0.9859973967387077,
+            "f1": 0.9875836415874092,
+            "support": 2134246,
+            "predicted": 2127390
+          },
+          "S": {
+            "precision": 0.3490785194362707,
+            "recall": 0.6456602692638213,
+            "f1": 0.453156413349417,
+            "support": 3491,
+            "predicted": 6457,
+            "correct": 2254,
+            "unscored": 1960,
+            "covered": 256,
+            "supported": 310,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              -16,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.6343215488494782,
+            "recall": 0.8827399916885995,
+            "f1": 0.7381915417362512,
+            "support": 43314,
+            "predicted": 60277,
+            "correct": 38235,
+            "unscored": 35421,
+            "covered": 460,
+            "supported": 465,
+            "first": 0,
+            "lost": 0,
+            "helped": 5,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              16,
+              0,
+              0,
+              0
+            ],
+            "largest": 4,
+            "largest_share": 0.25,
+            "gain_without_largest": 12,
+            "recall_gain_ci": [
+              7.593300304615902e-05,
+              0.000746723637466004
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "adaptive": {
+          "N": {
+            "precision": 0.9891749984723064,
+            "recall": 0.9859973967387077,
+            "f1": 0.9875836415874092,
+            "support": 2134246,
+            "predicted": 2127390
+          },
+          "S": {
+            "precision": 0.34983703243830516,
+            "recall": 0.6456602692638213,
+            "f1": 0.45379504731226095,
+            "support": 3491,
+            "predicted": 6443,
+            "correct": 2254,
+            "unscored": 1960,
+            "covered": 256,
+            "supported": 310,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              -30,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ],
+            "precision_gain": {
+              "valid": 10000,
+              "draws": 10000,
+              "interval": [
+                0.00026764632550332906,
+                0.004131297758078443
+              ]
+            },
+            "fp_reduced": 30,
+            "patients_improved": 6,
+            "fp_without_largest": 14,
+            "fp_reduction_per_patient_ci": [
+              0.009363295880149813,
+              0.13108614232209737
+            ]
+          },
+          "V": {
+            "precision": 0.6344064619926689,
+            "recall": 0.8830632128180265,
+            "f1": 0.7383620481636987,
+            "support": 43314,
+            "predicted": 60291,
+            "correct": 38249,
+            "unscored": 35421,
+            "covered": 460,
+            "supported": 465,
+            "first": 0,
+            "lost": 0,
+            "helped": 6,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              30,
+              0,
+              0,
+              0
+            ],
+            "largest": 16,
+            "largest_share": 0.5333333333333333,
+            "gain_without_largest": 14,
+            "recall_gain_ci": [
+              0.0001106256747217604,
+              0.0016324663445854472
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "coverage": {
+          "errors": 988,
+          "eligible": 830,
+          "accepted": [
+            0,
+            0,
+            30,
+            0,
+            0,
+            0
+          ],
+          "single": [
+            0,
+            0,
+            16,
+            0,
+            0,
+            0
+          ]
+        },
+        "patients_with_errors": 83
+      },
+      "eligible": 5968
+    },
+    "without_targets": {
+      "patients": 531,
+      "dense": 531,
+      "candidates": 8312,
+      "36": {
+        "previous": {
+          "N": {
+            "precision": 0.9867702745978048,
+            "recall": 0.9859946116083694,
+            "f1": 0.9863822906132802,
+            "support": 2121969,
+            "predicted": 2120301
+          },
+          "S": {
+            "precision": 0.3522514071294559,
+            "recall": 0.6455587392550143,
+            "f1": 0.4557960752579405,
+            "support": 3490,
+            "predicted": 6396,
+            "correct": 2253,
+            "unscored": 1916,
+            "covered": 255,
+            "supported": 309,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.6263470093919921,
+            "recall": 0.8846816235337925,
+            "f1": 0.7334310907021165,
+            "support": 42968,
+            "predicted": 60690,
+            "correct": 38013,
+            "unscored": 34709,
+            "covered": 457,
+            "supported": 462,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "single": {
+          "N": {
+            "precision": 0.9867702745978048,
+            "recall": 0.9859946116083694,
+            "f1": 0.9863822906132802,
+            "support": 2121969,
+            "predicted": 2120301
+          },
+          "S": {
+            "precision": 0.35252699108120794,
+            "recall": 0.6455587392550143,
+            "f1": 0.456026717943528,
+            "support": 3490,
+            "predicted": 6391,
+            "correct": 2253,
+            "unscored": 1916,
+            "covered": 255,
+            "supported": 309,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              -5,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.6263777905923058,
+            "recall": 0.8847979892012661,
+            "f1": 0.7334921813954834,
+            "support": 42968,
+            "predicted": 60695,
+            "correct": 38018,
+            "unscored": 34709,
+            "covered": 457,
+            "supported": 462,
+            "first": 0,
+            "lost": 0,
+            "helped": 2,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              5,
+              0,
+              0,
+              0
+            ],
+            "largest": 3,
+            "largest_share": 0.6,
+            "gain_without_largest": 2,
+            "recall_gain_ci": [
+              0.0,
+              0.0003137535223734454
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "adaptive": {
+          "N": {
+            "precision": 0.9867702745978048,
+            "recall": 0.9859946116083694,
+            "f1": 0.9863822906132802,
+            "support": 2121969,
+            "predicted": 2120301
+          },
+          "S": {
+            "precision": 0.35263734543747066,
+            "recall": 0.6455587392550143,
+            "f1": 0.4561190403887033,
+            "support": 3490,
+            "predicted": 6389,
+            "correct": 2253,
+            "unscored": 1916,
+            "covered": 255,
+            "supported": 309,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              -7,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ],
+            "precision_gain": {
+              "valid": 10000,
+              "draws": 10000,
+              "interval": [
+                0.0,
+                0.0009587922276669214
+              ]
+            },
+            "fp_reduced": 7,
+            "patients_improved": 3,
+            "fp_without_largest": 3,
+            "fp_reduction_per_patient_ci": [
+              0.0,
+              0.03389830508474576
+            ]
+          },
+          "V": {
+            "precision": 0.6263901016524704,
+            "recall": 0.8848445354682555,
+            "f1": 0.7335166160227656,
+            "support": 42968,
+            "predicted": 60697,
+            "correct": 38020,
+            "unscored": 34709,
+            "covered": 457,
+            "supported": 462,
+            "first": 0,
+            "lost": 0,
+            "helped": 3,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              7,
+              0,
+              0,
+              0
+            ],
+            "largest": 4,
+            "largest_share": 0.5714285714285714,
+            "gain_without_largest": 3,
+            "recall_gain_ci": [
+              0.0,
+              0.00041341707239688625
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "coverage": {
+          "errors": 945,
+          "eligible": 788,
+          "accepted": [
+            0,
+            0,
+            7,
+            0,
+            0,
+            0
+          ],
+          "single": [
+            0,
+            0,
+            5,
+            0,
+            0,
+            0
+          ]
+        },
+        "patients_with_errors": 80
+      },
+      "54": {
+        "previous": {
+          "N": {
+            "precision": 0.9891715080891033,
+            "recall": 0.9860407951294293,
+            "f1": 0.9876036705180894,
+            "support": 2121969,
+            "predicted": 2115253
+          },
+          "S": {
+            "precision": 0.3535781544256121,
+            "recall": 0.6455587392550143,
+            "f1": 0.4569052930440073,
+            "support": 3490,
+            "predicted": 6372,
+            "correct": 2253,
+            "unscored": 1940,
+            "covered": 255,
+            "supported": 309,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.6334638127758807,
+            "recall": 0.8850772668032024,
+            "f1": 0.7384250944147258,
+            "support": 42968,
+            "predicted": 60035,
+            "correct": 38030,
+            "unscored": 35364,
+            "covered": 457,
+            "supported": 462,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "single": {
+          "N": {
+            "precision": 0.9891715080891033,
+            "recall": 0.9860407951294293,
+            "f1": 0.9876036705180894,
+            "support": 2121969,
+            "predicted": 2115253
+          },
+          "S": {
+            "precision": 0.35385581906706454,
+            "recall": 0.6455587392550143,
+            "f1": 0.4571370599573907,
+            "support": 3490,
+            "predicted": 6367,
+            "correct": 2253,
+            "unscored": 1940,
+            "covered": 255,
+            "supported": 309,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              -5,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "V": {
+            "precision": 0.6334943371085943,
+            "recall": 0.8851936324706758,
+            "f1": 0.738486331158745,
+            "support": 42968,
+            "predicted": 60040,
+            "correct": 38035,
+            "unscored": 35364,
+            "covered": 457,
+            "supported": 462,
+            "first": 0,
+            "lost": 0,
+            "helped": 2,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              5,
+              0,
+              0,
+              0
+            ],
+            "largest": 3,
+            "largest_share": 0.6,
+            "gain_without_largest": 2,
+            "recall_gain_ci": [
+              0.0,
+              0.0003137535223734454
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "adaptive": {
+          "N": {
+            "precision": 0.9891715080891033,
+            "recall": 0.9860407951294293,
+            "f1": 0.9876036705180894,
+            "support": 2121969,
+            "predicted": 2115253
+          },
+          "S": {
+            "precision": 0.3539670070699136,
+            "recall": 0.6455587392550143,
+            "f1": 0.4572298325722983,
+            "support": 3490,
+            "predicted": 6365,
+            "correct": 2253,
+            "unscored": 1940,
+            "covered": 255,
+            "supported": 309,
+            "first": 0,
+            "lost": 0,
+            "helped": 0,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              -7,
+              0,
+              0,
+              0
+            ],
+            "largest": 0,
+            "largest_share": null,
+            "gain_without_largest": 0,
+            "recall_gain_ci": [
+              0.0,
+              0.0
+            ],
+            "precision_gain": {
+              "valid": 10000,
+              "draws": 10000,
+              "interval": [
+                0.0,
+                0.0009654263185177806
+              ]
+            },
+            "fp_reduced": 7,
+            "patients_improved": 3,
+            "fp_without_largest": 3,
+            "fp_reduction_per_patient_ci": [
+              0.0,
+              0.03389830508474576
+            ]
+          },
+          "V": {
+            "precision": 0.6335065454182073,
+            "recall": 0.8852401787376653,
+            "f1": 0.738510824191826,
+            "support": 42968,
+            "predicted": 60042,
+            "correct": 38037,
+            "unscored": 35364,
+            "covered": 457,
+            "supported": 462,
+            "first": 0,
+            "lost": 0,
+            "helped": 3,
+            "harmed": 0,
+            "precision_losses": 0,
+            "delta": [
+              0,
+              0,
+              7,
+              0,
+              0,
+              0
+            ],
+            "largest": 4,
+            "largest_share": 0.5714285714285714,
+            "gain_without_largest": 3,
+            "recall_gain_ci": [
+              0.0,
+              0.00041341707239688625
+            ]
+          },
+          "F": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0,
+            "predicted": 0
+          },
+          "V_to_F": 0,
+          "F_to_V": 0,
+          "confusions": 0
+        },
+        "coverage": {
+          "errors": 945,
+          "eligible": 788,
+          "accepted": [
+            0,
+            0,
+            7,
+            0,
+            0,
+            0
+          ],
+          "single": [
+            0,
+            0,
+            5,
+            0,
+            0,
+            0
+          ]
+        },
+        "patients_with_errors": 80
+      },
+      "eligible": 5870
+    }
+  },
+  "cases": {
+    "p09782": {
+      "changes": [],
+      "at100": {
+        "errors": 8,
+        "eligible": 1,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 8,
+        "eligible": 1,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p08897": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p00697": {
+      "changes": [],
+      "at100": {
+        "errors": 5,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 5,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p07669": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p09550": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p00194": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p09693": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p01464": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p07557": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p07773": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p08925": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p10096": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p10460": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p00468": {
+      "changes": [],
+      "at100": {
+        "errors": 1,
+        "eligible": 1,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 1,
+        "eligible": 1,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p07141": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p09211": {
+      "changes": [],
+      "at100": {
+        "errors": 1,
+        "eligible": 1,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 1,
+        "eligible": 1,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p10097": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p10346": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p00108": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p01013": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p03541": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p03736": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p06039": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p07450": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p07691": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p08292": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p02249": {
+      "changes": [],
+      "at100": {
+        "errors": 9,
+        "eligible": 5,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 9,
+        "eligible": 5,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p08257": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p08378": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p08169": {
+      "changes": [],
+      "at100": {
+        "errors": 1,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 1,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p09339": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p09867": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p00980": {
+      "changes": [],
+      "at100": {
+        "errors": 22,
+        "eligible": 12,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 22,
+        "eligible": 12,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p02231": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p09926": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p01218": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p08554": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p07810": {
+      "changes": [],
+      "at100": {
+        "errors": 1,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 1,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p07074": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p05384": {
+      "changes": [],
+      "at100": {
+        "errors": 6,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 6,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p04975": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p02114": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p08262": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p00921": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p01095": {
+      "changes": [],
+      "at100": {
+        "errors": 2,
+        "eligible": 1,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 2,
+        "eligible": 1,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p08207": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p08089": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p08650": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p08732": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p09014": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p00362": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p00402": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p00709": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p01540": {
+      "changes": [],
+      "at100": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 0,
+        "eligible": 0,
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p00264": {
+      "changes": [
+        1369074,
+        1390568,
+        1394725
+      ],
+      "at100": {
+        "errors": 5,
+        "eligible": 5,
+        "accepted": [
+          0,
+          0,
+          3,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          3,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 5,
+        "eligible": 5,
+        "accepted": [
+          0,
+          0,
+          3,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          3,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p00267": {
+      "changes": [
+        1002915
+      ],
+      "at100": {
+        "errors": 19,
+        "eligible": 18,
+        "accepted": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 19,
+        "eligible": 18,
+        "accepted": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p02307": {
+      "changes": [
+        396156,
+        571910,
+        809688,
+        812068,
+        813827,
+        814430,
+        816897,
+        819274,
+        820456,
+        822834,
+        823426,
+        825710,
+        826824,
+        829063,
+        830177,
+        948346
+      ],
+      "at100": {
+        "errors": 31,
+        "eligible": 30,
+        "accepted": [
+          0,
+          0,
+          16,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          4,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 31,
+        "eligible": 30,
+        "accepted": [
+          0,
+          0,
+          16,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          4,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p08638": {
+      "changes": [
+        368474,
+        1464694
+      ],
+      "at100": {
+        "errors": 168,
+        "eligible": 168,
+        "accepted": [
+          0,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          3,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 168,
+        "eligible": 168,
+        "accepted": [
+          0,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          3,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p08868": {
+      "changes": [
+        44000,
+        61937,
+        425723,
+        541972
+      ],
+      "at100": {
+        "errors": 141,
+        "eligible": 139,
+        "accepted": [
+          0,
+          0,
+          4,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          2,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 141,
+        "eligible": 139,
+        "accepted": [
+          0,
+          0,
+          4,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          2,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "p10356": {
+      "changes": [
+        1077980,
+        1120657,
+        1301487,
+        1311671
+      ],
+      "at100": {
+        "errors": 7,
+        "eligible": 7,
+        "accepted": [
+          0,
+          0,
+          4,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          4,
+          0,
+          0,
+          0
+        ]
+      },
+      "at150": {
+        "errors": 7,
+        "eligible": 7,
+        "accepted": [
+          0,
+          0,
+          4,
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          4,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  }
+}

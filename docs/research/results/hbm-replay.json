@@ -1,0 +1,125 @@
+{
+  "records": {
+    "p09782": {
+      "peaks": 4249,
+      "scored": 22,
+      "changes": []
+    },
+    "p00697": {
+      "peaks": 3845,
+      "scored": 25,
+      "changes": []
+    },
+    "p00468": {
+      "peaks": 4640,
+      "scored": 12,
+      "changes": []
+    },
+    "p09211": {
+      "peaks": 6105,
+      "scored": 5,
+      "changes": []
+    },
+    "p02249": {
+      "peaks": 2830,
+      "scored": 44,
+      "changes": []
+    },
+    "p08169": {
+      "peaks": 5920,
+      "scored": 0,
+      "changes": []
+    },
+    "p00980": {
+      "peaks": 4481,
+      "scored": 140,
+      "changes": []
+    },
+    "p07810": {
+      "peaks": 5349,
+      "scored": 2,
+      "changes": []
+    },
+    "p05384": {
+      "peaks": 3947,
+      "scored": 6,
+      "changes": []
+    },
+    "p01095": {
+      "peaks": 9175,
+      "scored": 189,
+      "changes": []
+    },
+    "p00264": {
+      "peaks": 6279,
+      "scored": 50,
+      "changes": [
+        1369074,
+        1390568,
+        1394725
+      ]
+    },
+    "p00267": {
+      "peaks": 4471,
+      "scored": 26,
+      "changes": [
+        1002915
+      ]
+    },
+    "p02307": {
+      "peaks": 4341,
+      "scored": 35,
+      "changes": [
+        396156,
+        571910,
+        809688,
+        812068,
+        813827,
+        814430,
+        816897,
+        819274,
+        820456,
+        822834,
+        823426,
+        825710,
+        826824,
+        829063,
+        830177,
+        948346
+      ]
+    },
+    "p08638": {
+      "peaks": 4717,
+      "scored": 193,
+      "changes": [
+        368474,
+        1464694
+      ]
+    },
+    "p08868": {
+      "peaks": 6401,
+      "scored": 196,
+      "changes": [
+        44000,
+        61937,
+        425723,
+        541972
+      ]
+    },
+    "p10356": {
+      "peaks": 4734,
+      "scored": 13,
+      "changes": [
+        1077980,
+        1120657,
+        1301487,
+        1311671
+      ]
+    }
+  },
+  "sources": {
+    "scripts/hbm_review.py": "4914201ded820cdbe73f2490a19fc4b1c936af8d8abd06ac6b03bd0ae8fc8297",
+    "scripts/hbm_replay.py": "a8290614f5977645800895666e2cbe5548337ee7c34b104660d16bad3fd4e943",
+    "docs/research/results/hbm-results.json": "da850072ba3e1d64eb74f221a0f553bd3e76033c93a4245e34411556bcf86b97"
+  }
+}

@@ -998,3 +998,13 @@ V-to-S errors and no changes. Across both groups N, S and V precision
 and recall showed no decline. F was unverified. Leaving each patient
 out of calibration in development exposed a loss of one true S.
 Production and mobile assets are unchanged.
+
+## Hierarchical calibration and multiple local prototypes
+
+RESEARCH ONLY. [Patient-specific matching](../research/hierarchical_morphology.md)
+corrected 16 of 31 errors on p02307, four of seven on p10356 and three
+of five on p00264. The same 30 development recoveries across six
+patients survived all single-patient calibration exclusions. On 54
+independent patients the model made no changes and all 56 errors
+remained. No N, S or V metric declined. F had no references.
+Production and mobile assets are unchanged.

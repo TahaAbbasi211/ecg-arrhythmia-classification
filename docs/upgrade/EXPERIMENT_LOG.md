@@ -921,3 +921,14 @@ Both patient bootstrap intervals for improvement included zero.
 Leaving each development patient's controls out in turn recovered
 39 V but changed one correct S, four N previously called S and three
 unscored Q to V. The stricter margin still lost the S.
+
+## Patient-level hierarchical calibration and threshold sensitivity
+
+Commit `337e40b` froze the [multiple-prototype comparison](../research/hierarchical_morphology.md)
+and patient reservation. One prototype per class recovered 16 V on
+development data and multiple prototypes recovered 30. Neither changed
+an independent prediction. Of 56 independent errors, 32 had short
+following intervals, two failed coupling criteria, one lacked valid
+inputs and 21 scored below the base thresholds. Removing the Bayesian
+penalty introduced one incorrect V and two unscored changes without
+recovering any V in this sample.
