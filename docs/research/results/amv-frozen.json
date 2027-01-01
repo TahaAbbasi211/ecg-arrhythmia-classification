@@ -1,0 +1,61 @@
+{
+  "limits": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "routes": [
+    "recurrent",
+    "amplified",
+    "supported",
+    "isolated"
+  ],
+  "views": [
+    "timing",
+    "morphology",
+    "recurrence",
+    "quality"
+  ],
+  "calibration": [
+    {
+      "candidates": 683,
+      "patients": 35,
+      "controls": 478,
+      "control_patients": 34,
+      "maximum": -0.12875351010471392
+    },
+    {
+      "candidates": 39,
+      "patients": 6,
+      "controls": 11,
+      "control_patients": 5,
+      "maximum": -0.14824253776359758
+    },
+    {
+      "candidates": 96,
+      "patients": 22,
+      "controls": 26,
+      "control_patients": 14,
+      "maximum": -0.12118528133019343
+    },
+    {
+      "candidates": 35,
+      "patients": 23,
+      "controls": 14,
+      "control_patients": 12,
+      "maximum": -0.5908715683530692
+    }
+  ],
+  "design": [
+    "p01103",
+    "p07389"
+  ],
+  "sources": {
+    "cache": "088b8fd32e259f44ff811d5eb990f85689695ab048fa8060b8051433f8dec637:3356b3ffca016d0651d82c718f3b54da3da88b037ae6161ac92c6e5cc42dcdf4:6fd9716e47f69445e8310c7ded703553afd260a38174a243b26d54c60c461c00:72ef83365e875d0ef5f7d7ad63b7e72396577128460a6da9b043d445f98792dd:b101b1b250366c5f106cd480a563b07b2105c6f0d7a65f9e92aab68ab8424df7:1641c7c3783d73fc71408d45fc6d99101b08a677263df8bbe99f47de6e8c547b:44b599cbff051c38b0e02c5f74e220a5912a0eda4198e51b7ca16b691c655cb5",
+    "configs/amv.json": "6cfa67964e785a27d2a6732e0f6d13717cfdd231ba8db4352c5e4ad057231025",
+    "src/amv.py": "4cf40ef8781da360e52c55c9bf0f92fc0ad983d87d7c495a3d7755fe223ef7c6",
+    "scripts/amv_freeze.py": "ab808d9ec166db40a9e459975946404072a6265a8f924961cf4f37f7d7e25a92",
+    "scripts/amv_data.py": "fe94e8baa4abb7fe16d37e32237a22c6f16e4ba74f601db3dffcfbd314c555d8"
+  }
+}
