@@ -1,0 +1,291 @@
+{
+  "routes": [
+    "attenuated",
+    "preserved",
+    "paired",
+    "recurrent"
+  ],
+  "limits": {
+    "adaptive": [
+      1.15,
+      1.1700000000000002,
+      1.35,
+      1.4000000000000001
+    ],
+    "fixed_scale": [
+      1.15,
+      1.15,
+      1.35,
+      1.4100000000000001
+    ],
+    "single_beat": [
+      1.3,
+      1.3900000000000001,
+      1.6500000000000001,
+      1.4
+    ]
+  },
+  "without_target_limits": {
+    "adaptive": [
+      1.15,
+      1.1700000000000002,
+      1.35,
+      1.4000000000000001
+    ],
+    "fixed_scale": [
+      1.15,
+      1.15,
+      1.35,
+      1.4100000000000001
+    ],
+    "single_beat": [
+      1.24,
+      1.3900000000000001,
+      1.6500000000000001,
+      1.4
+    ]
+  },
+  "sensitivity": {
+    "full": {
+      "adaptive": {
+        "patients": 7,
+        "at100": [
+          0,
+          0,
+          23,
+          0,
+          0,
+          0
+        ],
+        "at150": [
+          0,
+          0,
+          23,
+          0,
+          0,
+          0
+        ],
+        "targets": {
+          "p09497": 8,
+          "p03151": 5,
+          "p02993": 4
+        }
+      },
+      "fixed_scale": {
+        "patients": 5,
+        "at100": [
+          0,
+          0,
+          16,
+          0,
+          0,
+          0
+        ],
+        "at150": [
+          0,
+          0,
+          16,
+          0,
+          0,
+          0
+        ],
+        "targets": {
+          "p09497": 8,
+          "p03151": 5,
+          "p02993": 0
+        }
+      },
+      "single_beat": {
+        "patients": 5,
+        "at100": [
+          0,
+          0,
+          18,
+          0,
+          0,
+          0
+        ],
+        "at150": [
+          0,
+          0,
+          18,
+          0,
+          0,
+          0
+        ],
+        "targets": {
+          "p09497": 8,
+          "p03151": 4,
+          "p02993": 4
+        }
+      }
+    },
+    "leave_one_out": {
+      "adaptive": {
+        "patients": 7,
+        "at100": [
+          0,
+          0,
+          24,
+          0,
+          0,
+          0
+        ],
+        "at150": [
+          0,
+          0,
+          24,
+          0,
+          0,
+          0
+        ],
+        "targets": {
+          "p09497": 8,
+          "p03151": 5,
+          "p02993": 4
+        }
+      },
+      "fixed_scale": {
+        "patients": 5,
+        "at100": [
+          0,
+          0,
+          16,
+          0,
+          0,
+          0
+        ],
+        "at150": [
+          0,
+          0,
+          16,
+          0,
+          0,
+          0
+        ],
+        "targets": {
+          "p09497": 8,
+          "p03151": 5,
+          "p02993": 0
+        }
+      },
+      "single_beat": {
+        "patients": 6,
+        "at100": [
+          1,
+          0,
+          19,
+          0,
+          1,
+          0
+        ],
+        "at150": [
+          1,
+          0,
+          19,
+          0,
+          1,
+          0
+        ],
+        "targets": {
+          "p09497": 9,
+          "p03151": 4,
+          "p02993": 4
+        }
+      }
+    },
+    "without_targets": {
+      "adaptive": {
+        "patients": 7,
+        "at100": [
+          0,
+          0,
+          23,
+          0,
+          0,
+          0
+        ],
+        "at150": [
+          0,
+          0,
+          23,
+          0,
+          0,
+          0
+        ],
+        "targets": {
+          "p09497": 8,
+          "p03151": 5,
+          "p02993": 4
+        }
+      },
+      "fixed_scale": {
+        "patients": 5,
+        "at100": [
+          0,
+          0,
+          16,
+          0,
+          0,
+          0
+        ],
+        "at150": [
+          0,
+          0,
+          16,
+          0,
+          0,
+          0
+        ],
+        "targets": {
+          "p09497": 8,
+          "p03151": 5,
+          "p02993": 0
+        }
+      },
+      "single_beat": {
+        "patients": 5,
+        "at100": [
+          0,
+          0,
+          18,
+          0,
+          1,
+          0
+        ],
+        "at150": [
+          0,
+          0,
+          18,
+          0,
+          1,
+          0
+        ],
+        "targets": {
+          "p09497": 9,
+          "p03151": 4,
+          "p02993": 4
+        }
+      }
+    },
+    "changed": {
+      "adaptive": 1,
+      "fixed_scale": 0,
+      "single_beat": 3
+    }
+  },
+  "sources": {
+    "configs/ncv.json": "57c3fcbdd4d8e8b90d75e16326067a5549ad3b1c8cc0cee914ab7cada7a349e9",
+    "src/ncv.py": "93701fa84126070711dc2304f9f0edf0c42a30e90c7d10d648f1779164d4ff4b",
+    "src/ncv_features.py": "6c924d89cccb67b28b343c9075513822e1a71180f66fceaaab598771948882ee",
+    "scripts/ncv_data.py": "539c2223be98d04e10487fc30e6e9b3355483e82c460afe1ed20c15237b7ea11",
+    "scripts/ncv_cache.py": "8321164507c690f68dd797fe42543e843220e411affa26fe34e45d84b99e8d6d",
+    "scripts/ncv_train.py": "9d02c4e5a7c272da3313eb6cd5ca7c99aa001e3c71e7529bc004eabcf09734aa",
+    "src/spv.py": "0c4ef673ba7f1c1e2ece3f692a65af18d4d26132b6bc508fdbfff53b108a4f08",
+    "src/spv_features.py": "28b82437b6d6fbf8d35015bcaf52b5dca8e919960ef93da18967bf69f6999def",
+    "src/cmr.py": "de7d53d4649cf05f64ecb9c2023559376336ebfbf83e6155d4c89545a14c6516",
+    "docs/research/results/spv-frozen.json": "e8ff3f2bf33566f84e677fc6d02780b9d626fe553702cd77f8b78cc24165b713",
+    "docs/research/results/spv-results.json": "faf7ec44a1dc3e8b71a2dba13135367adb1a8d208ad98963fefc5fb767a8258f",
+    "docs/research/results/spv-confirmation.json": "269c6c94e2116ecc46c3f699ccf975e8c5fffb11fa633238cea29c6f2d2ce6bb"
+  }
+}
