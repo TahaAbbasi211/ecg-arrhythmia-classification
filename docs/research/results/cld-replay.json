@@ -1,0 +1,111 @@
+{
+  "records": {
+    "p00267": {
+      "peaks": 4471,
+      "scored": 44,
+      "changes": [
+        659663
+      ]
+    },
+    "p00965": {
+      "peaks": 4885,
+      "scored": 36,
+      "changes": [
+        431893,
+        814765
+      ]
+    },
+    "p02881": {
+      "peaks": 4878,
+      "scored": 4,
+      "changes": []
+    },
+    "p03786": {
+      "peaks": 3155,
+      "scored": 39,
+      "changes": [
+        169484,
+        206049,
+        354040,
+        401437,
+        932599,
+        1091608
+      ]
+    },
+    "p06251": {
+      "peaks": 4287,
+      "scored": 1,
+      "changes": []
+    },
+    "p07203": {
+      "peaks": 3730,
+      "scored": 28,
+      "changes": [
+        4207,
+        43882,
+        329543,
+        340300,
+        379921,
+        1083029,
+        1132848,
+        1478998
+      ]
+    },
+    "p07416": {
+      "peaks": 5215,
+      "scored": 20,
+      "changes": [
+        179071,
+        272797,
+        366950,
+        557480,
+        781441,
+        841423,
+        1109757,
+        1145157,
+        1160724,
+        1211807,
+        1321896,
+        1353455,
+        1404991,
+        1408696
+      ]
+    },
+    "p08600": {
+      "peaks": 4743,
+      "scored": 56,
+      "changes": [
+        211402
+      ]
+    },
+    "p09659": {
+      "peaks": 4117,
+      "scored": 17,
+      "changes": []
+    },
+    "p10417": {
+      "peaks": 5143,
+      "scored": 26,
+      "changes": [
+        130398,
+        139494,
+        316810
+      ]
+    },
+    "p10461": {
+      "peaks": 5736,
+      "scored": 5,
+      "changes": []
+    },
+    "p10756": {
+      "peaks": 5544,
+      "scored": 32,
+      "changes": []
+    }
+  },
+  "sources": {
+    "scripts/cld_review.py": "9cf49cbcc7c4af40278fc682b5d11daeacbf8fa6cb8034d9c0a7040451e27d67",
+    "scripts/cld_replay.py": "4d8a98905f21b0969759bcdd6b1fda32b55d628c0d4dee02f6424a956e197e95",
+    "docs/research/results/cld-results.json": "ee8d8ef7a1fa022c71a5ac8f878dc471dc8bf08c34bbeb51902cab38286167cb"
+  }
+}
