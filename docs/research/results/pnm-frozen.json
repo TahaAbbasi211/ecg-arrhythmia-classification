@@ -1,0 +1,99 @@
+{
+  "sources": {
+    "docs/research/results/pnm-trees.json": "dafac407cce8e9023203d4fd6f7fa16147e13e564945cacf15a20f483851b31f",
+    "configs/pnm.json": "693b226b8ae7dae8e0e8f7965ad7c61c7bff996ae3d12bed99363a27b43a8817",
+    "scripts/pnm_calibrate.py": "b4bb7cef3db51dafbae61be71daace93297510a9af9a27f89b3f3f5e52a8aa38",
+    "scripts/pnm_reserve.py": "56823391c9446ca66bef6860617444efcbc7c4b6e6aae199aa8b574dca63cd9a",
+    "src/pnm.py": "274931adfb2860986bee943fae4210e6e27069553c3f3fea0f3b64ba411b7488"
+  },
+  "config": {
+    "routes": [
+      "dominant",
+      "regular",
+      "similar",
+      "short_tail",
+      "weak",
+      "rough",
+      "duplicate",
+      "diffuse",
+      "repetitive",
+      "isolated_normal"
+    ],
+    "reject": [
+      10.120000000000001,
+      10.17,
+      9.1,
+      5.390000000000001,
+      6.04,
+      6.36,
+      4.0,
+      6.0,
+      1.75,
+      5.29
+    ],
+    "normal": [
+      12.75,
+      12.92,
+      11.44,
+      9.1,
+      6.73,
+      6.640000000000001,
+      6.0,
+      8.84,
+      5.0,
+      9.02
+    ]
+  },
+  "control_patients": {
+    "reject": [
+      7,
+      33,
+      21,
+      43,
+      176,
+      25,
+      0,
+      34,
+      1,
+      1
+    ],
+    "normal": [
+      8,
+      51,
+      48,
+      100,
+      380,
+      249,
+      34,
+      46,
+      3,
+      11
+    ]
+  },
+  "floors": {
+    "reject": [
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      1.75,
+      4.0
+    ],
+    "normal": [
+      6.0,
+      6.0,
+      6.0,
+      6.0,
+      6.0,
+      6.0,
+      6.0,
+      6.0,
+      4.0,
+      6.0
+    ]
+  }
+}
