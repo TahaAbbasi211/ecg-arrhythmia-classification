@@ -1,0 +1,96 @@
+{
+  "p01103": {
+    "excluded": 32,
+    "valid": 32,
+    "weak_v": 7,
+    "weak_flank": 4,
+    "between_shape_limits": 1,
+    "medians": {
+      "qrs": 0.9688736361899071,
+      "near_v": 0.8936529608285914,
+      "width": 36.0,
+      "energy_rel": 1.1053831945295762,
+      "echo": 5.5,
+      "noise": 0.008500902908384206
+    }
+  },
+  "p07389": {
+    "excluded": 0,
+    "valid": 0
+  },
+  "p07733": {
+    "excluded": 2,
+    "valid": 2,
+    "weak_v": 2,
+    "weak_flank": 2,
+    "between_shape_limits": 0,
+    "medians": {
+      "qrs": 0.3116358794592251,
+      "near_v": -0.11009111482433553,
+      "width": 46.0,
+      "energy_rel": 1.0012603258189388,
+      "echo": 1.5,
+      "noise": 0.009666958283281393
+    }
+  },
+  "p06187": {
+    "excluded": 34,
+    "valid": 34,
+    "weak_v": 6,
+    "weak_flank": 0,
+    "between_shape_limits": 24,
+    "medians": {
+      "qrs": 0.9156388012336987,
+      "near_v": 0.9945194266541065,
+      "width": 68.0,
+      "energy_rel": 0.9068522549876001,
+      "echo": 64.0,
+      "noise": 0.005326437382613887
+    }
+  },
+  "p08287": {
+    "excluded": 1,
+    "valid": 1,
+    "weak_v": 1,
+    "weak_flank": 1,
+    "between_shape_limits": 0,
+    "medians": {
+      "qrs": 0.39578812054949175,
+      "near_v": -0.31771503396738776,
+      "width": 100.0,
+      "energy_rel": 0.8994696414200792,
+      "echo": 0.0,
+      "noise": 0.008000792263854781
+    }
+  },
+  "p08734": {
+    "excluded": 17,
+    "valid": 17,
+    "weak_v": 17,
+    "weak_flank": 2,
+    "between_shape_limits": 1,
+    "medians": {
+      "qrs": 0.8348364378695492,
+      "near_v": 0.02654632232496988,
+      "width": 40.0,
+      "energy_rel": 0.7618476390374349,
+      "echo": 0.0,
+      "noise": 0.007048869748213108
+    }
+  },
+  "p01278": {
+    "excluded": 32,
+    "valid": 30,
+    "weak_v": 0,
+    "weak_flank": 16,
+    "between_shape_limits": 3,
+    "medians": {
+      "qrs": 0.9617434754877698,
+      "near_v": 0.976622719484114,
+      "width": 100.0,
+      "energy_rel": 0.9452696732538417,
+      "echo": 21.5,
+      "noise": 0.02067772780898786
+    }
+  }
+}

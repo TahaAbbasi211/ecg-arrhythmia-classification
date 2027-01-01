@@ -967,3 +967,13 @@ checks prevented 12 incorrect S-to-V changes retrospectively.
 On the final 24 independent patients no prediction changed and
 all 28 V-to-S errors remained. F was unverified. Production and
 mobile assets remain unchanged.
+
+## Adaptive ventricular candidates and uncertainty gating
+
+RESEARCH ONLY. The [four-view verifier](../research/adaptive_ventricular_candidates.md)
+corrected 52 of 233 V-to-S errors in p01103 and 15 of 21 in p07389.
+Both informed design. A revised threshold retained 16 recoveries on
+the first 60 patients in retrospective replay. In 32 further patients
+the number with eligible V errors rose from one to three. No prediction
+changed and all 91 errors remained. N, S and V metrics were unchanged
+in confirmation. F was unverified. Production assets remain unchanged.

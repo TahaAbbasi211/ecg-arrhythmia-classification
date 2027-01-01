@@ -2,14 +2,16 @@
 
 import argparse
 import csv
+import json
 from pathlib import Path
 import numpy as np
 from scripts.nqr_review import infer, LABELS, read
 from src.nqr_guard import guarded
 from src.nqr_features import FIELDS
 from src.amv import policy, ROUTES, VIEWS
+from scripts.amv_confirmation import FILE
 
-HEADER = ("peak_360hz", "previous", "route", *VIEWS, "uncertainty", "margin", "adaptive")
+HEADER = ("peak_360hz", "previous", "route", *VIEWS, "uncertainty", "margin", "initial", "adaptive")
 
 
 def review(signal, fs, person):
@@ -18,13 +20,21 @@ def review(signal, fs, person):
     keep = pred[grids["previous"][1] == 1] == 1
     x = np.column_stack([d[n][keep] for n in FIELDS])
     idx = np.flatnonzero(pred == 1)
-    (_, out), info = policy((p, pred), p[idx], x, d["ok"][keep], read("amv-frozen"))
+    inputs = ((p, pred), p[idx], x, d["ok"][keep])
+    (_, initial), _ = policy(*inputs, read("amv-frozen"))
+    (_, out), info = policy(*inputs, json.loads(FILE.read_text()))
     details = {}
     for i in np.flatnonzero(info["candidate"].any(axis=1)):
         j = info["route"][i]
         details[idx[i]] = (ROUTES[j], *info["views"][i, j], info["uncertainty"][i], info["margin"][i, j])
     for j, peak in enumerate(p):
-        yield (int(peak), LABELS[pred[j]], *details.get(j, ("",) * (len(VIEWS) + 3)), LABELS[out[j]])
+        yield (
+            int(peak),
+            LABELS[pred[j]],
+            *details.get(j, ("",) * (len(VIEWS) + 3)),
+            LABELS[initial[j]],
+            LABELS[out[j]],
+        )
 
 
 if __name__ == "__main__":

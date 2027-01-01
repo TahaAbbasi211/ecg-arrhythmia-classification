@@ -886,3 +886,15 @@ and local V support checks, removing all 12 errors and nine correct
 recoveries in retrospective replay. In the [final sample](../research/results/nqr-guard.json)
 only one of 250 residual S calls was eligible. None exceeded the
 decision limit. All 28 V-to-S errors remained across three patients.
+
+## Adaptive candidates and four-view ventricular verification
+
+Commit `0d3aa3a` froze the [initial rule](../research/adaptive_ventricular_candidates.md)
+against the prior guarded predictions. The first 60 patients yielded
+19 recoveries plus one N incorrectly moved from S to V in p03768.
+Commit `0725683` raised the supported margin to 0.15 and reserved 32
+more patients. This withdrew the N change and three correct recoveries
+on the first comparison. In [confirmation](../research/results/amv-final.json)
+five of 91 errors entered verification, up from one. No correction
+was accepted. Removing the uncertainty penalty would have recovered
+one V in p06187 but caused two false V calls on the first comparison.

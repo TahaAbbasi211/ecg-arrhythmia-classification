@@ -16,7 +16,6 @@ from scripts.amv_data import (
 )
 from scripts.amv_held import prepare
 from src.amv import ROUTES
-from src.research import save
 
 FILE = Path("configs/amv-confirmation.json")
 

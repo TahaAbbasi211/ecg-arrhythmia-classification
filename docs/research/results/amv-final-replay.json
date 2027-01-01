@@ -1,0 +1,26 @@
+{
+  "records": {
+    "p06187": {
+      "peaks": 4670,
+      "initial": [],
+      "changes": []
+    },
+    "p08734": {
+      "peaks": 5680,
+      "initial": [],
+      "changes": []
+    },
+    "p01278": {
+      "peaks": 5183,
+      "initial": [],
+      "changes": []
+    }
+  },
+  "sources": {
+    "scripts/amv_review.py": "48ca60c88018d01cf764232feef761e830d9948e6277c61f945c782169e3d32a",
+    "scripts/nqr_review.py": "bf6a2c95010a756b5901c68743b242683bd302eaafec2be900ce07371b226abb",
+    "scripts/amv_replay.py": "a2072a0f2265d49ddfa005d8bf05af3be47788aa5f93b75dc9d24594c2aca4c0",
+    "configs/amv-confirmation.json": "c385dde3ce5eebefac4f0fd188bbf386145da5256612c31616ed6db870d64a6e",
+    "docs/research/results/amv-final.json": "913e830666cfdebd14c1ae20e49e5496bc3554a4200519295df6a316c6d87584"
+  }
+}
