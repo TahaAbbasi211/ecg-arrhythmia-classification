@@ -1,0 +1,35 @@
+{
+  "records": {
+    "p02366": {
+      "peaks": 5916,
+      "scored": 1,
+      "changes": [],
+      "strict": []
+    },
+    "p07470": {
+      "peaks": 5231,
+      "scored": 10,
+      "changes": [],
+      "strict": []
+    },
+    "p09832": {
+      "peaks": 6977,
+      "scored": 7,
+      "changes": [],
+      "strict": []
+    },
+    "p10881": {
+      "peaks": 5798,
+      "scored": 3,
+      "changes": [],
+      "strict": []
+    }
+  },
+  "sources": {
+    "configs/pic-replication.json": "ea791fc697c60b174da78df982b218f411268ab99ca36ddd2d87791418b90c35",
+    "docs/research/results/pic-replication-events.csv": "4c0bdfc5d2d3c0968ae25c9972ffa3d73423528a0b2de23866bbc062984113e7",
+    "scripts/pic_confirmation_replay.py": "0fa5864a79e993511da2c6aef6d82ebc76b2ad9eebcca6496e94e44d3a9d9a3e",
+    "scripts/pic_replay.py": "0c639e8aa2d017903125d465c98dcd63388b4810eb9040e65d63c4ea3c422ef6",
+    "docs/research/results/pic-replication.json": "32048db1aff10b15cf5e8ae21494befd31fcd44f30159fe12bb8304c0ccb09d3"
+  }
+}

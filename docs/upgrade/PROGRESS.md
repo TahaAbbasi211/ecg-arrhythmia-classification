@@ -987,3 +987,14 @@ had 74 V-to-S errors. All were scored and none were corrected. Adding
 two routes recovered 14 retrospectively. In the 36-patient replication
 all 11 errors remained. N, S and V were unchanged there. F was
 unverified. Production assets are unchanged.
+
+## Polarity-invariant morphology and cross-patient prototypes
+
+RESEARCH ONLY. [Polarity-invariant retrieval](../research/polarity_invariant_prototypes.md)
+corrected 25 of 56 V-to-S errors in p02307 and all seven in p06695.
+Both patients informed calibration. The frozen model recovered one of
+19 errors in 40 independent patients. A further 20 had no residual
+V-to-S errors and no changes. Across both groups N, S and V precision
+and recall showed no decline. F was unverified. Leaving each patient
+out of calibration in development exposed a loss of one true S.
+Production and mobile assets are unchanged.

@@ -1,0 +1,628 @@
+{
+  "sources": {
+    "scripts/pic_comparison.py": "919d4d011f3553d10e8eb1db5645a6c6316ae9429e114b9480f852f8df72d75c",
+    "docs/research/results/pic-diagnostics.json": "b69c99c3e5f0554d864426a7ac3c03bb8c3601f344db4d16920cb79e34fef022",
+    "docs/research/results/pic-results.json": "7e979cffc1dcd270136e8e9b4776cc4010214eaeebcc1ca425a7e7121baaca34",
+    "docs/research/results/pic-replication.json": "32048db1aff10b15cf5e8ae21494befd31fcd44f30159fe12bb8304c0ccb09d3"
+  },
+  "groups": {
+    "held": {
+      "local": {
+        "amplified": {
+          "eligible": 4,
+          "missed": 0,
+          "correct": 0,
+          "other": 0,
+          "helped": [],
+          "references": {
+            "36": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "54": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "discordant": {
+          "eligible": 9,
+          "missed": 0,
+          "correct": 0,
+          "other": 0,
+          "helped": [],
+          "references": {
+            "36": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "54": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "recurrent": {
+          "eligible": 407,
+          "missed": 9,
+          "correct": 0,
+          "other": 0,
+          "helped": [],
+          "references": {
+            "36": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "54": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "other": {
+          "eligible": 251,
+          "missed": 10,
+          "correct": 0,
+          "other": 0,
+          "helped": [],
+          "references": {
+            "36": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "54": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "projection": {
+        "amplified": {
+          "eligible": 4,
+          "missed": 0,
+          "correct": 0,
+          "other": 0,
+          "helped": [],
+          "references": {
+            "36": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "54": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "discordant": {
+          "eligible": 9,
+          "missed": 0,
+          "correct": 0,
+          "other": 0,
+          "helped": [],
+          "references": {
+            "36": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "54": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "recurrent": {
+          "eligible": 407,
+          "missed": 9,
+          "correct": 0,
+          "other": 0,
+          "helped": [],
+          "references": {
+            "36": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "54": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "other": {
+          "eligible": 251,
+          "missed": 10,
+          "correct": 0,
+          "other": 0,
+          "helped": [],
+          "references": {
+            "36": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "54": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "full": {
+        "amplified": {
+          "eligible": 4,
+          "missed": 0,
+          "correct": 0,
+          "other": 0,
+          "helped": [],
+          "references": {
+            "36": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "54": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "discordant": {
+          "eligible": 9,
+          "missed": 0,
+          "correct": 0,
+          "other": 0,
+          "helped": [],
+          "references": {
+            "36": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "54": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "recurrent": {
+          "eligible": 407,
+          "missed": 9,
+          "correct": 1,
+          "other": 0,
+          "helped": [
+            "p10473"
+          ],
+          "references": {
+            "36": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "54": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "other": {
+          "eligible": 251,
+          "missed": 10,
+          "correct": 0,
+          "other": 0,
+          "helped": [],
+          "references": {
+            "36": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "54": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "replication": {
+      "local": {
+        "amplified": {
+          "eligible": 1,
+          "missed": 0,
+          "correct": 0,
+          "other": 0,
+          "helped": [],
+          "references": {
+            "36": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "54": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "discordant": {
+          "eligible": 7,
+          "missed": 0,
+          "correct": 0,
+          "other": 0,
+          "helped": [],
+          "references": {
+            "36": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "54": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "recurrent": {
+          "eligible": 4,
+          "missed": 0,
+          "correct": 0,
+          "other": 0,
+          "helped": [],
+          "references": {
+            "36": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "54": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "other": {
+          "eligible": 25,
+          "missed": 0,
+          "correct": 0,
+          "other": 0,
+          "helped": [],
+          "references": {
+            "36": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "54": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "projection": {
+        "amplified": {
+          "eligible": 1,
+          "missed": 0,
+          "correct": 0,
+          "other": 0,
+          "helped": [],
+          "references": {
+            "36": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "54": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "discordant": {
+          "eligible": 7,
+          "missed": 0,
+          "correct": 0,
+          "other": 0,
+          "helped": [],
+          "references": {
+            "36": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "54": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "recurrent": {
+          "eligible": 4,
+          "missed": 0,
+          "correct": 0,
+          "other": 0,
+          "helped": [],
+          "references": {
+            "36": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "54": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "other": {
+          "eligible": 25,
+          "missed": 0,
+          "correct": 0,
+          "other": 0,
+          "helped": [],
+          "references": {
+            "36": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "54": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "full": {
+        "amplified": {
+          "eligible": 1,
+          "missed": 0,
+          "correct": 0,
+          "other": 0,
+          "helped": [],
+          "references": {
+            "36": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "54": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "discordant": {
+          "eligible": 7,
+          "missed": 0,
+          "correct": 0,
+          "other": 0,
+          "helped": [],
+          "references": {
+            "36": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "54": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "recurrent": {
+          "eligible": 4,
+          "missed": 0,
+          "correct": 0,
+          "other": 0,
+          "helped": [],
+          "references": {
+            "36": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "54": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "other": {
+          "eligible": 25,
+          "missed": 0,
+          "correct": 0,
+          "other": 0,
+          "helped": [],
+          "references": {
+            "36": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "54": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    }
+  }
+}

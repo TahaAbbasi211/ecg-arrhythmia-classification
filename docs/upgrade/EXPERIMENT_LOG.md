@@ -910,3 +910,14 @@ amplitude routes. They recovered 12 V in p02307 and two in p07645
 retrospectively. In [replication](../research/results/cmr-replication.json)
 the number of patients with eligible V errors rose from one to five.
 No automatic change occurred in any arm.
+
+## Polarity-invariant learning and group-conditional calibration
+
+Commit `5b8e764` froze [the metric, prototypes and four group limits](../research/polarity_invariant_prototypes.md)
+before the first 40-patient comparison. Only the model with retrieval
+corrected a V in p10473 at both matching tolerances. Commit `d51ddde`
+reserved 20 more patients. They had no remaining V-to-S errors.
+Both patient bootstrap intervals for improvement included zero.
+Leaving each development patient's controls out in turn recovered
+39 V but changed one correct S, four N previously called S and three
+unscored Q to V. The stricter margin still lost the S.
