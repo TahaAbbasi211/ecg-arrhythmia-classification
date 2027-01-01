@@ -977,3 +977,13 @@ the first 60 patients in retrospective replay. In 32 further patients
 the number with eligible V errors rose from one to three. No prediction
 changed and all 91 errors remained. N, S and V metrics were unchanged
 in confirmation. F was unverified. Production assets remain unchanged.
+
+## Continuous morphology scoring and prototype retrieval
+
+RESEARCH ONLY. The [continuous verifier](../research/continuous_morphology_retrieval.md)
+corrected 25 of 36 errors in p06187, 11 of 33 in p01278 and 14 of
+19 in p08734. All three informed design. The first 64 new patients
+had 74 V-to-S errors. All were scored and none were corrected. Adding
+two routes recovered 14 retrospectively. In the 36-patient replication
+all 11 errors remained. N, S and V were unchanged there. F was
+unverified. Production assets are unchanged.

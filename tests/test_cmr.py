@@ -146,7 +146,9 @@ def test_native_ledger_and_matrices(result):
             )
             assert active == bool(int(e["changed"]))
     for name, group in result["records"].items():
-        np.testing.assert_equal(summary(group), result["groups"][name])
+        observed, expected = summary(group), result["groups"][name].copy()
+        assert observed.pop("brier") == pytest.approx(expected.pop("brier"), abs=1e-14)
+        np.testing.assert_equal(observed, expected)
         for k, r in group.items():
             events = calls[k]
             assert len(events) == r["candidates"]

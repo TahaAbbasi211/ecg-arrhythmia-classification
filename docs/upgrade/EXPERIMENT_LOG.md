@@ -898,3 +898,15 @@ on the first comparison. In [confirmation](../research/results/amv-final.json)
 five of 91 errors entered verification, up from one. No correction
 was accepted. Removing the uncertainty penalty would have recovered
 one V in p06187 but caused two false V calls on the first comparison.
+
+## Continuous morphology and uncertainty calibration
+
+Commit `b82ed54` froze the [four-route comparison](../research/continuous_morphology_retrieval.md).
+Refitting calibration across five patient folds lost one true S,
+changed a misclassified N to V and changed one Q. Commit `2bf8c24`
+added a strict sensitivity arm. Neither arm corrected a beat on
+the first 64 patients. Commit `3953da8` added inverted and reduced
+amplitude routes. They recovered 12 V in p02307 and two in p07645
+retrospectively. In [replication](../research/results/cmr-replication.json)
+the number of patients with eligible V errors rose from one to five.
+No automatic change occurred in any arm.

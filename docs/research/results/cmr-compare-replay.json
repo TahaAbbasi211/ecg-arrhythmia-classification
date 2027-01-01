@@ -1,0 +1,89 @@
+{
+  "records": {
+    "p00267": {
+      "peaks": 4471,
+      "added": [
+        647709,
+        1474301
+      ],
+      "changes": [
+        647709,
+        817462,
+        1474301
+      ]
+    },
+    "p02307": {
+      "peaks": 4341,
+      "added": [
+        399026,
+        815676,
+        819873,
+        821064,
+        821665,
+        822256,
+        824007,
+        825152,
+        826281,
+        827939,
+        828509,
+        829622
+      ],
+      "changes": [
+        399026,
+        815676,
+        819873,
+        821064,
+        821665,
+        822256,
+        824007,
+        825152,
+        826281,
+        827939,
+        828509,
+        829622
+      ]
+    },
+    "p06130": {
+      "peaks": 4424,
+      "added": [],
+      "changes": []
+    },
+    "p06592": {
+      "peaks": 4340,
+      "added": [],
+      "changes": []
+    },
+    "p06690": {
+      "peaks": 5731,
+      "added": [],
+      "changes": []
+    },
+    "p06695": {
+      "peaks": 4606,
+      "added": [],
+      "changes": []
+    },
+    "p07232": {
+      "peaks": 6670,
+      "added": [],
+      "changes": []
+    },
+    "p07645": {
+      "peaks": 5086,
+      "added": [
+        213891,
+        318188
+      ],
+      "changes": [
+        213891,
+        318188
+      ]
+    }
+  },
+  "sources": {
+    "scripts/cmr_compare_replay.py": "c8b89f54568ca3c6cc0c5003c513e8132f52e080ec6bd74a3fec0e1407e99e80",
+    "scripts/cmr_review.py": "57d7ae5781023fccbec34b5b01a72c8e9c8eb1cd397d8a8628fb1c4f00e4ce0a",
+    "docs/research/results/cmr-replication.json": "17f9abf23be03afa53b7a6a129a4db9d52cfc178d6ac3b97703dd861c4eb15b6",
+    "docs/research/results/cmr-added.csv": "5cc841e4cc81c5d0eabc18d9267c9f16be7a2041e43b868867c2550cf194a38c"
+  }
+}
