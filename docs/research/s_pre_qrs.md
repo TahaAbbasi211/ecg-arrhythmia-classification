@@ -40,6 +40,8 @@ The [raw replay](../../scripts/s_pre_qrs_replay.py) checks the source hashes for
 
 Anchors must be more than 150 ms away from every retained S call, with preceding RR within 25% of the local typical interval. After window and noise checks, the comparison uses up to 32 anchors on each side within ±120 seconds. Fewer than 20 anchors, an unusable query window or a flat template leave the measurements blank with a reason. The output preserves every query. A synthetic WFDB test exercises the file and signal processing path.
 
+A separate [RR and QRS comparison](s_rr_qrs.md) uses individual beat measurements available in the earlier NCV cohort.
+
 ## Reproduction
 
 From the repository root, reproduce the archive comparison and the selected peaks without downloading recordings.

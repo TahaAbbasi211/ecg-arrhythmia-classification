@@ -1108,3 +1108,11 @@ The [archived patient comparison](../research/s_pre_qrs.md) found little
 separation by pre-QRS residual. A checksum-verified replay is ready for
 1,102 N matches and 61 correct S calls across five recordings. The raw
 signals were unavailable, so no beat-level result is claimed.
+
+## RR and QRS evidence for S review
+
+The [patient-grouped comparison](../research/s_rr_qrs.md) evaluated four
+feature sets on 650 development and 41 historical patients. At equal
+workload, RR plus QRS flagged 765 development errors versus 778 for RR
+alone, and 250 versus 255 historical errors. No change to deployment
+or review order.

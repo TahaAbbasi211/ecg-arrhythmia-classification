@@ -1049,3 +1049,12 @@ donors. Pre-QRS residual was larger for the S donor in 51.6% of pairs
 with half credit for ties (95% patient bootstrap interval 44.5–58.4%).
 Excluding both target patients gave 51.6%. See the [audit and raw replay
 instructions](../research/s_pre_qrs.md). No suppression rule was added.
+
+## RR, QRS and peer evidence after NCV
+
+Five patient rotations separated fitting, threshold calibration and testing.
+At ±100 ms the combined review flagged 765 of 5,118 false S and 33 of
+2,613 correct S in development. The latter exceeded the 1% calibration
+target. The separate historical comparison flagged 250 of 1,051 errors
+and zero of 139 correct S. [Paired comparisons](../research/s_rr_qrs.md)
+showed no clear advantage over RR alone at equal workload.
