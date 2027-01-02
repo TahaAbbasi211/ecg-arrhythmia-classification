@@ -1004,3 +1004,13 @@ before independent evaluation. At ±100 ms, 54 false V became correct N
 and 14 extra peaks became X. Fourteen X became correct N. No correct V
 was lost at either tolerance. Of the 68 fewer false V, 39 came from
 p06781. Only one S was labeled X at ±100 ms and it remained X.
+
+## Retrospective S review
+
+Commit `510276e` froze the review score and strict threshold using 572 fit
+and 143 calibration patients. No calls met the strict threshold on the 36
+and 24 historical CLD patients. A subsequent exploratory queue prioritized
+30% of stable calibration false S calls. It captured 142/612 historical
+false S at ±100 ms and 142/608 at ±150 ms. It also flagged a true S on
+p04989. [Results and replay instructions](../research/s_review.md) separate
+these samples from the two NPR targets. No automatic changes were applied.

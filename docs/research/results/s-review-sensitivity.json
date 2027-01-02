@@ -1,0 +1,116 @@
+{
+  "sources": {
+    "docs/research/results/s-review-results.json": "594da33e2eda246e0cc1808666a6d97f730dc4ad7abbfdea8c49ec499d971fa1",
+    "scripts/s_review_sensitivity.py": "174d25c737bef2224479b3172a049b1c86bc066607c4343d04adab272ca67c92"
+  },
+  "seed": 42,
+  "draws": 20000,
+  "groups": {
+    "100": {
+      "pooled": {
+        "patients": 60,
+        "patients_with_fp": 36,
+        "fp": 612,
+        "flagged_fp": 142,
+        "fraction": 0.23202614379084968,
+        "usable": 20000,
+        "percentiles": [
+          0.08333333333333333,
+          0.26135004182933624
+        ],
+        "largest": "p04989",
+        "excluding_largest": {
+          "fp": 317,
+          "flagged_fp": 61
+        }
+      },
+      "no_reference_s": {
+        "patients": 35,
+        "patients_with_fp": 21,
+        "fp": 249,
+        "flagged_fp": 55,
+        "fraction": 0.22088353413654618,
+        "usable": 20000,
+        "percentiles": [
+          0.046511627906976744,
+          0.2674962091757387
+        ],
+        "largest": "p01634",
+        "excluding_largest": {
+          "fp": 157,
+          "flagged_fp": 29
+        }
+      },
+      "reference_s": {
+        "patients": 25,
+        "patients_with_fp": 15,
+        "fp": 363,
+        "flagged_fp": 87,
+        "fraction": 0.2396694214876033,
+        "usable": 20000,
+        "percentiles": [
+          0.020613296865137812,
+          0.26774219817169276
+        ],
+        "largest": "p04989",
+        "excluding_largest": {
+          "fp": 68,
+          "flagged_fp": 6
+        }
+      }
+    },
+    "150": {
+      "pooled": {
+        "patients": 60,
+        "patients_with_fp": 35,
+        "fp": 608,
+        "flagged_fp": 142,
+        "fraction": 0.23355263157894737,
+        "usable": 20000,
+        "percentiles": [
+          0.08571046600458365,
+          0.2623138955191035
+        ],
+        "largest": "p04989",
+        "excluding_largest": {
+          "fp": 313,
+          "flagged_fp": 61
+        }
+      },
+      "no_reference_s": {
+        "patients": 35,
+        "patients_with_fp": 21,
+        "fp": 249,
+        "flagged_fp": 55,
+        "fraction": 0.22088353413654618,
+        "usable": 20000,
+        "percentiles": [
+          0.046511627906976744,
+          0.2674962091757387
+        ],
+        "largest": "p01634",
+        "excluding_largest": {
+          "fp": 157,
+          "flagged_fp": 29
+        }
+      },
+      "reference_s": {
+        "patients": 25,
+        "patients_with_fp": 14,
+        "fp": 359,
+        "flagged_fp": 87,
+        "fraction": 0.24233983286908078,
+        "usable": 20000,
+        "percentiles": [
+          0.022222222222222223,
+          0.2691131498470948
+        ],
+        "largest": "p04989",
+        "excluding_largest": {
+          "fp": 64,
+          "flagged_fp": 6
+        }
+      }
+    }
+  }
+}

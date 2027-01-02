@@ -1073,3 +1073,10 @@ reduced false V from 138 to 18 on p03890 and from 568 to 500 on 40
 independent patients at ±100 ms. V recall held at 215/245 on the latter.
 Fourteen unclassified beats across six patients became correct N.
 No independent X became S. Deployment artifacts remain unchanged.
+
+## Supraventricular review queue
+
+RESEARCH ONLY. [Offline review](../research/s_review.md) flagged 142 of
+612 false S calls in two historical CLD samples at ±100 ms, plus one
+correct and 28 unscored S calls. The strict cutoff flagged none. NPR
+target replay remains pending. Deployment assets are unchanged.

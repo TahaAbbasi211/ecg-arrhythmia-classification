@@ -1,0 +1,317 @@
+{
+  "sources": {
+    "docs/research/results/s-review-model.json": "0dbbf84dd49d0e2b276c319a4c1d23764eb3b54eb2e242bf10ef4730af582ca4",
+    "docs/research/results/s-review-queue.csv": "339d91fda738b3dea102188ce82a2ee15c9cb63e208863c4ffb965ac55d650ff",
+    "scripts/s_review_report.py": "567742c037f6ae1a4cb0d1670bd931452a85eb327c6f17fd7980efed3ea09084",
+    "docs/research/results/npr-patients.csv": "089c815e13d0673c42ef1ecf1e3469ca3581183f2acb2ea9c8b2bf82c5f0b74b",
+    "docs/research/results/cld-second-events.csv": "245415a110672fcc8a8a0cc136552f5e63b8d41df375c2e285e61a605694d98a",
+    "docs/research/results/cld-second-patients.csv": "d3946b6bd54ea0164e8f3bdd348e2db0266fb82a25b357bf482fdfaaeff70ec9"
+  },
+  "queue_limit": -2.154305608455036,
+  "groups": {
+    "calibration": {
+      "patients": 143,
+      "calls": 2112,
+      "100": {
+        "strict": {
+          "references": 913,
+          "tp": 572,
+          "fp": 1097,
+          "flagged": 0,
+          "flagged_fp": 0,
+          "flagged_tp": 0,
+          "unscored": 0,
+          "patients_with_flagged_fp": 0,
+          "patients_with_flagged_tp": 0,
+          "fp_without_largest": 0,
+          "flagged_by_reference": {}
+        },
+        "queue": {
+          "references": 913,
+          "tp": 572,
+          "fp": 1097,
+          "flagged": 470,
+          "flagged_fp": 328,
+          "flagged_tp": 45,
+          "unscored": 97,
+          "patients_with_flagged_fp": 42,
+          "patients_with_flagged_tp": 4,
+          "fp_without_largest": 176,
+          "flagged_by_reference": {
+            "N": 300,
+            "Q": 97,
+            "S": 45,
+            "U": 25,
+            "V": 3
+          }
+        }
+      },
+      "150": {
+        "strict": {
+          "references": 913,
+          "tp": 572,
+          "fp": 1093,
+          "flagged": 0,
+          "flagged_fp": 0,
+          "flagged_tp": 0,
+          "unscored": 0,
+          "patients_with_flagged_fp": 0,
+          "patients_with_flagged_tp": 0,
+          "fp_without_largest": 0,
+          "flagged_by_reference": {}
+        },
+        "queue": {
+          "references": 913,
+          "tp": 572,
+          "fp": 1093,
+          "flagged": 470,
+          "flagged_fp": 328,
+          "flagged_tp": 45,
+          "unscored": 97,
+          "patients_with_flagged_fp": 42,
+          "patients_with_flagged_tp": 4,
+          "fp_without_largest": 176,
+          "flagged_by_reference": {
+            "N": 300,
+            "Q": 97,
+            "S": 45,
+            "U": 25,
+            "V": 3
+          }
+        }
+      }
+    },
+    "held": {
+      "patients": 36,
+      "calls": 978,
+      "100": {
+        "strict": {
+          "references": 843,
+          "tp": 495,
+          "fp": 398,
+          "flagged": 0,
+          "flagged_fp": 0,
+          "flagged_tp": 0,
+          "unscored": 0,
+          "patients_with_flagged_fp": 0,
+          "patients_with_flagged_tp": 0,
+          "fp_without_largest": 0,
+          "flagged_by_reference": {}
+        },
+        "queue": {
+          "references": 843,
+          "tp": 495,
+          "fp": 398,
+          "flagged": 94,
+          "flagged_fp": 88,
+          "flagged_tp": 1,
+          "unscored": 5,
+          "patients_with_flagged_fp": 5,
+          "patients_with_flagged_tp": 1,
+          "fp_without_largest": 7,
+          "flagged_by_reference": {
+            "N": 85,
+            "Q": 5,
+            "S": 1,
+            "U": 2,
+            "V": 1
+          }
+        }
+      },
+      "150": {
+        "strict": {
+          "references": 843,
+          "tp": 495,
+          "fp": 394,
+          "flagged": 0,
+          "flagged_fp": 0,
+          "flagged_tp": 0,
+          "unscored": 0,
+          "patients_with_flagged_fp": 0,
+          "patients_with_flagged_tp": 0,
+          "fp_without_largest": 0,
+          "flagged_by_reference": {}
+        },
+        "queue": {
+          "references": 843,
+          "tp": 495,
+          "fp": 394,
+          "flagged": 94,
+          "flagged_fp": 88,
+          "flagged_tp": 1,
+          "unscored": 5,
+          "patients_with_flagged_fp": 5,
+          "patients_with_flagged_tp": 1,
+          "fp_without_largest": 7,
+          "flagged_by_reference": {
+            "N": 85,
+            "Q": 5,
+            "S": 1,
+            "U": 2,
+            "V": 1
+          }
+        }
+      }
+    },
+    "second": {
+      "patients": 24,
+      "calls": 276,
+      "100": {
+        "strict": {
+          "references": 10,
+          "tp": 3,
+          "fp": 214,
+          "flagged": 0,
+          "flagged_fp": 0,
+          "flagged_tp": 0,
+          "unscored": 0,
+          "patients_with_flagged_fp": 0,
+          "patients_with_flagged_tp": 0,
+          "fp_without_largest": 0,
+          "flagged_by_reference": {}
+        },
+        "queue": {
+          "references": 10,
+          "tp": 3,
+          "fp": 214,
+          "flagged": 77,
+          "flagged_fp": 54,
+          "flagged_tp": 0,
+          "unscored": 23,
+          "patients_with_flagged_fp": 5,
+          "patients_with_flagged_tp": 0,
+          "fp_without_largest": 28,
+          "flagged_by_reference": {
+            "N": 53,
+            "Q": 23,
+            "U": 1
+          }
+        }
+      },
+      "150": {
+        "strict": {
+          "references": 10,
+          "tp": 3,
+          "fp": 214,
+          "flagged": 0,
+          "flagged_fp": 0,
+          "flagged_tp": 0,
+          "unscored": 0,
+          "patients_with_flagged_fp": 0,
+          "patients_with_flagged_tp": 0,
+          "fp_without_largest": 0,
+          "flagged_by_reference": {}
+        },
+        "queue": {
+          "references": 10,
+          "tp": 3,
+          "fp": 214,
+          "flagged": 77,
+          "flagged_fp": 54,
+          "flagged_tp": 0,
+          "unscored": 23,
+          "patients_with_flagged_fp": 5,
+          "patients_with_flagged_tp": 0,
+          "fp_without_largest": 28,
+          "flagged_by_reference": {
+            "N": 53,
+            "Q": 23,
+            "U": 1
+          }
+        }
+      }
+    },
+    "pooled": {
+      "patients": 60,
+      "calls": 1254,
+      "100": {
+        "strict": {
+          "references": 853,
+          "tp": 498,
+          "fp": 612,
+          "flagged": 0,
+          "flagged_fp": 0,
+          "flagged_tp": 0,
+          "unscored": 0,
+          "patients_with_flagged_fp": 0,
+          "patients_with_flagged_tp": 0,
+          "fp_without_largest": 0,
+          "flagged_by_reference": {}
+        },
+        "queue": {
+          "references": 853,
+          "tp": 498,
+          "fp": 612,
+          "flagged": 171,
+          "flagged_fp": 142,
+          "flagged_tp": 1,
+          "unscored": 28,
+          "patients_with_flagged_fp": 10,
+          "patients_with_flagged_tp": 1,
+          "fp_without_largest": 61,
+          "flagged_by_reference": {
+            "N": 138,
+            "Q": 28,
+            "S": 1,
+            "U": 3,
+            "V": 1
+          }
+        }
+      },
+      "150": {
+        "strict": {
+          "references": 853,
+          "tp": 498,
+          "fp": 608,
+          "flagged": 0,
+          "flagged_fp": 0,
+          "flagged_tp": 0,
+          "unscored": 0,
+          "patients_with_flagged_fp": 0,
+          "patients_with_flagged_tp": 0,
+          "fp_without_largest": 0,
+          "flagged_by_reference": {}
+        },
+        "queue": {
+          "references": 853,
+          "tp": 498,
+          "fp": 608,
+          "flagged": 171,
+          "flagged_fp": 142,
+          "flagged_tp": 1,
+          "unscored": 28,
+          "patients_with_flagged_fp": 10,
+          "patients_with_flagged_tp": 1,
+          "fp_without_largest": 61,
+          "flagged_by_reference": {
+            "N": 138,
+            "Q": 28,
+            "S": 1,
+            "U": 3,
+            "V": 1
+          }
+        }
+      }
+    }
+  },
+  "npr_baseline": {
+    "100": {
+      "fp": 406,
+      "no_s_patients": 18,
+      "no_s_fp": 325,
+      "targets": {
+        "p08500": 187,
+        "p09882": 78
+      }
+    },
+    "150": {
+      "fp": 406,
+      "no_s_patients": 18,
+      "no_s_fp": 325,
+      "targets": {
+        "p08500": 187,
+        "p09882": 78
+      }
+    }
+  }
+}
