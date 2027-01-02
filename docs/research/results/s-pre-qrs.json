@@ -1,0 +1,223 @@
+{
+  "sources": {
+    "docs/research/results/cld-frozen.json": "bae9b9dad933d42db53ad016f152a018a97f0798f2da651c4af25e07cd500f0f",
+    "docs/research/results/s-context-cases.json": "8bde8aa79d68f0db6e1528053800299675555a17ec289702f5a0b79b1db19299",
+    "docs/research/results/cld-events.csv": "93c693eb52f1b3bc7559eed820128f2739c246e01b3150e0ea5018c2dc6833f7",
+    "scripts/s_pre_qrs.py": "d82ad983156d4a9104a2dcbe3bdfba40258893b1ae38d64ddd59c1db581c195f",
+    "scripts/s_pre_qrs_replay.py": "97b910fe24844347e9e96bea0888b177ea41c5f94fdbff4539c838b6d63065a3",
+    "src/spv_features.py": "28b82437b6d6fbf8d35015bcaf52b5dca8e919960ef93da18967bf69f6999def",
+    "docs/research/results/s-pre-qrs-peaks.csv": "4c523f1a7a49f8f966813e8a479a8d04c5285b347a6fbdd24b6df11e553e30a1",
+    "configs/apv-native.json": "f78efcc24d7ed8115fde20edb421e15908f4b0fd5c0ba6f97b0569137c9e34aa",
+    "configs/cpt-replication.json": "d311e01e99e0eb559dcab4abbbbfb8b39cb13dd9b7b728dc5afb7987644d8ae4",
+    "configs/ncv-confirmation.json": "471a46782e3f1e7f20721d3ef07fc3d6cb64e8d445b6c4cd26d7fa1b218f1b7c",
+    "configs/nqr.json": "6942ef21473ca15d301fdfe21efea0931f396150e1115ef2b048c476f31e4c4a"
+  },
+  "donors": {
+    "mixed": 224,
+    "N": 171,
+    "S": 104
+  },
+  "comparisons": {
+    "all": {
+      "patients": {
+        "N": 171,
+        "S": 104
+      },
+      "pre": {
+        "median": {
+          "N": 0.036534000000000004,
+          "S": 0.0376562
+        },
+        "probability": 0.51619,
+        "interval": [
+          0.44517,
+          0.58362
+        ]
+      },
+      "one_minus_qrs": {
+        "median": {
+          "N": 0.03146199999999999,
+          "S": 0.02764300000000003
+        },
+        "probability": 0.46789,
+        "interval": [
+          0.39985,
+          0.53824
+        ]
+      }
+    },
+    "without_targets": {
+      "patients": {
+        "N": 169,
+        "S": 104
+      },
+      "pre": {
+        "median": {
+          "N": 0.036534000000000004,
+          "S": 0.0376562
+        },
+        "probability": 0.51593,
+        "interval": [
+          0.44253,
+          0.5862
+        ]
+      },
+      "one_minus_qrs": {
+        "median": {
+          "N": 0.03176800000000002,
+          "S": 0.02764300000000003
+        },
+        "probability": 0.4649,
+        "interval": [
+          0.39497,
+          0.53266
+        ]
+      }
+    },
+    "at_least_five": {
+      "patients": {
+        "N": 73,
+        "S": 21
+      },
+      "pre": {
+        "median": {
+          "N": 0.0335448,
+          "S": 0.0387424
+        },
+        "probability": 0.5923,
+        "interval": [
+          0.46248,
+          0.71755
+        ]
+      },
+      "one_minus_qrs": {
+        "median": {
+          "N": 0.027094000000000062,
+          "S": 0.03100600000000009
+        },
+        "probability": 0.47684,
+        "interval": [
+          0.35223,
+          0.60796
+        ]
+      }
+    }
+  },
+  "recordings": {
+    "p03288": {
+      "segment": "p03/p03288/p03288_s03",
+      "selected": 684,
+      "group": "N",
+      "stable": {
+        "N": 1024
+      },
+      "pre": 0.029464800000000003,
+      "qrs": 0.987756,
+      "centers": [
+        [
+          0.01628,
+          0.989277
+        ],
+        [
+          0.029464800000000003,
+          0.987756
+        ],
+        [
+          0.0374312,
+          0.9874559999999999
+        ]
+      ]
+    },
+    "p02862": {
+      "segment": "p02/p02862/p02862_s02",
+      "selected": 418,
+      "group": "N",
+      "stable": {
+        "N": 456
+      },
+      "pre": 0.04184720000000001,
+      "qrs": 0.983964,
+      "centers": [
+        [
+          0.0253496,
+          0.985833
+        ],
+        [
+          0.04184720000000001,
+          0.983964
+        ],
+        [
+          0.0725404,
+          0.9725579999999999
+        ]
+      ]
+    },
+    "p00837": {
+      "segment": "p00/p00837/p00837_s04",
+      "selected": 13,
+      "group": "mixed",
+      "stable": {
+        "S": 87,
+        "N": 2
+      },
+      "pre": 0.010251999999999999,
+      "qrs": 0.9955229999999999,
+      "centers": [
+        [
+          0.010251999999999999,
+          0.9955229999999999
+        ]
+      ]
+    },
+    "p08334": {
+      "segment": "p08/p08334/p08334_s00",
+      "selected": 21,
+      "group": "mixed",
+      "stable": {
+        "S": 35,
+        "N": 11
+      },
+      "pre": 0.043925599999999995,
+      "qrs": 0.9510959999999999,
+      "centers": [
+        [
+          0.044778000000000005,
+          0.9744269999999999
+        ],
+        [
+          0.043925599999999995,
+          0.9510959999999999
+        ],
+        [
+          0.04338720000000001,
+          0.9457979999999999
+        ]
+      ]
+    },
+    "p10886": {
+      "segment": "p10/p10886/p10886_s00",
+      "selected": 27,
+      "group": "mixed",
+      "stable": {
+        "S": 34,
+        "N": 1
+      },
+      "pre": 0.06570039999999999,
+      "qrs": 0.970554,
+      "centers": [
+        [
+          0.036100400000000005,
+          0.9821699999999999
+        ],
+        [
+          0.06570039999999999,
+          0.9563879999999999
+        ],
+        [
+          0.087772,
+          0.970554
+        ]
+      ]
+    }
+  }
+}

@@ -47,7 +47,7 @@ After inspecting development results, we tried prioritizing queued calls with at
 
 Both tolerances give the same comparison. The eight extra errors on development came with substantially fewer patients represented. In the first historical sample, all 57 errors selected by density belonged to one patient. The second sample had no qualifying calls despite 54 errors in the queue. Outside the queue, the same density threshold also matched 61 correct S on the other development patients and 247 on the first historical sample. Density alone would be unsafe grounds for automatic suppression.
 
-A useful next check would compare pre-QRS shape on these N matches with correctly identified S in dense recordings using the original signals and local normal templates. No protected evaluation patients, new signals, application code or production assets were used here.
+The [pre-QRS follow-up](s_pre_qrs.md) compares archived patient summaries and identifies the peaks for a raw waveform comparison with correct S calls in dense recordings. No protected evaluation patients, new signals, application code or production assets were used here.
 
 ## Reproduction
 

@@ -1101,3 +1101,10 @@ All 1,102 deferred errors on p03288 and p02862 matched N at both tolerances.
 The [case audit](../research/s_context_cases.md) found that density selected
 errors from only 12 other development patients versus 35 by score at equal
 workload. Review order and production behavior remain unchanged.
+
+## Pre-QRS case comparison
+
+The [archived patient comparison](../research/s_pre_qrs.md) found little
+separation by pre-QRS residual. A checksum-verified replay is ready for
+1,102 N matches and 61 correct S calls across five recordings. The raw
+signals were unavailable, so no beat-level result is claimed.
