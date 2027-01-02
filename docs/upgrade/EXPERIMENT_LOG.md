@@ -1014,3 +1014,12 @@ and 24 historical CLD patients. A subsequent exploratory queue prioritized
 false S at ±100 ms and 142/608 at ±150 ms. It also flagged a true S on
 p04989. [Results and replay instructions](../research/s_review.md) separate
 these samples from the two NPR targets. No automatic changes were applied.
+
+## Bounds on N-to-S errors and an equal-workload comparison
+
+On p08500_s07 and p09882_s12 the pooled and patient-level counts constrain
+N-to-S errors to 249–265 at both tolerances. A historical CLD experiment
+with 171 slots flagged 90 false and 68 true S calls at ±100 ms when ranking
+for confirmed N. The original queue flagged 142 false and one true S.
+[Comparison and limitations](../research/s_review.md#alternative-ranking-at-the-same-workload).
+No target waveform replay or new patient evaluation is claimed.

@@ -1080,3 +1080,10 @@ RESEARCH ONLY. [Offline review](../research/s_review.md) flagged 142 of
 612 false S calls in two historical CLD samples at ±100 ms, plus one
 correct and 28 unscored S calls. The strict cutoff flagged none. NPR
 target replay remains pending. Deployment assets are unchanged.
+
+## Targeted S error analysis
+
+The [two NPR target segments](../research/s_review.md#what-the-two-target-records-establish)
+have at least 249 N matches among 265 false S calls under either tolerance.
+A confirmed-N ranking captured fewer historical false S at equal workload.
+Keep the original research queue. Individual target peaks still require replay.

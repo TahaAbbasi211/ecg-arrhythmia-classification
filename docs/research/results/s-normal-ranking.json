@@ -1,0 +1,247 @@
+{
+  "sources": {
+    "docs/research/results/s-review-results.json": "594da33e2eda246e0cc1808666a6d97f730dc4ad7abbfdea8c49ec499d971fa1",
+    "scripts/s_normal_ranking.py": "0ddaaf21962dc0ff5f1dd0e92f3453eae40c8757b6c752ceea6cd4d777d565f2"
+  },
+  "groups": {
+    "calibration": {
+      "patients": 143,
+      "reviewed": 470,
+      "overlap": 304,
+      "100": {
+        "original": {
+          "references": 913,
+          "tp": 572,
+          "fp": 1097,
+          "flagged": 470,
+          "flagged_fp": 328,
+          "flagged_tp": 45,
+          "unscored": 97,
+          "patients_with_flagged_fp": 42,
+          "patients_with_flagged_tp": 4,
+          "fp_without_largest": 176,
+          "flagged_by_reference": {
+            "N": 300,
+            "Q": 97,
+            "S": 45,
+            "U": 25,
+            "V": 3
+          }
+        },
+        "normal": {
+          "references": 913,
+          "tp": 572,
+          "fp": 1097,
+          "flagged": 470,
+          "flagged_fp": 383,
+          "flagged_tp": 53,
+          "unscored": 34,
+          "patients_with_flagged_fp": 21,
+          "patients_with_flagged_tp": 5,
+          "fp_without_largest": 218,
+          "flagged_by_reference": {
+            "N": 381,
+            "Q": 34,
+            "S": 53,
+            "V": 2
+          }
+        }
+      },
+      "150": {
+        "original": {
+          "references": 913,
+          "tp": 572,
+          "fp": 1093,
+          "flagged": 470,
+          "flagged_fp": 328,
+          "flagged_tp": 45,
+          "unscored": 97,
+          "patients_with_flagged_fp": 42,
+          "patients_with_flagged_tp": 4,
+          "fp_without_largest": 176,
+          "flagged_by_reference": {
+            "N": 300,
+            "Q": 97,
+            "S": 45,
+            "U": 25,
+            "V": 3
+          }
+        },
+        "normal": {
+          "references": 913,
+          "tp": 572,
+          "fp": 1093,
+          "flagged": 470,
+          "flagged_fp": 383,
+          "flagged_tp": 53,
+          "unscored": 34,
+          "patients_with_flagged_fp": 21,
+          "patients_with_flagged_tp": 5,
+          "fp_without_largest": 218,
+          "flagged_by_reference": {
+            "N": 381,
+            "Q": 34,
+            "S": 53,
+            "V": 2
+          }
+        }
+      }
+    },
+    "held": {
+      "patients": 36,
+      "reviewed": 94,
+      "overlap": 10,
+      "100": {
+        "original": {
+          "references": 843,
+          "tp": 495,
+          "fp": 398,
+          "flagged": 94,
+          "flagged_fp": 88,
+          "flagged_tp": 1,
+          "unscored": 5,
+          "patients_with_flagged_fp": 5,
+          "patients_with_flagged_tp": 1,
+          "fp_without_largest": 7,
+          "flagged_by_reference": {
+            "N": 85,
+            "Q": 5,
+            "S": 1,
+            "U": 2,
+            "V": 1
+          }
+        },
+        "normal": {
+          "references": 843,
+          "tp": 495,
+          "fp": 398,
+          "flagged": 94,
+          "flagged_fp": 24,
+          "flagged_tp": 68,
+          "unscored": 2,
+          "patients_with_flagged_fp": 6,
+          "patients_with_flagged_tp": 4,
+          "fp_without_largest": 14,
+          "flagged_by_reference": {
+            "N": 24,
+            "Q": 2,
+            "S": 68
+          }
+        }
+      },
+      "150": {
+        "original": {
+          "references": 843,
+          "tp": 495,
+          "fp": 394,
+          "flagged": 94,
+          "flagged_fp": 88,
+          "flagged_tp": 1,
+          "unscored": 5,
+          "patients_with_flagged_fp": 5,
+          "patients_with_flagged_tp": 1,
+          "fp_without_largest": 7,
+          "flagged_by_reference": {
+            "N": 85,
+            "Q": 5,
+            "S": 1,
+            "U": 2,
+            "V": 1
+          }
+        },
+        "normal": {
+          "references": 843,
+          "tp": 495,
+          "fp": 394,
+          "flagged": 94,
+          "flagged_fp": 24,
+          "flagged_tp": 68,
+          "unscored": 2,
+          "patients_with_flagged_fp": 6,
+          "patients_with_flagged_tp": 4,
+          "fp_without_largest": 14,
+          "flagged_by_reference": {
+            "N": 24,
+            "Q": 2,
+            "S": 68
+          }
+        }
+      }
+    },
+    "second": {
+      "patients": 24,
+      "reviewed": 77,
+      "overlap": 45,
+      "100": {
+        "original": {
+          "references": 10,
+          "tp": 3,
+          "fp": 214,
+          "flagged": 77,
+          "flagged_fp": 54,
+          "flagged_tp": 0,
+          "unscored": 23,
+          "patients_with_flagged_fp": 5,
+          "patients_with_flagged_tp": 0,
+          "fp_without_largest": 28,
+          "flagged_by_reference": {
+            "N": 53,
+            "Q": 23,
+            "U": 1
+          }
+        },
+        "normal": {
+          "references": 10,
+          "tp": 3,
+          "fp": 214,
+          "flagged": 77,
+          "flagged_fp": 66,
+          "flagged_tp": 0,
+          "unscored": 11,
+          "patients_with_flagged_fp": 4,
+          "patients_with_flagged_tp": 0,
+          "fp_without_largest": 19,
+          "flagged_by_reference": {
+            "N": 66,
+            "Q": 11
+          }
+        }
+      },
+      "150": {
+        "original": {
+          "references": 10,
+          "tp": 3,
+          "fp": 214,
+          "flagged": 77,
+          "flagged_fp": 54,
+          "flagged_tp": 0,
+          "unscored": 23,
+          "patients_with_flagged_fp": 5,
+          "patients_with_flagged_tp": 0,
+          "fp_without_largest": 28,
+          "flagged_by_reference": {
+            "N": 53,
+            "Q": 23,
+            "U": 1
+          }
+        },
+        "normal": {
+          "references": 10,
+          "tp": 3,
+          "fp": 214,
+          "flagged": 77,
+          "flagged_fp": 66,
+          "flagged_tp": 0,
+          "unscored": 11,
+          "patients_with_flagged_fp": 4,
+          "patients_with_flagged_tp": 0,
+          "fp_without_largest": 19,
+          "flagged_by_reference": {
+            "N": 66,
+            "Q": 11
+          }
+        }
+      }
+    }
+  }
+}

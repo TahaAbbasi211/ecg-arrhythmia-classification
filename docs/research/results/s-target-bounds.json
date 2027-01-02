@@ -1,0 +1,105 @@
+{
+  "sources": {
+    "docs/research/results/npr-patients.csv": "089c815e13d0673c42ef1ecf1e3469ca3581183f2acb2ea9c8b2bf82c5f0b74b",
+    "docs/research/results/npr-results.json": "fe193128a5deec3a64c51d2e0470499581b577a30b64e449120da21f41013ab2",
+    "configs/npr.json": "27b83cf601fe3331b05e9259b9e04fbc729718e6c80a1e1982c833455f3fd0de",
+    "scripts/s_target_bounds.py": "07cfa37e1b8cdcbd20e31c4977875ddab2d0ec16b44a8976611784a091354d7d",
+    "scripts/s_review_report.py": "567742c037f6ae1a4cb0d1670bd931452a85eb327c6f17fd7980efed3ea09084"
+  },
+  "bounds": {
+    "100": {
+      "p08500": {
+        "false_s": 187,
+        "normal": [
+          175,
+          187
+        ],
+        "ventricular": [
+          0,
+          0
+        ],
+        "extra": [
+          0,
+          12
+        ]
+      },
+      "p09882": {
+        "false_s": 78,
+        "normal": [
+          62,
+          78
+        ],
+        "ventricular": [
+          0,
+          5
+        ],
+        "extra": [
+          0,
+          12
+        ]
+      },
+      "combined": {
+        "false_s": 265,
+        "normal": [
+          249,
+          265
+        ],
+        "ventricular": [
+          0,
+          5
+        ],
+        "extra": [
+          0,
+          12
+        ]
+      }
+    },
+    "150": {
+      "p08500": {
+        "false_s": 187,
+        "normal": [
+          175,
+          187
+        ],
+        "ventricular": [
+          0,
+          0
+        ],
+        "extra": [
+          0,
+          12
+        ]
+      },
+      "p09882": {
+        "false_s": 78,
+        "normal": [
+          62,
+          78
+        ],
+        "ventricular": [
+          0,
+          5
+        ],
+        "extra": [
+          0,
+          12
+        ]
+      },
+      "combined": {
+        "false_s": 265,
+        "normal": [
+          249,
+          265
+        ],
+        "ventricular": [
+          0,
+          5
+        ],
+        "extra": [
+          0,
+          12
+        ]
+      }
+    }
+  }
+}

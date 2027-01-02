@@ -151,9 +151,16 @@ def test_cached_replay_with_frozen_models(tmp_path, monkeypatch):
     evidence, masks = replay.assess(first, final, bundle(), 100)
     assert set(evidence) == {720, 1440}
     assert not np.any(masks)  # Missing timing information must not create flags.
+    monkeypatch.setattr(replay, "RUN", tmp_path / "absent")
+    monkeypatch.setattr(replay.npr_cache, "CACHE", tmp_path / "absent")
+    moved = replay.cached("demo", record, cache_dir=tmp_path)
+    np.testing.assert_equal(moved[1], final)
+    np.savez(tmp_path / "demo.npz", stamp="old")
+    with pytest.raises(ValueError, match="Stale NPR"):
+        replay.cached("demo", record, cache_dir=tmp_path)
     record["hashes"]["dat"] = "different"
     with pytest.raises(ValueError, match="Stale CLD"):
-        replay.cached("demo", record)
+        replay.cached("demo", record, cache_dir=tmp_path)
 
 
 def test_sensitivity_includes_records_with_no_s_calls():
