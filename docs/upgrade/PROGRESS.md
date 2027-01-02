@@ -1094,3 +1094,10 @@ RESEARCH ONLY. The [context rule](../research/s_context_review.md) left
 all 171 historical review priorities unchanged. In rotating patient groups,
 the first tier kept only 2,206 of 3,719 queued false S calls at ±100 ms.
 The original queue and all deployment assets remain unchanged.
+
+## Concentration of deferred S errors
+
+All 1,102 deferred errors on p03288 and p02862 matched N at both tolerances.
+The [case audit](../research/s_context_cases.md) found that density selected
+errors from only 12 other development patients versus 35 by score at equal
+workload. Review order and production behavior remain unchanged.

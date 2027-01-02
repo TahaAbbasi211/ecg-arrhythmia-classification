@@ -1032,3 +1032,12 @@ rotating groups of the 715 development patients, 1,513 false calls and
 no true S moved to the second tier at both tolerances. The
 [workload comparison](../research/s_context_review.md) did not support
 adopting the rule. No beat was relabeled.
+
+## N matches behind two large S error clusters
+
+Replayed the five S review rotations and traced the conditional counts on
+p03288 and p02862. Of 1,109 queued N matches passing the neighbor and
+early timing conditions, 1,102 passed both remaining checks. On the first
+historical sample, density selected 57 errors from one patient and one
+correct S. It selected nothing on the second sample. See the
+[patient comparison](../research/s_context_cases.md) for limitations.

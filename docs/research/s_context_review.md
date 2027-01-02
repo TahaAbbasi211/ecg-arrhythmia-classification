@@ -45,6 +45,8 @@ Each fit targets 30% of stable calibration false calls for review. An unchanged 
 
 At both tolerances the second tier contained 1,513 false calls, all matching N, plus seven unscored events and zero true S. Only nine patients contributed the deferred errors. Two accounted for 1,102 of them. At ±100 ms, patient coverage remained high (164/165), but first-tier error retention fell to 59.3% (2,206/3,719). Score ordering captured more false calls at equal workload while reaching fewer patients. [Fold-level results](results/s-context-crossfit.json) include both tolerances.
 
+The [two-recording audit](s_context_cases.md) traces all 1,102 deferred errors on p03288 and p02862 through the rule and compares review by density with review by score on other patients.
+
 ## Reproduction
 
 Run from the repository root with the locked development dependencies.
