@@ -1023,3 +1023,12 @@ with 171 slots flagged 90 false and 68 true S calls at ±100 ms when ranking
 for confirmed N. The original queue flagged 142 false and one true S.
 [Comparison and limitations](../research/s_review.md#alternative-ranking-at-the-same-workload).
 No target waveform replay or new patient evaluation is claimed.
+
+## Recurrent S calls in a separate review tier
+
+Commit `2934098` froze a local timing rule after calibration on 143 patients.
+The two historical CLD samples had zero priority changes. Across five
+rotating groups of the 715 development patients, 1,513 false calls and
+no true S moved to the second tier at both tolerances. The
+[workload comparison](../research/s_context_review.md) did not support
+adopting the rule. No beat was relabeled.

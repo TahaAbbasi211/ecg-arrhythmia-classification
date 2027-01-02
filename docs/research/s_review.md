@@ -55,6 +55,8 @@ Given the large N contribution, we tested [ranking for confirmed N](results/s-no
 
 Across the two historical samples the alternative captured only 90 false calls and selected 68 true S, with 13 unscored. We kept the original queue. For the two NPR targets, the next check is to compare local RR, QRS morphology and pre-QRS shape at the actual errors. Reference counts alone cannot validate a rule that turns S into N.
 
+A follow-up [context review experiment](s_context_review.md) tested whether to defer recurrent early calls. On the 60 historical patients all priorities stayed the same. In five rotating groups of development patients the extra rule deferred 1,513 false S calls and zero true S. We retained the original ordering.
+
 ## Reproduction
 
 From the repository root with the locked development dependencies, the historical audit needs no downloads of raw signals or deep checkpoints.

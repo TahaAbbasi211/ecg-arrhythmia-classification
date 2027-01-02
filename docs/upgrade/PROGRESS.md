@@ -1087,3 +1087,10 @@ The [two NPR target segments](../research/s_review.md#what-the-two-target-record
 have at least 249 N matches among 265 false S calls under either tolerance.
 A confirmed-N ranking captured fewer historical false S at equal workload.
 Keep the original research queue. Individual target peaks still require replay.
+
+## S review priorities
+
+RESEARCH ONLY. The [context rule](../research/s_context_review.md) left
+all 171 historical review priorities unchanged. In rotating patient groups,
+the first tier kept only 2,206 of 3,719 queued false S calls at ±100 ms.
+The original queue and all deployment assets remain unchanged.
