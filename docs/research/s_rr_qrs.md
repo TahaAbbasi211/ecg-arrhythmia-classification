@@ -61,6 +61,8 @@ The calibrated models requested different amounts of review. In a follow-up chec
 
 For RR + QRS minus RR alone, the difference in the fraction of all false S calls selected was −0.25 percentage points on development (95% interval −1.12 to +0.58) and −0.48 on the historical sample (−3.45 to +1.28). The intervals use 5,000 paired whole-patient bootstrap draws with seed 42. They condition on the fitted models and observed flags. Adding peer evidence improved development yield at this workload, but the improvement did not recur on the historical sample.
 
+The [adaptive threshold follow-up](s_rhythm_cutoff.md) compares recording-level RR variability bands with a conservative fixed cutoff and checks retention per patient.
+
 ## Reproduction
 
 Run from the root with locked development dependencies. The [patient ledger](results/s-rr-qrs-patients.csv) lists baseline counts and flagged counts for each patient, fold and tolerance. Columns starting with `equal_` use the matched review budget. The combined model is identical in both comparisons.

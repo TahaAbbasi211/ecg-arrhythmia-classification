@@ -1058,3 +1058,12 @@ At ±100 ms the combined review flagged 765 of 5,118 false S and 33 of
 target. The separate historical comparison flagged 250 of 1,051 errors
 and zero of 139 correct S. [Paired comparisons](../research/s_rr_qrs.md)
 showed no clear advantage over RR alone at equal workload.
+
+## Recording-level RR variability for S review
+
+Five patient rotations tested calibration in three RR variability bands.
+Adaptive RR flagged 355 false and 10 correct S calls at ±100 ms on
+development patients. Conservative fixed RR flagged 948 false and 15
+correct calls with a larger review workload. In the 41 historical patients
+the respective error counts were 51 and 224 with no correct S flagged.
+See the [comparison and individual retention checks](../research/s_rhythm_cutoff.md).

@@ -1116,3 +1116,10 @@ feature sets on 650 development and 41 historical patients. At equal
 workload, RR plus QRS flagged 765 development errors versus 778 for RR
 alone, and 250 versus 255 historical errors. No change to deployment
 or review order.
+
+## S review thresholds by RR variability
+
+[Adaptive RR thresholds](../research/s_rhythm_cutoff.md) retained 99.62%
+of correct S calls overall. Nine patients and one fold fell below 99%.
+At 577 slots, fixed ranking found 375 errors versus 355 with adaptation.
+The original queue and production predictions remain unchanged.
